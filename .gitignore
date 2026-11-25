@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Local caches and runs
+cache/
+runs/
+
+# PDFs live under pdfs/ (LFS, redistributable only); never commit stray ones elsewhere
+*.pdf
+!pdfs/**/*.pdf
+
+.DS_Store
+
+# Local planning notes, not published
+PLAN.md
