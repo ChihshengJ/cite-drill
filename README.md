@@ -186,21 +186,29 @@ On the 32 `easy` papers (2,310 explicit citations, 1,606 references, 538 require
 | adapter | T1 refs F1 | T3 cites P / R / F1 (extent) | T4 identity (e2e) | T4 landing (e2e) | T5 outline F1 |
 |---|---|---|---|---|---|
 | `native_links@0.1` | – | 0.972 / 0.969 / 0.971 (0.782) | – | 0.686 (0.665) | – |
-| `hover@0.1` | 0.895 | 0.450 / 0.912 / 0.602 (0.843) | 0.895 (0.817) | 0.893 (0.814) | 0.768 |
+| `hover@0.1+47cda7d` | 0.895 | 0.450 / 0.912 / 0.602 (0.843) | 0.895 (0.817) | 0.893 (0.814) | 0.768 |
+| `hover@0.1+c060284` | 0.895 | 0.633 / 0.987 / 0.772 (0.845) | 0.906 (0.894) | 0.984 (0.972) | 0.768 |
 
 `native_links` lands on the entry only 69% of the time, because PLOS, BMC and Nature
 Communications link to the top of the reference *page* rather than the entry.
 
 What the hover numbers say:
-- **Duplicate imported links:** most false positives are links hover imports a second time.
-  `#mergeCitations` imports a link only when no detected citation overlaps it, but
-  `#rectsOverlap` uses a tolerance of -5 pt, which shrinks a single-digit link (about 5 pt wide)
-  to nothing. The overlap test never fires, and every such link is added again as an `imported`
-  citation (text `[null]` when the link isn't matched to an entry).
+- **Duplicate imported links (fixed in c060284):** hover imports a link as a citation only
+  when no detected citation overlaps it, and most detected citations never overlapped their own
+  link, so the link was added again. Three causes, measured against PDFium's own boxes:
+  - links on pages whose `/Rect` is written bottom-up (13 of the 32 papers) were moved up by
+    their height twice, a leftover from the embedpdf engine;
+  - superscript boxes sat one glyph height above their text (a text item's `y` read as its
+    bottom edge when it is the top);
+  - the overlap test asked for 5 pt each way, more than a single digit is wide.
+
+  Now 90% of citation boxes are within 3 pt of their link on every edge. T3 precision went
+  from 0.45 to 0.63 and T4 landing from 0.81 to 0.97, and no paper got worse.
 - **Superscripts that aren't citations:** units (`m²`), affiliations and footnote marks are
   detected as superscript citations.
 - **Reference boxes:** hover's reference highlight boxes (`pageRanges`) sit several points above
-  the printed text. Only 68% of matched entries pass IoU ≥ 0.5; the rest match by text.
+  the printed text. Same cause as the superscript boxes: `reference_builder.ts` takes a text
+  item's `y` (its top edge) as the bottom. Only 68% of matched entries pass IoU ≥ 0.5; the rest match by text.
 - **Lost range targets:** some ranges lose targets, for example `[64, 71]` → only entry 71, and
   `[8–10]` → only entry 9.
 
