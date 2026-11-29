@@ -1,0 +1,4298 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10520909",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "e81c55d621dbeef2be6be5ba572b187150dc93b4450e07eab93dcc17a7812045",
+   "pdf": "6a151dd7a328df4cd6c553f1abeeeb9a5aa32eb03884e1b1f4f8f7a4eaa5ff7d"
+  }
+ },
+ "metadata": {
+  "title": "Влияние хирургического лечения морбидного ожирения на заболевания суставов",
+  "authors": [
+   "Т. С. Паневин",
+   "Е. Г. Зоткин",
+   "А. М. Лила"
+  ],
+  "doi": "10.14341/probl13258",
+  "arxiv": null,
+  "lang": "ru",
+  "journal": "Problems of Endocrinology"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "internal_links": false,
+  "groups": [
+   "multilingual",
+   "nolinks"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": null,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      47.2,
+      421.64,
+      546.2,
+      786.32
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      58.05,
+      542.97,
+      701.13
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "cit1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ng",
+    "title": "Global, regional, and national prevalence of overweight and obesity in children and adults during 1980–2013: a systematic analysis for the Global Burden of Disease Study 2013",
+    "year": "2014"
+   },
+   "text": "1. Ng M, Fleming T, Robinson M, et al. Global, regional, and national prevalence of overweight and obesity in children and adults during 1980-2013: a systematic analysis for the Global Burden of Disease Study 2013 [published correction appears in Lancet. 2014;384(9945):746]. Lancet. 2014;384(9945):766-781. doi: https://doi.org/10.1016/S0140-6736(14)60460-8",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      47.2,
+      421.64,
+      263.92,
+      479.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "cit2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Medina",
+    "title": "Metabolic syndrome, autoimmunity and rheumatic diseases.",
+    "year": "2018"
+   },
+   "text": "2. Medina G, Vera-Lastra O, Peralta-Amaro AL, et al. Metabolic syndrome, autoimmunity and rheumatic diseases. Pharmacol Res. 2018;133:277-288. doi: https://doi.org/10.1016/j.phrs.2018.01.009",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      47.2,
+      479.24,
+      272.04,
+      507.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "cit3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dedov",
+    "title": "Mezhdistsiplinarnye klinicheskie rekomendatsii «Lechenie ozhireniya i komorbidnykh zabolevanii»",
+    "year": "2021"
+   },
+   "text": "3. Дедов И.И., Шестакова М.В., Мельниченко Г.А., и др. Междисциплинарные клинические рекомендации «Лечение ожирения и коморбидных заболеваний» // Ожирение и метаболизм. — 2021. — Т. 18. — №1. — С. 5-99. [Dedov II, Shestakova MV, Melnichenko GA, et al. Interdisciplinary Clinical Practice Guidelines «Management of obesity and its comorbidities». Obesity and metabolism. 2021;18(1):5-99 (In Russ.)]. doi: https://doi.org/10.14341/omet12714",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      47.2,
+      508.04,
+      274.23,
+      584.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "cit4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Troshina",
+    "title": "Pharmacotherapy of obesity: what’s new?",
+    "year": "2018"
+   },
+   "text": "4. Трошина Е.А., Ершова Е.В. Фармакотерапия ожирения: что нового? // Проблемы эндокринологии. — 2018. — Т. 64. — №4. — С. 270-276. [Troshina EA, Ershova EV. Pharmacotherapy of obesity: what’s new? Problems of Endocrinology. 2018;64(4):270-276. (In Russ.)]. doi: https://doi.org/10.14341/probl9315",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      47.2,
+      584.84,
+      284.39,
+      632.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "cit5",
+   "block": "b1",
+   "fields": {
+    "first_author": "McGuire",
+    "title": "The prevalence of weight loss maintenance among American adults"
+   },
+   "text": "5. McGuire MT, Wing RR, Hill JO. The prevalence of weight loss maintenance among American adults. Int J Obes Relat Metab Disord. 1999;23(12):1314-1319. doi: https://doi.org/10.1038/sj.ijo.0801075",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      47.2,
+      632.84,
+      238.16,
+      671.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "cit6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Qin",
+    "title": "Body mass index and the risk of rheumatoid arthritis: a systematic review and dose-response meta-analysis",
+    "year": "2015"
+   },
+   "text": "6. Qin B, Yang M, Fu H, et al. Body mass index and the risk of rheumatoid arthritis: a systematic review and dose\u0002response meta-analysis. Arthritis Res Ther. 2015;17(1):86. doi: https://doi.org/10.1186/s13075-015-0601-x",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      47.2,
+      671.24,
+      239.27,
+      709.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "cit7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Liu",
+    "title": "Impact of Obesity on Remission and Disease Activity in Rheumatoid Arthritis: A Systematic Review and Meta‐Analysis"
+   },
+   "text": "7. Liu Y, Hazlewood GS, Kaplan GG, et al. Impact of obesity on remission and disease activity in rheumatoid arthritis: A systematic review and meta-analysis. Arthritis Care Res (Hoboken). 2017;69(2):157-165. doi: https://doi.org/10.1002/acr.22932",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      47.2,
+      709.64,
+      283.76,
+      747.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "cit8",
+   "block": "b1",
+   "fields": {
+    "first_author": "González-Gay",
+    "title": "Obesity impairs efficacy of anti-TNF therapy in patients with RA",
+    "year": "2012"
+   },
+   "text": "8. González-Gay MA, González-Juanatey C. Rheumatoid arthritis: Obesity impairs efficacy of anti-TNF therapy in patients with RA. Nat Rev Rheumatol. 2012;8(11):641-642. doi: https://doi.org/10.1038/nrrheum.2012.158",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      47.2,
+      748.04,
+      243.59,
+      786.32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "cit9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lu",
+    "title": "Being overweight or obese and risk of developing rheumatoid arthritis among women: a prospective cohort study",
+    "year": "2014"
+   },
+   "text": "9. Lu B, Hiraki LT, Sparks JA, et al. Being overweight or obese and risk of developing rheumatoid arthritis among women: a prospective cohort study. Ann Rheum Dis. 2014;73(11):1914-1922. doi: https://doi.org/10.1136/annrheumdis-2014-205459",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      421.64,
+      533.47,
+      459.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "cit10",
+   "block": "b1",
+   "fields": {
+    "first_author": "van der Helm-van Mil",
+    "title": "A high body mass index has a protective effect on the amount of joint destruction in small joints in early rheumatoid arthritis",
+    "year": "2007"
+   },
+   "text": "10. van der Helm-van Mil AH, van der Kooij SM, Allaart CF, et al. A high body mass index has a protective effect on the amount of joint destruction in small joints in early rheumatoid arthritis. Ann Rheum Dis. 2008;67(6):769-774. doi: https://doi.org/10.1136/ard.2007.078832",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      460.04,
+      545.37,
+      498.32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "cit11",
+   "block": "b1",
+   "fields": {
+    "first_author": "Maglio",
+    "title": "Bariatric surgery and the incidence of rheumatoid arthritis – a Swedish Obese Subjects study"
+   },
+   "text": "11. Maglio C, Zhang Y, Peltonen M, et al. Bariatric surgery and the incidence of rheumatoid arthritis - a Swedish Obese Subjects study. Rheumatology (Oxford). 2020;59(2):303-309. doi: https://doi.org/10.1093/rheumatology/kez275",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      498.44,
+      512.9,
+      536.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "cit12",
+   "block": "b1",
+   "fields": {
+    "first_author": "England",
+    "title": "Body Mass Index, Weight Loss, and Cause-Specific Mortality in Rheumatoid Arthritis"
+   },
+   "text": "12. England BR, Baker JF, Sayles H, et al. Body mass index, weight loss, and cause-specific mortality in rheumatoid arthritis. Arthritis Care Res (Hoboken). 2018;70(1):11-18. doi: https://doi.org/10.1002/acr.23258",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      536.84,
+      544.01,
+      565.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "cit13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Baker",
+    "title": "Obesity, Weight Loss, and Progression of Disability in Rheumatoid Arthritis",
+    "year": "2018"
+   },
+   "text": "13. Baker JF, England BR, Mikuls TR, et al. Obesity, Weight Loss, and Progression of Disability in Rheumatoid Arthritis. Arthritis Care Res (Hoboken). 2018;70(12):1740-1747. doi: https://doi.org/10.1002/acr.23579",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      565.64,
+      546.2,
+      594.32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "cit14",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stavropoulos-Kalinoglou",
+    "title": "Obesity in rheumatoid arthritis"
+   },
+   "text": "14. Stavropoulos-Kalinoglou A, Metsios GS, Koutedakis Y, Kitas GD. Obesity in rheumatoid arthritis. Rheumatology (Oxford). 2011;50(3):450-462. doi: https://doi.org/10.1093/rheumatology/keq266",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      594.44,
+      545.07,
+      623.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "cit15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sparks",
+    "title": "Impact of Bariatric Surgery on Patients With Rheumatoid Arthritis",
+    "year": "2015"
+   },
+   "text": "15. Sparks JA, Halperin F, Karlson JC, et al. Impact of bariatric surgery on patients with rheumatoid arthritis. Arthritis Care Res (Hoboken). 2015;67(12):1619-1626. doi: https://doi.org/10.1002/acr.22629",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      623.24,
+      533.51,
+      651.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "cit16",
+   "block": "b1",
+   "fields": {
+    "first_author": "Xu",
+    "title": "The outcomes of bariatric surgery on rheumatoid arthritis disease activity: a prospective cohort study",
+    "year": "2020"
+   },
+   "text": "16. Xu F, Yu C, Li DG, et al. The outcomes of bariatric surgery on rheumatoid arthritis disease activity: a prospective cohort study. Sci Rep. 2020;10(1):3167. doi: https://doi.org/10.1038/s41598-020-59723-8",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      652.04,
+      544.4,
+      680.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "cit17",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nagy",
+    "title": "EULAR definition of difficult-to-treat rheumatoid arthritis",
+    "year": "2020"
+   },
+   "text": "17. Nagy G, Roodenrijs NMT, Welsing PM, et al. EULAR definition of difficult-to-treat rheumatoid arthritis. Ann Rheum Dis. 2021;80(1):31- 35. doi: https://doi.org/10.1136/annrheumdis-2020-217344",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      680.84,
+      540.75,
+      709.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "cit18",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nagy",
+    "title": "EULAR points to consider for the management of difficult-to-treat rheumatoid arthritis",
+    "year": "2021"
+   },
+   "text": "18. Nagy G, Roodenrijs NMT, Welsing PMJ, et al. EULAR points to consider for the management of difficult-to-treat rheumatoid arthritis. Ann Rheum Dis. 2022;81(1):20-33. doi: https://doi.org/10.1136/annrheumdis-2021-220973",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      709.64,
+      509.31,
+      747.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "cit19",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gu",
+    "title": "The effect of bariatric surgery prior to lowerextremity total joint arthroplasty: a systematic review.",
+    "year": "2019"
+   },
+   "text": "19. Gu A, Cohen JS, Malahias MA, et al. The effect of bariatric surgery prior to lowerextremity total joint arthroplasty: a systematic review. HSS J. 2019;15(2):190-200. doi: https://doi.org/10.1007/s11420-019-09674-2",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      309.4,
+      748.04,
+      505.94,
+      786.32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "cit20",
+   "block": "b1",
+   "fields": {
+    "first_author": "Toivanen",
+    "title": "Obesity, physically demanding work and traumatic knee injury are major risk factors for knee osteoarthritis--a population-based study with a follow-up of 22 years"
+   },
+   "text": "20. Toivanen AT, Heliovaara M, Impivaara O, et al. Obesity, physically demanding work and traumatic knee injury are major risk factors for knee osteoarthritis--a population-based study with a follow-up of 22 years. Rheumatology. 2010;49(2):308-314. doi: https://doi.org/10.1093/rheumatology/kep388",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      58.05,
+      266.88,
+      105.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "cit21",
+   "block": "b1",
+   "fields": {
+    "first_author": "Long",
+    "title": "Association between body composition and osteoarthritis: A systematic review and meta‐analysis",
+    "year": "2019"
+   },
+   "text": "21. Long H, Xie D, Zeng C, et al. Association between body composition and osteoarthritis: A systematic review and meta-analysis. Int J Rheum Dis. 2019;22(12):2108-2118. doi: https://doi.org/10.1111/1756-185X.13719",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      106.05,
+      284.09,
+      134.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "cit22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Edwards",
+    "title": "The Effects of Bariatric Surgery Weight Loss on Knee Pain in Patients with Osteoarthritis of the Knee",
+    "year": "2012"
+   },
+   "text": "22. Edwards C, Rogers A, Lynch S, et al. The effects of bariatric surgery weight loss on knee pain in patients with osteoarthritis of the knee. Arthritis. 2012;2012(2):1-7. doi: https://doi.org/10.1155/2012/504189",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      134.85,
+      279.78,
+      163.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "cit23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Richette",
+    "title": "Benefits of massive weight loss on symptoms, systemic inflammation and cartilage turnover in obese patients with knee osteoarthritis",
+    "year": "2010"
+   },
+   "text": "23. Richette P, Poitou C, Garnero P, et al. Benefits of massive weight loss on symptoms, systemic inflammation and cartilage turnover in obese patients with knee osteoarthritis. Ann Rheum Dis. 2011;70(1):139-144. doi: https://doi.org/10.1136/ard.2010.134015",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      163.65,
+      270.57,
+      201.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "cit24",
+   "block": "b1",
+   "fields": {
+    "first_author": "Abu-Abeid",
+    "title": "The Influence of Surgically-Induced Weight Loss on the Knee Joint",
+    "year": "2005"
+   },
+   "text": "24. Abu-Abeid S, Wishnitzer N, Szold A, Liebergall M. The influence of surgically-induced weight loss on the knee joint. Obes Surg. 2005;15(10):1437-1442. doi: https://doi.org/10.1381/096089205774859281",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      202.05,
+      225.53,
+      240.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "cit25",
+   "block": "b1",
+   "fields": {
+    "first_author": "Belmont",
+    "title": "Thirty-Day Postoperative Complications and Mortality Following Total Knee Arthroplasty",
+    "year": "2014"
+   },
+   "text": "25. Belmont PJ Jr, Goodman GP, Waterman BR, et al. Thirty-day postoperative complications and mortality following total knee arthroplasty: incidence and risk factors among a national sample of 15,321 patients. J Bone Joint Surg Am. 2014;96(1):20-26. doi: https://doi.org/10.2106/JBJS.M.00018",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      240.45,
+      269.85,
+      288.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "cit26",
+   "block": "b1",
+   "fields": {
+    "first_author": "Salih",
+    "title": "Obesity, knee osteoarthritis and knee arthroplasty: a review",
+    "year": "2013"
+   },
+   "text": "26. Salih S, Sutton P. Obesity, knee osteoarthritis and knee arthroplasty: a review. BMC Sports Sci Med Rehabil. 2013;5(1):25. doi: https://doi.org/10.1186/2052-1847-5-25",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      288.45,
+      262.9,
+      317.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "cit27",
+   "block": "b1",
+   "fields": {
+    "first_author": "Springer",
+    "title": "Obesity and the role of bariatric surgery in the surgical management of osteoarthritis of the hip and knee: a review of the literature",
+    "year": "2016"
+   },
+   "text": "27. Springer BD, Carter JT, McLawhorn AS, et al. Obesity and the role of bariatric surgery in the surgical management of osteoarthritis of the hip and knee: a review of the literature. Surg Obes Relat Dis. 2017;13(1):111-118. doi: https://doi.org/10.1016/j.soard.2016.09.011",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      317.25,
+      278.3,
+      355.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "cit28",
+   "block": "b1",
+   "fields": {
+    "first_author": "McLawhorn",
+    "title": "Bariatric Surgery Improves Outcomes After Lower Extremity Arthroplasty in the Morbidly Obese: A Propensity Score-Matched Analysis of a New York Statewide Database",
+    "year": "2017"
+   },
+   "text": "28. McLawhorn AS, Levack AE, Lee YY, et al. Bariatric surgery improves outcomes after lower extremity arthroplasty in the morbidly obese: A propensity score-matched analysis of a New York statewide database. J Arthroplasty. 2018;33(7):2062-2069.e4. doi: https://doi.org/10.1016/j.arth.2017.11.056",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      355.65,
+      273.59,
+      403.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "cit29",
+   "block": "b1",
+   "fields": {
+    "first_author": "Watts",
+    "title": "Prior bariatric surgery may decrease the rate of re-operation and revision following total hip arthroplasty",
+    "year": "2016"
+   },
+   "text": "29. Watts C, Martin JR, Houdek M, et al. Prior bariatric surgery may decrease the rate of re-operation and revision following total hip arthroplasty. Bone Joint J. 2016;98-B(9):1180-1184. doi: https://doi.org/10.1302/0301-620X.98B9.37943",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      403.65,
+      257.61,
+      441.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "cit30",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kulkarni",
+    "title": "Does bariatric surgery prior to lower limb joint replacement reduce complications?",
+    "year": "2010"
+   },
+   "text": "30. Kulkarni A, Jameson SS, James P, et al. Does bariatric surgery prior to lower limb joint replacement reduce complications? Surgeon. 2011;9(1):18-21. doi: https://doi.org/10.1016/j.surge.2010.08.004",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      442.05,
+      271.63,
+      470.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "cit31",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nearing",
+    "title": "Benefits of bariatric surgery before elective total joint arthroplasty: is there a role for weight loss optimization?",
+    "year": "2016"
+   },
+   "text": "31. Nearing EE 2nd, Santos TM, Topolski MS, et al. Benefits of bariatric surgery before elective total joint arthroplasty: is there a role for weight loss optimization? Surg Obes Relat Dis. 2017;13(3):457-462. doi: https://doi.org/10.1016/j.soard.2016.11.005",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      470.85,
+      271.38,
+      509.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "cit32",
+   "block": "b1",
+   "fields": {
+    "first_author": "Panevin",
+    "title": "The effect of bariatric surgery on purine metabolism and gout",
+    "year": "2020"
+   },
+   "text": "32. Паневин Т.С., Елисеев М.С., Шестакова М.В. Влияние хирургического лечения ожирения на пуриновый обмен и подагру // Ожирение и метаболизм. — 2020. — Т. 17. — №2. — С. 138-146. [Panevin TS, Eliseev MS, Shestakova MV. The effect of bariatric surgery on purine metabolism and gout. Obesity and metabolism. 2020;17(2):138-146. (In Russ.)]. doi: https://doi.org/10.14341/omet12109",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      509.25,
+      256.32,
+      576.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "cit33",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yeo",
+    "title": "Impact of bariatric surgery on serum uric acid levels and the incidence of gout—A meta‐analysis",
+    "year": "2019"
+   },
+   "text": "33. Yeo C, Kaushal S, Lim B, et al. Impact of bariatric surgery on serum uric acid levels and the incidence of gout-A meta-analysis. Obes Rev. 2019;20(12):1759-1770. doi: https://doi.org/10.1111/obr.12940",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      576.45,
+      280.14,
+      605.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "cit34",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dalbeth",
+    "title": "Impact of bariatric surgery on serum urate targets in people with morbid obesity and diabetes: a prospective longitudinal study",
+    "year": "2013"
+   },
+   "text": "34. Dalbeth N, Chen P, White M, et al. Impact of bariatric surgery on serum urate targets in people with morbid obesity and diabetes: a prospective longitudinal study. Ann Rheum Dis. 2014;73(5):797-802. doi: https://doi.org/10.1136/annrheumdis-2013-203970",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      605.25,
+      282.11,
+      643.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "cit35",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nielsen",
+    "title": "Weight loss for overweight and obese individuals with gout: a systematic review of longitudinal studies",
+    "year": "2017"
+   },
+   "text": "35. Nielsen SM, Bartels EM, Henriksen M, et al. Weight loss for overweight and obese individuals with gout: a systematic review of longitudinal studies. Ann Rheum Dis. 2017;76(11):1870-1882. doi: https://doi.org/10.1136/annrheumdis-2017-211472",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      643.65,
+      271.13,
+      681.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "cit36",
+   "block": "b1",
+   "fields": {
+    "first_author": "Romero-Talamás",
+    "title": "The effect of bariatric surgery on gout: a comparative study",
+    "year": "2014"
+   },
+   "text": "36. Romero-Talamás H, Daigle CR, Aminian A, Corcelles R, Brethauer SA, Schauer PR. The effect of bariatric surgery on gout: a comparative study. Surg Obes Relat Dis. 2014;10(6):1161-1165. doi: https://doi.org/10.1016/j.soard.2014.02.025",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      47.2,
+      682.05,
+      269.75,
+      701.13
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      327.4,
+      58.05,
+      525.79,
+      77.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "cit37",
+   "block": "b1",
+   "fields": {
+    "first_author": "Xu",
+    "title": "Factors Influencing Early Serum Uric Acid Fluctuation After Bariatric Surgery in Patients with Hyperuricemia",
+    "year": "2021"
+   },
+   "text": "37. Xu C, Wen J, Yang H, et al. Factors influencing early serum uric acid fluctuation after bariatric surgery in patients with hyperuricemia. Obes Surg. 2021;31(10):4356-4362. doi: https://doi.org/10.1007/s11695-021-05579-4",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      77.25,
+      508.26,
+      115.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "cit38",
+   "block": "b1",
+   "fields": {
+    "first_author": "Armstrong",
+    "title": "The association between psoriasis and obesity: a systematic review and meta-analysis of observational studies",
+    "year": "2012"
+   },
+   "text": "38. Armstrong AW, Harskamp CT, Armstrong EJ. The association between psoriasis and obesity: a systematic review and meta\u0002analysis of observational studies. Nutr Diabetes. 2012;2(12):e54. doi: https://doi.org/10.1038/nutd.2012.26",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      115.65,
+      524.67,
+      153.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "cit39",
+   "block": "b1",
+   "fields": {
+    "first_author": "Debbaneh",
+    "title": "Diet and psoriasis, part I: Impact of weight loss interventions",
+    "year": "2014"
+   },
+   "text": "39. Debbaneh M, Millsop JW, Bhatia BK, et al. Diet and psoriasis, part I: Impact of weight loss interventions. J Am Acad Dermatol. 2014;71(1):133-140. doi: https://doi.org/10.1016/j.jaad.2014.02.012",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      154.05,
+      536.34,
+      182.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "cit40",
+   "block": "b1",
+   "fields": {
+    "first_author": "Maglio",
+    "title": "Bariatric Surgery and the Incidence of Psoriasis and Psoriatic Arthritis in the Swedish Obese Subjects Study",
+    "year": "2017"
+   },
+   "text": "40. Maglio C, Peltonen M, Rudin A, Carlsson LMS. Bariatric surgery and the incidence of psoriasis and psoriatic arthritis in the Swedish obese subjects study. Obesity (Silver Spring). 2017;25(12):2068-2073. doi: https://doi.org/10.1002/oby.21955",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      182.85,
+      538.79,
+      221.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "cit41",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sethi",
+    "title": "Clinical improvements in psoriasis and psoriatic arthritis with surgical weight loss.",
+    "year": "2015"
+   },
+   "text": "41. Sethi M, Ren-Fielding C, Caminer AC, et al. Clinical improvements in psoriasis and psoriatic arthritis with surgical weight loss. Arthritis Rheumatol. 2015;67(10)",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      221.25,
+      537.9,
+      249.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "cit42",
+   "block": "b1",
+   "fields": {
+    "first_author": "Egeberg",
+    "title": "Incidence and Prognosis of Psoriasis and Psoriatic Arthritis in Patients Undergoing Bariatric Surgery",
+    "year": "2016"
+   },
+   "text": "42. Egeberg A, Sørensen JA, Gislason GH, et al. Incidence and prognosis of psoriasis and psoriatic arthritis in patients undergoing bariatric surgery [published correction appears in JAMA Surg. 2018;153(7):692]. JAMA Surg. 2017;152(4):344-349. doi: https://doi.org/10.1001/jamasurg.2016.4610",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      250.05,
+      523.75,
+      297.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "cit43",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kim",
+    "title": "Metabolic bone changes after bariatric surgery",
+    "year": "2014"
+   },
+   "text": "43. Kim J, Brethauer S. Metabolic bone changes after bariatric surgery. Surg Obes Relat Dis. 2015;11(2):406-411. doi: https://doi.org/10.1016/j.soard.2014.03.010",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      298.05,
+      504.79,
+      326.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "cit44",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bruno",
+    "title": "Serum Markers of Bone Turnover Are Increased at Six and 18 Months after Roux-En-Y Bariatric Surgery: Correlation with the Reduction in Leptin",
+    "year": "2009"
+   },
+   "text": "44. Bruno C, Fulford AD, Potts JR, et al. Serum markers of bone turnover are increased at six and 18 months after Roux-en-Y bariatric surgery: correlation with the reduction in leptin. J Clin Endocrinol Metab. 2010;95(1):159-166. doi: https://doi.org/10.1210/jc.2009-0265",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      326.85,
+      542.97,
+      365.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "cit45",
+   "block": "b1",
+   "fields": {
+    "first_author": "Goode",
+    "title": "Bone and Gastric Bypass Surgery: Effects of Dietary Calcium and Vitamin D"
+   },
+   "text": "45. Goode LR, Brolin RE, Chowdhury HA, Shapses SA. Bone and gastric bypass surgery: effects of dietary calcium and vitamin D. Obes Res. 2004;12(1):40-47. doi: https://doi.org/10.1038/oby.2004.7",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      365.25,
+      537.54,
+      393.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "cit46",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fleischer",
+    "title": "The Decline in Hip Bone Density after Gastric Bypass Surgery Is Associated with Extent of Weight Loss",
+    "year": "2008"
+   },
+   "text": "46. Fleischer J, Stein EM, Bessler M, et al. The decline in hip bone density after gastric bypass surgery is associated with extent of weight loss. J Clin Endocrinol Metab. 2008;93(10):3735-3740. doi: https://doi.org/10.1210/jc.2008-0481",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      394.05,
+      522.34,
+      432.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "cit47",
+   "block": "b1",
+   "fields": {
+    "first_author": "Vilarrasa",
+    "title": "Effect of Bariatric Surgery on Bone Mineral Density: Comparison of Gastric Bypass and Sleeve Gastrectomy",
+    "year": "2013"
+   },
+   "text": "47. Vilarrasa N, de Gordejuela AG, Gómez-Vaquero C, et al. Effect of bariatric surgery on bone mineral density: comparison of gastric bypass and sleeve gastrectomy. Obes Surg. 2013;23(12):2086-2091. doi: https://doi.org/10.1007/s11695-013-1016-x",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      432.45,
+      536.58,
+      470.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "cit48",
+   "block": "b1",
+   "fields": {
+    "first_author": "Scibora",
+    "title": "Examining the Link Between Bariatric Surgery, Bone Loss, and Osteoporosis: a Review of Bone Density Studies",
+    "year": "2012"
+   },
+   "text": "48. Scibora LM, Ikramuddin S, Buchwald H, Petit MA. Examining the link between bariatric surgery, bone loss, and osteoporosis: a review of bone density studies. Obes Surg. 2012;22(4):654-667. doi: https://doi.org/10.1007/s11695-012-0596-1",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      470.85,
+      528.37,
+      509.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "cit49",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lalmohamed",
+    "title": "Risk of fracture after bariatric surgery in the United Kingdom: population based, retrospective cohort study",
+    "year": "2012"
+   },
+   "text": "49. Lalmohamed A, de Vries F, Bazelier MT, et al. Risk of fracture after bariatric surgery in the United Kingdom: population based, retrospective cohort study. BMJ. 2012;345(1):e5085-e5085. doi: https://doi.org/10.1136/bmj.e5085",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      509.25,
+      529.92,
+      547.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "cit50",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nakamura",
+    "title": "Fracture risk following bariatric surgery: a population-based study"
+   },
+   "text": "50. Nakamura KM, Haglind EG, Clowes JA, et al. Fracture risk following bariatric surgery: a population-based study. Osteoporos Int. 2014;25(1):151-158. doi: https://doi.org/10.1007/s00198-013-2463-x",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      547.65,
+      541.19,
+      576.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "cit51",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mechanick",
+    "title": "Clinical practice guidelines for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient — 2013 update: cosponsored by American Association of Clinical Endocrinologists, the Obesity Society, and American Society for Metabolic & Bariatric Surgery.",
+    "year": "2013"
+   },
+   "text": "51. Mechanick JI, Youdim A, Jones DB, et al. Clinical practice guidelines for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient — 2013 update: cosponsored by American Association of Clinical Endocrinologists, the Obesity Society, and American Society for Metabolic & Bariatric Surgery. Endocr Pract. 2013;19(2):337-372. doi: https://doi.org/10.4158/EP12437.GL",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      576.45,
+      528.27,
+      643.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "cit52",
+   "block": "b1",
+   "fields": {
+    "first_author": "Leff",
+    "title": "A prospective analysis of the arthritis syndrome and immune function in jejunoileal bypass patients.",
+    "year": "1983"
+   },
+   "text": "52. Leff RD, Towles W, Aldo-Benson MA, et al. A prospective analysis of the arthritis syndrome and immune function in jejunoileal bypass patients. J Rheumatol. 1983;10(4):612-618.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      643.65,
+      537.16,
+      672.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "cit53",
+   "block": "b1",
+   "fields": {
+    "first_author": "Delamere",
+    "title": "Jejuno-ileal bypass arthropathy: its clinical features and associations."
+   },
+   "text": "53. Delamere JP, Baddeley RM, Walton KW. Jejuno-ileal bypass arthropathy: its clinical features and associations. Ann Rheum Dis. 1983;42(5):553-557. doi: https://doi.org/10.1136/ard.42.5.553",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.4,
+      672.45,
+      531.82,
+      701.13
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       96.13,
+       566.48,
+       101.26,
+       578.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       96.13,
+       566.48,
+       101.26,
+       578.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      93.29,
+      566.48,
+      104.1,
+      578.5
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       152.77,
+       590.48,
+       157.9,
+       602.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       152.77,
+       590.48,
+       157.9,
+       602.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      149.93,
+      590.48,
+      160.74,
+      602.5
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       56.08,
+       674.48,
+       61.21,
+       686.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       56.08,
+       674.48,
+       61.21,
+       686.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      53.24,
+      674.48,
+      64.05,
+      686.5
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       148.36,
+       746.48,
+       153.49,
+       758.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       148.36,
+       746.48,
+       153.49,
+       758.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      145.52,
+      746.48,
+      156.33,
+      758.5
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       276.84,
+       770.48,
+       281.97,
+       782.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       276.84,
+       770.48,
+       281.97,
+       782.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      274.0,
+      770.48,
+      284.81,
+      782.5
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       541.32,
+       638.48,
+       546.45,
+       650.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       541.32,
+       638.48,
+       546.45,
+       650.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      538.48,
+      638.48,
+      549.29,
+      650.5
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       374.75,
+       758.48,
+       379.88,
+       770.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       374.75,
+       758.48,
+       379.88,
+       770.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      372.11,
+      758.48,
+      382.52,
+      770.5
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       173.14,
+       314.48,
+       178.27,
+       326.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       173.14,
+       314.48,
+       178.27,
+       326.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      170.3,
+      314.48,
+      181.11,
+      326.5
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       193.96,
+       338.48,
+       199.09,
+       350.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       193.96,
+       338.48,
+       199.09,
+       350.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      191.12,
+      338.48,
+      201.93,
+      350.5
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       216.87,
+       374.48,
+       222.0,
+       386.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       216.87,
+       374.48,
+       222.0,
+       386.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      214.03,
+      374.48,
+      224.84,
+      386.5
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       280.51,
+       386.48,
+       285.64,
+       398.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       280.51,
+       386.48,
+       285.64,
+       398.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      277.67,
+      386.48,
+      288.48,
+      398.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       194.16,
+       422.48,
+       204.42,
+       434.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       194.16,
+       422.48,
+       204.42,
+       434.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      191.32,
+      422.48,
+      207.26,
+      434.5
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       118.9,
+       458.48,
+       129.16,
+       470.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       118.9,
+       458.48,
+       129.16,
+       470.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      116.06,
+      458.48,
+      132.0,
+      470.5
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[12]",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       58.46,
+       482.48,
+       68.72,
+       494.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       58.46,
+       482.48,
+       68.72,
+       494.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      55.62,
+      482.48,
+      71.56,
+      494.5
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       127.61,
+       506.48,
+       137.87,
+       518.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       127.61,
+       506.48,
+       137.87,
+       518.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      124.77,
+      506.48,
+      140.71,
+      518.5
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       158.79,
+       566.48,
+       169.05,
+       578.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       158.79,
+       566.48,
+       169.05,
+       578.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      155.95,
+      566.48,
+      171.89,
+      578.5
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       270.7,
+       674.48,
+       280.96,
+       686.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       270.7,
+       674.48,
+       280.96,
+       686.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      267.86,
+      674.48,
+      283.8,
+      686.5
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       236.7,
+       758.48,
+       246.96,
+       770.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       236.7,
+       758.48,
+       246.96,
+       770.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      233.86,
+      758.48,
+      249.8,
+      770.5
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       521.72,
+       62.48,
+       531.98,
+       74.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       521.72,
+       62.48,
+       531.98,
+       74.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      518.88,
+      62.48,
+      531.98,
+      74.5
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       537.61,
+       62.48,
+       547.87,
+       74.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       537.61,
+       62.48,
+       547.87,
+       74.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      537.61,
+      62.48,
+      550.71,
+      74.5
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       322.64,
+       242.48,
+       332.9,
+       254.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       322.64,
+       242.48,
+       332.9,
+       254.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      319.8,
+      242.48,
+      335.74,
+      254.5
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       353.96,
+       266.48,
+       364.22,
+       278.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       353.96,
+       266.48,
+       364.22,
+       278.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      351.12,
+      266.48,
+      367.06,
+      278.5
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       403.11,
+       314.48,
+       413.37,
+       326.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       403.11,
+       314.48,
+       413.37,
+       326.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      400.27,
+      314.48,
+      416.21,
+      326.5
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       438.55,
+       410.48,
+       448.81,
+       422.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       438.55,
+       410.48,
+       448.81,
+       422.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      435.71,
+      410.48,
+      451.65,
+      422.5
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       372.91,
+       482.48,
+       383.17,
+       494.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       372.91,
+       482.48,
+       383.17,
+       494.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      370.07,
+      482.48,
+      386.01,
+      494.5
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       537.57,
+       518.48,
+       547.83,
+       530.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       537.57,
+       518.48,
+       547.83,
+       530.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      534.73,
+      518.48,
+      550.67,
+      530.5
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       434.43,
+       554.48,
+       444.69,
+       566.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       434.43,
+       554.48,
+       444.69,
+       566.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      431.59,
+      554.48,
+      447.53,
+      566.5
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       459.36,
+       578.48,
+       469.62,
+       590.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       459.36,
+       578.48,
+       469.62,
+       590.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      456.52,
+      578.48,
+      472.46,
+      590.5
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       392.74,
+       614.48,
+       403.0,
+       626.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       392.74,
+       614.48,
+       403.0,
+       626.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      389.9,
+      614.48,
+      405.84,
+      626.5
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       394.08,
+       758.48,
+       404.34,
+       770.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       394.08,
+       758.48,
+       404.34,
+       770.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.24,
+      758.48,
+      407.18,
+      770.5
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       231.08,
+       50.48,
+       241.34,
+       62.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       231.08,
+       50.48,
+       241.34,
+       62.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      228.24,
+      50.48,
+      244.18,
+      62.5
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       63.69,
+       98.48,
+       73.95,
+       110.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       63.69,
+       98.48,
+       73.95,
+       110.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      60.85,
+      98.48,
+      76.79,
+      110.5
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "[31]",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       147.56,
+       146.48,
+       157.82,
+       158.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       147.56,
+       146.48,
+       157.82,
+       158.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      144.72,
+      146.48,
+      160.66,
+      158.5
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "[32]",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       138.31,
+       410.48,
+       148.57,
+       422.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       138.31,
+       410.48,
+       148.57,
+       422.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      135.47,
+      410.48,
+      151.41,
+      422.5
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[33]",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       176.32,
+       566.48,
+       186.68,
+       578.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       176.32,
+       566.48,
+       186.68,
+       578.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      173.38,
+      566.48,
+      189.62,
+      578.5
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[34]",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       187.03,
+       638.48,
+       197.39,
+       650.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       187.03,
+       638.48,
+       197.39,
+       650.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      184.09,
+      638.48,
+      200.33,
+      650.5
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "[35]",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       403.19,
+       110.48,
+       413.35,
+       122.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       403.19,
+       110.48,
+       413.35,
+       122.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      400.45,
+      110.48,
+      416.09,
+      122.5
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[32]",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       353.49,
+       290.48,
+       363.75,
+       302.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       353.49,
+       290.48,
+       363.75,
+       302.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      350.65,
+      290.48,
+      366.59,
+      302.5
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[36]",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       405.19,
+       302.48,
+       415.45,
+       314.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       405.19,
+       302.48,
+       415.45,
+       314.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      402.35,
+      302.48,
+      418.29,
+      314.5
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[37]",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       515.25,
+       506.48,
+       525.51,
+       518.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       515.25,
+       506.48,
+       525.51,
+       518.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      512.41,
+      506.48,
+      528.35,
+      518.5
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "[38]",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       170.94,
+       74.48,
+       181.2,
+       86.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       170.94,
+       74.48,
+       181.2,
+       86.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      168.1,
+      74.48,
+      184.04,
+      86.5
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[39]",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       181.23,
+       122.48,
+       191.49,
+       134.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       181.23,
+       122.48,
+       191.49,
+       134.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      178.39,
+      122.48,
+      194.33,
+      134.5
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "[40]",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       72.66,
+       254.48,
+       82.92,
+       266.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       72.66,
+       254.48,
+       82.92,
+       266.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      69.82,
+      254.48,
+      85.76,
+      266.5
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "[41]",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       205.62,
+       278.48,
+       215.88,
+       290.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       205.62,
+       278.48,
+       215.88,
+       290.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      202.78,
+      278.48,
+      218.72,
+      290.5
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "[42]",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       45.36,
+       446.48,
+       55.62,
+       458.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       45.36,
+       446.48,
+       55.62,
+       458.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      42.52,
+      446.48,
+      58.46,
+      458.5
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "[43]",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       225.43,
+       770.48,
+       235.69,
+       782.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       225.43,
+       770.48,
+       235.69,
+       782.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      222.59,
+      770.48,
+      238.53,
+      782.5
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "[44]",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       537.59,
+       230.48,
+       547.85,
+       242.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       537.59,
+       230.48,
+       547.85,
+       242.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      534.75,
+      230.48,
+      550.69,
+      242.5
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "[45",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       502.45,
+       314.48,
+       512.71,
+       326.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       502.45,
+       314.48,
+       512.71,
+       326.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      499.61,
+      314.48,
+      512.71,
+      326.5
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "46]",
+   "core": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       517.04,
+       314.48,
+       527.3,
+       326.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       517.04,
+       314.48,
+       527.3,
+       326.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      517.04,
+      314.48,
+      530.14,
+      326.5
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "[47]",
+   "core": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       417.18,
+       434.48,
+       427.44,
+       446.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       417.18,
+       434.48,
+       427.44,
+       446.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      414.34,
+      434.48,
+      430.28,
+      446.5
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "[48]",
+   "core": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       512.67,
+       458.48,
+       522.93,
+       470.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       512.67,
+       458.48,
+       522.93,
+       470.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      509.83,
+      458.48,
+      525.77,
+      470.5
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "[49]",
+   "core": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       470.33,
+       554.48,
+       480.59,
+       566.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       470.33,
+       554.48,
+       480.59,
+       566.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      467.49,
+      554.48,
+      483.43,
+      566.5
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "[50]",
+   "core": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       347.87,
+       602.48,
+       358.13,
+       614.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       347.87,
+       602.48,
+       358.13,
+       614.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      345.03,
+      602.48,
+      360.97,
+      614.5
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "[51]",
+   "core": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       490.24,
+       614.48,
+       500.5,
+       626.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       490.24,
+       614.48,
+       500.5,
+       626.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      487.4,
+      614.48,
+      503.34,
+      626.5
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "[52]",
+   "core": {
+    "text": "52",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       200.49,
+       62.48,
+       210.75,
+       74.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "52",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       200.49,
+       62.48,
+       210.75,
+       74.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      197.65,
+      62.48,
+      213.59,
+      74.5
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "[53]",
+   "core": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       115.75,
+       86.48,
+       126.01,
+       98.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       115.75,
+       86.48,
+       126.01,
+       98.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      112.91,
+      86.48,
+      128.85,
+      98.5
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "[51]",
+   "core": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       221.68,
+       230.48,
+       231.94,
+       242.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       221.68,
+       230.48,
+       231.94,
+       242.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      218.84,
+      230.48,
+      234.78,
+      242.5
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "ВВЕДЕНИЕ",
+   "level": 1,
+   "page": 0,
+   "y": 531.09,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      56.78,
+      531.09,
+      102.34,
+      542.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ВЛИЯНИЕ БАРИАТРИЧЕСКОЙ ХИРУРГИИ НА РЕВМАТИЧЕСКИЕ ЗАБОЛЕВАНИЯ",
+   "level": 1,
+   "page": 1,
+   "y": 219.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.78,
+      219.1,
+      229.31,
+      242.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ревматоидный артрит.",
+   "level": 1,
+   "page": 1,
+   "y": 255.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.69,
+      255.1,
+      150.73,
+      266.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Остеоартрит (ОА).",
+   "level": 1,
+   "page": 1,
+   "y": 219.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.9,
+      219.1,
+      389.31,
+      230.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Подагра.",
+   "level": 1,
+   "page": 2,
+   "y": 267.1,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      56.69,
+      267.1,
+      91.8,
+      278.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Псориатический артрит.",
+   "level": 1,
+   "page": 3,
+   "y": 51.1,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      56.7,
+      51.1,
+      156.9,
+      62.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ВОЗМОЖНЫЕ НЕГАТИВНЫЕ ЭФФЕКТЫ БАРИАТРИЧЕСКОЙ ХИРУРГИИ В КОНТЕКСТЕ РЕВМАТИЧЕСКИХ ЗАБОЛЕВАНИЙ",
+   "level": 1,
+   "page": 3,
+   "y": 615.1,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      56.78,
+      615.1,
+      245.46,
+      650.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ЗАКЛЮЧЕНИЕ",
+   "level": 1,
+   "page": 4,
+   "y": 255.1,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      56.78,
+      255.1,
+      117.09,
+      266.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ",
+   "level": 1,
+   "page": 4,
+   "y": 123.1,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      318.99,
+      123.1,
+      470.29,
+      134.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

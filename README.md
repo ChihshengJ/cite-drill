@@ -16,8 +16,8 @@ Any extractor can be scored through an adapter. The repo ships adapters for
 
 ## Dataset
 
-127 papers with gold data, 90 in `dev` and 37 in `test`. Together they hold 6,875 references,
-10,994 in-text citations and 2,068 required headings on 2,266 pages.
+137 papers with gold data, 98 in `dev` and 39 in `test`. Together they hold 7,339 references,
+11,661 in-text citations and 2,196 required headings on 2,373 pages.
 
 Papers are tagged by the failure mode they test, not by field, and a paper can carry several tags:
 
@@ -25,24 +25,25 @@ Papers are tagged by the failure mode they test, not by field, and a paper can c
 |---|---|---|
 | `easy` | 32 (23 / 9) | ordinary life-science papers with numeric or simple author-year citations; catches regressions |
 | `ssh` | 51 (35 / 16) | humanities and social-science styles: APA, `(Author Year: page)`, `2020a/b`, entries with no year, archival and classical sources |
-| `multilingual` | 31 (24 / 7) | papers in German, French, Spanish, Portuguese, Chinese and Korean, with their own headings, "et al." forms and full-width brackets |
+| `multilingual` | 41 (32 / 9) | papers in German, Russian, French, Spanish, Portuguese, Chinese and Korean, with their own headings, "et al." forms and full-width brackets; Russian reference lists print each entry in Cyrillic and again in English or transliteration |
 | `multiblock` | 21 (14 / 7) | more than one reference list (Primary / Secondary sources, Abbreviated works), or appendices after the references |
 | `layout` | 18 (14 / 4) | references set in a different number of columns from the body, reference text under 0.7 of body size, landscape pages, one-column front matter over a two-column body |
-| `nolinks` | 44 (32 / 12) | no citation in the PDF links to its reference, so an extractor gets no help from the PDF's own links. Measured as: the PDF has no internal links (links that jump within the document); web and DOI links may be present |
+| `nolinks` | 54 (40 / 14) | no citation in the PDF links to its reference, so an extractor gets no help from the PDF's own links. Measured as: the PDF has no internal links (links that jump within the document); web and DOI links may be present |
 
 Tags come from the paper itself. `layout` and `multiblock` are measured on the gold data, so a
 paper from a "layout-heavy" publisher whose pages turn out ordinary is not tagged `layout`.
 
 | | |
 |---|---|
-| languages | en 96, de 10, fr 6, zh 5, es 4, pt 4, ko 2 |
-| citation styles | author-year 72, numeric `[n]` 41, superscript 11, other numeric 3 |
-| sources | PubMed Central open access 99, Open Library of Humanities 19, Glossa 5, SciELO 3, PLOS 1 |
-| licences | CC BY 4.0 (124), CC BY 3.0 (3) |
+| languages | en 96, de 10, ru 10, fr 6, zh 5, es 4, pt 4, ko 2 |
+| citation styles | author-year 72, numeric `[n]` 51, superscript 11, other numeric 3 |
+| sources | PubMed Central open access 109, Open Library of Humanities 19, Glossa 5, SciELO 3, PLOS 1 |
+| licences | CC BY 4.0 (134), CC BY 3.0 (3) |
 
 The journals range from eLife, PLOS and Nature Communications to Frontiers in Psychology and
 Sociology, Synthese, Cognitive Science, Humanities & Social Sciences Communications,
-Bundesgesundheitsblatt, Cadernos de Saúde Pública and the Chinese Journal of Lung Cancer.
+Bundesgesundheitsblatt, Problemy Endokrinologii, Cadernos de Saúde Pública and the Chinese Journal of
+Lung Cancer.
 
 **Splits.** Each paper is in `dev` or `test`, about 2:1 by `sha1(id)`, so adding papers never moves
 existing ones. The split is recorded in the manifest. A paper whose PDF licence isn't CC BY or CC0
@@ -192,7 +193,15 @@ Items you add are stored with `"source": "human"`.
      publisher's `<xref>` (the *core*) to the *full* citation: the target's author names before
      it, and a year suffix, range or locator after it. It also assigns the tier and finds
      untagged name+year mentions;
-   - each reference entry is the set of lines it owns, checked on first author, year and title;
+   - each reference entry is the set of lines it owns, checked on first author, year and title.
+     When the XML year isn't printed in the entry but title and first author match, the entry is
+     kept and the year is left out of its gold fields (some XML takes the year from DOI metadata,
+     for example a 1973 letter dated 2009);
+   - an `element-citation` that matches the page poorly is aligned again in printed form (surname
+     and initials, the first three of a long author list, no month);
+   - Cyrillic is transliterated on both sides, so a transliterated XML reference matches its
+     Cyrillic print. An entry printed in Cyrillic and then in brackets in English
+     (`1. Дедов И.И. … [Dedov II, … (In Russ.)]`) is placed from its label to its end;
    - reference-list order settles text that repeats across entries;
    - headings are searched between the paragraphs around them.
 5. The quality filter keeps a paper only if all of these hold:
@@ -214,9 +223,9 @@ Items you add are stored with `"source": "human"`.
 
 - `layout` doesn't yet include reference lists interrupted by a figure or table, or sidebar
   references: none turned up among the candidates.
+- Russian comes from a single journal (Problemy Endokrinologii): it is nearly the only Russian
+  journal in PMC with reference lists in its XML.
 - Some sources can't be built yet:
-  - Russian PDFs in PMC print each reference in Cyrillic and transliterated, while the XML has
-    only the transliteration;
   - some PDFs have an unmapped text layer;
   - some journals leave many citations untagged in the XML.
 - Superscript detection relies on baselines and misses markers in rotated text (one case, in a

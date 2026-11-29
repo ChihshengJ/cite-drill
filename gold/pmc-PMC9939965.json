@@ -1,0 +1,2000 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC9939965",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  }
+ ],
+ "coverage": {
+  "references": "partial",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 0.9706,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "174d13098b18d338e5bf0de32e8d5aedab0916696b9f3c413cd212b85f563ff1",
+   "pdf": "04744b22db1df72d2e74e1a917cfc3ce6e5d57eb365f7eee64be86fd207bdea3"
+  }
+ },
+ "metadata": {
+  "title": "Случай клинически агрессивного течения первичного гиперпаратиреоза, алгоритм дифференциальной диагностики",
+  "authors": [
+   "А. С. Матюшкина",
+   "А. М. Горбачева",
+   "А. В. Ткачук",
+   "А. К. Еремкина",
+   "Н. Г. Мокрышева"
+  ],
+  "doi": "10.14341/probl13159",
+  "arxiv": null,
+  "lang": "ru",
+  "journal": "Problems of Endocrinology"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "internal_links": false,
+  "groups": [
+   "multilingual",
+   "nolinks"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": null,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      176.34,
+      546.58,
+      787.08
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "cit1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kim",
+    "title": "Sporadic Primary Hyperparathyroidism.",
+    "year": "2021"
+   },
+   "text": "1. Kim SJ, Shoback DM. Sporadic Primary Hyperparathyroidism. Endocrinol Metab Clin North Am. 2021;50(4):609-628. doi: https://doi.org/10.1016/j.ecl.2021.07.006",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      176.45,
+      256.81,
+      205.32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "cit2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dandurand",
+    "title": "Primary Hyperparathyroidism: A Narrative Review of Diagnosis and Medical Management",
+    "year": "2021"
+   },
+   "text": "2. Dandurand K, Ali DS, Khan AA. Primary hyperparathyroidism: A narrative review of diagnosis and medical management. J Clin Med. 2021;10(8):1604. doi: https://doi.org/10.3390/jcm10081604",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      205.54,
+      284.08,
+      234.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "cit4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Clarke",
+    "title": "Asymptomatic Primary Hyperparathyroidism"
+   },
+   "text": "4. Clarke BL. Asymptomatic Primary Hyperparathyroidism. Front Horm Res. 2019;(51):13-22. doi: https://doi.org/10.1159/000491035",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      263.71,
+      277.21,
+      282.89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "cit5",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mokrysheva",
+    "title": "Pervichnyi giperparatireoz v Rossii po dannym registra",
+    "year": "2019"
+   },
+   "text": "5. Мокрышева Н.Г., Мирная С.С., Добрева Е.А., и др. Первичный гиперпаратиреоз в России по данным регистра // Проблемы Эндокринологии. — 2019. — Т. 65. — №5. — С. 300-310. [Mokrysheva NG, Mirnaya SS, Dobreva EA, et al. Primary hyperparathyroidism in Russia according to the registry. Problems of Endocrinology. 2019;65(5):300-310. (In Russ.)]. doi: https://doi.org/10.14341/probl10126",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      283.11,
+      283.44,
+      341.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "cit6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mittendorf",
+    "title": "Parathyroid carcinoma",
+    "year": "2005"
+   },
+   "text": "6. Mittendorf EA, McHenry CR. Parathyroid carcinoma. J Surg Oncol. 2005;89(3):136-142. doi: https://doi.org/10.1002/jso.20182",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      341.28,
+      269.12,
+      360.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "cit7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Apaydın",
+    "title": "Seven cases of parathyroid carcinoma and review of the literature"
+   },
+   "text": "7. Apaydın T, Yavuz DG. Seven cases of parathyroid carcinoma and review of the literature. Hormones (Athens). 2021;20(1):189-195. doi: https://doi.org/10.1007/s42000-020-00220-y",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      360.67,
+      266.54,
+      389.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "cit8",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sampanis",
+    "title": "Ossification of the cervical ligamentum flavum and osseous brown tumor: late manifestations of primary hyperparathyroidism misdiagnosed in a case of parathyroid carcinoma",
+    "year": "2016"
+   },
+   "text": "8. Sampanis N, Gavriilaki E, Paschou E, et al. Ossification of the cervical ligamentum flavum and osseous brown tumor: late manifestations of primary hyperparathyroidism misdiagnosed in a case of parathyroid carcinoma. Clin Cases Miner Bone Metab. 2016;13(1):54-56. doi: https://doi.org/10.11138/ccmbm/2016.13.1.054",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      389.76,
+      284.6,
+      438.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "cit9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Benchafai",
+    "title": "Carcinome parathyroïdien géant: difficultés diagnostiques et stratégies thérapeutiques",
+    "year": "2017"
+   },
+   "text": "9. Benchafai I, Afani L, Errami N, et al. Carcinome parathyroïdien géant: difficultés diagnostiques et stratégies thérapeutiques. Pan Afr Med J. 2017;(26):211. doi: https://doi.org/10.11604/pamj.2017.26.211.8770",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      438.24,
+      279.36,
+      467.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "cit10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Shruti",
+    "title": "Parathyroid carcinoma: an unusual presentation of a rare neoplasm.",
+    "year": "2017"
+   },
+   "text": "10. Shruti S, Siraj F. Parathyroid carcinoma: an unusual presentation of a rare neoplasm. GMS Ger Med Sci. 2017;(15):21. doi: https://doi.org/10.3205/000262",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      467.33,
+      263.6,
+      496.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "cit11",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ozolins",
+    "title": "Evaluation of malignant parathyroid tumours in two European cohorts of patients with sporadic primary hyperparathyroidism"
+   },
+   "text": "11. Ozolins A, Narbuts Z, Vanags A, et al. Evaluation of malignant parathyroid tumours in two European cohorts of patients with sporadic primary hyperparathyroidism. Langenbeck’s Arch Surg. 2016;401(7):943-951. doi: https://doi.org/10.1007/s00423-015-1361-4",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      496.42,
+      283.36,
+      534.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "cit12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lairmore",
+    "title": "Management of Pheochromocytomas in Patients with Multiple Endocrine Neoplasia Type 2 Syndromes"
+   },
+   "text": "12. Lairmore TC, Ball DW, Baylin SB, Wells SA. Management of pheochromocytomas in patients with multiple endocrine neoplasia type 2 syndromes. Ann Surg. 1993;217(6):595-603. doi: https://doi.org/10.1097/00000658-199306000-00001",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      535.2,
+      253.76,
+      573.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "cit13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Liu",
+    "title": "Role of ultrasound in the differentiation of parathyroid carcinoma and benign parathyroid lesions",
+    "year": "2019"
+   },
+   "text": "13. Liu J, Zhan WW, Zhou JQ, Zhou W. Role of ultrasound in the differentiation of parathyroid carcinoma and benign parathyroid lesions. Clin Radiol. 2020;75(3):179-184. doi: https://doi.org/10.1016/j.crad.2019.10.004",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      573.99,
+      243.06,
+      612.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "cit14",
+   "block": "b1",
+   "fields": {
+    "first_author": "Iacobone",
+    "title": "Hereditary hyperparathyroidism—a consensus report of the European Society of Endocrine Surgeons (ESES)",
+    "year": "2015"
+   },
+   "text": "14. Iacobone M, Carnaille B, Palazzo FF, Vriens M. Hereditary hyperparathyroidism — a consensus report of the European Society of Endocrine Surgeons (ESES). Langenbecks Arch Surg. 2015;400(8):867-886. doi: https://doi.org/10.1007/s00423-015-1342-7",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      612.77,
+      283.36,
+      651.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "cit15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mamedova",
+    "title": "Nasledstvennye formy pervichnogo giperparatireoza",
+    "year": "2018"
+   },
+   "text": "15. Мамедова Е.О., Мокрышева Н.Г., Рожинская Л.Я. Наследственные формы первичного гиперпаратиреоза // Остеопороз и остеопатии. — 2018. — Т. 21. — №2. — С. 23-29. [Mamedova EO, Mokrysheva NG, Rozhinskaya LY. Hereditary forms of primary hyperparathyroidism. Osteoporosis and Bone Diseases. 2018;21(2):23-29 (In Russ.)]. doi: https://doi.org/10.14341/osteo9877",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      651.55,
+      279.59,
+      709.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "cit16",
+   "block": "b1",
+   "fields": {
+    "first_author": "Oertli",
+    "title": "Surgery of the thyroid and parathyroid glands.",
+    "year": "2007"
+   },
+   "text": "16. Oertli D, Udelsman R. Surgery of the thyroid and parathyroid glands. 3rd ed. Berlin: Springer; 2007. P. 311-327.",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      709.73,
+      273.07,
+      728.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "cit17",
+   "block": "b1",
+   "fields": {
+    "first_author": "Schantz",
+    "title": "Parathyroid carcinoma.A study of 70 cases.",
+    "year": "1973"
+   },
+   "text": "17. Schantz A, Castleman B. Parathyroid carcinoma.A study of 70 cases. Cancer. 1973;31(3):600-605. doi: https://doi.org/10.1002/1097- 0142(197303)31:3<600::AID-CNCR2820310316>3.0.CO;2-0",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      729.12,
+      277.02,
+      757.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "cit18",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rodrigo",
+    "title": "Parathyroid cancer: An update",
+    "year": "2020"
+   },
+   "text": "18. Rodrigo JP, Hernandez-Prera JC, Randolph GW, et al. Parathyroid cancer: An update. Cancer Treat Rev. 2020;86(3):102012. doi: https://doi.org/10.1016/j.ctrv.2020.102012",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      47.2,
+      758.21,
+      266.54,
+      787.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "cit19",
+   "block": "b1",
+   "fields": {
+    "first_author": "Witteveen",
+    "title": "THERAPY OF ENDOCRINE DISEASE: Hungry bone syndrome: still a challenge in the post-operative management of primary hyperparathyroidism: a systematic review of the literature"
+   },
+   "text": "19. Witteveen JE, van Thiel S, Romijn JA, Hamdy NAT. Therapy of endocrine disease: Hungry bone syndrome: still a challenge in the post-operative management of primary hyperparathyroidism: a systematic review of the literature. Eur J Endocrinol. 2013;168(3):R45-R53. doi: https://doi.org/10.1530/EJE-12-0528",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      176.34,
+      536.06,
+      224.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "cit20",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cartwright",
+    "title": "Hungry Bone Syndrome.",
+    "year": "2022"
+   },
+   "text": "20. Cartwright C, Anastasopoulou C. Hungry Bone Syndrome. 2022 Jul 24. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2022.",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      224.82,
+      545.01,
+      243.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "cit21",
+   "block": "b1",
+   "fields": {
+    "first_author": "Shetty",
+    "title": "Brown tumor of mandible in association with primary hyperparathyroidism: A case report.",
+    "year": "2015"
+   },
+   "text": "21. Shetty AD, Namitha J, James L. Brown tumor of mandible in association with primary hyperparathyroidism: A case report. J Int Oral Health. 2015;7(2):50-52.",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      244.21,
+      534.42,
+      273.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "cit22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rosenberg",
+    "title": "Giant cell containing lesions of bone and their differential diagnosis"
+   },
+   "text": "22. Rosenberg AE, Nielsen GP. Giant cell containing lesions of bone and their differential diagnosis. Curr Diagnostic Pathol. 2001;7(4):235-246. doi: https://doi.org/10.1054/cdip.2001.0080",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      273.3,
+      542.07,
+      302.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "cit23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mori",
+    "title": "A case of multiple brown tumors with primary hyperparathyroidism"
+   },
+   "text": "23. Mori H, Okada Y, Arao T, et al. A case of multiple brown tumors with primary hyperparathyroidism. J Bone Miner Metab. 2013;31(1):123-127. doi: https://doi.org/10.1007/s00774-012-0364-2",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      302.39,
+      541.66,
+      331.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "cit24",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dhaniwala",
+    "title": "Multiple brown tumors in a case of primary hyperparathyroidism with pathological fracture in femur.",
+    "year": "2020"
+   },
+   "text": "24. Dhaniwala NS, Dhaniwala MN. Multiple brown tumors in a case of primary hyperparathyroidism with pathological fracture in femur. J Orthop Case Rep. 2020;10(6):49-53. doi: https://doi.org/10.13107/jocr.2020.v10.i06.1872",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      331.47,
+      507.29,
+      370.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "cit25",
+   "block": "b1",
+   "fields": {
+    "first_author": "Panagopoulos",
+    "title": "Osteolytic lesions (brown tumors) of primary hyperparathyroidism misdiagnosed as multifocal giant cell tumor of the distal ulna and radius: a case report",
+    "year": "2018"
+   },
+   "text": "25. Panagopoulos A, Tatani I, Kourea HP, et al. Osteolytic lesions (brown tumors) of primary hyperparathyroidism misdiagnosed as multifocal giant cell tumor of the distal ulna and radius: a case report. J Med Case Rep. 2018;12(1):176. doi: https://doi.org/10.1186/s13256-018-1723-y",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      370.26,
+      520.48,
+      418.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "cit26",
+   "block": "b1",
+   "fields": {
+    "first_author": "MYKHAYLICHENKO",
+    "title": "Osteoblastoclastoma – a clinical mask of primary hyperparathyroidism",
+    "year": "2017"
+   },
+   "text": "26. Mykhaylichenko VY, Karakursakov NE, Miroshnik KA. Osteoblastoclastoma – a clinical mask of primary hyperparathyroidism. Malig tumours. 2017;(1):26-29. doi: https://doi.org/10.18027/2224-5057-2017-1-26-29",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      418.74,
+      499.66,
+      457.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "cit27",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mokrysheva",
+    "title": "Klinicheskie rekomendatsii po pervichnomu giperparatireozu, kratkaya versiya",
+    "year": "2021"
+   },
+   "text": "27. Мокрышева Н.Г., Еремкина А.К., Мирная С.С., и др. Клинические рекомендации по первичному гиперпаратиреозу, краткая версия // Проблемы Эндокринологии. — 2021. — Т. 67. — №4. — С. 94-124. [Mokrysheva NG, AK, Krupinova YA, Mirnaya SS, et al. The clinical practice guidelines for primary hyperparathyroidism, short version. Problems of Endocrinology. 2021;67(4):94-124. (In Russ.)]. doi: https://doi.org/10.14341/probl12801",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      457.52,
+      546.58,
+      525.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "cit28",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mokrysheva",
+    "title": "Klinicheskie i laboratorno-instrumental'nye vozmozhnosti predoperatsionnoi diagnostiki raka okoloshchitovidnykh zhelez",
+    "year": "2017"
+   },
+   "text": "28. Мокрышева Н.Г., Крупинова Ю.А., Мирная С.С. Клинические и лабораторно-инструментальные возможности предоперационной диагностики рака околощитовидных желез // Эндокринная хирургия. — 2017. — Т. 11. — №3. — С. 136–145. [Mokrysheva NG, Krupinova JA, Mirnaya SS. Clinical, laboratory and instrumental methods of pre-surgical diagnosis of the parathyroid glands cancer. Endocrine Surgery. 2017;11(3):136-145. (In Russ.)]. doi: https://doi.org/10.14341/serg20173136-145",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      525.39,
+      539.23,
+      602.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "cit29",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kleihues",
+    "title": "World Health Organization classification of tumors.",
+    "year": "2000"
+   },
+   "text": "29. Kleihues P, Sobin LH. World Health Organization classification of tumors. Cancer. 2000;88(12):2887. doi: https://doi.org/10.1002/1097- 0142(20000615)88:12<2887::aid-cncr32>3.0.co;2-f",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      602.96,
+      542.69,
+      631.83
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "cit30",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cetani",
+    "title": "Parathyroid Carcinoma"
+   },
+   "text": "30. Cetani F, Pardi E, Marcocci C. Parathyroid carcinoma. Front Horm Res. 2019;(51):63-76. doi: https://doi.org/10.1159/000491039",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      632.05,
+      540.51,
+      651.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "cit31",
+   "block": "b1",
+   "fields": {
+    "first_author": "Iacobone",
+    "title": "Hyperparathyroidism–jaw tumor syndrome: a report of three large kindred",
+    "year": "2009"
+   },
+   "text": "31. Iacobone M, Masi G, Barzon L, et al. Hyperparathyroidism-jaw tumor syndrome: a report of three large kindred. Langenbecks Arch Surg. 2009;394(5):817-825. doi: https://doi.org/10.1007/s00423-009-0511-y",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      651.44,
+      545.11,
+      680.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "cit32",
+   "block": "b1",
+   "fields": {
+    "first_author": "Weaver",
+    "title": "Hyperparathyroidism-Jaw Tumor Syndrome",
+    "year": "2021"
+   },
+   "text": "32. Weaver TD, Shakir MKM, Hoang TD. Hyperparathyroidism\u0002jaw tumor syndrome. Case Rep Oncol. 2021;14(1):29-33. doi: https://doi.org/10.1159/000510002",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      680.53,
+      509.34,
+      709.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "cit33",
+   "block": "b1",
+   "fields": {
+    "first_author": "Canu",
+    "title": "Is extensive surgery really necessary in patients with parathyroid carcinoma? Single-centre experience and a brief review of the literature.",
+    "year": "2021"
+   },
+   "text": "33. Canu GL, Medas F, Cappellacci F, et al. Is extensive surgery really necessary in patients with parathyroid carcinoma? Single-centre experience and a brief review of the literature. Ann Ital Chir. 2021;92:227-233.",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      709.62,
+      531.23,
+      748.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "cit34",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bradley",
+    "title": "Parafibromin mutations in hereditary hyperparathyroidism syndromes and parathyroid tumours",
+    "year": "2006"
+   },
+   "text": "34. Bradley KJ, Cavaco BM, Bowl MR, et al. Parafibromin mutations in hereditary hyperparathyroidism syndromes and parathyroid tumours. Clin Endocrinol (Oxf ). 2006;64(3):299-306. doi: https://doi.org/10.1111/j.1365-2265.2006.02460.x",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      309.4,
+      748.4,
+      523.69,
+      786.97
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       174.47,
+       686.48,
+       179.6,
+       698.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       174.47,
+       686.48,
+       179.6,
+       698.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      171.73,
+      686.48,
+      182.34,
+      698.5
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       194.34,
+       746.48,
+       199.47,
+       758.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       194.34,
+       746.48,
+       199.47,
+       758.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      191.6,
+      746.48,
+      202.21,
+      758.5
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       373.58,
+       626.48,
+       378.71,
+       638.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       373.58,
+       626.48,
+       378.71,
+       638.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      370.84,
+      626.48,
+      378.71,
+      638.5
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "targets_unplaced": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       384.26,
+       626.48,
+       389.39,
+       638.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       384.26,
+       626.48,
+       389.39,
+       638.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      384.26,
+      626.48,
+      392.13,
+      638.5
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       525.83,
+       650.48,
+       530.96,
+       662.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       525.83,
+       650.48,
+       530.96,
+       662.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      523.09,
+      650.48,
+      533.7,
+      662.5
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       265.13,
+       62.48,
+       270.26,
+       74.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       265.13,
+       62.48,
+       270.26,
+       74.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      262.39,
+      62.48,
+      270.26,
+      74.5
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       274.15,
+       62.48,
+       279.28,
+       74.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       274.15,
+       62.48,
+       279.28,
+       74.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      274.15,
+      62.48,
+      282.02,
+      74.5
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       204.25,
+       422.48,
+       209.38,
+       434.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       204.25,
+       422.48,
+       209.38,
+       434.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      201.41,
+      422.48,
+      212.22,
+      434.5
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[8",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       157.42,
+       470.48,
+       162.55,
+       482.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       157.42,
+       470.48,
+       162.55,
+       482.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      154.58,
+      470.48,
+      162.55,
+      482.5
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       166.74,
+       470.48,
+       171.87,
+       482.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       166.74,
+       470.48,
+       171.87,
+       482.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      166.74,
+      470.48,
+      174.71,
+      482.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       203.26,
+       662.48,
+       213.42,
+       674.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       203.26,
+       662.48,
+       213.42,
+       674.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      200.52,
+      662.48,
+      213.42,
+      674.5
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       217.33,
+       662.48,
+       227.49,
+       674.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       217.33,
+       662.48,
+       227.49,
+       674.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      217.33,
+      662.48,
+      230.23,
+      674.5
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       210.64,
+       686.48,
+       220.8,
+       698.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       210.64,
+       686.48,
+       220.8,
+       698.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      207.9,
+      686.48,
+      220.8,
+      698.5
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       225.02,
+       686.48,
+       235.18,
+       698.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       225.02,
+       686.48,
+       235.18,
+       698.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      225.02,
+      686.48,
+      237.92,
+      698.5
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       437.46,
+       338.48,
+       447.72,
+       350.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       437.46,
+       338.48,
+       447.72,
+       350.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      434.62,
+      338.48,
+      447.72,
+      350.5
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       451.91,
+       338.48,
+       462.17,
+       350.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       451.91,
+       338.48,
+       462.17,
+       350.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      451.91,
+      338.48,
+      465.01,
+      350.5
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       466.37,
+       710.48,
+       476.63,
+       722.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       466.37,
+       710.48,
+       476.63,
+       722.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      463.53,
+      710.48,
+      476.63,
+      722.5
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       480.82,
+       710.48,
+       491.08,
+       722.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       480.82,
+       710.48,
+       491.08,
+       722.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      480.82,
+      710.48,
+      493.92,
+      722.5
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       231.78,
+       302.48,
+       242.04,
+       314.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       231.78,
+       302.48,
+       242.04,
+       314.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      228.94,
+      302.48,
+      244.88,
+      314.5
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       124.5,
+       398.48,
+       134.76,
+       410.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       124.5,
+       398.48,
+       134.76,
+       410.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      121.66,
+      398.48,
+      137.6,
+      410.5
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "АКТУАЛЬНОСТЬ",
+   "level": 1,
+   "page": 0,
+   "y": 627.1,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      56.79,
+      627.1,
+      120.86,
+      638.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Описание клинического случая",
+   "level": 1,
+   "page": 1,
+   "y": 255.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.69,
+      255.1,
+      188.51,
+      266.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Anamnesis morbi",
+   "level": 1,
+   "page": 1,
+   "y": 339.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.69,
+      339.1,
+      126.6,
+      350.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Anamnesis vitae",
+   "level": 1,
+   "page": 1,
+   "y": 711.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.9,
+      711.1,
+      384.68,
+      722.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Результаты физикального, лабораторного и инструментального исследования",
+   "level": 1,
+   "page": 2,
+   "y": 279.1,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      56.7,
+      279.1,
+      234.66,
+      302.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Рекомендации при выписке и дальнейшее наблюдение",
+   "level": 1,
+   "page": 3,
+   "y": 195.1,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      318.9,
+      195.1,
+      501.12,
+      218.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ОБСУЖДЕНИЕ",
+   "level": 1,
+   "page": 4,
+   "y": 303.1,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      56.78,
+      303.1,
+      117.88,
+      314.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ЗАКЛЮЧЕНИЕ",
+   "level": 1,
+   "page": 5,
+   "y": 603.1,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      318.99,
+      603.1,
+      379.3,
+      614.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ",
+   "level": 1,
+   "page": 5,
+   "y": 711.1,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      318.99,
+      711.1,
+      470.29,
+      722.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

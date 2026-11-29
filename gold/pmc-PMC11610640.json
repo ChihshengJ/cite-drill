@@ -1,0 +1,844 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11610640",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "25caa6630fff0167d312b9da3a34247e39206a09c29628e184db3362464af176",
+   "pdf": "7da52fa06787ea5932b4a5b406841fddb10f2eb9da40deba3eaf3adfee494b8c"
+  }
+ },
+ "metadata": {
+  "title": "Анализ оказания медицинской помощи с применением телемедицинских технологий в ГНЦ РФ ФГБУ «НМИЦ эндокринологии»",
+  "authors": [
+   "А. С. Назарова",
+   "С. С. Приказчикова",
+   "В. Ю. Калашников",
+   "Г. А. Мельниченко",
+   "Н. Г. Мокрышева"
+  ],
+  "doi": "10.14341/probl13500",
+  "arxiv": null,
+  "lang": "ru",
+  "journal": "Problems of Endocrinology"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "internal_links": false,
+  "groups": [
+   "multilingual",
+   "nolinks"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": null,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.2,
+      709.94,
+      540.47,
+      786.62
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      47.2,
+      58.05,
+      547.04,
+      125.13
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "cit1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tsou",
+    "title": "Effectiveness of Telehealth in Rural and Remote Emergency Departments: Systematic Review",
+    "year": "2021"
+   },
+   "text": "1. Tsou C, Robinson S, Boyd J, et al. Effectiveness of Telehealth in Rural and Remote Emergency Departments: Systematic Review. J Med Internet Res. 2021;23(11):e30632. doi: https://doi.org/10.2196/30632",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.2,
+      709.94,
+      277.86,
+      738.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "cit2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Madduri",
+    "title": "Telehealth Adoption Among Endocrinologists During The Covid-19 Pandemic",
+    "year": "2020"
+   },
+   "text": "2. Madduri S, Chowdhary R, Sethu Reddy S. Telehealth Adoption Among Endocrinologists During The Covid-19 Pandemic. Endocr Pract. 2020;26(8):846-856. doi: https://doi.org/10.4158/EP-2020-0237",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.2,
+      738.74,
+      280.79,
+      767.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "cit3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Drake",
+    "title": "Understanding Telemedicine's “New Normal”: Variations in Telemedicine Use by Specialty Line and Patient Demographics",
+    "year": "2021"
+   },
+   "text": "3. Drake C, Lian T, Cameron B, Medynskaya K, Bosworth HB, Shah K. Understanding Telemedicine’s «New Normal»: Variations in Telemedicine Use by Specialty Line and Patient Demographics. Telemed J E Health. 2022;28(1):51-59. doi: https://doi.org/10.1089/tmj.2021.0041",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.2,
+      767.54,
+      243.96,
+      786.62
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      327.4,
+      709.94,
+      514.64,
+      738.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "cit4",
+   "block": "b1",
+   "fields": {
+    "title": "Prikaz Ministerstva zdravookhraneniya RF ot 30 noyabrya 2017 g. N 965n «Ob utverzhdenii poryadka organizatsii i okazaniya meditsinskoi pomoshchi s primeneniem telemeditsinskikh tekhnologii»",
+    "year": "2024"
+   },
+   "text": "4. Приказ Министерства здравоохранения РФ от 30 ноября 2017 г. N 965н «Об утверждении порядка организации и оказания медицинской помощи с применением телемедицинских технологий». Режим доступа: https://base.garant.ru/71851294/. Дата обращения: 25.07.2024",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      309.4,
+      738.74,
+      540.47,
+      786.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "cit5",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dedov",
+    "title": "Epidemiology of primary hyperparathyroidism"
+   },
+   "text": "5. Дедов И.И., Васильева Т.О., Рожинская Л.Я., Мокрышева Н.Г. Эпидемиология первичного гиперпаратиреоза // Проблемы эндокринологии. — 2010. — Т. 56. — №5. — С. 3-7. [Dedov II, Vasil’eva TO, Rozhinskaia LI, Mokrysheva NG. Epidemiology of primary hyperparathyroidism. Problems of Endocrinology. 2010;56(5):3-7 (In Russ.)] doi: https://doi.org/10.14341/probl20105653-7",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      47.2,
+      58.05,
+      263.51,
+      125.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "cit6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mokrysheva",
+    "title": "The clinical practice guidelines for primary hyperparathyroidism, short version",
+    "year": "2021"
+   },
+   "text": "6. Мокрышева Н.Г., Еремкина А.К., Мирная С.С., Крупинова Ю.А., Воронкова И.А., и др. Клинические рекомендации по первичному гиперпаратиреозу, краткая версия // Проблемы эндокринологии. — 2021. — Т. 67. — №4. — С. 94-124. [Mokrysheva NG, Eremkina AK, Mirnaya SS, Krupinova JA, Voronkova IA, et al. The clinical practice guidelines for primary hyperparathyroidism, short version. Problems of Endocrinology. 2021;67(4):94-124. (In Russ.)] doi: https://doi.org/10.14341/probl12801",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      309.4,
+      58.05,
+      547.04,
+      125.13
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       87.59,
+       422.48,
+       92.72,
+       434.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       87.59,
+       422.48,
+       92.72,
+       434.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      84.55,
+      422.48,
+      95.76,
+      434.5
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       228.18,
+       494.48,
+       233.31,
+       506.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       228.18,
+       494.48,
+       233.31,
+       506.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      225.34,
+      494.48,
+      236.15,
+      506.5
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       156.57,
+       578.48,
+       161.7,
+       590.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       156.57,
+       578.48,
+       161.7,
+       590.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      153.73,
+      578.48,
+      164.54,
+      590.5
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       196.05,
+       650.48,
+       201.18,
+       662.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       196.05,
+       650.48,
+       201.18,
+       662.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      193.21,
+      650.48,
+      204.02,
+      662.5
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Обоснование",
+   "level": 1,
+   "page": 1,
+   "y": 243.09,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.78,
+      243.09,
+      123.85,
+      254.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ЦЕЛЬ ИССЛЕДОВАНИЯ",
+   "level": 1,
+   "page": 1,
+   "y": 519.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.99,
+      519.1,
+      415.9,
+      530.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "МАТЕРИАЛЫ И МЕТОДЫ",
+   "level": 1,
+   "page": 1,
+   "y": 627.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.99,
+      627.1,
+      423.05,
+      638.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Место и время проведения исследования",
+   "level": 1,
+   "page": 1,
+   "y": 651.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.9,
+      651.1,
+      494.0,
+      662.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Изучаемые популяции (одна или несколько)",
+   "level": 1,
+   "page": 1,
+   "y": 711.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.9,
+      711.1,
+      502.76,
+      722.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Способ формирования выборки из изучаемой популяции (или нескольких выборок из нескольких изучаемых популяций)",
+   "level": 1,
+   "page": 2,
+   "y": 123.1,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      56.69,
+      123.1,
+      275.15,
+      158.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Дизайн исследования",
+   "level": 1,
+   "page": 2,
+   "y": 195.1,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      56.69,
+      195.1,
+      148.91,
+      206.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Описание медицинского вмешательства (для интервенционных исследований)",
+   "level": 1,
+   "page": 2,
+   "y": 243.1,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      56.69,
+      243.1,
+      226.9,
+      266.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Методы",
+   "level": 1,
+   "page": 2,
+   "y": 51.1,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      318.9,
+      51.1,
+      352.56,
+      62.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Статистический анализ",
+   "level": 1,
+   "page": 2,
+   "y": 183.1,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      318.9,
+      183.1,
+      416.39,
+      194.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Этическая экспертиза",
+   "level": 1,
+   "page": 2,
+   "y": 231.1,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      318.9,
+      231.1,
+      410.89,
+      242.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Результаты",
+   "level": 1,
+   "page": 2,
+   "y": 315.1,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      318.99,
+      315.1,
+      373.48,
+      326.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Обсуждение",
+   "level": 1,
+   "page": 5,
+   "y": 675.1,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      318.99,
+      675.1,
+      380.09,
+      686.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Репрезентативность выборок",
+   "level": 1,
+   "page": 5,
+   "y": 699.1,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      318.9,
+      699.1,
+      444.63,
+      710.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Сопоставление с другими публикациями",
+   "level": 1,
+   "page": 6,
+   "y": 267.1,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      56.69,
+      267.1,
+      228.57,
+      278.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Клиническая значимость результатов",
+   "level": 1,
+   "page": 8,
+   "y": 411.1,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      56.69,
+      411.1,
+      215.98,
+      422.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ограничения исследования",
+   "level": 1,
+   "page": 8,
+   "y": 483.1,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      56.69,
+      483.1,
+      173.76,
+      494.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Направления дальнейших исследований",
+   "level": 1,
+   "page": 8,
+   "y": 603.1,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      56.69,
+      603.1,
+      229.09,
+      614.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Заключение",
+   "level": 1,
+   "page": 8,
+   "y": 99.1,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      318.99,
+      99.1,
+      379.3,
+      110.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Дополнительная информация",
+   "level": 1,
+   "page": 8,
+   "y": 471.1,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      318.99,
+      471.1,
+      470.29,
+      482.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

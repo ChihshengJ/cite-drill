@@ -1,0 +1,10744 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC9762455",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "e50d05bc6a6db51b0115555a13e9996e7428ad8df31e0d6b5288a50d3c5a6d38",
+   "pdf": "f35fa106bd4c354affed455054f6da55005cecf1519213f05fb94bc98899fa61"
+  }
+ },
+ "metadata": {
+  "title": "Питание, ограниченное по времени, как новая стратегия терапии ожирения и коморбидных состояний",
+  "authors": [
+   "М. А. Берковская",
+   "О. Ю. Гурова",
+   "И. А. Хайкина",
+   "В. В. Фадеев"
+  ],
+  "doi": "10.14341/probl13078",
+  "arxiv": null,
+  "lang": "ru",
+  "journal": "Problems of Endocrinology"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "internal_links": false,
+  "groups": [
+   "multilingual",
+   "nolinks"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": null,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      383.59,
+      544.96,
+      786.67
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      58.05,
+      547.09,
+      787.6
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      58.05,
+      547.09,
+      787.6
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      47.2,
+      58.05,
+      546.31,
+      163.53
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "cit1",
+   "block": "b1",
+   "fields": {
+    "title": "Informatsionnyi byulleten' «Ozhirenie i izbytochnyi ves»."
+   },
+   "text": "1. Всемирная Организация Здравоохранения. Центр СМИ. Информационный бюллетень «Ожирение и избыточный вес». Доступно по: https://www.who.int/news-room/fact-sheets/detail/ obesity-and-overweight. Ссылка активна на 26.07.2022. [Vsemirnaya Organizatsiya Zdravookhraneniya. Tsentr SMI. Informatsionnyi byulleten’ «Ozhirenie i izbytochnyi ves». Available from: https://www. who.int/news-room/fact-sheets/detail/obesity-and-overweight. Accessed 26.07.2022. (In Russ.)].",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      383.59,
+      284.9,
+      460.27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "cit2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yumuk",
+    "title": "European Guidelines for Obesity Management in Adults",
+    "year": "2015"
+   },
+   "text": "2. Yumuk V, Tsigos C, Fried M, et al. European Guidelines for Obesity Management in Adults [published correction appears in Obes Facts. 2016;9(1):64]. Obes Facts. 2015;8(6):402-424. doi: https://doi.org/10.1159/000442721",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      460.39,
+      261.81,
+      498.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "cit3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Heymsfield",
+    "title": "Why do obese patients not lose more weight when treated with low-calorie diets? A mechanistic perspective"
+   },
+   "text": "3. Heymsfield SB, Harp JB, Reitman ML, et al. Why do obese patients not lose more weight when treated with low-calorie diets? A mechanistic perspective. Am J Clin Nutr. 2007;85(2):346-354. doi: https://doi.org/10.1093/ajcn/85.2.346",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      498.79,
+      271.55,
+      537.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "cit4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pérez-Martínez",
+    "title": "Lifestyle recommendations for the prevention and management of metabolic syndrome: an international panel recommendation.",
+    "year": "2017"
+   },
+   "text": "4. Pérez-Martínez P, Mikhailidis DP, Athyros VG, et al. Lifestyle recommendations for the prevention and management of metabolic syndrome: an international panel recommendation. Nutr Rev. 2017;75(5):307-326. doi: https://doi.org/10.1093/nutrit/nux014",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      537.19,
+      284.89,
+      575.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "cit5",
+   "block": "b1",
+   "fields": {
+    "first_author": "Suliga",
+    "title": "Dietary Patterns in Relation to Metabolic Syndrome among Adults in Poland: A Cross-Sectional Study",
+    "year": "2017"
+   },
+   "text": "5. Suliga E, Kozieł D, Cieśla E, et al. Dietary Patterns in Relation to Metabolic Syndrome among Adults in Poland: A Cross-Sectional Study. Nutrients. 2017;9(12):1366. Published 2017 Dec 17. doi: https://doi.org/10.3390/nu9121366",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      575.59,
+      268.39,
+      613.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "cit6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kant",
+    "title": "40-Year Trends in Meal and Snack Eating Behaviors of American Adults",
+    "year": "2014"
+   },
+   "text": "6. Kant AK, Graubard BI. 40-year trends in meal and snack eating behaviors of American adults. J Acad Nutr Diet. 2015;115(1):50-63. doi: https://doi.org/10.1016/j.jand.2014.06.354",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      613.99,
+      270.31,
+      642.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "cit7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pot",
+    "title": "Meal irregularity and cardiometabolic consequences: results from observational and intervention studies",
+    "year": "2016"
+   },
+   "text": "7. Pot GK, Almoosawi S, Stephen AM. Meal irregularity and cardiometabolic consequences: results from observational and intervention studies. Proc Nutr Soc. 2016;75(4):475-486. doi: https://doi.org/10.1017/S0029665116000239",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      642.79,
+      264.79,
+      681.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "cit8",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ha",
+    "title": "Associations of Meal Timing and Frequency with Obesity and Metabolic Syndrome among Korean Adults",
+    "year": "2019"
+   },
+   "text": "8. Ha K, Song Y. Associations of Meal Timing and Frequency with Obesity and Metabolic Syndrome among Korean Adults. Nutrients. 2019;11(10):2437. Published 2019 Oct 13. doi: https://doi.org/10.3390/nu11102437",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      681.19,
+      249.62,
+      719.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "cit9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wilkinson",
+    "title": "Ten-Hour Time-Restricted Eating Reduces Weight, Blood Pressure, and Atherogenic Lipids in Patients with Metabolic Syndrome",
+    "year": "2019"
+   },
+   "text": "9. Wilkinson MJ, Manoogian ENC, Zadourian A, et al. Ten-Hour Time\u0002Restricted Eating Reduces Weight, Blood Pressure, and Atherogenic Lipids in Patients with Metabolic Syndrome. Cell Metab. 2020;31(1):92-104.e5. doi: https://doi.org/10.1016/j.cmet.2019.11.004",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      719.59,
+      282.63,
+      757.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "cit10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Xie",
+    "title": "New Insights Into the Circadian Rhythm and Its Related Diseases",
+    "year": "2019"
+   },
+   "text": "10. Xie Y, Tang Q, Chen G, et al. New Insights Into the Circadian Rhythm and Its Related Diseases. Front Physiol. 2019;10:682. Published 2019 Jun 25. doi: https://doi.org/10.3389/fphys.2019.00682",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      47.2,
+      757.99,
+      278.19,
+      786.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "cit11",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mason",
+    "title": "Impact of circadian disruption on glucose metabolism: implications for type 2 diabetes",
+    "year": "2020"
+   },
+   "text": "11. Mason IC, Qian J, Adler GK, Scheer FAJL. Impact of circadian disruption on glucose metabolism: implications for type 2 diabetes. Diabetologia. 2020;63(3):462-472. doi: https://doi.org/:10.1007/s00125-019-05059-6",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      383.59,
+      509.45,
+      421.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "cit12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stenvers",
+    "title": "Circadian clocks and insulin resistance.",
+    "year": "2019"
+   },
+   "text": "12. Stenvers DJ, Scheer FAJL, Schrauwen P, la Fleur SE, Kalsbeek A. Circadian clocks and insulin resistance. Nat Rev Endocrinol. 2019;15(2):75-89. doi: https://doi.org/10.1038/s41574-018-0122-1",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      421.99,
+      533.85,
+      450.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "cit13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chellappa",
+    "title": "Impact of Circadian Disruption on Cardiovascular Function and Disease",
+    "year": "2019"
+   },
+   "text": "13. Chellappa SL, Vujovic N, Williams JS, Scheer FAJL. Impact of Circadian Disruption on Cardiovascular Function and Disease. Trends Endocrinol Metab. 2019;30(10):767-779. doi: https://doi.org/10.1016/j.tem.2019.07.008",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      450.79,
+      505.41,
+      489.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "cit14",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chow",
+    "title": "Time‐Restricted Eating Effects on Body Composition and Metabolic Measures in Humans who are Overweight: A Feasibility Study",
+    "year": "2020"
+   },
+   "text": "14. Chow LS, Manoogian ENC, Alvear A, et al. Time-Restricted Eating Effects on Body Composition and Metabolic Measures in Humans who are Overweight: A Feasibility Study. Obesity (Silver Spring). 2020;28(5):860-869. doi: https://doi.org/:10.1002/oby.22756",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      489.19,
+      535.48,
+      527.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "cit15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lopez-Minguez",
+    "title": "Circadian rhythms, food timing and obesity",
+    "year": "2016"
+   },
+   "text": "15. Lopez-Minguez J, Gómez-Abellán P, Garaulet M. Circadian rhythms, food timing and obesity. Proc Nutr Soc. 2016;75(4):501-511. doi: https://doi.org/10.1017/S0029665116000628",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      527.59,
+      539.21,
+      556.27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "cit16",
+   "block": "b1",
+   "fields": {
+    "first_author": "de Cabo",
+    "title": "Effects of Intermittent Fasting on Health, Aging, and Disease",
+    "year": "2019"
+   },
+   "text": "16. de Cabo R, Mattson MP. Effects of Intermittent Fasting on Health, Aging, and Disease [published correction appears in N Engl J Med. 2020 Jan 16;382(3):298] [published correction appears in N Engl J Med. 2020 Mar 5;382(10):978]. N Engl J Med. 2019;381(26):2541-2551. doi: https://doi.org/10.1056/NEJMra1905136",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      556.39,
+      511.23,
+      613.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "cit17",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dashti",
+    "title": "Timing of Food Intake: Identifying Contributing Factors to Design Effective Interventions"
+   },
+   "text": "17. Dashti HS, Scheer FAJL, Saxena R, Garaulet M. Timing of Food Intake: Identifying Contributing Factors to Design Effective Interventions. Adv Nutr. 2019;10(4):606-620. doi: https://doi.org/10.1093/advances/nmy131",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      613.99,
+      502.12,
+      652.27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "cit18",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dong",
+    "title": "Intermittent Fasting: A Heart Healthy Dietary Pattern?",
+    "year": "2020"
+   },
+   "text": "18. Dong TA, Sandesara PB, Dhindsa DS, et al. Intermittent Fasting: A Heart Healthy Dietary Pattern? Am J Med. 2020;133(8):901-907. doi: https://doi.org/:10.1016/j.amjmed.2020.03.030",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      652.39,
+      530.14,
+      681.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "cit19",
+   "block": "b1",
+   "fields": {
+    "first_author": "Regmi",
+    "title": "Time-Restricted Eating: Benefits, Mechanisms, and Challenges in Translation",
+    "year": "2020"
+   },
+   "text": "19. Regmi P, Heilbronn LK. Time-Restricted Eating: Benefits, Mechanisms, and Challenges in Translation. iScience. 2020;23(6):101161. doi: https://doi.org/10.1016/j.isci.2020.101161",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      681.19,
+      544.96,
+      709.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "cit20",
+   "block": "b1",
+   "fields": {
+    "first_author": "Charlot",
+    "title": "Beneficial Effects of Early Time-Restricted Feeding on Metabolic Diseases: Importance of Aligning Food Habits with the Circadian Clock",
+    "year": "2021"
+   },
+   "text": "20. Charlot A, Hutt F, Sabatier E, Zoll J. Beneficial Effects of Early Time\u0002Restricted Feeding on Metabolic Diseases: Importance of Aligning Food Habits with the Circadian Clock. Nutrients. 2021;13(5):1405. doi: https://doi.org/:10.3390/nu13051405",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      709.99,
+      537.06,
+      748.27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "cit21",
+   "block": "b1",
+   "fields": {
+    "first_author": "Davidson",
+    "title": "Is the food-entrainable circadian oscillator in the digestive system?",
+    "year": "2003"
+   },
+   "text": "21. Davidson AJ, Poole AS, Yamazaki S, Menaker M. Is the food-entrainable circadian oscillator in the digestive system? Genes Brain Behav. 2003;2(1):32-39. doi: https://doi.org/10.1034/j.1601-183x.2003.00005.x",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      309.4,
+      748.39,
+      496.37,
+      786.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "cit22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Shimizu",
+    "title": "Delayed first active-phase meal, a breakfast-skipping model, led to increased body weight and shifted the circadian oscillation of the hepatic clock and lipid metabolism-related genes in rats fed a high-fat diet",
+    "year": "2018"
+   },
+   "text": "22. Shimizu H, Hanzawa F, Kim D, et al. Delayed first active\u0002phase meal, a breakfast-skipping model, led to increased body weight and shifted the circadian oscillation of the hepatic clock and lipid metabolism-related genes in rats fed a high-fat diet. PLoS One. 2018;13(10):e0206669. doi: https://doi.org/10.1371/journal.pone.0206669",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      58.05,
+      244.98,
+      116.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "cit23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hamaguchi",
+    "title": "Impairment of Circadian Rhythms in Peripheral Clocks by Constant Light Is Partially Reversed by Scheduled Feeding or Exercise",
+    "year": "2015"
+   },
+   "text": "23. Hamaguchi Y, Tahara Y, Hitosugi M, Shibata S. Impairment of Circadian Rhythms in Peripheral Clocks by Constant Light Is Partially Reversed by Scheduled Feeding or Exercise. J Biol Rhythms. 2015;30(6):533-542. doi: https://doi.org/10.1177/0748730415609727",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      116.42,
+      285.8,
+      155.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "cit24",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kolbe",
+    "title": "Circadian clock network desynchrony promotes weight gain and alters glucose homeostasis in mice",
+    "year": "2019"
+   },
+   "text": "24. Kolbe I, Leinweber B, Brandenburger M, Oster H. Circadian clock network desynchrony promotes weight gain and alters glucose homeostasis in mice. Mol Metab. 2019;30:140-151. doi: https://doi.org/10.1016/j.molmet.2019.09.012",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      155.33,
+      258.19,
+      193.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "cit25",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Time-Restricted Feeding Shifts the Skin Circadian Clock and Alters UVB-Induced DNA Damage",
+    "year": "2017"
+   },
+   "text": "25. Wang H, van Spyk E, Liu Q, et al. Time-Restricted Feeding Shifts the Skin Circadian Clock and Alters UVB\u0002Induced DNA Damage. Cell Rep. 2017;20(5):1061-1072. doi: https://doi.org/10.1016/j.celrep.2017.07.022",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      194.24,
+      239.14,
+      232.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "cit26",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gnocchi",
+    "title": "Circadian Rhythms and Hormonal Homeostasis: Pathophysiological Implications",
+    "year": "2017"
+   },
+   "text": "26. Gnocchi D, Bruscalupi G. Circadian Rhythms and Hormonal Homeostasis: Pathophysiological Implications. Biology (Basel). 2017;6(1):10. doi: https://doi.org/10.3390/biology6010010",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      233.15,
+      258.31,
+      262.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "cit27",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yu",
+    "title": "Circadian Rhythm of Circulating Fibroblast Growth Factor 21 Is Related to Diurnal Changes in Fatty Acids in Humans",
+    "year": "2011"
+   },
+   "text": "27. Yu H, Xia F, Lam KS, et al. Circadian rhythm of circulating fibroblast growth factor 21 is related to diurnal changes in fatty acids in humans. Clin Chem. 2011;57(5):691-700. doi: https://doi.org/:10.1373/clinchem.2010.155184",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      262.34,
+      241.54,
+      301.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "cit28",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fisher",
+    "title": "Understanding the Physiology of FGF21"
+   },
+   "text": "28. Fisher FM, Maratos-Flier E. Understanding the Physiology of FGF21. Annu Rev Physiol. 2016;78:223-241. doi: https://doi.org/10.1146/annurev-physiol-021115-105339",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      301.25,
+      258.27,
+      330.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "cit29",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gavrila",
+    "title": "Diurnal and Ultradian Dynamics of Serum Adiponectin in Healthy Men: Comparison with Leptin, Circulating Soluble Leptin Receptor, and Cortisol Patterns",
+    "year": "2003"
+   },
+   "text": "29. Gavrila A, Peng CK, Chan JL, et al. Diurnal and ultradian dynamics of serum adiponectin in healthy men: comparison with leptin, circulating soluble leptin receptor, and cortisol patterns. J Clin Endocrinol Metab. 2003;88(6):2838-2843. doi: https://doi.org/10.1210/jc.2002-021721",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      330.43,
+      256.79,
+      378.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "cit30",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gamble",
+    "title": "Circadian clock control of endocrine factors",
+    "year": "2014"
+   },
+   "text": "30. Gamble KL, Berry R, Frank SJ, Young ME. Circadian clock control of endocrine factors. Nat Rev Endocrinol. 2014;10(8):466-475. doi: https://doi.org/10.1038/nrendo.2014.78",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      379.07,
+      264.27,
+      408.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "cit31",
+   "block": "b1",
+   "fields": {
+    "first_author": "Barnea",
+    "title": "The circadian clock machinery controls adiponectin expression",
+    "year": "2014"
+   },
+   "text": "31. Barnea M, Chapnik N, Genzer Y, Froy O. The circadian clock machinery controls adiponectin expression. Mol Cell Endocrinol. 2015;399:284-287. doi: https://doi.org/10.1016/j.mce.2014.10.018",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      408.26,
+      270.57,
+      437.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "cit32",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yanai",
+    "title": "Beneficial Effects of Adiponectin on Glucose and Lipid Metabolism and Atherosclerotic Progression: Mechanisms and Perspectives",
+    "year": "2019"
+   },
+   "text": "32. Yanai H, Yoshida H. Beneficial Effects of Adiponectin on Glucose and Lipid Metabolism and Atherosclerotic Progression: Mechanisms and Perspectives. Int J Mol Sci. 2019;20(5):1190. doi: https://doi.org/10.3390/ijms20051190",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      437.44,
+      265.99,
+      476.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "cit33",
+   "block": "b1",
+   "fields": {
+    "first_author": "Natalucci",
+    "title": "Spontaneous 24-h ghrelin secretion pattern in fasting subjects: maintenance of a meal-related pattern",
+    "year": "2005"
+   },
+   "text": "33. Natalucci G, Riedl S, Gleiss A, et al. Spontaneous 24-h ghrelin secretion pattern in fasting subjects: maintenance of a meal-related pattern. Eur J Endocrinol. 2005;152(6):845-850. doi: https://doi.org/10.1530/eje.1.01919",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      476.35,
+      256.15,
+      515.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "cit34",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chan",
+    "title": "Ghrelin Levels Are Not Regulated by Recombinant Leptin Administration and/or Three Days of Fasting in Healthy Subjects",
+    "year": "2004"
+   },
+   "text": "34. Chan JL, Bullen J, Lee JH, et al. Ghrelin levels are not regulated by recombinant leptin administration and/or three days of fasting in healthy subjects. J Clin Endocrinol Metab. 2004;89(1):335-343. doi: https://doi.org/10.1210/jc.2003-031412",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      515.26,
+      269.98,
+      553.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "cit35",
+   "block": "b1",
+   "fields": {
+    "first_author": "Moran-Ramos",
+    "title": "When to eat? The influence of circadian rhythms on metabolic health: are animal studies providing the evidence?",
+    "year": "2016"
+   },
+   "text": "35. Moran-Ramos S, Baez-Ruiz A, Buijs RM, Escobar C. When to eat? The influence of circadian rhythms on metabolic health: are animal studies providing the evidence? Nutr Res Rev. 2016;29(2):180-193. doi: https://doi.org/10.1017/S095442241600010X",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      554.17,
+      277.56,
+      592.84
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "cit36",
+   "block": "b1",
+   "fields": {
+    "first_author": "Manoogian",
+    "title": "Circadian rhythms, time-restricted feeding, and healthy aging",
+    "year": "2016"
+   },
+   "text": "36. Manoogian ENC, Panda S. Circadian rhythms, time-restricted feeding, and healthy aging. Ageing Res Rev. 2017;39:59-67. doi: https://doi.org/10.1016/j.arr.2016.12.006",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      593.09,
+      256.45,
+      622.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "cit37",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yamauchi",
+    "title": "Physiological and pathophysiological roles of adiponectin and adiponectin receptors in the integrated regulation of metabolic and cardiovascular diseases"
+   },
+   "text": "37. Yamauchi T, Kadowaki T. Physiological and pathophysiological roles of adiponectin and adiponectin receptors in the integrated regulation of metabolic and cardiovascular diseases. Int J Obes (Lond). 2008;32 Suppl 7:S13-S18. doi: https://doi.org/10.1038/ijo.2008.233",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      622.27,
+      266.05,
+      670.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "cit38",
+   "block": "b1",
+   "fields": {
+    "first_author": "D’souza",
+    "title": "The glucoregulatory actions of leptin.",
+    "year": "2017"
+   },
+   "text": "38. D’souza AM, Neumann UH, Glavas MM, Kieffer TJ. The glucoregulatory actions of leptin. Mol Metab. 2017;6(9):1052-1065. doi: https://doi.org/10.1016/j.molmet.2017.04.011",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      670.91,
+      273.85,
+      699.85
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "cit39",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kolbe",
+    "title": "Interplay of central and peripheral circadian clocks in energy metabolism regulation"
+   },
+   "text": "39. Kolbe I, Brehm N, Oster H. Interplay of central and peripheral circadian clocks in energy metabolism regulation. J Neuroendocrinol. 2019;31(5):e12659. doi: https://doi.org/10.1111/jne.12659",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      700.1,
+      280.96,
+      729.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "cit40",
+   "block": "b1",
+   "fields": {
+    "first_author": "Albrecht",
+    "title": "Timing to Perfection: The Biology of Central and Peripheral Circadian Clocks",
+    "year": "2012"
+   },
+   "text": "40. Albrecht U. Timing to perfection: the biology of central and peripheral circadian clocks. Neuron. 2012;74(2):246-260. doi: https://doi.org/10.1016/j.neuron.2012.04.006",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      729.28,
+      252.79,
+      758.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "cit41",
+   "block": "b1",
+   "fields": {
+    "first_author": "Njike",
+    "title": "Snack Food, Satiety, and Weight",
+    "year": "2016"
+   },
+   "text": "41. Njike VY, Smith TM, Shuval O, et al. Snack Food, Satiety, and Weight. Adv Nutr. 2016;7(5):866-878. Published 2016 Sep 15. doi: https://doi.org/10.3945/an.115.009340",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      47.2,
+      758.46,
+      254.04,
+      787.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "cit42",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yoshida",
+    "title": "Association of night eating habits with metabolic syndrome and its components: a longitudinal study",
+    "year": "2018"
+   },
+   "text": "42. Yoshida J, Eguchi E, Nagaoka K, Ito T, Ogino K. Association of night eating habits with metabolic syndrome and its components: a longitudinal study. BMC Public Health. 2018;18(1):1366. doi: https://doi.org/10.1186/s12889-018-6262-3",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      58.25,
+      535.08,
+      96.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "cit43",
+   "block": "b1",
+   "fields": {
+    "first_author": "Vera",
+    "title": "Modifiable lifestyle behaviors, but not a genetic risk score, associate with metabolic syndrome in evening chronotypes",
+    "year": "2018"
+   },
+   "text": "43. Vera B, Dashti HS, Gómez-Abellán P, et al. Modifiable lifestyle behaviors, but not a genetic risk score, associate with metabolic syndrome in evening chronotypes. Sci Rep. 2018;8(1):945. doi: https://doi.org/10.1038/s41598-017-18268-z",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      97.16,
+      528.45,
+      135.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "cit44",
+   "block": "b1",
+   "fields": {
+    "first_author": "Roßbach",
+    "title": "Relevance of chronotype for eating patterns in adolescents",
+    "year": "2017"
+   },
+   "text": "44. Roßbach S, Diederichs T, Nöthlings U, et al. Relevance of chronotype for eating patterns in adolescents. Chronobiol Int. 2018;35(3):336-347. doi: https://doi.org/10.1080/07420528.2017.1406493",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      136.07,
+      544.11,
+      165.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "cit45",
+   "block": "b1",
+   "fields": {
+    "first_author": "St-Onge",
+    "title": "Meal Timing and Frequency: Implications for Cardiovascular Disease Prevention: A Scientific Statement From the American Heart Association",
+    "year": "2017"
+   },
+   "text": "45. St-Onge MP, Ard J, Baskin ML, et al. Meal Timing and Frequency: Implications for Cardiovascular Disease Prevention: A Scientific Statement From the American Heart Association. Circulation. 2017;135(9):e96-e121. doi: https://doi.org/10.1161/CIR.0000000000000476",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      165.26,
+      500.84,
+      213.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "cit46",
+   "block": "b1",
+   "fields": {
+    "first_author": "Reutrakul",
+    "title": "The Relationship Between Breakfast Skipping, Chronotype, and Glycemic Control in Type 2 Diabetes",
+    "year": "2013"
+   },
+   "text": "46. Reutrakul S, Hood MM, Crowley SJ, et al. The relationship between breakfast skipping, chronotype, and glycemic control in type 2 diabetes. Chronobiol Int. 2014;31(1):64-71. doi: https://doi.org/:10.3109/07420528.2013.821614",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      213.9,
+      511.24,
+      252.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "cit47",
+   "block": "b1",
+   "fields": {
+    "first_author": "Odegaard",
+    "title": "Breakfast Frequency and Development of Metabolic Risk",
+    "year": "2013"
+   },
+   "text": "47. Odegaard AO, Jacobs DR Jr, Steffen LM, et al. Breakfast frequency and development of metabolic risk. Diabetes Care. 2013;36(10):3100-3106. doi: https://doi.org/:10.2337/dc13-0316",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      252.81,
+      526.51,
+      281.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "cit48",
+   "block": "b1",
+   "fields": {
+    "first_author": "Witbracht",
+    "title": "Female breakfast skippers display a disrupted cortisol rhythm and elevated blood pressure",
+    "year": "2014"
+   },
+   "text": "48. Witbracht M, Keim NL, Forester S, et al. Female breakfast skippers display a disrupted cortisol rhythm and elevated blood pressure. Physiol Behav. 2015;140:215-221. doi: https://doi.org/10.1016/j.physbeh.2014.12.044",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      281.99,
+      507.99,
+      320.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "cit49",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sharma",
+    "title": "Skipping breakfast and the risk of coronary artery disease",
+    "year": "2018"
+   },
+   "text": "49. Sharma K, Shah K, Brahmbhatt P, Kandre Y. Skipping breakfast and the risk of coronary artery disease. QJM. 2018;111(10):715-719. doi: https://doi.org/10.1093/qjmed/hcy162",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      320.9,
+      536.44,
+      349.84
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "cit50",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rynders",
+    "title": "Effectiveness of Intermittent Fasting and Time-Restricted Feeding Compared to Continuous Energy Restriction for Weight Loss",
+    "year": "2019"
+   },
+   "text": "50. Rynders CA, Thomas EA, Zaman A, et al. Effectiveness of Intermittent Fasting and Time-Restricted Feeding Compared to Continuous Energy Restriction for Weight Loss. Nutrients. 2019;11(10):2442. doi: https://doi.org/10.3390/nu11102442",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      350.09,
+      542.52,
+      388.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "cit51",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mattson",
+    "title": "Impact of intermittent fasting on health and disease processes",
+    "year": "2016"
+   },
+   "text": "51. Mattson MP, Longo VD, Harvie M. Impact of intermittent fasting on health and disease processes. Ageing Res Rev. 2017;39:46-58. doi: https://doi.org/10.1016/j.arr.2016.10.005",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      389.0,
+      526.6,
+      417.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "cit52",
+   "block": "b1",
+   "fields": {
+    "first_author": "Anton",
+    "title": "Flipping the Metabolic Switch: Understanding and Applying the Health Benefits of Fasting"
+   },
+   "text": "52. Anton SD, Moehl K, Donahoo WT, et al. Flipping the Metabolic Switch: Understanding and Applying the Health Benefits of Fasting. Obesity (Silver Spring). 2018;26(2):254-268. doi: https://doi.org/10.1002/oby.22065",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      418.18,
+      517.31,
+      456.85
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "cit53",
+   "block": "b1",
+   "fields": {
+    "first_author": "Moon",
+    "title": "Beneficial Effects of Time-Restricted Eating on Metabolic Diseases: A Systemic Review and Meta-Analysis",
+    "year": "2020"
+   },
+   "text": "53. Moon S, Kang J, Kim SH, et al. Beneficial Effects of Time-Restricted Eating on Metabolic Diseases: A Systemic Review and Meta-Analysis. Nutrients. 2020;12(5):1267. doi: https://doi.org/10.3390/nu12051267",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      457.1,
+      543.08,
+      486.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "cit54",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chaix",
+    "title": "Time-Restricted Feeding Is a Preventative and Therapeutic Intervention against Diverse Nutritional Challenges",
+    "year": "2014"
+   },
+   "text": "54. Chaix A, Zarrinpar A, Miu P, Panda S. Time-restricted feeding is a preventative and therapeutic intervention against diverse nutritional challenges. Cell Metab. 2014;20(6):991-1005. doi: https://doi.org/10.1016/j.cmet.2014.11.001",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      486.28,
+      521.04,
+      524.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "cit55",
+   "block": "b1",
+   "fields": {
+    "first_author": "Delahaye",
+    "title": "Time-restricted feeding of a high-fat diet in male C57BL/6 mice reduces adiposity but does not protect against increased systemic inflammation",
+    "year": "2018"
+   },
+   "text": "55. Delahaye LB, Bloomer RJ, Butawan MB, et al. Time-restricted feeding of a high-fat diet in male C57BL/6 mice reduces adiposity but does not protect against increased systemic inflammation. Appl Physiol Nutr Metab. 2018;43(10):1033-1042. doi: https://doi.org/:10.1139/apnm-2017-0706",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      525.19,
+      546.84,
+      563.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "cit56",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gill",
+    "title": "Time-restricted feeding attenuates age-related cardiac decline in Drosophila",
+    "year": "2015"
+   },
+   "text": "56. Gill S, Le HD, Melkani GC, Panda S. Time-restricted feeding attenuates age-related cardiac decline in Drosophila. Science. 2015;347(6227):1265-1269. doi: https://doi.org/:10.1126/science.1256682",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      564.1,
+      545.78,
+      593.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "cit57",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hatori",
+    "title": "Time-Restricted Feeding without Reducing Caloric Intake Prevents Metabolic Diseases in Mice Fed a High-Fat Diet",
+    "year": "2012"
+   },
+   "text": "57. Hatori M, Vollmers C, Zarrinpar A, et al. Time-restricted feeding without reducing caloric intake prevents metabolic diseases in mice fed a high-fat diet. Cell Metab. 2012;15(6):848-860. doi: https://doi.org/:10.1016/j.cmet.2012.04.019",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      593.29,
+      522.72,
+      631.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "cit58",
+   "block": "b1",
+   "fields": {
+    "first_author": "Olsen",
+    "title": "Time-restricted feeding on weekdays restricts weight gain: A study using rat models of high-fat diet-induced obesity",
+    "year": "2017"
+   },
+   "text": "58. Olsen MK, Choi MH, Kulseng B, et al. Time-restricted feeding on weekdays restricts weight gain: A study using rat models of high-fat diet-induced obesity. Physiol Behav. 2017;173:298-304. doi: https://doi.org/10.1016/j.physbeh.2017.02.032",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      632.2,
+      532.14,
+      670.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "cit59",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sundaram",
+    "title": "Time-restricted feeding reduces adiposity in mice fed a high-fat diet",
+    "year": "2016"
+   },
+   "text": "59. Sundaram S, Yan L. Time-restricted feeding reduces adiposity in mice fed a high-fat diet. Nutr Res. 2016;36(6):603-611. doi: https://doi.org/10.1016/j.nutres.2016.02.005",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      671.11,
+      519.23,
+      700.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "cit60",
+   "block": "b1",
+   "fields": {
+    "first_author": "Villanueva",
+    "title": "Time-restricted feeding restores muscle function in Drosophila models of obesity and circadian-rhythm disruption",
+    "year": "2019"
+   },
+   "text": "60. Villanueva JE, Livelo C, Trujillo AS, et al. Time-restricted feeding restores muscle function in Drosophila models of obesity and circadian-rhythm disruption [published correction appears in Nat Commun. 2020 May 15;11(1):2521]. Nat Commun. 2019;10(1):2700. doi: https://doi.org/oi:10.1038/s41467-019-10563-9",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      700.3,
+      547.09,
+      748.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "cit61",
+   "block": "b1",
+   "fields": {
+    "first_author": "Woodie",
+    "title": "Restricted feeding for 9 h in the active period partially abrogates the detrimental metabolic effects of a Western diet with liquid sugar consumption in mice",
+    "year": "2017"
+   },
+   "text": "61. Woodie LN, Luo Y, Wayne MJ, et al. Restricted feeding for 9h in the active period partially abrogates the detrimental metabolic effects of a Western diet with liquid sugar consumption in mice. Metabolism. 2018;82:1-13. doi: https://doi.org/i:10.1016/j.metabol.2017.12.004",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      308.32,
+      748.94,
+      543.65,
+      787.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "cit62",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sherman",
+    "title": "Long-term restricted feeding alters circadian expression and reduces the level of inflammatory and disease markers",
+    "year": "2010"
+   },
+   "text": "62. Sherman H, Frumin I, Gutman R, et al. Long-term restricted feeding alters circadian expression and reduces the level of inflammatory and disease markers. J Cell Mol Med. 2011;15(12):2745-2759. doi: https://doi.org/:10.1111/j.1582-4934.2010.01160.x",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      58.05,
+      276.58,
+      96.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "cit63",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tsai",
+    "title": "Influence of dark phase restricted high fat feeding on myocardial adaptation in mice",
+    "year": "2012"
+   },
+   "text": "63. Tsai JY, Villegas-Montoya C, Boland BB, et al. Influence of dark phase restricted high fat feeding on myocardial adaptation in mice. J Mol Cell Cardiol. 2013;55:147-155. doi: https://doi.org/10.1016/j.yjmcc.2012.09.010",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      96.96,
+      284.87,
+      125.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r64",
+   "xml_id": "cit64",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kentish",
+    "title": "Time-Restricted Feeding Prevents Ablation of Diurnal Rhythms in Gastric Vagal Afferent Mechanosensitivity Observed in High-Fat Diet-Induced Obese Mice",
+    "year": "2018"
+   },
+   "text": "64. Kentish SJ, Hatzinikolas G, Li H, et al. Time-Restricted Feeding Prevents Ablation of Diurnal Rhythms in Gastric Vagal Afferent Mechanosensitivity Observed in High-Fat Diet\u0002Induced Obese Mice. J Neurosci. 2018;38(22):5088-5095. doi: https://doi.org/10.1523/JNEUROSCI.0052-18.2018",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      126.14,
+      257.16,
+      174.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r65",
+   "xml_id": "cit65",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hu",
+    "title": "Time-restricted feeding causes irreversible metabolic disorders and gut microbiota shift in pediatric mice"
+   },
+   "text": "65. Hu D, Mao Y, Xu G, et al. Time-restricted feeding causes irreversible metabolic disorders and gut microbiota shift in pediatric mice. Pediatr Res. 2019;85(4):518-526. doi: https://doi.org/10.1038/s41390-018-0156-z",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      174.78,
+      280.78,
+      203.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r66",
+   "xml_id": "cit66",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zarrinpar",
+    "title": "Diet and Feeding Pattern Affect the Diurnal Dynamics of the Gut Microbiome",
+    "year": "2014"
+   },
+   "text": "66. Zarrinpar A, Chaix A, Yooseph S, Panda S. Diet and feeding pattern affect the diurnal dynamics of the gut microbiome. Cell Metab. 2014;20(6):1006-1017. doi: https://doi.org/10.1016/j.cmet.2014.11.008",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      203.97,
+      284.88,
+      232.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r67",
+   "xml_id": "cit67",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chaix",
+    "title": "Time-Restricted Feeding Prevents Obesity and Metabolic Syndrome in Mice Lacking a Circadian Clock",
+    "year": "2018"
+   },
+   "text": "67. Chaix A, Lin T, Le HD, et al. Time-Restricted Feeding Prevents Obesity and Metabolic Syndrome in Mice Lacking a Circadian Clock. Cell Metab. 2019;29(2):303-319.e4. doi: https://doi.org/10.1016/j.cmet.2018.08.004",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      233.15,
+      252.12,
+      271.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r68",
+   "xml_id": "cit68",
+   "block": "b1",
+   "fields": {
+    "first_author": "Duncan",
+    "title": "Restricting feeding to the active phase in middle-aged mice attenuates adverse metabolic effects of a high-fat diet",
+    "year": "2016"
+   },
+   "text": "68. Duncan MJ, Smith JT, Narbaiza J, et al. Restricting feeding to the active phase in middle-aged mice attenuates adverse metabolic effects of a high-fat diet. Physiol Behav. 2016;167:1-9. doi: https://doi.org/10.1016/j.physbeh.2016.08.027",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      272.06,
+      264.08,
+      310.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r69",
+   "xml_id": "cit69",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sutton",
+    "title": "Early Time-Restricted Feeding Improves Insulin Sensitivity, Blood Pressure, and Oxidative Stress Even without Weight Loss in Men with Prediabetes",
+    "year": "2018"
+   },
+   "text": "69. Sutton EF, Beyl R, Early KS, et al. Early Time-Restricted Feeding Improves Insulin Sensitivity, Blood Pressure, and Oxidative Stress Even without Weight Loss in Men with Prediabetes. Cell Metab. 2018;27(6):1212-1221. e3. doi: https://doi.org/:10.1016/j.cmet.2018.04.010",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      310.98,
+      284.71,
+      349.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r70",
+   "xml_id": "cit70",
+   "block": "b1",
+   "fields": {
+    "first_author": "Anton",
+    "title": "The Effects of Time Restricted Feeding on Overweight, Older Adults: A Pilot Study",
+    "year": "2019"
+   },
+   "text": "70. Anton SD, Lee SA, Donahoo WT, et al. The Effects of Time Restricted Feeding on Overweight, Older Adults: A Pilot Study. Nutrients. 2019;11(7):1500. doi: https://doi.org/10.3390/nu11071500",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      349.89,
+      277.83,
+      378.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r71",
+   "xml_id": "cit71",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gabel",
+    "title": "Effects of 8-hour time restricted feeding on body weight and metabolic disease risk factors in obese adults: A pilot study",
+    "year": "2018"
+   },
+   "text": "71. Gabel K, Hoddy KK, Haggerty N, et al. Effects of 8-hour time restricted feeding on body weight and metabolic disease risk factors in obese adults: A pilot study. Nutr Healthy Aging. 2018;4(4):345-353. doi: https://doi.org/10.3233/NHA-170036",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      379.07,
+      284.23,
+      417.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r72",
+   "xml_id": "cit72",
+   "block": "b1",
+   "fields": {
+    "first_author": "LeCheminant",
+    "title": "Restricting night-time eating reduces daily energy intake in healthy young men: a short-term cross-over study",
+    "year": "2013"
+   },
+   "text": "72. LeCheminant JD, Christenson E, Bailey BW, Tucker LA. Restricting night-time eating reduces daily energy intake in healthy young men: a short-term cross-over study. Br J Nutr. 2013;110(11):2108-2113. doi: https://doi.org/10.1017/S0007114513001359",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      417.98,
+      283.28,
+      456.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r73",
+   "xml_id": "cit73",
+   "block": "b1",
+   "fields": {
+    "first_author": "Moro",
+    "title": "Effects of eight weeks of time-restricted feeding (16/8) on basal metabolism, maximal strength, body composition, inflammation, and cardiovascular risk factors in resistance-trained males",
+    "year": "2016"
+   },
+   "text": "73. Moro T, Tinsley G, Bianco A, et al. Effects of eight weeks of time\u0002restricted feeding (16/8) on basal metabolism, maximal strength, body composition, inflammation, and cardiovascular risk factors in resistance-trained males. J Transl Med. 2016;14(1):290. doi: https://doi.org/10.1186/s12967-016-1044-0",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      456.89,
+      270.6,
+      505.29
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r74",
+   "xml_id": "cit74",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stote",
+    "title": "A controlled trial of reduced meal frequency without caloric restriction in healthy, normal-weight, middle-aged adults"
+   },
+   "text": "74. Stote KS, Baer DJ, Spears K, et al. A controlled trial of reduced meal frequency without caloric restriction in healthy, normal\u0002weight, middle-aged adults. Am J Clin Nutr. 2007;85(4):981-988. doi: https://doi.org/:10.1093/ajcn/85.4.981",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      505.53,
+      263.99,
+      544.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r75",
+   "xml_id": "cit75",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kesztyüs",
+    "title": "Adherence to Time-Restricted Feeding and Impact on Abdominal Obesity in Primary Care Patients: Results of a Pilot Study in a Pre–Post Design",
+    "year": "2019"
+   },
+   "text": "75. Kesztyüs D, Cermak P, Gulich M, Kesztyüs T. Adherence to Time\u0002Restricted Feeding and Impact on Abdominal Obesity in Primary Care Patients: Results of a Pilot Study in a Pre-Post Design. Nutrients. 2019;11(12):2854. doi: https://doi.org/10.3390/nu11122854",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      544.45,
+      278.58,
+      583.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r76",
+   "xml_id": "cit76",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hutchison",
+    "title": "Time‐Restricted Feeding Improves Glucose Tolerance in Men at Risk for Type 2 Diabetes: A Randomized Crossover Trial",
+    "year": "2019"
+   },
+   "text": "76. Hutchison AT, Regmi P, Manoogian ENC, et al. Time-Restricted Feeding Improves Glucose Tolerance in Men at Risk for Type 2 Diabetes: A Randomized Crossover Trial. Obesity (Silver Spring). 2019;27(5):724-732. doi: https://doi.org/10.1002/oby.22449",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      583.36,
+      260.41,
+      622.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r77",
+   "xml_id": "cit77",
+   "block": "b1",
+   "fields": {
+    "first_author": "Jamshed",
+    "title": "Early Time-Restricted Feeding Improves 24-Hour Glucose Levels and Affects Markers of the Circadian Clock, Aging, and Autophagy in Humans",
+    "year": "2019"
+   },
+   "text": "77. Jamshed H, Beyl RA, Della Manna DL, et al. Early Time-Restricted Feeding Improves 24-Hour Glucose Levels and Affects Markers of the Circadian Clock, Aging, and Autophagy in Humans. Nutrients. 2019;11(6):1234. doi: https://doi.org/10.3390/nu11061234",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      622.27,
+      271.9,
+      660.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r78",
+   "xml_id": "cit78",
+   "block": "b1",
+   "fields": {
+    "first_author": "Allaf",
+    "title": "Intermittent fasting for the prevention of cardiovascular disease.",
+    "year": "2021"
+   },
+   "text": "78. Allaf M, Elghazaly H, Mohamed OG, et al. Intermittent fasting for the prevention of cardiovascular disease. Cochrane Database of Systematic Reviews 2021;1. Art. No.: CD013496. doi: https://doi.org/10.1002/14651858.CD013496.pub2.",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      661.18,
+      260.48,
+      699.85
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r79",
+   "xml_id": "cit79",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zeb",
+    "title": "Effect of time-restricted feeding on metabolic risk and circadian rhythm associated with gut microbiome in healthy males",
+    "year": "2020"
+   },
+   "text": "79. Zeb F, Wu X, Chen L, et al. Effect of time-restricted feeding on metabolic risk and circadian rhythm associated with gut microbiome in healthy males. Br J Nutr. 2020;123(11):1216-1226. doi: https://doi.org/10.1017/S0007114519003428",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      700.1,
+      266.64,
+      738.76
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r80",
+   "xml_id": "cit80",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cai",
+    "title": "Effects of alternate-day fasting on body weight and dyslipidaemia in patients with non-alcoholic fatty liver disease: a randomised controlled trial",
+    "year": "2019"
+   },
+   "text": "80. Cai H, Qin YL, Shi ZY, et al. Effects of alternate-day fasting on body weight and dyslipidaemia in patients with non\u0002alcoholic fatty liver disease: a randomised controlled trial. BMC Gastroenterol. 2019;19(1):219. Published 2019 Dec 18. doi: https://doi.org/10.1186/s12876-019-1132-8",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      47.2,
+      739.01,
+      248.56,
+      787.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r81",
+   "xml_id": "cit81",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gasmi",
+    "title": "Time-restricted feeding influences immune responses without compromising muscle performance in older men",
+    "year": "2018"
+   },
+   "text": "81. Gasmi M, Sellami M, Denham J, et al. Time-restricted feeding influences immune responses without compromising muscle performance in older men. Nutrition. 2018;51-52:29-37. doi: https://doi.org/10.1016/j.nut.2017.12.014",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      58.25,
+      522.93,
+      96.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r82",
+   "xml_id": "cit82",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tinsley",
+    "title": "Time-restricted feeding plus resistance training in active females: a randomized trial",
+    "year": "2019"
+   },
+   "text": "82. Tinsley GM, Moore ML, Graybeal AJ, et al. Time-restricted feeding plus resistance training in active females: a randomized trial. Am J Clin Nutr. 2019;110(3):628-640. doi: https://doi.org/10.1093/ajcn/nqz126",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      97.16,
+      547.09,
+      126.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r83",
+   "xml_id": "cit83",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tinsley",
+    "title": "Time-restricted feeding in young men performing resistance training: A randomized controlled trial",
+    "year": "2016"
+   },
+   "text": "83. Tinsley GM, Forsse JS, Butler NK, et al. Time-restricted feeding in young men performing resistance training: A randomized controlled trial. Eur J Sport Sci. 2017;17(2):200-207. doi: https://doi.org/10.1080/17461391.2016.1223173",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      126.34,
+      530.04,
+      165.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r84",
+   "xml_id": "cit84",
+   "block": "b1",
+   "fields": {
+    "first_author": "Singh",
+    "title": "Effects of circadian restricted feeding on parameters of metabolic syndrome among healthy subjects",
+    "year": "2019"
+   },
+   "text": "84. Singh RB, Cornelissen G, Mojto V, et al. Effects of circadian restricted feeding on parameters of metabolic syndrome among healthy subjects. Chronobiol Int. 2020;37(3):395-402. doi: https://doi.org/10.1080/07420528.2019.1701817",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      165.26,
+      515.47,
+      203.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r85",
+   "xml_id": "cit85",
+   "block": "b1",
+   "fields": {
+    "first_author": "Antoni",
+    "title": "A pilot feasibility study exploring the effects of a moderate time-restricted feeding intervention on energy intake, adiposity and metabolic physiology in free-living human subjects",
+    "year": "2018"
+   },
+   "text": "85. Antoni R, Robertson TM, Robertson MD, Johnston JD. A pilot feasibility study exploring the effects of a moderate time-restricted feeding intervention on energy intake, adiposity and metabolic physiology in free-living human subjects. Journal of Nutritional Science. 2018;7:e22. doi: https://doi.org/:10.1017/jns.2018.13",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      204.17,
+      539.3,
+      252.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r86",
+   "xml_id": "cit86",
+   "block": "b1",
+   "fields": {
+    "first_author": "Martens",
+    "title": "Short-term time-restricted feeding is safe and feasible in non-obese healthy midlife and older adults",
+    "year": "2020"
+   },
+   "text": "86. Martens CR, Rossman MJ, Mazzo MR, et al. Short-term time\u0002restricted feeding is safe and feasible in non-obese healthy midlife and older adults. Geroscience. 2020;42(2):667-686. doi: https://doi.org/10.1007/s11357-020-00156-6",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      252.81,
+      515.51,
+      291.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r87",
+   "xml_id": "cit87",
+   "block": "b1",
+   "fields": {
+    "first_author": "McAllister",
+    "title": "Time-restricted feeding improves markers of cardiometabolic health in physically active college-age men: a 4-week randomized pre-post pilot study",
+    "year": "2019"
+   },
+   "text": "87. McAllister MJ, Pigg BL, Renteria LI, Waldman HS. Time\u0002restricted feeding improves markers of cardiometabolic health in physically active college-age men: a 4-week randomized pre-post pilot study. Nutr Res. 2020;75:32-43. doi: https://doi.org/10.1016/j.nutres.2019.12.001",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      291.72,
+      507.23,
+      340.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r88",
+   "xml_id": "cit88",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bi",
+    "title": "Breakfast skipping and the risk of type 2 diabetes: a meta-analysis of observational studies",
+    "year": "2015"
+   },
+   "text": "88. Bi H, Gan Y, Yang C, et al. Breakfast skipping and the risk of type 2 diabetes: a meta-analysis of observational studies. Public Health Nutr. 2015;18(16):3013-3019. doi: https://doi.org/10.1017/S1368980015000257",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      340.36,
+      501.48,
+      379.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r89",
+   "xml_id": "cit89",
+   "block": "b1",
+   "fields": {
+    "first_author": "Azami",
+    "title": "Long working hours and skipping breakfast concomitant with late evening meals are associated with suboptimal glycemic control among young male Japanese patients with type 2 diabetes"
+   },
+   "text": "89. Azami Y, Funakoshi M, Matsumoto H, et al. Long working hours and skipping breakfast concomitant with late evening meals are associated with suboptimal glycemic control among young male Japanese patients with type 2 diabetes. J Diabetes Investig. 2019;10(1):73-83. doi: https://doi.org/10.1111/jdi.12852",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      379.27,
+      528.65,
+      427.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r90",
+   "xml_id": "cit90",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nakajima",
+    "title": "Association of hyperglycemia in a general Japanese population with late-night-dinner eating alone, but not breakfast skipping alone",
+    "year": "2015"
+   },
+   "text": "90. Nakajima K, Suwa K. Association of hyperglycemia in a general Japanese population with late-night-dinner eating alone, but not breakfast skipping alone. J Diabetes Metab Disord. 2015;14:16. doi: https://doi.org/10.1186/s40200-015-0147-0",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      427.91,
+      532.39,
+      466.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r91",
+   "xml_id": "cit91",
+   "block": "b1",
+   "fields": {
+    "first_author": "Okada",
+    "title": "The Association of Having a Late Dinner or Bedtime Snack and Skipping Breakfast with Overweight in Japanese Women",
+    "year": "2019"
+   },
+   "text": "91. Okada C, Imano H, Muraki I, et al. The Association of Having a Late Dinner or Bedtime Snack and Skipping Breakfast with Overweight in Japanese Women. J Obes. 2019;2019:2439571. Published 2019 Mar 3. doi:10.1155/2019/2439571",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      466.82,
+      543.92,
+      505.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r92",
+   "xml_id": "cit92",
+   "block": "b1",
+   "fields": {
+    "first_author": "Jakubowicz",
+    "title": "High Caloric intake at breakfast vs. dinner differentially influences weight loss of overweight and obese women",
+    "year": "2013"
+   },
+   "text": "92. Jakubowicz D, Barnea M, Wainstein J, Froy O. High caloric intake at breakfast vs. dinner differentially influences weight loss of overweight and obese women. Obesity (Silver Spring). 2013;21(12):2504-2512. doi: https://doi.org/10.1002/oby.20460",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      505.74,
+      525.27,
+      544.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r93",
+   "xml_id": "cit93",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ravussin",
+    "title": "Early Time‐Restricted Feeding Reduces Appetite and Increases Fat Oxidation But Does Not Affect Energy Expenditure in Humans",
+    "year": "2019"
+   },
+   "text": "93. Ravussin E, Beyl RA, Poggiogalle E, et al. Early Time-Restricted Feeding Reduces Appetite and Increases Fat Oxidation But Does Not Affect Energy Expenditure in Humans. Obesity (Silver Spring). 2019;27(8):1244-1254. doi: https://doi.org/i:10.1002/oby.22518",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      544.65,
+      531.32,
+      583.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r94",
+   "xml_id": "cit94",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cienfuegos",
+    "title": "Effects of 4- and 6-h Time-Restricted Feeding on Weight and Cardiometabolic Health: A Randomized Controlled Trial in Adults with Obesity",
+    "year": "2020"
+   },
+   "text": "94. Cienfuegos S, Gabel K, Kalam F, et al. Effects of 4- and 6-h Time-Restricted Feeding on Weight and Cardiometabolic Health: A Randomized Controlled Trial in Adults with Obesity. Cell Metab. 2020;32(3):366-378.e3. doi: https://doi.org/10.1016/j.cmet.2020.06.018",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      583.56,
+      506.48,
+      631.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r95",
+   "xml_id": "cit95",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lowe",
+    "title": "Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity",
+    "year": "2020"
+   },
+   "text": "95. Lowe DA, Wu N, Rohdin-Bibby L, et al. Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial [published correction appears in JAMA Intern Med. 2020 Nov 1;180(11):1555] [published correction appears in JAMA Intern Med. 2021 Jun 1;181(6):883]. JAMA Intern Med. 2020;180(11):1491-1499. doi: https://doi.org/:10.1001/jamainternmed.2020.4153",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      632.2,
+      545.38,
+      700.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r96",
+   "xml_id": "cit96",
+   "block": "b1",
+   "fields": {
+    "first_author": "Parr",
+    "title": "Time-Restricted Eating as a Nutrition Strategy for Individuals with Type 2 Diabetes: A Feasibility Study",
+    "year": "2020"
+   },
+   "text": "96. Parr EB, Devlin BL, Lim KHC, et al. Time-Restricted Eating as a Nutrition Strategy for Individuals with Type 2 Diabetes: A Feasibility Study. Nutrients. 2020;12(11):3228. doi: https://doi.org/10.3390/nu12113228",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      700.3,
+      547.06,
+      729.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r97",
+   "xml_id": "cit97",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stockman",
+    "title": "Intermittent Fasting: Is the Wait Worth the Weight?",
+    "year": "2018"
+   },
+   "text": "97. Stockman MC, Thomas D, Burke J, Apovian CM. Intermittent Fasting: Is the Wait Worth the Weight? Curr Obes Rep. 2018;7(2):172-185. doi: https://doi.org/10.1007/s13679-018-0308-9",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      729.48,
+      542.19,
+      758.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r98",
+   "xml_id": "cit98",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hoddy",
+    "title": "Safety of alternate day fasting and effect on disordered eating behaviors",
+    "year": "2015"
+   },
+   "text": "98. Hoddy KK, Kroeger CM, Trepanowski JF, et al. Safety of alternate day fasting and effect on disordered eating behaviors. Nutr J. 2015;14:44. doi: https://doi.org/10.1186/s12937-015-0029-9",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      309.4,
+      758.66,
+      543.31,
+      787.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r99",
+   "xml_id": "cit99",
+   "block": "b1",
+   "fields": {
+    "first_author": "Parr",
+    "title": "A Delayed Morning and Earlier Evening Time-Restricted Feeding Protocol for Improving Glycemic Control and Dietary Adherence in Men with Overweight/Obesity: A Randomized Controlled Trial",
+    "year": "2020"
+   },
+   "text": "99. Parr EB, Devlin BL, Radford BE, Hawley JA. A Delayed Morning and Earlier Evening Time-Restricted Feeding Protocol for Improving Glycemic Control and Dietary Adherence in Men with Overweight/ Obesity: A Randomized Controlled Trial. Nutrients. 2020;12(2):505. doi: https://doi.org/10.3390/nu12020505",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      47.2,
+      58.05,
+      277.99,
+      105.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r100",
+   "xml_id": "cit100",
+   "block": "b1",
+   "fields": {
+    "first_author": "Boivin",
+    "title": "Impacts of shift work on sleep and circadian rhythms",
+    "year": "2014"
+   },
+   "text": "100. Boivin DB, Boudreau P. Impacts of shift work on sleep and circadian rhythms. Pathol Biol (Paris). 2014;62(5):292-301. doi: https://doi.org/10.1016/j.patbio.2014.08.001",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      47.2,
+      106.05,
+      246.97,
+      134.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r101",
+   "xml_id": "cit101",
+   "block": "b1",
+   "fields": {
+    "first_author": "Elgar",
+    "title": "Family Dinners, Communication, and Mental Health in Canadian Adolescents",
+    "year": "2012"
+   },
+   "text": "101. Elgar FJ, Craig W, Trites SJ. Family dinners, communication, and mental health in Canadian adolescents. J Adolesc Health. 2013;52(4):433-438. doi: https://doi.org/10.1016/j.jadohealth.2012.07.012",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      47.2,
+      134.85,
+      284.88,
+      163.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r102",
+   "xml_id": "cit102",
+   "block": "b1",
+   "fields": {
+    "first_author": "Vesnaver",
+    "title": "Social Influences and Eating Behavior in Later Life: A Review",
+    "year": "2011"
+   },
+   "text": "102. Vesnaver E, Keller HH. Social influences and eating behavior in later life: a review. J Nutr Gerontol Geriatr. 2011;30(1):2-23. doi: https://doi.org/10.1080/01639366.2011.545038",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      309.4,
+      58.05,
+      515.89,
+      86.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r103",
+   "xml_id": "cit103",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kimura",
+    "title": "Eating alone among community-dwelling Japanese elderly: Association with depression and food diversity",
+    "year": "2012"
+   },
+   "text": "103. Kimura Y, Wada T, Okumiya K, et al. Eating alone among community-dwelling Japanese elderly: association with depression and food diversity. J Nutr Health Aging. 2012;16(8):728-731. doi: https://doi.org/10.1007/s12603-012-0067-3",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      309.4,
+      86.85,
+      540.8,
+      125.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r104",
+   "xml_id": "cit104",
+   "block": "b1",
+   "fields": {
+    "first_author": "Carlson",
+    "title": "Impact of reduced meal frequency without caloric restriction on glucose regulation in healthy, normal-weight middle-aged men and women",
+    "year": "2007"
+   },
+   "text": "104. Carlson O, Martin B, Stote KS, et al. Impact of reduced meal frequency without caloric restriction on glucose regulation in healthy, normal-weight middle-aged men and women. Metabolism. 2007;56(12):1729-1734. doi: https://doi.org/10.1016/j.metabol.2007.07.018",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      309.4,
+      125.25,
+      546.31,
+      163.53
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       476.76,
+       674.48,
+       481.89,
+       686.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       476.76,
+       674.48,
+       481.89,
+       686.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      473.92,
+      674.48,
+      484.73,
+      686.5
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       406.89,
+       710.48,
+       412.02,
+       722.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       406.89,
+       710.48,
+       412.02,
+       722.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      404.05,
+      710.48,
+      414.86,
+      722.5
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       104.8,
+       350.48,
+       109.93,
+       362.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       104.8,
+       350.48,
+       109.93,
+       362.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      101.96,
+      350.48,
+      112.77,
+      362.5
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       108.6,
+       434.48,
+       113.73,
+       446.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       108.6,
+       434.48,
+       113.73,
+       446.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      105.76,
+      434.48,
+      113.73,
+      446.5
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       119.73,
+       434.48,
+       124.86,
+       446.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       119.73,
+       434.48,
+       124.86,
+       446.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      119.73,
+      434.48,
+      127.7,
+      446.5
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       272.21,
+       566.48,
+       277.34,
+       578.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       272.21,
+       566.48,
+       277.34,
+       578.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      269.37,
+      566.48,
+      277.34,
+      578.5
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       282.59,
+       566.48,
+       287.72,
+       578.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       282.59,
+       566.48,
+       287.72,
+       578.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      282.59,
+      566.48,
+      290.56,
+      578.5
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       151.56,
+       590.48,
+       156.69,
+       602.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       151.56,
+       590.48,
+       156.69,
+       602.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      148.72,
+      590.48,
+      156.69,
+      602.5
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       161.94,
+       590.48,
+       167.07,
+       602.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       161.94,
+       590.48,
+       167.07,
+       602.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      161.94,
+      590.48,
+      169.91,
+      602.5
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       223.5,
+       626.48,
+       228.63,
+       638.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       223.5,
+       626.48,
+       228.63,
+       638.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      220.66,
+      626.48,
+      231.47,
+      638.5
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       80.66,
+       686.48,
+       85.79,
+       698.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       80.66,
+       686.48,
+       85.79,
+       698.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      77.82,
+      686.48,
+      88.63,
+      698.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       208.95,
+       710.48,
+       214.08,
+       722.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       208.95,
+       710.48,
+       214.08,
+       722.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      206.11,
+      710.48,
+      216.92,
+      722.5
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       403.64,
+       350.48,
+       413.9,
+       362.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       403.64,
+       350.48,
+       413.9,
+       362.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      400.8,
+      350.48,
+      416.74,
+      362.5
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       335.37,
+       518.48,
+       345.63,
+       530.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       335.37,
+       518.48,
+       345.63,
+       530.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      332.53,
+      518.48,
+      348.47,
+      530.5
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       537.6,
+       590.48,
+       547.86,
+       602.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       537.6,
+       590.48,
+       547.86,
+       602.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      534.76,
+      590.48,
+      550.7,
+      602.5
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       339.79,
+       698.48,
+       350.05,
+       710.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       339.79,
+       698.48,
+       350.05,
+       710.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      336.95,
+      698.48,
+      352.89,
+      710.5
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       492.38,
+       722.48,
+       502.64,
+       734.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       492.38,
+       722.48,
+       502.64,
+       734.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      489.54,
+      722.48,
+      505.48,
+      734.5
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       307.57,
+       782.48,
+       317.83,
+       794.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       307.57,
+       782.48,
+       317.83,
+       794.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      304.73,
+      782.48,
+      317.83,
+      794.5
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       324.19,
+       782.48,
+       334.45,
+       794.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       324.19,
+       782.48,
+       334.45,
+       794.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      324.19,
+      782.48,
+      337.29,
+      794.5
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       251.38,
+       62.48,
+       261.64,
+       74.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       251.38,
+       62.48,
+       261.64,
+       74.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      248.54,
+      62.48,
+      264.48,
+      74.5
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       269.33,
+       146.48,
+       279.59,
+       158.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       269.33,
+       146.48,
+       279.59,
+       158.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      266.49,
+      146.48,
+      282.43,
+      158.5
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       90.01,
+       266.48,
+       100.27,
+       278.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       90.01,
+       266.48,
+       100.27,
+       278.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      87.17,
+      266.48,
+      103.11,
+      278.5
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       129.34,
+       362.48,
+       139.6,
+       374.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       129.34,
+       362.48,
+       139.6,
+       374.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      126.5,
+      362.48,
+      139.6,
+      374.5
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       143.79,
+       362.48,
+       154.05,
+       374.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       143.79,
+       362.48,
+       154.05,
+       374.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      143.79,
+      362.48,
+      156.89,
+      374.5
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       69.55,
+       410.48,
+       79.81,
+       422.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       69.55,
+       410.48,
+       79.81,
+       422.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      66.71,
+      410.48,
+      82.65,
+      422.5
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[30",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       91.41,
+       494.48,
+       101.67,
+       506.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       91.41,
+       494.48,
+       101.67,
+       506.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      88.57,
+      494.48,
+      101.67,
+      506.5
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "31]",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       107.2,
+       494.48,
+       117.46,
+       506.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       107.2,
+       494.48,
+       117.46,
+       506.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      107.2,
+      494.48,
+      120.3,
+      506.5
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       236.04,
+       554.48,
+       246.3,
+       566.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       236.04,
+       554.48,
+       246.3,
+       566.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      233.2,
+      554.48,
+      246.3,
+      566.5
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "32]",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       250.49,
+       554.48,
+       260.75,
+       566.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       250.49,
+       554.48,
+       260.75,
+       566.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      250.49,
+      554.48,
+      263.59,
+      566.5
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       275.97,
+       686.48,
+       286.03,
+       698.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       275.97,
+       686.48,
+       286.03,
+       698.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      273.33,
+      686.48,
+      288.67,
+      698.5
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       145.77,
+       746.48,
+       156.03,
+       758.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       145.77,
+       746.48,
+       156.03,
+       758.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      142.93,
+      746.48,
+      158.87,
+      758.5
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[33]",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       369.56,
+       170.48,
+       379.72,
+       182.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       369.56,
+       170.48,
+       379.72,
+       182.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      366.82,
+      170.48,
+      382.46,
+      182.5
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "[34]",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       434.08,
+       230.48,
+       444.24,
+       242.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       434.08,
+       230.48,
+       444.24,
+       242.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      431.34,
+      230.48,
+      446.98,
+      242.5
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "[35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       524.21,
+       314.48,
+       534.37,
+       326.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       524.21,
+       314.48,
+       534.37,
+       326.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      521.47,
+      314.48,
+      534.37,
+      326.5
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "36]",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       537.92,
+       314.48,
+       548.08,
+       326.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       537.92,
+       314.48,
+       548.08,
+       326.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      537.92,
+      314.48,
+      550.82,
+      326.5
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       401.08,
+       410.48,
+       411.34,
+       422.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       401.08,
+       410.48,
+       411.34,
+       422.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      398.24,
+      410.48,
+      411.34,
+      422.5
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "37]",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       415.97,
+       410.48,
+       426.23,
+       422.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       415.97,
+       410.48,
+       426.23,
+       422.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      415.97,
+      410.48,
+      429.07,
+      422.5
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[38]",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       500.96,
+       458.48,
+       511.22,
+       470.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       500.96,
+       458.48,
+       511.22,
+       470.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      498.12,
+      458.48,
+      514.06,
+      470.5
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       431.35,
+       542.48,
+       441.61,
+       554.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       431.35,
+       542.48,
+       441.61,
+       554.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      428.51,
+      542.48,
+      441.61,
+      554.5
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "39",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       445.37,
+       542.48,
+       455.63,
+       554.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       445.37,
+       542.48,
+       455.63,
+       554.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      445.37,
+      542.48,
+      455.63,
+      554.5
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "40]",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       459.39,
+       542.48,
+       469.65,
+       554.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       459.39,
+       542.48,
+       469.65,
+       554.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      459.39,
+      542.48,
+      472.49,
+      554.5
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[41",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       471.47,
+       578.48,
+       481.73,
+       590.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       471.47,
+       578.48,
+       481.73,
+       590.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      468.63,
+      578.48,
+      481.73,
+      590.5
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "42]",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       486.17,
+       578.48,
+       496.43,
+       590.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       486.17,
+       578.48,
+       496.43,
+       590.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      486.17,
+      578.48,
+      499.27,
+      590.5
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "[43",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       508.54,
+       638.48,
+       518.8,
+       650.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       508.54,
+       638.48,
+       518.8,
+       650.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      505.7,
+      638.48,
+      518.8,
+      650.5
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "44]",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       522.99,
+       638.48,
+       533.25,
+       650.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       522.99,
+       638.48,
+       533.25,
+       650.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      522.99,
+      638.48,
+      536.09,
+      650.5
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "[45]",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       386.02,
+       746.48,
+       396.28,
+       758.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       386.02,
+       746.48,
+       396.28,
+       758.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      383.18,
+      746.48,
+      399.12,
+      758.5
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "[46",
+   "core": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       488.77,
+       782.48,
+       499.03,
+       794.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       488.77,
+       782.48,
+       499.03,
+       794.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      485.93,
+      782.48,
+      499.03,
+      794.5
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "47]",
+   "core": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       506.55,
+       782.48,
+       516.81,
+       794.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       506.55,
+       782.48,
+       516.81,
+       794.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      506.55,
+      782.48,
+      519.65,
+      794.5
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "[48",
+   "core": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       104.6,
+       86.48,
+       114.86,
+       98.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       104.6,
+       86.48,
+       114.86,
+       98.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      101.76,
+      86.48,
+      114.86,
+      98.5
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "49]",
+   "core": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       119.05,
+       86.48,
+       129.31,
+       98.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       119.05,
+       86.48,
+       129.31,
+       98.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      119.05,
+      86.48,
+      132.15,
+      98.5
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "[50]",
+   "core": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       189.76,
+       386.48,
+       200.02,
+       398.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       189.76,
+       386.48,
+       200.02,
+       398.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      186.92,
+      386.48,
+      202.86,
+      398.5
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "[20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       341.55,
+       146.48,
+       351.81,
+       158.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       341.55,
+       146.48,
+       351.81,
+       158.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      338.71,
+      146.48,
+      351.81,
+      158.5
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "51",
+   "core": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       356.94,
+       146.48,
+       367.2,
+       158.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       356.94,
+       146.48,
+       367.2,
+       158.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      356.94,
+      146.48,
+      367.2,
+      158.5
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "52]",
+   "core": {
+    "text": "52",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       372.33,
+       146.48,
+       382.59,
+       158.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "52",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       372.33,
+       146.48,
+       382.59,
+       158.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      372.33,
+      146.48,
+      385.43,
+      158.5
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "[51]",
+   "core": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       472.09,
+       218.48,
+       482.35,
+       230.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       472.09,
+       218.48,
+       482.35,
+       230.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      469.25,
+      218.48,
+      485.19,
+      230.5
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "[50",
+   "core": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       522.05,
+       338.48,
+       532.31,
+       350.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       522.05,
+       338.48,
+       532.31,
+       350.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      519.21,
+      338.48,
+      532.31,
+      350.5
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "53]",
+   "core": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       537.56,
+       338.48,
+       547.82,
+       350.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       537.56,
+       338.48,
+       547.82,
+       350.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      537.56,
+      338.48,
+      550.66,
+      350.5
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "[50]",
+   "core": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       417.71,
+       386.48,
+       427.97,
+       398.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       417.71,
+       386.48,
+       427.97,
+       398.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      414.87,
+      386.48,
+      430.81,
+      398.5
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "[62]",
+   "core": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       81.88,
+       326.48,
+       92.24,
+       338.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       81.88,
+       326.48,
+       92.24,
+       338.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      78.94,
+      326.48,
+      95.18,
+      338.5
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "[54]",
+   "core": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       78.71,
+       338.48,
+       89.07,
+       350.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       78.71,
+       338.48,
+       89.07,
+       350.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      75.77,
+      338.48,
+      92.01,
+      350.5
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "[55]",
+   "core": {
+    "text": "55",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       250.07,
+       338.48,
+       260.43,
+       350.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "55",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       250.07,
+       338.48,
+       260.43,
+       350.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      247.13,
+      338.48,
+      263.37,
+      350.5
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "[56",
+   "core": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       192.26,
+       386.48,
+       202.62,
+       398.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       192.26,
+       386.48,
+       202.62,
+       398.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      189.32,
+      386.48,
+      202.62,
+      398.5
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "63]",
+   "core": {
+    "text": "63",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       207.62,
+       386.48,
+       217.98,
+       398.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "63",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       207.62,
+       386.48,
+       217.98,
+       398.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      207.62,
+      386.48,
+      220.92,
+      398.5
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "[64]",
+   "core": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       185.21,
+       410.48,
+       195.57,
+       422.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       185.21,
+       410.48,
+       195.57,
+       422.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      182.27,
+      410.48,
+      198.51,
+      422.5
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "[65",
+   "core": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       261.47,
+       422.48,
+       271.83,
+       434.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       261.47,
+       422.48,
+       271.83,
+       434.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      258.53,
+      422.48,
+      271.83,
+      434.5
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "66]",
+   "core": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       277.24,
+       422.48,
+       287.6,
+       434.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       277.24,
+       422.48,
+       287.6,
+       434.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      277.24,
+      422.48,
+      290.54,
+      434.5
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "[57",
+   "core": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       172.76,
+       434.48,
+       183.12,
+       446.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       172.76,
+       434.48,
+       183.12,
+       446.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      169.82,
+      434.48,
+      183.12,
+      446.5
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "67]",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       187.57,
+       434.48,
+       197.93,
+       446.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       187.57,
+       434.48,
+       197.93,
+       446.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      187.57,
+      434.48,
+      200.87,
+      446.5
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "[54]",
+   "core": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       141.26,
+       494.48,
+       151.62,
+       506.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       141.26,
+       494.48,
+       151.62,
+       506.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      138.32,
+      494.48,
+      154.56,
+      506.5
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "[68]",
+   "core": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       212.42,
+       494.48,
+       222.78,
+       506.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       212.42,
+       494.48,
+       222.78,
+       506.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      209.48,
+      494.48,
+      225.72,
+      506.5
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "[54",
+   "core": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       99.43,
+       554.48,
+       109.79,
+       566.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       99.43,
+       554.48,
+       109.79,
+       566.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      96.49,
+      554.48,
+      109.79,
+      566.5
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "58]",
+   "core": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       114.28,
+       554.48,
+       124.64,
+       566.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       114.28,
+       554.48,
+       124.64,
+       566.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      114.28,
+      554.48,
+      127.58,
+      566.5
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "[57",
+   "core": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       136.86,
+       590.48,
+       147.12,
+       602.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       136.86,
+       590.48,
+       147.12,
+       602.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      134.02,
+      590.48,
+      147.12,
+      602.5
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "62]",
+   "core": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       152.95,
+       590.48,
+       163.21,
+       602.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       152.95,
+       590.48,
+       163.21,
+       602.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      152.95,
+      590.48,
+      166.05,
+      602.5
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "[67]",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       148.67,
+       614.48,
+       158.93,
+       626.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       148.67,
+       614.48,
+       158.93,
+       626.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      145.83,
+      614.48,
+      161.77,
+      626.5
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "[54]",
+   "core": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       213.2,
+       638.48,
+       223.46,
+       650.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       213.2,
+       638.48,
+       223.46,
+       650.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      210.36,
+      638.48,
+      226.3,
+      650.5
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "[54",
+   "core": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       172.33,
+       686.48,
+       182.59,
+       698.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       172.33,
+       686.48,
+       182.59,
+       698.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      169.49,
+      686.48,
+      182.59,
+      698.5
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "57]",
+   "core": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       189.36,
+       686.48,
+       199.62,
+       698.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       189.36,
+       686.48,
+       199.62,
+       698.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      189.36,
+      686.48,
+      202.46,
+      698.5
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "[67]",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       456.14,
+       194.48,
+       466.4,
+       206.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       456.14,
+       194.48,
+       466.4,
+       206.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      453.3,
+      194.48,
+      469.24,
+      206.5
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "[67]",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       334.57,
+       242.48,
+       344.83,
+       254.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       334.57,
+       242.48,
+       344.83,
+       254.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      331.73,
+      242.48,
+      347.67,
+      254.5
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       422.13,
+       422.48,
+       427.26,
+       434.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       422.13,
+       422.48,
+       427.26,
+       434.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      419.29,
+      422.48,
+      427.26,
+      434.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       431.9,
+       422.48,
+       442.16,
+       434.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       431.9,
+       422.48,
+       442.16,
+       434.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      431.9,
+      422.48,
+      442.16,
+      434.5
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "[75]",
+   "core": {
+    "text": "75",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       327.57,
+       434.48,
+       337.83,
+       446.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "75",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       327.57,
+       434.48,
+       337.83,
+       446.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      324.73,
+      434.48,
+      340.67,
+      446.5
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "[72",
+   "core": {
+    "text": "72",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       522.43,
+       446.48,
+       532.69,
+       458.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "72",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       522.43,
+       446.48,
+       532.69,
+       458.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      519.59,
+      446.48,
+      532.69,
+      458.5
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "73]",
+   "core": {
+    "text": "73",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       537.58,
+       446.48,
+       547.84,
+       458.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "73",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       537.58,
+       446.48,
+       547.84,
+       458.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      537.58,
+      446.48,
+      550.68,
+      458.5
+     ]
+    }
+   ],
+   "targets": [
+    "r73"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       332.27,
+       470.48,
+       337.4,
+       482.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       332.27,
+       470.48,
+       337.4,
+       482.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      329.43,
+      470.48,
+      337.4,
+      482.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "71]",
+   "core": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       342.68,
+       470.48,
+       352.94,
+       482.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       342.68,
+       470.48,
+       352.94,
+       482.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      342.68,
+      470.48,
+      355.78,
+      482.5
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "[76",
+   "core": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       482.51,
+       482.48,
+       492.77,
+       494.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       482.51,
+       482.48,
+       492.77,
+       494.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      479.67,
+      482.48,
+      492.77,
+      494.5
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "77]",
+   "core": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       496.58,
+       482.48,
+       506.84,
+       494.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       496.58,
+       482.48,
+       506.84,
+       494.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      496.58,
+      482.48,
+      509.68,
+      494.5
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       423.29,
+       506.48,
+       428.42,
+       518.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       423.29,
+       506.48,
+       428.42,
+       518.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      420.45,
+      506.48,
+      431.26,
+      518.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "[78]",
+   "core": {
+    "text": "78",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       410.93,
+       590.48,
+       421.39,
+       602.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "78",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       410.93,
+       590.48,
+       421.39,
+       602.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      407.89,
+      590.48,
+      424.43,
+      602.5
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       275.39,
+       410.48,
+       285.65,
+       422.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       275.39,
+       410.48,
+       285.65,
+       422.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      272.55,
+      410.48,
+      288.49,
+      422.5
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "[53]",
+   "core": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       91.8,
+       446.48,
+       102.06,
+       458.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       91.8,
+       446.48,
+       102.06,
+       458.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      88.96,
+      446.48,
+      104.9,
+      458.5
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c94",
+   "text": "[53]",
+   "core": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       215.63,
+       458.48,
+       225.79,
+       470.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       215.63,
+       458.48,
+       225.79,
+       470.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      212.89,
+      458.48,
+      228.53,
+      470.5
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c95",
+   "text": "[70",
+   "core": {
+    "text": "70",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       178.8,
+       482.48,
+       188.96,
+       494.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "70",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       178.8,
+       482.48,
+       188.96,
+       494.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      176.06,
+      482.48,
+      188.96,
+      494.5
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c96",
+   "text": "76",
+   "core": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       193.51,
+       482.48,
+       203.67,
+       494.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       193.51,
+       482.48,
+       203.67,
+       494.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      193.51,
+      482.48,
+      203.67,
+      494.5
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c97",
+   "text": "[74",
+   "core": {
+    "text": "74",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       205.23,
+       518.48,
+       215.39,
+       530.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "74",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       205.23,
+       518.48,
+       215.39,
+       530.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      202.49,
+      518.48,
+      215.39,
+      530.5
+     ]
+    }
+   ],
+   "targets": [
+    "r74"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c98",
+   "text": "[80]",
+   "core": {
+    "text": "80",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       201.8,
+       554.48,
+       211.96,
+       566.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "80",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       201.8,
+       554.48,
+       211.96,
+       566.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      199.06,
+      554.48,
+      214.7,
+      566.5
+     ]
+    }
+   ],
+   "targets": [
+    "r80"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c99",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       87.46,
+       638.48,
+       92.59,
+       650.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       87.46,
+       638.48,
+       92.59,
+       650.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      84.72,
+      638.48,
+      92.59,
+      650.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c100",
+   "text": "70",
+   "core": {
+    "text": "70",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       97.04,
+       638.48,
+       107.2,
+       650.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "70",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       97.04,
+       638.48,
+       107.2,
+       650.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      97.04,
+      638.48,
+      107.2,
+      650.5
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c101",
+   "text": "71",
+   "core": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       111.65,
+       638.48,
+       121.81,
+       650.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       111.65,
+       638.48,
+       121.81,
+       650.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      111.65,
+      638.48,
+      121.81,
+      650.5
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c102",
+   "text": "77",
+   "core": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       126.26,
+       638.48,
+       136.42,
+       650.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       126.26,
+       638.48,
+       136.42,
+       650.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      126.26,
+      638.48,
+      136.42,
+      650.5
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c103",
+   "text": "80]",
+   "core": {
+    "text": "80",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       140.87,
+       638.48,
+       151.03,
+       650.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "80",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       140.87,
+       638.48,
+       151.03,
+       650.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      140.87,
+      638.48,
+      153.77,
+      650.5
+     ]
+    }
+   ],
+   "targets": [
+    "r80"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c104",
+   "text": "[73",
+   "core": {
+    "text": "73",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       69.34,
+       662.48,
+       79.5,
+       674.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "73",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       69.34,
+       662.48,
+       79.5,
+       674.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      66.6,
+      662.48,
+      79.5,
+      674.5
+     ]
+    }
+   ],
+   "targets": [
+    "r73"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c105",
+   "text": "82",
+   "core": {
+    "text": "82",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       84.21,
+       662.48,
+       94.37,
+       674.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "82",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       84.21,
+       662.48,
+       94.37,
+       674.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      84.21,
+      662.48,
+      94.37,
+      674.5
+     ]
+    }
+   ],
+   "targets": [
+    "r82"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c106",
+   "text": "[88]",
+   "core": {
+    "text": "88",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       409.42,
+       86.48,
+       419.78,
+       98.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "88",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       409.42,
+       86.48,
+       419.78,
+       98.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      406.48,
+      86.48,
+      422.72,
+      98.5
+     ]
+    }
+   ],
+   "targets": [
+    "r88"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c107",
+   "text": "[89",
+   "core": {
+    "text": "89",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       468.89,
+       134.48,
+       479.25,
+       146.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "89",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       468.89,
+       134.48,
+       479.25,
+       146.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      465.95,
+      134.48,
+      479.25,
+      146.5
+     ]
+    }
+   ],
+   "targets": [
+    "r89"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c108",
+   "text": "90",
+   "core": {
+    "text": "90",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       483.82,
+       134.48,
+       494.18,
+       146.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "90",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       483.82,
+       134.48,
+       494.18,
+       146.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      483.82,
+      134.48,
+      494.18,
+      146.5
+     ]
+    }
+   ],
+   "targets": [
+    "r90"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c109",
+   "text": "91]",
+   "core": {
+    "text": "91",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       498.75,
+       134.48,
+       509.11,
+       146.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "91",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       498.75,
+       134.48,
+       509.11,
+       146.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      498.75,
+      134.48,
+      512.05,
+      146.5
+     ]
+    }
+   ],
+   "targets": [
+    "r91"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c110",
+   "text": "[92]",
+   "core": {
+    "text": "92",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       537.28,
+       206.48,
+       547.64,
+       218.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "92",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       537.28,
+       206.48,
+       547.64,
+       218.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      534.34,
+      206.48,
+      550.58,
+      218.5
+     ]
+    }
+   ],
+   "targets": [
+    "r92"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c111",
+   "text": "[69",
+   "core": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       334.46,
+       278.48,
+       344.82,
+       290.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       334.46,
+       278.48,
+       344.82,
+       290.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      331.52,
+      278.48,
+      344.82,
+      290.5
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c112",
+   "text": "71",
+   "core": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       351.09,
+       278.48,
+       361.45,
+       290.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       351.09,
+       278.48,
+       361.45,
+       290.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      351.09,
+      278.48,
+      361.45,
+      290.5
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c113",
+   "text": "93",
+   "core": {
+    "text": "93",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       367.72,
+       278.48,
+       378.08,
+       290.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "93",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       367.72,
+       278.48,
+       378.08,
+       290.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      367.72,
+      278.48,
+      378.08,
+      290.5
+     ]
+    }
+   ],
+   "targets": [
+    "r93"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c114",
+   "text": "94]",
+   "core": {
+    "text": "94",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       384.35,
+       278.48,
+       394.71,
+       290.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "94",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       384.35,
+       278.48,
+       394.71,
+       290.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      384.35,
+      278.48,
+      397.65,
+      290.5
+     ]
+    }
+   ],
+   "targets": [
+    "r94"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c115",
+   "text": "[79",
+   "core": {
+    "text": "79",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       402.56,
+       290.48,
+       412.92,
+       302.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "79",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       402.56,
+       290.48,
+       412.92,
+       302.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      399.62,
+      290.48,
+      412.92,
+      302.5
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c116",
+   "text": "81]",
+   "core": {
+    "text": "81",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       417.64,
+       290.48,
+       428.0,
+       302.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "81",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       417.64,
+       290.48,
+       428.0,
+       302.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      417.64,
+      290.48,
+      430.94,
+      302.5
+     ]
+    }
+   ],
+   "targets": [
+    "r81"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c117",
+   "text": "[69",
+   "core": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       522.0,
+       314.48,
+       532.36,
+       326.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       522.0,
+       314.48,
+       532.36,
+       326.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      519.06,
+      314.48,
+      532.36,
+      326.5
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c118",
+   "text": "75]",
+   "core": {
+    "text": "75",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       537.29,
+       314.48,
+       547.65,
+       326.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "75",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       537.29,
+       314.48,
+       547.65,
+       326.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      537.29,
+      314.48,
+      550.59,
+      326.5
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c119",
+   "text": "[94]",
+   "core": {
+    "text": "94",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       537.6,
+       470.48,
+       547.86,
+       482.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "94",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       537.6,
+       470.48,
+       547.86,
+       482.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      534.76,
+      470.48,
+      550.7,
+      482.5
+     ]
+    }
+   ],
+   "targets": [
+    "r94"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c120",
+   "text": "[95",
+   "core": {
+    "text": "95",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       487.42,
+       494.48,
+       497.68,
+       506.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "95",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       487.42,
+       494.48,
+       497.68,
+       506.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      484.58,
+      494.48,
+      497.68,
+      506.5
+     ]
+    }
+   ],
+   "targets": [
+    "r95"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c121",
+   "text": "96]",
+   "core": {
+    "text": "96",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       503.6,
+       494.48,
+       513.86,
+       506.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "96",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       503.6,
+       494.48,
+       513.86,
+       506.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      503.6,
+      494.48,
+      516.7,
+      506.5
+     ]
+    }
+   ],
+   "targets": [
+    "r96"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c122",
+   "text": "[94",
+   "core": {
+    "text": "94",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       335.0,
+       554.48,
+       345.26,
+       566.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "94",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       335.0,
+       554.48,
+       345.26,
+       566.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      332.16,
+      554.48,
+      345.26,
+      566.5
+     ]
+    }
+   ],
+   "targets": [
+    "r94"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c123",
+   "text": "96]",
+   "core": {
+    "text": "96",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       350.63,
+       554.48,
+       360.89,
+       566.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "96",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       350.63,
+       554.48,
+       360.89,
+       566.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      350.63,
+      554.48,
+      363.73,
+      566.5
+     ]
+    }
+   ],
+   "targets": [
+    "r96"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c124",
+   "text": "[76]",
+   "core": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       462.77,
+       698.48,
+       473.03,
+       710.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       462.77,
+       698.48,
+       473.03,
+       710.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      459.93,
+      698.48,
+      475.87,
+      710.5
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c125",
+   "text": "[76]",
+   "core": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       504.6,
+       758.48,
+       514.86,
+       770.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       504.6,
+       758.48,
+       514.86,
+       770.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      501.76,
+      758.48,
+      517.7,
+      770.5
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c126",
+   "text": "[54",
+   "core": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       163.61,
+       398.48,
+       173.87,
+       410.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       163.61,
+       398.48,
+       173.87,
+       410.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      160.77,
+      398.48,
+      173.87,
+      410.5
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c127",
+   "text": "67]",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       178.12,
+       398.48,
+       188.38,
+       410.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       178.12,
+       398.48,
+       188.38,
+       410.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      178.12,
+      398.48,
+      191.22,
+      410.5
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c128",
+   "text": "[97]",
+   "core": {
+    "text": "97",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       122.94,
+       458.48,
+       133.2,
+       470.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "97",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       122.94,
+       458.48,
+       133.2,
+       470.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      120.1,
+      458.48,
+      136.04,
+      470.5
+     ]
+    }
+   ],
+   "targets": [
+    "r97"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c129",
+   "text": "[55",
+   "core": {
+    "text": "55",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       176.2,
+       518.48,
+       186.46,
+       530.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "55",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       176.2,
+       518.48,
+       186.46,
+       530.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      173.36,
+      518.48,
+      186.46,
+      530.5
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c130",
+   "text": "59]",
+   "core": {
+    "text": "59",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       191.84,
+       518.48,
+       202.1,
+       530.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "59",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       191.84,
+       518.48,
+       202.1,
+       530.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      191.84,
+      518.48,
+      204.94,
+      530.5
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c131",
+   "text": "[59",
+   "core": {
+    "text": "59",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       260.55,
+       530.48,
+       270.81,
+       542.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "59",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       260.55,
+       530.48,
+       270.81,
+       542.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      257.71,
+      530.48,
+      270.81,
+      542.5
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c132",
+   "text": "64]",
+   "core": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       275.41,
+       530.48,
+       285.67,
+       542.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       275.41,
+       530.48,
+       285.67,
+       542.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      275.41,
+      530.48,
+      288.51,
+      542.5
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c133",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       236.02,
+       602.48,
+       241.15,
+       614.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       236.02,
+       602.48,
+       241.15,
+       614.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      233.18,
+      602.48,
+      241.15,
+      614.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c134",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       245.72,
+       602.48,
+       255.98,
+       614.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       245.72,
+       602.48,
+       255.98,
+       614.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      245.72,
+      602.48,
+      255.98,
+      614.5
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c135",
+   "text": "71",
+   "core": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       260.55,
+       602.48,
+       270.81,
+       614.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       260.55,
+       602.48,
+       270.81,
+       614.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      260.55,
+      602.48,
+      270.81,
+      614.5
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c136",
+   "text": "94]",
+   "core": {
+    "text": "94",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       275.38,
+       602.48,
+       285.64,
+       614.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "94",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       275.38,
+       602.48,
+       285.64,
+       614.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      275.38,
+      602.48,
+      288.48,
+      614.5
+     ]
+    }
+   ],
+   "targets": [
+    "r94"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c137",
+   "text": "[72]",
+   "core": {
+    "text": "72",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       275.39,
+       650.48,
+       285.65,
+       662.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "72",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       275.39,
+       650.48,
+       285.65,
+       662.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      272.55,
+      650.48,
+      288.49,
+      662.5
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c138",
+   "text": "[94]",
+   "core": {
+    "text": "94",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       150.12,
+       710.48,
+       160.38,
+       722.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "94",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       150.12,
+       710.48,
+       160.38,
+       722.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      147.28,
+      710.48,
+      163.22,
+      722.5
+     ]
+    }
+   ],
+   "targets": [
+    "r94"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c139",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       258.45,
+       782.48,
+       263.58,
+       794.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       258.45,
+       782.48,
+       263.58,
+       794.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      255.61,
+      782.48,
+      263.58,
+      794.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c140",
+   "text": "71]",
+   "core": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       267.77,
+       782.48,
+       278.03,
+       794.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       267.77,
+       782.48,
+       278.03,
+       794.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      267.77,
+      782.48,
+      280.87,
+      794.5
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c141",
+   "text": "[61]",
+   "core": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       537.61,
+       158.48,
+       547.87,
+       170.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       537.61,
+       158.48,
+       547.87,
+       170.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      534.77,
+      158.48,
+      550.71,
+      170.5
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c142",
+   "text": "[69]",
+   "core": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       498.04,
+       194.48,
+       508.3,
+       206.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       498.04,
+       194.48,
+       508.3,
+       206.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      495.2,
+      194.48,
+      511.14,
+      206.5
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c143",
+   "text": "[97]",
+   "core": {
+    "text": "97",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       444.86,
+       446.48,
+       455.12,
+       458.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "97",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       444.86,
+       446.48,
+       455.12,
+       458.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      442.02,
+      446.48,
+      457.96,
+      458.5
+     ]
+    }
+   ],
+   "targets": [
+    "r97"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c144",
+   "text": "[98]",
+   "core": {
+    "text": "98",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       537.91,
+       506.48,
+       548.07,
+       518.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "98",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       537.91,
+       506.48,
+       548.07,
+       518.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      535.17,
+      506.48,
+      550.81,
+      518.5
+     ]
+    }
+   ],
+   "targets": [
+    "r98"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c145",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       307.47,
+       614.48,
+       312.6,
+       626.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       307.47,
+       614.48,
+       312.6,
+       626.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      304.73,
+      614.48,
+      312.6,
+      626.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c146",
+   "text": "76",
+   "core": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       348.68,
+       614.48,
+       358.84,
+       626.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       348.68,
+       614.48,
+       358.84,
+       626.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      348.68,
+      614.48,
+      358.84,
+      626.5
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c147",
+   "text": "77",
+   "core": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       364.32,
+       614.48,
+       374.48,
+       626.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       364.32,
+       614.48,
+       374.48,
+       626.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      364.32,
+      614.48,
+      374.48,
+      626.5
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c148",
+   "text": "93",
+   "core": {
+    "text": "93",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       379.96,
+       614.48,
+       390.12,
+       626.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "93",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       379.96,
+       614.48,
+       390.12,
+       626.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      379.96,
+      614.48,
+      390.12,
+      626.5
+     ]
+    }
+   ],
+   "targets": [
+    "r93"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c149",
+   "text": "99]",
+   "core": {
+    "text": "99",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       395.6,
+       614.48,
+       405.76,
+       626.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "99",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       395.6,
+       614.48,
+       405.76,
+       626.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      395.6,
+      614.48,
+      408.5,
+      626.5
+     ]
+    }
+   ],
+   "targets": [
+    "r99"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c150",
+   "text": "[69",
+   "core": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       470.97,
+       662.48,
+       481.13,
+       674.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       470.97,
+       662.48,
+       481.13,
+       674.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      468.23,
+      662.48,
+      481.13,
+      674.5
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c151",
+   "text": "93]",
+   "core": {
+    "text": "93",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       484.83,
+       662.48,
+       494.99,
+       674.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "93",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       484.83,
+       662.48,
+       494.99,
+       674.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      484.83,
+      662.48,
+      497.73,
+      674.5
+     ]
+    }
+   ],
+   "targets": [
+    "r93"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c152",
+   "text": "[93]",
+   "core": {
+    "text": "93",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       437.11,
+       710.48,
+       447.27,
+       722.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "93",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       437.11,
+       710.48,
+       447.27,
+       722.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      434.37,
+      710.48,
+      450.01,
+      722.5
+     ]
+    }
+   ],
+   "targets": [
+    "r93"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c153",
+   "text": "[97]",
+   "core": {
+    "text": "97",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       212.33,
+       134.48,
+       222.59,
+       146.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "97",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       212.33,
+       134.48,
+       222.59,
+       146.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      209.49,
+      134.48,
+      225.43,
+      146.5
+     ]
+    }
+   ],
+   "targets": [
+    "r97"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c154",
+   "text": "[100]",
+   "core": {
+    "text": "100",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       80.23,
+       434.48,
+       95.62,
+       446.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "100",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       80.23,
+       434.48,
+       95.62,
+       446.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      77.39,
+      434.48,
+      98.46,
+      446.5
+     ]
+    }
+   ],
+   "targets": [
+    "r100"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c155",
+   "text": "[101]",
+   "core": {
+    "text": "101",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       162.65,
+       530.48,
+       178.04,
+       542.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "101",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       162.65,
+       530.48,
+       178.04,
+       542.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      159.81,
+      530.48,
+      180.88,
+      542.5
+     ]
+    }
+   ],
+   "targets": [
+    "r101"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c156",
+   "text": "[102]",
+   "core": {
+    "text": "102",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       199.76,
+       602.48,
+       215.15,
+       614.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "102",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       199.76,
+       602.48,
+       215.15,
+       614.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      196.92,
+      602.48,
+      217.99,
+      614.5
+     ]
+    }
+   ],
+   "targets": [
+    "r102"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c157",
+   "text": "[103",
+   "core": {
+    "text": "103",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       132.77,
+       650.48,
+       148.16,
+       662.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "103",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       132.77,
+       650.48,
+       148.16,
+       662.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      129.93,
+      650.48,
+      148.16,
+      662.5
+     ]
+    }
+   ],
+   "targets": [
+    "r103"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c158",
+   "text": "104]",
+   "core": {
+    "text": "104",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       152.35,
+       650.48,
+       167.74,
+       662.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "104",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       152.35,
+       650.48,
+       167.74,
+       662.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      152.35,
+      650.48,
+      170.58,
+      662.5
+     ]
+    }
+   ],
+   "targets": [
+    "r104"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c159",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       165.61,
+       746.48,
+       175.77,
+       758.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       165.61,
+       746.48,
+       175.77,
+       758.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      162.87,
+      746.48,
+      178.51,
+      758.5
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c160",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       280.69,
+       770.48,
+       285.82,
+       782.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       280.69,
+       770.48,
+       285.82,
+       782.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      277.95,
+      770.48,
+      288.56,
+      782.5
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c161",
+   "text": "[85",
+   "core": {
+    "text": "85",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       403.7,
+       122.48,
+       413.86,
+       134.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "85",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       403.7,
+       122.48,
+       413.86,
+       134.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      400.96,
+      122.48,
+      413.86,
+      134.5
+     ]
+    }
+   ],
+   "targets": [
+    "r85"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c162",
+   "text": "104]",
+   "core": {
+    "text": "104",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       417.75,
+       122.48,
+       432.94,
+       134.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "104",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       417.75,
+       122.48,
+       432.94,
+       134.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      417.75,
+      122.48,
+      435.68,
+      134.5
+     ]
+    }
+   ],
+   "targets": [
+    "r104"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "АКТУАЛЬНОСТЬ",
+   "level": 1,
+   "page": 0,
+   "y": 675.09,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      56.78,
+      675.09,
+      120.85,
+      686.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ЦИРКАДИАННАЯ РЕГУЛЯЦИЯ ПРИЕМА ПИЩИ И МЕТАБОЛИЗМА",
+   "level": 1,
+   "page": 1,
+   "y": 255.1,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.99,
+      255.1,
+      514.18,
+      278.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ОПРЕДЕЛЕНИЕ СТРАТЕГИЙ ПРЕРЫВИСТОГО ОГРАНИЧЕНИЯ ЭНЕРГИИ",
+   "level": 1,
+   "page": 3,
+   "y": 315.1,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      56.78,
+      315.1,
+      243.95,
+      338.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ФИЗИОЛОГИЧЕСКИЕ ЭФФЕКТЫ ПРЕРЫВИСТОГО ОГРАНИЧЕНИЯ ЭНЕРГИИ",
+   "level": 1,
+   "page": 4,
+   "y": 51.1,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      56.78,
+      51.1,
+      264.22,
+      74.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Исследования на животных моделях ожирения и старения",
+   "level": 1,
+   "page": 4,
+   "y": 231.1,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      56.69,
+      231.1,
+      255.8,
+      254.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Исследования на людях",
+   "level": 1,
+   "page": 4,
+   "y": 267.1,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      318.9,
+      267.1,
+      419.14,
+      278.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ПИТАНИЕ, ОГРАНИЧЕННОЕ ПО ВРЕМЕНИ, И ЭНЕРГОЕМКОСТЬ РАЦИОНА",
+   "level": 1,
+   "page": 8,
+   "y": 279.1,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      56.78,
+      279.1,
+      233.98,
+      302.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ПИТАНИЕ, ОГРАНИЧЕННОЕ ПО ВРЕМЕНИ, И ПИЩЕВОЕ ПОВЕДЕНИЕ",
+   "level": 1,
+   "page": 8,
+   "y": 243.1,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      318.99,
+      243.1,
+      550.01,
+      266.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "БАРЬЕРЫ ДЛЯ ИСПОЛЬЗОВАНИЯ ПИТАНИЯ, ОГРАНИЧЕННОГО ПО ВРЕМЕНИ",
+   "level": 1,
+   "page": 9,
+   "y": 231.1,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      56.78,
+      231.1,
+      244.49,
+      254.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ЗАКЛЮЧЕНИЕ",
+   "level": 1,
+   "page": 9,
+   "y": 279.1,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      318.99,
+      279.1,
+      379.3,
+      290.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ",
+   "level": 1,
+   "page": 10,
+   "y": 51.1,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      318.99,
+      51.1,
+      470.29,
+      62.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

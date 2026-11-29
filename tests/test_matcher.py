@@ -41,3 +41,12 @@ def test_shared_suffix_does_not_win_over_distinctive_title():
     al = Matcher(stream).align(a, ragged=False)
     start = min(j for j in al.mapping if j >= 0)
     assert start == len(b)
+
+
+def test_cyrillic_transliterates_like_russian_reference_lists():
+    # Russian XML gives references in transliteration; the PDF prints them in Cyrillic
+    cyr = "Давыдович М.Г., Павлов В.Н., и др. Гиперпаратиреоз: диагностика // Ожирение и метаболизм"
+    lat = "DavydovichM.G., PavlovV.N., i dr. Giperparatireoz: diagnostika // Ozhirenie i metabolizm"
+    assert norm(cyr) == norm(lat)
+    s, idx = normalize("Щука")
+    assert s == "shchuka" and idx[:4] == [0, 0, 0, 0]

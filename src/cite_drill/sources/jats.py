@@ -79,6 +79,9 @@ class Reference:
     kind: str  # "mixed" | "element" | "other"
     fields: dict[str, str]  # first_author, year, title (when the XML tags them)
     ref_list: int
+    # element-citation only: the fields in the order and form references are usually
+    # printed (see _element_align_text); the aligner uses it in place of ``text``
+    align_text: str | None = None
 
 
 @dataclass
@@ -233,9 +236,64 @@ def _parse_refs(root) -> tuple[list[Reference], list[RefList]]:
                 for k, sp in espans.items():
                     fields.setdefault(k, etext[sp.start:sp.end].strip())
             fields = {k: v for k, v in fields.items() if v}
-            refs.append(Reference(rid, len(refs), label, text, kind, fields, lst.index))
+            align_text = _element_align_text(cit) if kind == "element" else None
+            refs.append(Reference(rid, len(refs), label, text, kind, fields, lst.index, align_text))
             lst.ref_ids.append(rid)
     return refs, lists
+
+
+# printed order of an element-citation's fields; anything not listed follows the title group
+_PRINT_ORDER = ("person-group", "name", "string-name", "collab", "etal", "article-title", "chapter-title",
+                "data-title", "source", "edition", "publisher-loc", "publisher-name", "year", "volume",
+                "issue", "fpage", "lpage", "elocation-id", "page-range", "size", "pub-id", "ext-link",
+                "uri", "comment")
+_UNPRINTED_FIELDS = {"month", "day", "season", "date-in-citation", "suffix", "prefix", "role"}
+
+
+def _element_align_text(cit) -> str:
+    """An element-citation is a record of fields, not the printed reference: some publishers
+    (PMC's Russian journals) fill it from DOI metadata, with full given names, a month and
+    the fields in schema order. Rebuild it the way a reference is printed: surname and
+    initials, title, source, year, volume, issue, pages, identifiers; no month or day.
+    Only alignment uses this; the gold keeps the XML text and fields."""
+    def person(el) -> str:
+        sur = next((c for c in el if local(c.tag) == "surname"), None)
+        giv = next((c for c in el if local(c.tag) == "given-names"), None)
+        if sur is None:
+            return clean_ws("".join(el.itertext()))
+        s = clean_ws("".join(sur.itertext()))
+        g = clean_ws("".join(giv.itertext())) if giv is not None else ""
+        # "Hayden B." → "H B", "Ia" (a transliterated Я) stays "Ia"
+        initials = " ".join(w if len(w) <= 2 and w[:1].isupper() and w[1:].islower() else w[0]
+                            for w in re.split(r"[\s.\-]+", g) if w)
+        return f"{s} {initials}".strip()
+
+    def text_of(el) -> str:
+        tag = local(el.tag)
+        if tag in ("name", "name-alternatives"):
+            return person(el if tag == "name" else next(iter(el)))
+        if tag == "person-group":
+            return " ".join(text_of(c) for c in _first_persons([c for c in el if isinstance(c.tag, str)]))
+        if tag == "pub-id" and (el.get("pub-id-type") in UNPRINTED_PUB_IDS or el.get("assigning-authority") == "pmc"):
+            return ""
+        if tag in SKIP_TAGS or tag in _UNPRINTED_FIELDS:
+            return ""
+        return clean_ws("".join(el.itertext()))
+
+    def _first_persons(kids):
+        # a long author list is printed as its first few names and "et al." (Vancouver, GOST);
+        # the rest only weakens and scatters the alignment
+        persons = [c for c in kids if local(c.tag) in ("name", "string-name", "name-alternatives", "collab")]
+        if len(persons) <= 6:
+            return kids
+        drop = set(map(id, persons[3:]))
+        return [c for c in kids if id(c) not in drop]
+
+    rank = {t: i for i, t in enumerate(_PRINT_ORDER)}
+    title_rank = rank["source"]
+    kids = _first_persons([c for c in cit if isinstance(c.tag, str)])
+    kids.sort(key=lambda c: rank.get(local(c.tag), title_rank + 0.5))  # stable: keeps the XML order within a field
+    return clean_ws(" ".join(filter(None, (text_of(c) for c in kids))))
 
 
 def _collapse(raw: str, spans: dict[str, Span]) -> tuple[str, dict[str, Span]]:

@@ -61,6 +61,7 @@ class _RefState:
     score: float = 0.0
     ok: bool = False
     label_found: str | None = None
+    year_dropped: bool = False  # the XML year is not printed in the entry: left out of the gold fields
 
 
 def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = None,
@@ -178,6 +179,7 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
         _uniqueness(M, states)
     line_owner = _assign_lines(pdf, lines, states)
     _claim_author_lines(pdf, lines, line_owner, states)
+    _claim_original_script(pdf, lines, line_owner, states)
     for k, st in enumerate(states):
         _extend_ref(pdf, lines, line_owner, k, st)
         _check_ref(pdf, st, th, numeric)
@@ -351,12 +353,22 @@ def _chars_text(pdf, chars: list[int]) -> str:
 # ====================================================================== references
 
 
+WEAK_SEED = 0.6  # below this share of exact-seed coverage a reference's alignment is weak
+
+
 def _align_ref(M: Matcher, n2p, r: jats.Reference) -> _RefState:
     st = _RefState(r)
     rn, _ = normalize(r.text)
     if not rn:
         return st
     al = M.align(rn, reach=3000, ragged=False)
+    if r.align_text and al.seed_score < WEAK_SEED:
+        # an element-citation that matches the page poorly (filled from DOI metadata):
+        # try it the way references are printed (see jats._element_align_text)
+        rn2, _ = normalize(r.align_text)
+        al2 = M.align(rn2, reach=3000, ragged=False) if rn2 else None
+        if al2 is not None and al2.seed_score > al.seed_score:
+            rn, al = rn2, al2
     st.coverage = al.score
     sp = al.span
     if sp is None:
@@ -537,11 +549,49 @@ def _claim_author_lines(pdf, lines: dict[int, Line], owner: dict[int, int], stat
                     break
                 cand.append(lid)
                 include.add(lid)
-                if fa in norm(pdf.text(ln.start, ln.end)):
+                # a long group author ("ASCEND Study Collaborative Group") may wrap: its start is enough
+                if fa in norm(pdf.text(ln.start, ln.end)) or (len(fa) > 12 and fa[:12] in norm(pdf.text(ln.start, ln.end))):
                     for c in cand:
                         owner[c] = k
                     break
             lid -= 1
+
+
+CYRILLIC = re.compile(r"[\u0400-\u04FF]")
+LABEL_START = re.compile(r"\s*[\[(]?\s*\d{1,3}\s*[\]).:]\s")  # not "2018. — Т. 15"
+
+
+def _claim_original_script(pdf, lines: dict[int, Line], owner: dict[int, int], states: list[_RefState]) -> None:
+    """Russian journals print an entry in the original script, then its English version in
+    brackets: ``1. Дедов И.И., … // Сахарный диабет. — 2021. [Dedov II, … (In Russ.)] doi…``.
+    When the XML holds only the bracketed version, the entry's own lines start partway
+    down. Claim the unowned Cyrillic lines directly above it, but only when they lead up
+    to a line that starts with a label (so a stray line is never taken)."""
+    firsts: dict[int, int] = {}
+    for lid, k in owner.items():
+        firsts[k] = min(firsts.get(k, lid), lid)
+    for k, f in firsts.items():
+        if f not in lines or LABEL_START.match(pdf.text(lines[f].start, lines[f].end)):
+            continue
+        include = {l for l, o in owner.items() if o == k}
+        lid, claimed, labelled = f - 1, [], False
+        while lid >= f - 10:
+            up = lines.get(lid)
+            if up is None:
+                lid -= 1
+                continue
+            text = pdf.text(up.start, up.end)
+            if lid in owner or not CYRILLIC.search(text) or not _adjacent(lines, include, up):
+                break
+            claimed.append(lid)
+            include.add(lid)
+            if LABEL_START.match(text):
+                labelled = True
+                break
+            lid -= 1
+        if labelled:
+            for l in claimed:
+                owner[l] = k
 
 
 def _extend_ref(pdf, lines: dict[int, Line], owner: dict[int, int], k: int, st: _RefState) -> None:
@@ -555,15 +605,25 @@ def _extend_ref(pdf, lines: dict[int, Line], owner: dict[int, int], k: int, st: 
         ln = lines.get(lid)
         if ln is not None and lid not in owner and _adjacent(lines, include, ln):
             include.add(lid)
-    lid = own_lines[-1] + 1
-    for _ in range(4):
-        while lid not in lines and lid < own_lines[-1] + 8:
+    def open_brackets() -> bool:
+        text = "".join(pdf.text(lines[l].start, lines[l].end) for l in include)
+        return text.count("[") > text.count("]")
+
+    # up to 4 lines; more while a bracketed English version (Russian journals) is still open
+    lid, n = own_lines[-1] + 1, 0
+    cyrillic = any(CYRILLIC.search(pdf.text(lines[l].start, lines[l].end)) for l in own_lines)
+    while n < 4 or (cyrillic and n < 12 and open_brackets()):
+        bound = own_lines[-1] + 8 if n < 4 else lid + 8
+        while lid not in lines and lid < bound:
             lid += 1
         ln = lines.get(lid)
         if ln is None or lid in owner or not _adjacent(lines, include, ln, below_only=True):
             break
+        if n >= 4 and LABEL_START.match(pdf.text(ln.start, ln.end)):
+            break
         include.add(lid)
         lid += 1
+        n += 1
     chars = [c for lid in sorted(include) for c in range(lines[lid].start, lines[lid].end) if visible(pdf, c)]
     st.chars = chars
     st.start, st.end = (chars[0], chars[-1] + 1) if chars else (-1, -1)
@@ -612,6 +672,12 @@ def _check_ref(pdf, st: _RefState, th: Thresholds, numeric: bool) -> None:
         ok = bool(y) and (y in region or (y4 is not None and y4.group(0) in region))
         checks["year"] = ok
         parts.append(1.0 if ok else 0.0)
+        # some XML fills element-citations from DOI metadata, whose year is the online or
+        # digitisation date (a 1973 BMJ letter as 2009). Title and first author settle the
+        # placement; the year is then unverified and is dropped from the gold fields
+        if not ok and checks.get("title", 0) >= th.ref_score and checks.get("first_author", True):
+            parts.pop()
+            checks["year_dropped"] = st.year_dropped = True
     if not parts:
         parts.append(st.coverage)
         checks["fallback_coverage"] = round(st.coverage, 3)
@@ -695,7 +761,8 @@ def _align_headings(jp, pdf, N, n2p, M: Matcher, lines, unit_align) -> list[dict
 
         def key(c):
             dist = abs(nxt - c[1]) if nxt is not None else c[0]
-            return (not starts_line(c), not inside(c), dominance(c) < 0.6, dist)
+            # ties (the heading with or without its label "2.1") go to the label: c[0] earlier
+            return (not starts_line(c), not inside(c), dominance(c) < 0.6, dist, c[0])
 
         best = min(cands, key=key)
         dom = dominance(best)
@@ -918,7 +985,8 @@ def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report
         rec = {"id": ref_id[s.ref.id], "xml_id": s.ref.id, "block": f"b{s.ref.ref_list + 1}"}
         if s.ref.label:
             rec["label"] = s.ref.label
-        rec["fields"] = {k2: v for k2, v in s.ref.fields.items() if k2 in ("first_author", "year", "title")}
+        rec["fields"] = {k2: v for k2, v in s.ref.fields.items() if k2 in ("first_author", "year", "title")
+                         and not (k2 == "year" and s.year_dropped)}
         keep = set(s.chars)
         rec["text"] = re.sub(r"\s+", " ", "".join(pdf.chars[c] for c in range(s.start, s.end)
                                                    if c in keep or pdf.chars[c].isspace())).strip()
