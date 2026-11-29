@@ -9,9 +9,10 @@ cross-references, and title and author detection.
 Gold data is built without human annotation: publisher JATS/TEI is aligned to the PDF, and only
 papers that pass consistency checks are kept.
 
-Status: **P1 in progress.** There are 41 gold papers: 32 `easy` (PLOS, eLife, MDPI, BMC, PeerJ,
-Sci Rep) and the 9 from P0. Scorers for T1–T5, the `compare` report, and the `native_links` and
-`hover` adapters are working, and the first baselines are in `results/`. P0 (go / no-go for the
+Status: **P2 in progress.** There are 127 gold papers (90 `dev`, 37 `test`): 32 `easy`, 51 `ssh`,
+31 `multilingual` (de, fr, es, pt, zh, ko), 21 `multiblock`, 18 `layout` and 9 `nolinks` (a paper
+can carry several tags). Scorers for T1–T5, the `compare` report, and the `native_links` and
+`hover` adapters are working, and the P1 baselines are in `results/`. P0 (go / no-go for the
 alignment approach) passed 10/10.
 
 ## Usage
@@ -236,3 +237,58 @@ mostly broken glyphs (minus signs extracted as `�`).
   and not part of the heading checks.
 - Only name+year mentions can be detected as untagged. A bare year the publisher didn't tag (for
   example `Venuti's … (1995)`) needs a human annotation.
+
+## P2: the hard cases (in progress)
+
+### How the papers were chosen
+
+| Group | Source | How the tag is decided |
+|---|---|---|
+| `ssh` | PMC (Frontiers in Psychology and Sociology, Humanities & Social Sciences Communications, Synthese, Philosophical Studies, Erkenntnis, Eur J Philos Sci, Topoi, Rev Philos Psychol, Cognitive Science); Open Library of Humanities and Glossa (Janeway JATS galleys) | the journal's citation style |
+| `layout` | PMC; papers from layout-heavy publishers are kept only when the gold shows the feature | measured: references in a different number of columns from the body, reference text under 0.7 of body size, landscape pages, a one-column front matter over a two-column body (checked by eye on samples) |
+| `multiblock` | OLH articles with several `<ref-list>`s (Primary / Secondary sources, Abbreviated works, Sources of examples); Wiley journals with appendices after the references | several gold blocks, or text after the reference list |
+| `multilingual` | PMC articles whose PDF is in German, French, Spanish, Portuguese, Chinese or Korean | the PDF's language |
+| `nolinks` | any | the PDF has no link annotations |
+
+A random draw from "layout-heavy" publishers is mostly ordinary: 4 of 22 such candidates showed a
+layout feature, and a PDF-only scan of 140 more found 6. Reference lists interrupted by a figure
+or table and sidebar references were not found at all.
+
+Gold built for P2 also exposed and fixed three aligner gaps: text that lies off the page is now a
+failed check (`on_page`), a `<ref-list>` that only wraps others is no longer an empty block, and
+Chinese typesetting is handled (`[3⇓-5]` range members, full-width `［１］` labels and `－`).
+
+Rejected in P2 (in `manifest/rejected.jsonl`, 25 more): mostly unmapped glyphs in maths- and
+biology-heavy papers; plus three kinds of source that this pipeline can't build gold for yet:
+
+- **Russian** (Problemy Endokrinologii): the PDF prints each reference in Cyrillic and transliterated,
+  the XML has only the transliteration, so every entry matches twice.
+- **NTM** (German history of science): the PDF's text layer is unmapped.
+- **História, Ciências, Saúde – Manguinhos** (Portuguese history): the XML leaves 8–36% of the
+  citations untagged.
+
+### hover on the P2 papers (sanity check, nothing tuned)
+
+hover@0.1+bb72493 on all 127 papers:
+
+| group | papers | T1 | T3 F1 | T4 identity | T4 landing | T5 |
+|---|---|---|---|---|---|---|
+| all | 127 | 0.837 | 0.631 | 0.706 | 0.769 | 0.747 |
+| `easy` | 32 | 0.859 | 0.772 | 0.876 | 0.972 | 0.768 |
+| `layout` | 18 | 0.876 | 0.557 | 0.784 | 0.882 | 0.796 |
+| `ssh` | 51 | 0.843 | 0.715 | 0.621 | 0.668 | 0.785 |
+| `multiblock` | 21 | 0.763 | 0.380 | 0.535 | 0.528 | 0.681 |
+| `multilingual` | 31 | 0.592 | 0.550 | 0.339 | 0.489 | 0.542 |
+| `nolinks` | 9 | 0.480 | 0.406 | 0.247 | 0.192 | 0.085 |
+
+What stands out:
+
+- **Humanities citations with a page locator** (`(Wilde, 1991: 20)`, OLH): hover detects almost
+  none of them, and detects the footnote numbers instead. T3 is under 0.05 on four OLH papers.
+- **Appendices after the references**: the appendix is read as more references (Cognitive Science:
+  310 entries for 114), and an appendix of word lists gives 1,286 false citations (Br J Psychol).
+- **Chinese**: no reference list is found (T1 0 on all 5).
+- **Reference list start missed**: in a Frontiers in Sociology paper only the last page of the
+  list is found (9 of 55 entries); Springer DOIs that wrap split entries in two.
+- **Author-year linking by year alone**: `Johnson (2004)` links to Baker 2004, and novel titles
+  like `Angelo (1964)` are taken for citations.
