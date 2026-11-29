@@ -23,8 +23,7 @@ def cmd_fetch(args) -> int:
             print(f"FAIL {e['id']}: {err}", file=sys.stderr)
             failed += 1
             continue
-        if not e.get("sha256"):
-            e["sha256"] = files.sha256
+        e["sha256"] = {k: (e.get("sha256") or {}).get(k) or v for k, v in files.sha256.items()}
         print(f"ok   {e['id']}  pdf {files.sha256['pdf'][:12]}  xml {files.sha256['xml'][:12]}")
     if args.record:
         manifest.save(entries)

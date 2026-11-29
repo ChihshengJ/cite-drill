@@ -9,9 +9,9 @@ cross-references, and title and author detection.
 Gold data is built without human annotation: publisher JATS/TEI is aligned to the PDF, and only
 papers that pass consistency checks are kept.
 
-Status: **P0 (go / no-go for the alignment approach): passed.** 9 of 10 papers pass. After human
-review, `scielo-ref-…` was rejected because about 11% of its citations are untagged in the XML, and
-its replacement is pending. No scorers or adapters yet.
+Status: **P0 (go / no-go for the alignment approach): passed, 10/10 papers.** After human review,
+`scielo-ref-…` was rejected (about 11% of its citations are untagged in the XML) and replaced by
+`scielo-edur-…`. No scorers or adapters yet.
 
 ## Usage
 
@@ -95,6 +95,7 @@ in the XML: *inferred* ones (i) and ones you added (h).
 | `scielo-csp-…` (es, no links) | superscript | 46 | 57 / 0 / 0 | 8 (+3) |
 | `olh-28294` | author-year, `n.d.`, `2015: 9` | 46 | 42 / 19 / 1, +2 h | 6 (+3) |
 | `olh-28610` | author-year, 19th-century sources | 21 | 30 / 30 / 0, +2 h | 6 (+1) |
+| `scielo-edur-…` (pt, no links) | ABNT `(CAVALCANTE, 2012)` | 27 | 118 / 1 / 0, +4 i, 3 corrected targets | 13 |
 | ~~`scielo-ref-…`~~ (pt, no links) | ABNT | 103 | rejected: 17 untagged mentions (11.5%) | |
 
 ### Decisions taken in P0
@@ -124,8 +125,7 @@ in the XML: *inferred* ones (i) and ones you added (h).
   citations.
 - **Wrong publisher targets.** When a marker doesn't name its target but does name exactly one
   other entry (for example `Piègay-Gros (2010)` linked to a Cavalcante entry), the target is
-  replaced and marked `"targets_source": "corrected"`. None of the current 9 papers needed this;
-  it fixed 3 xrefs in a SciELO candidate.
+  replaced and marked `"targets_source": "corrected"`. Only `scielo-edur-…` needed this (3 xrefs).
 - **Back-matter headings are optional.** Acknowledgements, funding, contributions, data and
   ethics statements, and supplementary material are often missing from JATS, named differently,
   or nested differently from the printed page. A prediction that matches one is neither rewarded
