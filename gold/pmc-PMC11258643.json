@@ -1,0 +1,3079 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11258643",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "63b0ea507dbd24e599f9edf5d3ec6ecb1169a992ea46c35bcad906c925e249fb",
+   "pdf": "70b3002d8d8467005a52b15a5fe9685ba82d701143a835da06a7fde11fce9cd0"
+  }
+ },
+ "metadata": {
+  "title": "新辅助免疫治疗联合化疗与手术治疗局部晚期可切除非小细胞肺癌的短期疗效比较",
+  "authors": [
+   "Haitian LI",
+   "Qing LIU",
+   "Bin LI",
+   "Yuzhen CHEN",
+   "Junping LIN",
+   "Yuqi MENG",
+   "Haiming FENG",
+   "Zhizhong ZHENG",
+   "Yiming HUI"
+  ],
+  "doi": "10.3779/j.issn.1009-3419.2024.102.26",
+  "arxiv": null,
+  "lang": "zh",
+  "journal": "Chinese Journal of Lung Cancer"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": false,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "参 考 文 献",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      298.82,
+      561.19,
+      545.23,
+      760.2
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      100.12,
+      555.76,
+      758.09
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      38.98,
+      81.72,
+      544.05,
+      312.95
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "b1",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Xia",
+    "title": "Cancer statistics in China and United States, 2022: profiles, trends, and determinants",
+    "year": "2022"
+   },
+   "text": "1 Xia C, Dong X, Li H, et al. Cancer statistics in China and United States, 2022: profiles, trends, and determinants. Chin Med J (Engl), 2022, 135(5): 584-590. doi: 10.1097/cm9.0000000000002108",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      298.82,
+      561.19,
+      544.49,
+      598.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "b2",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Boyd",
+    "title": "Timing of local and distant failure in resected lung cancer: implications for reported rates of local failure",
+    "year": "2010"
+   },
+   "text": "2 Boyd JA , Hubbs J L , K i m DW, et al. Ti m i ng of loca l a nd d ista nt failure in resected lung cancer: implications for reported rates of loca l fai lure. J T horac Oncol, 2010, 5(2): 211-214. doi: 10.1097/ JTO.0b013e3181c20080",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      298.82,
+      601.69,
+      545.23,
+      652.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "b3",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Burdett",
+    "title": "Adjuvant chemotherapy for resected early-stage non-small cell lung cancer",
+    "year": "2015"
+   },
+   "text": "3 Burdett S, Pignon JP, Tierney J, et al. Adjuvant chemotherapy for resected early-stage non-small cell lung cancer. Cochrane Database Syst Rev, 2015, 2015(3): CD011430. doi: 10.1002/14651858.Cd011430",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      298.82,
+      655.69,
+      544.47,
+      692.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "b4",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Pignon",
+    "title": "Lung adjuvant cisplatin evaluation: a pooled analysis by the LACE Collaborative Group",
+    "year": "2008"
+   },
+   "text": "4 Pignon JP, Tribodet H, Scagliotti GV, et al. Lung adjuvant cisplatin evaluation: a pooled analysis by the LACE Collaborative Group. J Clin Oncol, 2008, 26(21): 3552-3559. doi: 10.1200/JCO.2007.13.9030",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      298.82,
+      696.19,
+      544.48,
+      733.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "b5",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Forde",
+    "title": "Neoadjuvant nivolumab plus chemotherapy in resectable lung cancer",
+    "year": "2022"
+   },
+   "text": "5 Fo rd e PM , S p i c e r J , L u S , e t a l . Ne o a d j u v a nt n i v o l u m a b pl u s chemotherapy in resectable lung cancer. N Engl J Med, 2022, 386(21):",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      298.82,
+      736.69,
+      544.49,
+      760.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "b6",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Kay",
+    "title": "Revisions to the Tumor, Node, Metastasis staging of lung cancer (8th edition): Rationale, radiologic findings and clinical implications",
+    "year": "2017"
+   },
+   "text": "6 Kay FU, Kandathil A, Batra K, et al. Revisions to the Tumor, Node, Metastasis staging of lung cancer (8th edition): Rationale, radiologic findings and clinical implications. World J Radiol, 2017, 9(6): 269-279. doi: 10.4329/wjr.v9.i6.269",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      113.59,
+      296.24,
+      164.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "b7",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Eisenhauer",
+    "title": "New response evaluation criteria in solid tumours: revised RECIST guideline (version 1.1)",
+    "year": "2009"
+   },
+   "text": "7 Eisenhauer EA, Therasse P, Bogaerts J, et al. New response evaluation criteria in solid tumours: revised RECIST guideline (version 1.1). Eur J Cancer, 2009, 45(2): 228-247. doi: 10.1016/j.ejca.2008.10.026",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      167.59,
+      296.24,
+      204.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "b8",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Dindo",
+    "title": "Classification of surgical complications: a new proposal with evaluation in a cohort of 6336 patients and results of a survey",
+    "year": "2004"
+   },
+   "text": "8 Di ndo D, Dema r t i nes N, Clav ien PA . Cla ssi f icat ion of su rg ica l complications: a new proposal with evaluation in a cohort of 6336 patients and results of a survey. Ann Surg, 2004, 240(2): 205-213. doi: 10.1097/01.sla.0000133083.54934.ae",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      208.11,
+      296.24,
+      258.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "b9",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Travis",
+    "title": "IASLC multidisciplinary recommendations for pathologic assessment of lung cancer resection specimens after neoadjuvant therapy",
+    "year": "2020"
+   },
+   "text": "9 Trav i s W D, Dac ic S , W i st uba I , et al. I A SL C mu lt id i sc ipl i na r y recommendations for pathologic assessment of lung cancer resection specimens after neoadjuvant therapy. J Thorac Oncol, 2020, 15(5): 709-740. doi: 10.1016/j.jtho.2020.01.005",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      262.09,
+      296.39,
+      312.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "b10",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Freites-Martinez",
+    "title": "Using the Common Terminology Criteria for Adverse Events (CTCAE - Version 5.0) to Evaluate the Severity of Adverse Events of Anticancer Therapies",
+    "year": "2021"
+   },
+   "text": "10 Freites-Martinez A, Santana N, A rias-Santiago S, et al. Using the Common Terminology Criteria for Adverse Events (CTCAE - Version 5.0) to Evaluate the Severity of Adverse Events of Anticancer Therapies. Actas Dermosifiliogr (Engl Ed), 2021, 112(1): 90-92. doi: 10.1016/ j.ad.2019.05.009",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      316.09,
+      296.24,
+      380.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "b11",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Aaronson",
+    "title": "The European Organization for Research and Treatment of Cancer QLQ-C30: a quality-of-life instrument for use in international clinical trials in oncology",
+    "year": "1993"
+   },
+   "text": "11 Aaronson NK, Ahmedzai S, Bergman B, et al. The European Organization for Research and Treatment of Cancer QLQ-C30: a quality-of-life instrument for use in international clinical trials in oncology. J Natl Cancer Inst, 1993, 85(5) : 365-376. doi: 10.1093/jnci/85.5.365",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      383.59,
+      296.22,
+      434.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "b12",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Bergman",
+    "title": "The EORTC QLQ-LC13: a modular supplement to the EORTC Core Quality of Life Questionnaire (QLQ-C30) for use in lung cancer clinical trials. EORTC Study Group on Quality of Life",
+    "year": "1994"
+   },
+   "text": "12 Bergman B, Aaronson NK, Ahmedzai S, et al. The EORTC QLQ-LC13: a modular supplement to the EORTC Core Quality of Life Questionnaire (QLQ-C30) for use in lung cancer clinical trials. EORTC Study Group on Quality of Life. Eur J Cancer, 1994, 30A(5): 635-642. doi: 10.1016/09 59-8049(94)90535-5",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      437.59,
+      296.22,
+      501.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "b13",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Wan",
+    "title": "The Chinese version of EORTC QLQ-C 3 form in evaluation of quality of life for patients with cancer",
+    "year": "2005"
+   },
+   "text": "13 Wan CH, Chen MQ , Zhang CZ, et al. The Chinese version of EORTC QLQ-C3 form in evaluation of quality of life for patients with cancer. Shiyong Zhongliu Zazhi, 2005(4): 353-355. [万崇华, 陈明清, 张灿珍, 等. 癌症患者生命质量测定量表EORTC QLQ-C30中文版评介. 实用 肿瘤杂志, 2005(4): 353-355.] doi: 10.3969/j.issn.1001-1692.2005.04.0 28",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      505.09,
+      296.22,
+      582.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "b14",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Langenhoff",
+    "title": "Quality of life as an outcome measure in surgical oncology",
+    "year": "2001"
+   },
+   "text": "14 Langenhoff BS, Krabbe PF, Wobbes T, et al. Quality of life as an outcome measure in surgical oncology. Br J Surg, 2001, 88(5): 643-652. doi: 10.1046/j.1365-2168.2001.01755.x",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      586.09,
+      296.24,
+      623.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "b15",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Provencio",
+    "title": "Neoadjuvant chemotherapy and nivolumab in resectable non-small-cell lung cancer (NADIM): an open-label, multicentre, single-arm, phase 2 trial",
+    "year": "2020"
+   },
+   "text": "15 Provencio M, Nadal E, Insa A, et al. Neoadjuvant chemotherapy and nivolumab in resectable non-small-cell lung cancer (NADIM): an open\u0002label, multicentre, single-arm, phase 2 trial. Lancet Oncol, 2020, 21(11): 1413-1422. doi: 10.1016/s1470-2045(20)30453-8",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      626.59,
+      296.22,
+      677.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "b16",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Shu",
+    "title": "Neoadjuvant atezolizumab and chemotherapy in patients with resectable non-small-cell lung cancer: an open-label, multicentre, single-arm, phase 2 trial",
+    "year": "2020"
+   },
+   "text": "16 Shu CA, Gainor JF, Awad MM, et al. Neoadjuvant atezolizumab and chemotherapy in patients with resectable non-small-cell lung cancer: an open-label, multicentre, single-arm, phase 2 trial. Lancet Oncol, 2020, 21(6): 786-795. doi: 10.1016/s1470-2045(20)30140-6",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      680.59,
+      296.22,
+      731.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "b17",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "Ugalde",
+    "title": "Neoadjuvant chemoimmunotherapy complicates subsequent surgical resection and adjuvant immunotherapy is preferable from the surgical standpoint",
+    "year": "2024"
+   },
+   "text": "17 U g a l d e F i g u e r o a P, L a c r o i x V, Va n S c h i l P E . N e o a d j u v a n t chemoimmunotherapy complicates subsequent surgical resection and adjuvant immunotherapy is preferable from the surgical standpoint. J Thorac Oncol, 2024, 19(6): 858-861. doi: 10.1016/j.jtho.2024.02.009",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      734.61,
+      296.19,
+      758.09
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      327.4,
+      100.12,
+      555.55,
+      123.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "b18",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "Wakelee",
+    "title": "Perioperative pembrolizumab for early-stage non-small-cell lung cancer",
+    "year": "2023"
+   },
+   "text": "18 Wakelee H, Liberman M, Kato T, et al. Perioperative pembrolizumab for early-stage non-small-cell lung cancer. N Engl J Med, 2023, 389(6): 491-503. doi: 10.1056/NEJMoa2302983",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      127.09,
+      555.59,
+      164.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "b19",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "Deutsch",
+    "title": "Association between pathologic response and survival after neoadjuvant therapy in lung cancer",
+    "year": "2024"
+   },
+   "text": "19 Deutsch JS, Cimino-Mathews A , T hompson E , et al. A ssociation between pathologic response and survival after neoadjuvant therapy i n lu ng c a ncer. Nat Med , 2 0 2 4, 3 0 (1): 218 -2 2 8 . doi: 10 .103 8/ s41591-023-02660-6",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      167.59,
+      555.72,
+      218.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "b20",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Si",
+    "title": "Sputum-based tumor fluid biopsy: isolation and high-throughput single-cell analysis of exfoliated tumor cells for lung cancer diagnosis",
+    "year": "2021"
+   },
+   "text": "20 Si H, Du D, Li W, et al. Sputum-based tumor fluid biopsy: isolation and high-throughput single-cell analysis of exfoliated tumor cells for lung cancer diagnosis. Anal Chem, 2021, 93(30): 10477-10486. doi: 10.1021/ acs.analchem.1c00833",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      221.59,
+      555.56,
+      272.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "b21",
+   "block": "b1",
+   "label": "21",
+   "fields": {
+    "first_author": "Fokas",
+    "title": "Chemoradiotherapy plus induction or consolidation chemotherapy as total neoadjuvant therapy forpatients with locally advanced rectal cancer: long-term results of the CAO/ARO/AIO-12 randomized clinical trial",
+    "year": "2022"
+   },
+   "text": "21 Fokas E, Schlenska-Lange A, Polat B, et al. Chemoradiotherapy plus induction or consolidation chemotherapy as total neoadjuvant therapy forpatients with locally advanced rectal cancer: long-term results of the CAO/ARO/AIO-12 randomized clinical trial. JAMA Oncol, 2022, 8(1): e215445. doi: 10.1001/jamaoncol.2021.5445",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      275.59,
+      555.71,
+      339.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "b22",
+   "block": "b1",
+   "label": "22",
+   "fields": {
+    "first_author": "Ghaly",
+    "title": "Video-assisted thoracoscopic surgery is a safe and effective alternative to thoracotomy for anatomical segmentectomy in patients with clinical stage I non-small cell lung cancer",
+    "year": "2016"
+   },
+   "text": "22 Gha ly G, K amel M, Nasar A , et al. Video-assisted thoracoscopic surgery is a safe and effective alternative to thoracotomy for anatomical segmentectomy in patients with clinical stage I non-small cell lung cancer. Ann Thorac Surg, 2016, 101(2): 465-472; discussion 472. doi: 10.1016/j.athoracsur.2015.06.112",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      343.09,
+      555.6,
+      407.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "b23",
+   "block": "b1",
+   "label": "23",
+   "fields": {
+    "first_author": "Sawada",
+    "title": "Changes in post-operative complication and mortality rates after lung cancer resection in the 20-year period 1995-2014",
+    "year": "2016"
+   },
+   "text": "23 Saw ada S , Sueh i sa H, Ueno T, e t al. C ha nges i n post- operat ive complication and mortality rates after lung cancer resection in the 20-year period 1995-2014. Acta Med Okayama, 2016, 70(3): 183-188. doi: 10.18926/amo/54417",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      410.59,
+      555.59,
+      461.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "b24",
+   "block": "b1",
+   "label": "24",
+   "fields": {
+    "first_author": "Motono",
+    "title": "Individualization of risk factors for postoperative complication after lung cancer surgery: a retrospective study",
+    "year": "2021"
+   },
+   "text": "24 Motono N, Ishikawa M, Iwai S, et al. Individualization of risk factors for postoperative complication after lung cancer surgery: a retrospective study. BMC Surg, 2021, 21(1): 311. doi: 10.1186/s12893-021-01305-0",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      464.59,
+      555.58,
+      501.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "b25",
+   "block": "b1",
+   "label": "25",
+   "fields": {
+    "first_author": "Madani",
+    "title": "An enhanced recovery pathway reduces duration of stay and complications after open pulmonary lobectomy",
+    "year": "2015"
+   },
+   "text": "25 Madani A, Fiore JF Jr, Wang Y, et al. An enhanced recovery pathway reduces duration of stay and complications after open pulmonar y lobectomy. Surgery, 2015, 158(4): 899-908; discussion 908-910. doi: 10.1016/j.surg.2015.04.046",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      505.09,
+      555.76,
+      555.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "b26",
+   "block": "b1",
+   "label": "26",
+   "fields": {
+    "first_author": "Li",
+    "title": "Analysis of postoperative complications and risk factors of patients with lung cancer through Clavien-Dindo classifi cation",
+    "year": "2017"
+   },
+   "text": "26 Li PF, Lai YT, Zhou K, et al. Analysis of postoperative complications and risk factors of patients with lung cancer through Clavien-Dindo classifi cation. Zhongguo Feiai Zazhi, 2017, 20(4): 264-271. [李鹏飞, 赖玉田, 周坤, 等. 应用Clavien-Dindo分级系统对肺癌患者术后并发症分级 及危险因素分析. 中国肺癌杂志, 2017, 20(4): 264-271.] doi: 10.3779/ j.issn.1009-3419.2017.04.07",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      559.09,
+      555.59,
+      636.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "b27",
+   "block": "b1",
+   "label": "27",
+   "fields": {
+    "first_author": "Liao",
+    "title": "Risk factors for postoperative complications Clavien-Dindo classification≥grade II after lung cancer surgery",
+    "year": "2023"
+   },
+   "text": "27 L i ao XQ , C hen Z , Da i W, e t al. R i sk f ac tor s for pos toper at i ve complications Clavien-Dindo classification≥grade II after lung cancer surgery. Zhongguo Xiongxin Xueguan Waike Linchuang Zazhi, 2023, 30(8): 1151-1157. [廖小清, 陈章, 戴维, 等. 肺癌术后并发症Clavien\u0002Dindo分级≥II级危险因素分析的多中心前瞻性队列研究. 中国胸心 血管外科临床杂志, 2023, 30(8): 1151-1157.] doi: 10.7507/1007-4848.2 02111049",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      640.09,
+      555.59,
+      731.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "b28",
+   "block": "b1",
+   "label": "28",
+   "fields": {
+    "first_author": "Jiang",
+    "title": "Chronomodulated infusion of cisplatin and vinorelbine in 23 patients with non small cell lung cancer",
+    "year": "2008"
+   },
+   "text": "28 Jiang H, Jiang WM, Liu Y W. Chronomodulated infusion of cisplatin and vinorelbine in 23 patients with non small cell lung cancer. Xiandai 中国肺癌杂志2 0 2 4年6月第2 7卷第6期 Chin J Lung Cancer, June 2024, Vol.27, No.6 Zhongliu Yixue, 2008, 16(7): 1155-1158. [蒋华, 姜维美, 刘燕文. NP方 案时辰给药治疗23例非小细胞肺癌临床观察. 现代肿瘤医学, 2008, 16(7): 1155-1158.] doi: 10.3969/j.issn.1672-4992.2008.07.030",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      734.61,
+      555.58,
+      758.09
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      250.46,
+      81.72,
+      541.84,
+      92.11
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      55.98,
+      100.47,
+      284.41,
+      137.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "b29",
+   "block": "b1",
+   "label": "29",
+   "fields": {
+    "first_author": "Garassino",
+    "title": "Patient-reported outcomes following pembrolizumab or placebo plus pemetrexed and platinum in patients with previously untreated, metastatic, non-squamous non-small-cell lung cancer (KEYNOTE-189): a multicentre, double-blind, randomised, placebo-controlled, phase 3 trial",
+    "year": "2020"
+   },
+   "text": "29 Garassino MC, Gadgeel S, Esteban E, et al. Patient-reported outcomes following pembrolizumab or placebo plus pemetrexed and platinum in patients with previously untreated, metastatic, non-squamous non\u0002small-cell lung cancer (KEYNOTE-189): a multicentre, double-blind, randomised, placebo-controlled, phase 3 trial. Lancet Oncol, 2020, 21(3): 387-397. doi: 10.1016/s1470-2045(19)30801-0",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      38.98,
+      140.94,
+      284.41,
+      218.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "b30",
+   "block": "b1",
+   "label": "30",
+   "fields": {
+    "first_author": "Qi",
+    "title": "Progress on neoadjuvant immunotherapy for resectable non-small cell lung cancer",
+    "year": "2024"
+   },
+   "text": "30 Qi C, Tian PW, Li WM. Progress on neoadjuvant immunotherapy for resectable non-small cell lung cancer. Zhongguo Feiai Zazhi, 2024, 27(2): 138-146. [齐畅, 田攀文, 李为民. 可切除非小细胞肺癌新辅助免疫治 疗研究进展. 中国肺癌杂志, 2024, 27(2): 138-146.] doi: 10.3779/j.issn. 1009-3419.2024.102.06",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      38.98,
+      221.97,
+      284.43,
+      285.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "b31",
+   "block": "b1",
+   "label": "31",
+   "fields": {
+    "first_author": "Lu",
+    "title": "Perioperative toripalimab plus chemotherapy for patients with resectable non-small cell lung cancer",
+    "year": "2024"
+   },
+   "text": "31 Lu S, Zhang W, Wu L, et al. Perioperative toripalimab plus chemotherapy for patients with resectable non-small cell lung cancer. JA M A, 2024, 331(3): 201-211. doi: 10.1001/jama.2023.24735",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      38.98,
+      289.44,
+      284.58,
+      312.95
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      315.59,
+      100.47,
+      465.3,
+      110.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "b32",
+   "block": "b1",
+   "label": "32",
+   "fields": {
+    "first_author": "Heymach",
+    "title": "Perioperative durvalumab for resectable non-small-cell lung cancer",
+    "year": "2023"
+   },
+   "text": "32 Heymach JV, Harpole D, Mitsudomi T, et al. Perioperative durvalumab for resectable non-small-cell lung cancer. N Engl J Med, 2023, 389(18): 1672-1684. doi: 10.1056/NEJMoa2304875",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      298.58,
+      113.94,
+      544.01,
+      150.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "b33",
+   "block": "b1",
+   "label": "33",
+   "fields": {
+    "first_author": "Cascone",
+    "title": "Perioperative Nivolumab in resectable lung cancer",
+    "year": "2024"
+   },
+   "text": "33 Cascone T, Awad MM, Spicer JD, et al. Perioperative Nivolumab in resectable lung cancer. N Engl J Med, 2024, 390(19): 1756-1769. doi: 10.1056/NEJMoa2311926",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      298.58,
+      154.44,
+      544.05,
+      191.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "b34",
+   "block": "b1",
+   "label": "34",
+   "fields": {
+    "first_author": "Yue",
+    "title": "LBA58 Pathological response to neoadjuvant tislelizumab (TIS) plus platinum-doublet (PtDb) chemotherapy (CT) in resectable stage II-IIIA NSCLC patients (pts) in the phase III (Ph3) RATIONALE-315 trial",
+    "year": "2023"
+   },
+   "text": "34 Yue D, Wang W, Liu H, et al. LBA58 Pathological response to neoadjuvant tislelizumab (TIS) plus platinum-doublet (PtDb) chemotherapy (CT) in resectable stage II-IIIA NSCLC patients (pts) in the phase III (Ph3) R ATIONALE-315 trial. Ann Oncol, 2023, 34(Supplement 2): S1299. doi: 0.1016/j.annonc.2023.10.054",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      298.58,
+      194.94,
+      544.01,
+      258.95
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       52.73,
+       340.75,
+       55.5,
+       348.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       52.73,
+       340.75,
+       55.5,
+       348.02
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      50.44,
+      340.75,
+      57.83,
+      348.02
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       160.63,
+       388.75,
+       163.41,
+       396.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       160.63,
+       388.75,
+       163.41,
+       396.02
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      158.55,
+      388.75,
+      165.5,
+      396.02
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       183.57,
+       420.75,
+       186.35,
+       428.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       183.57,
+       420.75,
+       186.35,
+       428.02
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      181.52,
+      420.75,
+      186.35,
+      428.02
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       188.05,
+       420.75,
+       190.82,
+       428.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       188.05,
+       420.75,
+       190.82,
+       428.02
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      188.05,
+      420.75,
+      190.82,
+      428.02
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       171.45,
+       484.75,
+       174.22,
+       492.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       171.45,
+       484.75,
+       174.22,
+       492.02
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      169.41,
+      484.75,
+      176.25,
+      492.02
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       148.98,
+       756.75,
+       151.76,
+       764.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       148.98,
+       756.75,
+       151.76,
+       764.02
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      146.93,
+      756.75,
+      153.8,
+      764.02
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       522.68,
+       420.23,
+       525.45,
+       427.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       522.68,
+       420.23,
+       525.45,
+       427.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      520.57,
+      420.23,
+      527.56,
+      427.5
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       131.27,
+       196.76,
+       134.05,
+       204.03
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       131.27,
+       196.76,
+       134.05,
+       204.03
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      129.2,
+      196.76,
+      136.13,
+      204.03
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       250.61,
+       372.76,
+       253.39,
+       380.03
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       250.61,
+       372.76,
+       253.39,
+       380.03
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      248.45,
+      372.76,
+      255.57,
+      380.03
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       146.56,
+       500.76,
+       152.15,
+       508.03
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       146.56,
+       500.76,
+       152.15,
+       508.03
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      144.66,
+      500.76,
+      154.32,
+      508.03
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       258.6,
+       597.29,
+       264.15,
+       604.56
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       258.6,
+       597.29,
+       264.15,
+       604.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      256.7,
+      597.29,
+      266.08,
+      604.56
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[12]",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       119.35,
+       628.76,
+       125.04,
+       636.03
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       119.35,
+       628.76,
+       125.04,
+       636.03
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      117.49,
+      628.76,
+      127.09,
+      636.03
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       176.07,
+       628.76,
+       181.72,
+       636.03
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       176.07,
+       628.76,
+       181.72,
+       636.03
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      174.22,
+      628.76,
+      183.76,
+      636.03
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       213.35,
+       677.29,
+       218.77,
+       684.56
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       213.35,
+       677.29,
+       218.77,
+       684.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      211.56,
+      677.29,
+      220.81,
+      684.56
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       311.22,
+       704.93,
+       317.05,
+       712.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       311.22,
+       704.93,
+       317.05,
+       712.2
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      309.21,
+      704.93,
+      317.05,
+      712.2
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       318.86,
+       704.93,
+       324.55,
+       712.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       318.86,
+       704.93,
+       324.55,
+       712.2
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      318.86,
+      704.93,
+      324.55,
+      712.2
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       162.94,
+       577.98,
+       168.44,
+       585.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       162.94,
+       577.98,
+       168.44,
+       585.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      161.04,
+      577.98,
+      170.53,
+      585.25
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       88.08,
+       689.46,
+       90.85,
+       696.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       88.08,
+       689.46,
+       90.85,
+       696.73
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      85.98,
+      689.46,
+      92.93,
+      696.73
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       191.85,
+       689.46,
+       197.48,
+       696.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       191.85,
+       689.46,
+       197.48,
+       696.73
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      189.91,
+      689.46,
+      199.66,
+      696.73
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       191.48,
+       705.98,
+       197.13,
+       713.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       191.48,
+       705.98,
+       197.13,
+       713.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      189.52,
+      705.98,
+      199.31,
+      713.25
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       373.83,
+       609.98,
+       379.88,
+       617.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       373.83,
+       609.98,
+       379.88,
+       617.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      371.58,
+      609.98,
+      382.23,
+      617.25
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       497.15,
+       625.98,
+       502.84,
+       633.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       497.15,
+       625.98,
+       502.84,
+       633.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      495.02,
+      625.98,
+      504.82,
+      633.25
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       392.77,
+       101.17,
+       398.65,
+       108.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       392.77,
+       101.17,
+       398.65,
+       108.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      390.62,
+      101.17,
+      398.65,
+      108.44
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       400.71,
+       101.17,
+       406.63,
+       108.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       400.71,
+       101.17,
+       406.63,
+       108.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      400.71,
+      101.17,
+      406.63,
+      108.44
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       382.21,
+       133.17,
+       388.22,
+       140.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       382.21,
+       133.17,
+       388.22,
+       140.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      380.05,
+      133.17,
+      388.22,
+      140.44
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "25",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       390.15,
+       133.17,
+       396.05,
+       140.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       390.15,
+       133.17,
+       396.05,
+       140.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      390.15,
+      133.17,
+      396.05,
+      140.44
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       352.15,
+       165.17,
+       358.11,
+       172.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       352.15,
+       165.17,
+       358.11,
+       172.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      349.98,
+      165.17,
+      360.29,
+      172.44
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       400.5,
+       165.17,
+       406.3,
+       172.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       400.5,
+       165.17,
+       406.3,
+       172.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      398.34,
+      165.17,
+      408.46,
+      172.44
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       394.63,
+       293.17,
+       400.44,
+       300.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       394.63,
+       293.17,
+       400.44,
+       300.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      392.64,
+      293.17,
+      402.58,
+      300.44
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       415.65,
+       308.65,
+       418.43,
+       315.92
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       415.65,
+       308.65,
+       418.43,
+       315.92
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      413.64,
+      308.65,
+      420.43,
+      315.92
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       156.9,
+       353.92,
+       162.81,
+       361.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       156.9,
+       353.92,
+       162.81,
+       361.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      154.78,
+      353.92,
+      164.99,
+      361.19
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       266.6,
+       369.92,
+       272.42,
+       377.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       266.6,
+       369.92,
+       272.42,
+       377.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      264.43,
+      369.92,
+      274.62,
+      377.19
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       164.07,
+       529.92,
+       169.89,
+       537.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       164.07,
+       529.92,
+       169.89,
+       537.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      162.02,
+      529.92,
+      172.05,
+      537.19
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "[31-33]",
+   "core": {
+    "text": "31-33",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       192.76,
+       561.92,
+       206.6,
+       569.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31-33",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       192.76,
+       561.92,
+       206.6,
+       569.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      190.52,
+      561.92,
+      208.85,
+      569.19
+     ]
+    }
+   ],
+   "targets": [
+    "r31",
+    "r32",
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[31]",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       51.04,
+       577.92,
+       56.55,
+       585.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       51.04,
+       577.92,
+       56.55,
+       585.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      48.98,
+      577.92,
+      58.47,
+      585.19
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[34]",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       247.15,
+       625.39,
+       253.05,
+       632.66
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       247.15,
+       625.39,
+       253.05,
+       632.66
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      245.08,
+      625.39,
+      255.21,
+      632.66
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "1 资料与方法",
+   "level": 1,
+   "page": 1,
+   "y": 643.78,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      39.69,
+      643.78,
+      100.84,
+      656.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.1 临床资料",
+   "level": 2,
+   "page": 1,
+   "y": 675.78,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      39.69,
+      675.78,
+      95.88,
+      688.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2 治疗方案",
+   "level": 2,
+   "page": 1,
+   "y": 659.78,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      299.05,
+      659.78,
+      358.97,
+      672.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3 观察指标",
+   "level": 2,
+   "page": 2,
+   "y": 116.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      116.31,
+      108.08,
+      128.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3.1 手术相关数据",
+   "level": 3,
+   "page": 2,
+   "y": 132.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      132.31,
+      141.23,
+      144.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3.2 nICT疗效评价",
+   "level": 3,
+   "page": 2,
+   "y": 212.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      212.31,
+      143.14,
+      224.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3.3 nICT治疗相关不良事件（adverse events, AEs）评估",
+   "level": 3,
+   "page": 2,
+   "y": 436.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      436.31,
+      295.98,
+      448.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3.4 nICT生活质量评估",
+   "level": 3,
+   "page": 2,
+   "y": 532.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      532.31,
+      171.67,
+      544.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.4 统计学方法",
+   "level": 2,
+   "page": 2,
+   "y": 756.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      756.31,
+      122.76,
+      768.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2 结果",
+   "level": 1,
+   "page": 2,
+   "y": 196.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      310.16,
+      196.31,
+      340.12,
+      208.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.1 一般资料",
+   "level": 2,
+   "page": 2,
+   "y": 228.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      310.16,
+      228.31,
+      369.16,
+      240.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.2 围手术期指标",
+   "level": 2,
+   "page": 2,
+   "y": 356.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      310.16,
+      356.31,
+      386.44,
+      368.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.3 nICT组患者的疗效评估",
+   "level": 2,
+   "page": 2,
+   "y": 516.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      310.16,
+      516.31,
+      446.62,
+      528.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.4 nICT治疗相关AEs",
+   "level": 2,
+   "page": 2,
+   "y": 660.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      310.16,
+      660.31,
+      409.41,
+      672.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.5 nICT治疗患者生活质量评估",
+   "level": 2,
+   "page": 2,
+   "y": 740.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      310.16,
+      740.31,
+      455.0,
+      752.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3 讨论",
+   "level": 1,
+   "page": 3,
+   "y": 607.95,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      298.88,
+      607.95,
+      330.95,
+      620.55
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "参 考 文 献",
+   "level": 1,
+   "page": 7,
+   "y": 537.74,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      396.9,
+      537.74,
+      446.4,
+      546.87
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

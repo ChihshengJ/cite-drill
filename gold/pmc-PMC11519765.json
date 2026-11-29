@@ -1,0 +1,1336 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11519765",
+ "pages": [
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "e52e958ab15d63fd4f07eeac30d8e98b51aa78229642146816e81c8da29d3a29",
+   "pdf": "d169eddde1ed5ab5347ac51e1bfd3f43effafbaa8364bf6671badef87c0be716"
+  }
+ },
+ "metadata": {
+  "title": "本科生综合实验:磁性固相萃取-高效液相色谱测定茶叶样品中的苯脲类除草剂",
+  "authors": [
+   "Zhuang LIU",
+   "Ying SU",
+   "Dongwei YANG",
+   "Limei LI",
+   "Xu XU"
+  ],
+  "doi": "10.3724/SP.J.1123.2024.04035",
+  "arxiv": null,
+  "lang": "zh",
+  "journal": "Chinese Journal of Chromatography"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": false,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "参考文献:",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      221.36,
+      492.01,
+      729.47
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "b1",
+   "block": "b1",
+   "label": "[1]",
+   "fields": {
+    "first_author": "Liu",
+    "year": "2022",
+    "title": "University Chemistry"
+   },
+   "text": "［１］ Ｌｉｕ Ｊ Ｔ， Ｙａｎｇ Ｈ． Ｕｎｉｖｅｒｓｉｔｙ Ｃｈｅｍｉｓｔｒｙ， ２０２２， ３７（８）： ２２０６０４２ 刘金彤， 杨红． 大学化学， ２０２２， ３７（８）： ２２０６０４２",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      221.36,
+      492.01,
+      251.37
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "b2",
+   "block": "b1",
+   "label": "[2]",
+   "fields": {
+    "first_author": "Lei",
+    "year": "2022",
+    "title": "University Chemistry"
+   },
+   "text": "［２］ Ｌｅｉ Ｈ Ｂ， Ｘｕ Ｙ Ｌ， Ｒｅｎ Ｊ， ｅｔ ａｌ． Ｕｎｉｖｅｒｓｉｔｙ Ｃｈｅｍｉｓｔｒｙ， ２０２２， ３７（８）： ２１０８０７２ 雷海波， 许艳玲， 任健， 等． 大学化学， ２０２２， ３７（８）： ２１０８０７２",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      244.65,
+      491.92,
+      286.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "b3",
+   "block": "b1",
+   "label": "[3]",
+   "fields": {
+    "first_author": "Huang",
+    "year": "2024",
+    "title": "University Chemistry"
+   },
+   "text": "［３］ Ｈｕａｎｇ Ｇ， Ｌｉ Ｌ， Ｚｈａｎｇ Ｄ Ｙ， ｅｔ ａｌ． Ｕｎｉｖｅｒｓｉｔｙ Ｃｈｅｍｉｓｔｒｙ， ２０２４， ３９（８）： １７４ 黄光， 李磊， 张丁逸， 等． 大学化学， ２０２４， ３９（８）： １７４",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      279.68,
+      491.92,
+      321.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "b4",
+   "block": "b1",
+   "label": "[4]",
+   "fields": {
+    "first_author": "Pan",
+    "year": "2024",
+    "title": "Chinese Journal of Chromatography"
+   },
+   "text": "［４］ Ｐａｎ Ｙ Ｚ， Ｘｕｅ Ｈ， Ｇａｏ Ｙ Ｌ， ｅｔ ａｌ． Ｃｈｉｎｅｓｅ Ｊｏｕｒｎａｌ ｏｆ Ｃｈｒｏ⁃ ｍａｔｏｇｒａｐｈｙ， ２０２４， ４２（３）： ３０４ 潘玉珍， 薛寒， 高雅琳， 等． 色谱， ２０２４， ４２（３）： ３０４",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      314.71,
+      491.15,
+      356.37
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "b5",
+   "block": "b1",
+   "label": "[5]",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2024",
+    "title": "University Chemistry"
+   },
+   "text": "［５］ Ｚｈａｎｇ Ｊ Ｊ， Ｗａｎｇ Ｙ， Ｗｕ Ｑ Ｈ， ｅｔ ａｌ． Ｕｎｉｖｅｒｓｉｔｙ Ｃｈｅｍｉｓｔｒｙ， ２０２４， ３９（５）： ２５１ 张军杰， 王悦， 吴秋含， 等． 大学化学， ２０２４， ３９（５）： ２５１",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      349.64,
+      491.92,
+      391.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "b6",
+   "block": "b1",
+   "label": "[6]",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2024",
+    "title": "University Chemistry"
+   },
+   "text": "［６］ Ｚｈａｎｇ Ｚ Ｍ， Ｈｕａｎｇ Ｈ Ｂ， Ｌｉｎ Ｌ Ｑ， ｅｔ ａｌ． Ｕｎｉｖｅｒｓｉｔｙ Ｃｈｅｍｉｓ⁃ ｔｒｙ， ２０２４， ３９（２）： １３３ 张卓旻， 黄韩冰， 林亮秋， 等． 大学化学， ２０２４， ３９（２）： １３３",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      384.67,
+      491.15,
+      426.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "b7",
+   "block": "b1",
+   "label": "[7]",
+   "fields": {
+    "first_author": "Jia",
+    "year": "2021",
+    "title": "Chinese Journal of Chemical Education"
+   },
+   "text": "［７］ Ｊｉａ Ｑ， Ｍａ Ｊ Ｔ， Ｘｕ Ｈ． Ｃｈｉｎｅｓｅ Ｊｏｕｒｎａｌ ｏｆ Ｃｈｅｍｉｃａｌ Ｅｄｕｃａ⁃ ｔｉｏｎ， ２０２１， ４２（２２）： ６３ 贾琼， 马玖彤， 许海． 化学教育， ２０２１， ４２（２２）： ６３",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      419.6,
+      491.15,
+      461.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "b8",
+   "block": "b1",
+   "label": "[8]",
+   "fields": {
+    "first_author": "Xu",
+    "year": "2024",
+    "title": "Food Chem"
+   },
+   "text": "［８］ Ｘｕ Ｘ， Ｇａｏ Ｊ Ｘ， Ｒａｎ Ｍ， ｅｔ ａｌ． Ｆｏｏｄ Ｃｈｅｍ， ２０２４， ４３１： １３７１４９",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      454.63,
+      491.92,
+      484.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "b9",
+   "block": "b1",
+   "label": "[9]",
+   "fields": {
+    "first_author": "Xu",
+    "year": "2022",
+    "title": "J Environ Chem Eng"
+   },
+   "text": "［９］ Ｘｕ Ｘ， Ｇａｏ Ｊ Ｘ， Ｃａｏ Ｄ， ｅｔ ａｌ． Ｊ Ｅｎｖｉｒｏｎ Ｃｈｅｍ Ｅｎｇ， ２０２２， １０： １０８３７７",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      477.92,
+      491.92,
+      507.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "b10",
+   "block": "b1",
+   "label": "[10]",
+   "fields": {
+    "first_author": "Xu",
+    "year": "2022",
+    "title": "J Chromatogr A"
+   },
+   "text": "［１０］ Ｘｕ Ｘ， Ｇａｏ Ｊ Ｘ， Ｃａｏ Ｄ， ｅｔ ａｌ． Ｊ Ｃｈｒｏｍａｔｏｇｒ Ａ， ２０２２， １６６７： ４６２８８２",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      501.21,
+      491.92,
+      531.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "b11",
+   "block": "b1",
+   "label": "[11]",
+   "fields": {
+    "first_author": "Xu",
+    "year": "2021",
+    "title": "Microchim Acta"
+   },
+   "text": "［１１］ Ｘｕ Ｘ， Ｆｅｎｇ Ｘ， Ｌｉｕ Ｚ， ｅｔ ａｌ． Ｍｉｃｒｏｃｈｉｍ Ａｃｔａ， ２０２１， １８８： ５２",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      524.6,
+      491.82,
+      542.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "b12",
+   "block": "b1",
+   "label": "[12]",
+   "fields": {
+    "first_author": "Cui",
+    "year": "2022",
+    "title": "Chinese Journal of Chromatography"
+   },
+   "text": "［１２］ Ｃｕｉ Ｘ Ｙ， Ｍａ Ｗ Ｙ， Ｌｉｎ Ｘ Ｗ， ｅｔ ａｌ． Ｃｈｉｎｅｓｅ Ｊｏｕｒｎａｌ ｏｆ Ｃｈｒｏ⁃ ｍａｔｏｇｒａｐｈｙ， ２０２２， ４０（１０）： ９２９ 崔笑颜， 马文郁， 林熙文， 等． 色谱， ２０２２， ４０（１０）： ９２９",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      536.24,
+      491.15,
+      577.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "b13",
+   "block": "b1",
+   "label": "[13]",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2018",
+    "title": "J Agric Food Chem"
+   },
+   "text": "［１３］ Ｚｈａｎｇ Ｌ， Ｈａｎｇ Ｐ， Ｈｕ Ｑ， ｅｔ ａｌ． Ｊ Ａｇｒｉｃ Ｆｏｏｄ Ｃｈｅｍ， ２０１８， ６６（４７）： １２４７９",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      571.17,
+      491.92,
+      601.28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "b14",
+   "block": "b1",
+   "label": "[14]",
+   "fields": {
+    "first_author": "Duo",
+    "year": "2023",
+    "title": "Microchem J"
+   },
+   "text": "［１４］ Ｄｕｏ Ｈ， Ｙｕｅ Ｊ， Ｙｉｎ Ｙ， ｅｔ ａｌ． Ｍｉｃｒｏｃｈｅｍ Ｊ， ２０２３， １８５： １０８１９０",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      594.56,
+      491.92,
+      624.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "b15",
+   "block": "b1",
+   "label": "[15]",
+   "fields": {
+    "first_author": "Hao",
+    "year": "2019",
+    "title": "Microchim Acta"
+   },
+   "text": "［１５］ Ｈａｏ Ｌ， Ｗａｎｇ Ｙ， Ｗａｎｇ Ｃ， ｅｔ ａｌ． Ｍｉｃｒｏｃｈｉｍ Ａｃｔａ， ２０１９， １８６： ４３１",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      617.85,
+      491.92,
+      647.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "b16",
+   "block": "b1",
+   "label": "[16]",
+   "fields": {
+    "first_author": "Liu",
+    "year": "2024",
+    "title": "J Hazard Mater"
+   },
+   "text": "［１６］ Ｌｉｕ Ｌ， Ｑｉａｏ Ｌ， Ｌｉｕ Ｆ， ｅｔ ａｌ． Ｊ Ｈａｚａｒｄ Ｍａｔｅｒ， ２０２４， ４６５： １３３４６８",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      641.14,
+      491.92,
+      671.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "b17",
+   "block": "b1",
+   "label": "[17]",
+   "fields": {
+    "first_author": "Wang",
+    "year": "2020",
+    "title": "J Chromatogr A"
+   },
+   "text": "［１７］ Ｗａｎｇ Ｑ， Ｗａｎｇ Ｘ， Ｗａｎｇ Ｊ， ｅｔ ａｌ． Ｊ Ｃｈｒｏｍａｔｏｇｒ Ａ， ２０２０， １６２６： ４６１３６２",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      664.52,
+      491.92,
+      694.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "b18",
+   "block": "b1",
+   "label": "[18]",
+   "fields": {
+    "first_author": "Meng",
+    "year": "2023",
+    "title": "Chinese Journal of Chromatography"
+   },
+   "text": "［１８］ Ｍｅｎｇ Ｅ Ｑ， Ｎｉａｎ Ｑ Ｘ， Ｌｉ Ｆ， ｅｔ ａｌ． Ｃｈｉｎｅｓｅ Ｊｏｕｒｎａｌ ｏｆ Ｃｈｒｏ⁃ ｍａｔｏｇｒａｐｈｙ， ２０２３， ４１（８）： ６７３ 孟二琼， 念琪循， 李峰， 等． 色谱， ２０２３， ４１（８）： ６７３",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      687.81,
+      491.15,
+      729.47
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "１",
+   "core": {
+    "text": "１",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       144.63,
+       268.77,
+       147.59,
+       282.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       144.63,
+       268.77,
+       147.59,
+       282.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      144.63,
+      268.77,
+      147.59,
+      282.77
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "２",
+   "core": {
+    "text": "２",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       45.07,
+       316.8,
+       48.03,
+       330.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "２",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       45.07,
+       316.8,
+       48.03,
+       330.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      45.07,
+      316.8,
+      48.03,
+      330.81
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "３－７",
+   "core": {
+    "text": "３－７",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       34.59,
+       396.37,
+       44.34,
+       410.67
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "３－７",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       34.59,
+       396.37,
+       44.34,
+       410.67
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      34.59,
+      396.37,
+      44.34,
+      410.67
+     ]
+    }
+   ],
+   "targets": [
+    "r3",
+    "r4",
+    "r5",
+    "r6",
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "８－１１",
+   "core": {
+    "text": "８－１１",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       86.89,
+       412.67,
+       99.55,
+       426.97
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "８－１１",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       86.89,
+       412.67,
+       99.55,
+       426.97
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      86.89,
+      412.67,
+      99.55,
+      426.97
+     ]
+    }
+   ],
+   "targets": [
+    "r8",
+    "r9",
+    "r10",
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "１２",
+   "core": {
+    "text": "１２",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       166.26,
+       492.82,
+       172.14,
+       506.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１２",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       166.26,
+       492.82,
+       172.14,
+       506.83
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      166.26,
+      492.82,
+      172.14,
+      506.83
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "１３",
+   "core": {
+    "text": "１３",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       183.44,
+       524.94,
+       189.31,
+       538.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１３",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       183.44,
+       524.94,
+       189.31,
+       538.95
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      183.44,
+      524.94,
+      189.31,
+      538.95
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "１４",
+   "core": {
+    "text": "１４",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       192.27,
+       524.94,
+       198.14,
+       538.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１４",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       192.27,
+       524.94,
+       198.14,
+       538.95
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      192.27,
+      524.94,
+      198.14,
+      538.95
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "１５",
+   "core": {
+    "text": "１５",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       224.88,
+       573.07,
+       230.75,
+       587.08
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１５",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       224.88,
+       573.07,
+       230.75,
+       587.08
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      224.88,
+      573.07,
+      230.75,
+      587.08
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "１６－１８",
+   "core": {
+    "text": "１６－１８",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       417.1,
+       268.77,
+       432.68,
+       283.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１６－１８",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       417.1,
+       268.77,
+       432.68,
+       283.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      417.1,
+      268.77,
+      432.68,
+      283.06
+     ]
+    }
+   ],
+   "targets": [
+    "r16",
+    "r17",
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "1 实验部分",
+   "level": 1,
+   "page": 1,
+   "y": 451.41,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      261.17,
+      451.41,
+      327.34,
+      469.82
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.1 仪器、试剂与材料",
+   "level": 2,
+   "page": 1,
+   "y": 476.44,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      261.17,
+      476.44,
+      363.83,
+      492.61
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2 色谱分析条件",
+   "level": 2,
+   "page": 2,
+   "y": 189.41,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.65,
+      189.41,
+      96.6,
+      205.4
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3 实验步骤",
+   "level": 2,
+   "page": 2,
+   "y": 252.28,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.65,
+      252.28,
+      75.64,
+      268.28
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3.1 实际样品处理",
+   "level": 3,
+   "page": 2,
+   "y": 268.0,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.65,
+      268.0,
+      104.94,
+      284.0
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3.2 N-MPC制备(教师制备,视频演示)",
+   "level": 3,
+   "page": 2,
+   "y": 79.36,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.17,
+      79.36,
+      445.53,
+      95.74
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3.3 MSPE过程",
+   "level": 3,
+   "page": 2,
+   "y": 444.79,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.65,
+      444.79,
+      93.2,
+      460.8
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2 结果与讨论",
+   "level": 1,
+   "page": 2,
+   "y": 576.98,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.17,
+      576.98,
+      339.38,
+      595.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.1 材料表征",
+   "level": 2,
+   "page": 2,
+   "y": 602.0,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.17,
+      602.0,
+      327.15,
+      617.99
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.2 MSPE实验条件考察",
+   "level": 2,
+   "page": 3,
+   "y": 47.93,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      261.17,
+      47.93,
+      380.71,
+      63.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.3 吸附性能研究",
+   "level": 2,
+   "page": 4,
+   "y": 395.02,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      9.65,
+      395.02,
+      96.6,
+      411.02
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.4 方法学考察",
+   "level": 2,
+   "page": 4,
+   "y": 284.69,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      261.17,
+      284.69,
+      337.63,
+      300.69
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.5 实际样品检测",
+   "level": 2,
+   "page": 5,
+   "y": 79.37,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      9.65,
+      79.37,
+      96.6,
+      95.36
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3 教学实践与反思",
+   "level": 1,
+   "page": 5,
+   "y": 442.68,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      9.65,
+      442.68,
+      111.93,
+      461.09
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.1 实验安排",
+   "level": 2,
+   "page": 5,
+   "y": 467.7,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      9.65,
+      467.7,
+      75.64,
+      483.7
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.2 教学反馈",
+   "level": 2,
+   "page": 5,
+   "y": 597.44,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      261.17,
+      597.44,
+      327.15,
+      613.43
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.3 教学反思与改进",
+   "level": 2,
+   "page": 6,
+   "y": 173.69,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.65,
+      173.69,
+      107.07,
+      189.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4 结论",
+   "level": 1,
+   "page": 6,
+   "y": 525.94,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.65,
+      525.94,
+      51.76,
+      544.35
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "参考文献:",
+   "level": 1,
+   "page": 6,
+   "y": 200.99,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      200.99,
+      303.18,
+      213.08
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

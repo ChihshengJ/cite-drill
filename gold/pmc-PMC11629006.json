@@ -1,0 +1,3154 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11629006",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  },
+  {
+   "w": 595.28,
+   "h": 836.22
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "c1939c5df6cdc70aa7a4eb0ca425b67fb7f3fd046a26e00e02e6b51b96463cb7",
+   "pdf": "9ce02d3c57d77cefdb311457f7d0013400963d174785e67b7151a0d175798490"
+  }
+ },
+ "metadata": {
+  "title": "基于非靶向代谢组学探索辐射诱导的小鼠肺上皮细胞代谢改变",
+  "authors": [
+   "Hao FAN",
+   "Xiangwei GE",
+   "Xin ZHOU",
+   "Yao LI",
+   "Qiaowei LIU",
+   "Yi HU"
+  ],
+  "doi": "10.3779/j.issn.1009-3419.2024.106.28",
+  "arxiv": null,
+  "lang": "zh",
+  "journal": "Chinese Journal of Lung Cancer"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": false,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "参 考 文 献",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      276.12,
+      545.04,
+      758.59
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      99.85,
+      556.35,
+      758.51
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      39.69,
+      100.26,
+      544.25,
+      258.74
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "b1",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Allen",
+    "title": "Radiotherapy for cancer: present and future",
+    "year": "2017"
+   },
+   "text": "1 Allen C, Her S, Jaffray DA. Radiotherapy for cancer: present and future. Adv Drug Deliv Rev, 2017, 109: 1-2. doi: 10.1016/j.addr.2017.01.004",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      276.12,
+      544.28,
+      299.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "b2",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Schaue",
+    "title": "Opportunities and challenges of radiotherapy for treating cancer",
+    "year": "2015"
+   },
+   "text": "2 Schaue D, McBride WH. Opportunities and challenges of radiotherapy for treating cancer. Nat Rev Clin Oncol, 2015, 12(9): 527-540. doi: 10.1038/nrclinonc.2015.120",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      303.11,
+      544.41,
+      340.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "b3",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Guo",
+    "title": "Activation of Nrf2/ARE pathway by Anisodamine (654-2) for inhibition of cellular aging and alleviation of radiation-induced lung injury",
+    "year": "2023"
+   },
+   "text": "3 Guo H, Chen J, Yu H, et al. Activation of Nrf2/A R E pathway by Anisodamine (654-2) for inhibition of cellular aging and alleviation of radiation-induced lung injury. Int Immunopharmacol, 2023, 124(Pt A): 110864. doi: 10.1016/j.intimp.2023.110864",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      343.35,
+      545.04,
+      394.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "b4",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Haikerwal",
+    "title": "Building immunity to cancer with radiation therapy",
+    "year": "2015"
+   },
+   "text": "4 Haikerwal SJ, Hagekyriakou J, MacManus M, et al. Building immunity to cancer with radiation therapy. Cancer Lett, 2015, 368(2): 198-208. doi: 10.1016/j.canlet.2015.01.009",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      397.35,
+      544.42,
+      434.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "b5",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Charpentier",
+    "title": "Radiation therapy-induced remodeling of the tumor immune microenvironment",
+    "year": "2022"
+   },
+   "text": "5 Charpentier M, Spada S, Van Nest SJ, et al. Radiation therapy-induced remodeling of the tumor immune microenvironment. Semin Cancer Biol, 2022, 86(Pt 2): 737-747. doi: 10.1016/j.semcancer.2022.04.003",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      437.85,
+      544.24,
+      475.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "b6",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "McLaughlin",
+    "title": "Inflammatory microenvironment remodelling by tumour cells after radiotherapy",
+    "year": "2020"
+   },
+   "text": "6 Mc L au g h l i n M , Pat i n E C , Pe de r s e n M , e t al . I n f l a m m at or y microenvironment remodelling by tumour cells after radiotherapy. Nat Rev Cancer, 2020, 20(4): 203-217. doi: 10.1038/s41568-020-0246-1",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      478.35,
+      544.42,
+      515.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "b7",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Lhuillier",
+    "title": "Radiation therapy and anti-tumor immunity: exposing immunogenic mutations to the immune system",
+    "year": "2019"
+   },
+   "text": "7 Lhuillier C, Rudqv ist NP, Elemento O, et al. R adiation therapy and anti-tumor immunit y: ex posing immunogenic mutations to the immune system. Genome Med, 2019, 11(1): 40. doi: 10.1186/ s13073-019-0653-7",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      518.85,
+      544.43,
+      569.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "b8",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Yang",
+    "title": "Serum and urine metabolomics study reveals a distinct diagnostic model for cancer cachexia",
+    "year": "2018"
+   },
+   "text": "8 Yang Q J, Zhao JR, Hao J, et al. Serum and urine metabolomics study reveals a distinct diagnostic model for cancer cachexia. J Cachexia Sarcopenia Muscle, 2018, 9(1): 71-85. doi: 10.1002/jcsm.12246",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      572.85,
+      544.38,
+      610.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "b9",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Berrell",
+    "title": "Metabolomics at the tumor microenvironment interface: Decoding cellular conversations",
+    "year": "2024"
+   },
+   "text": "9 Berrell N, Sadeghirad H, Blick T, et al. Metabolomics at the tumor microenvironment interface: Decoding cellular conversations. Med Res Rev, 2024, 44(3): 1121-1146. doi: 10.1002/med.22010",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      613.35,
+      544.25,
+      650.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "b10",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Tan",
+    "title": "Integration of transcriptomics, metabolomics, and lipidomics reveals the mechanisms of doxorubicin-induced inflammatory responses and myocardial dysfunction in mice",
+    "year": "2023"
+   },
+   "text": "10 Ta n X , Zha ng R , La n M, et al. I nteg rat ion of t ra nscr iptom ics, metabolomics, and lipidomics reveals the mechanisms of doxorubicin\u0002induced inf lammator y responses and myocardial dysf unction in mice. Biomed Phar macother, 2023, 16: 2114733. doi: 10.1016/ j.biopha.2023.114733",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      653.85,
+      544.23,
+      718.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "b11",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Cheema",
+    "title": "Plasma derived exosomal biomarkers of exposure to ionizing radiation in nonhuman primates",
+    "year": "2018"
+   },
+   "text": "11 Cheema AK, Hinzman CP, Mehta KY, et al. Plasma derived exosomal biomarkers of exposure to ionizing radiation in nonhuman primates. Int J Mol Sci, 2018, 19(11): 3427. doi: 10.3390/ijms19113427",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      299.05,
+      721.35,
+      544.29,
+      758.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "b12",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Hinzman",
+    "title": "An optimized method for the isolation of urinary extracellular vesicles for molecular phenotyping: detection of biomarkers for radiation exposure",
+    "year": "2022"
+   },
+   "text": "12 Hinzman CP, Jayatilake M, Bansal S, et al. An optimized method for the isolation of urinary extracellular vesicles for molecular phenotyping: detection of biomarkers for radiation exposure. J Transl Med, 2022, 20(1): 199. doi: 10.1186/s12967-022-03414-7",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      99.85,
+      296.22,
+      150.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "b13",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Dysregulated lipid metabolism blunts the sensitivity of cancer cells to EZH2 inhibitor",
+    "year": "2022"
+   },
+   "text": "13 Zhang T, Guo Z, Huo X, et al. Dysregulated lipid metabolism blunts the sensitivity of cancer cells to EZH2 inhibitor. EBioMedicine, 2022, 77: 103872. doi: 10.1016/j.ebiom.2022.103872",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      153.85,
+      296.18,
+      191.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "b14",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Lin",
+    "title": "Fatty acid oxidation is required for the respiration and proliferation of malignant glioma cells",
+    "year": "2017"
+   },
+   "text": "14 Lin H, Patel S, Affleck VS, et al. Fatty acid oxidation is required for the respiration and proliferation of malignant glioma cells. Neuro Oncol, 2017, 19(1): 43-54. doi: 10.1093/neuonc/now128",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      194.35,
+      296.21,
+      231.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "b15",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Curras-Alonso",
+    "title": "An interactive murine single-cell atlas of the lung responses to radiation injury",
+    "year": "2023"
+   },
+   "text": "15 Curras-A lonso S, Soulier J, Defard T, et al. An interactive murine single-cell atlas of the lung responses to radiation injury. Nat Commun, 2023, 14(1): 2445. doi: 10.1038/s41467-023-38134-z",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      234.85,
+      296.22,
+      272.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "b16",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Yan",
+    "title": "Exploration of radiation-induced lung injury, from mechanism to treatment: a narrative review",
+    "year": "2022"
+   },
+   "text": "16 Yan Y, Fu J, Kowalchuk RO, et al. Exploration of radiation-induced lung injury, from mechanism to treatment: a narrative review. Transl Lung Cancer Res, 2022, 11(2): 307-322. doi: 10.21037/tlcr-22-108",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      275.35,
+      296.24,
+      312.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "b17",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "De",
+    "title": "Radiotherapy toxicity",
+    "year": "2019"
+   },
+   "text": "17 De Ruysscher D, Niedermann G, Burnet NG, et al. Radiotherapy tox ic it y. Nat R e v D i s P r i mer s , 2 019, 5(1): 13 . doi : 10 .103 8/ s41572-019-0064-5",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      315.85,
+      296.39,
+      353.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "b18",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Radiotherapy and immunology",
+    "year": "2024"
+   },
+   "text": "18 Wang L, Lynch C, Pitroda SP, et al. Radiotherapy and immunology. J Exp Med, 2024, 221(7): e20232101. doi: 10.1084/jem.20232101",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      356.35,
+      296.19,
+      380.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "b19",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "Foray",
+    "title": "Individual response to ionizing radiation",
+    "year": "2016"
+   },
+   "text": "19 Foray N, Bourguignon M, Hamada N. Individual response to ionizing radiation. Mutat Res Rev Mutat Res, 2016, 770(Pt B): 369-386. doi: 10.1016/j.mrrev.2016.09.001",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      383.61,
+      296.26,
+      420.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "b20",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Sauer",
+    "title": "The role of dietary nucleotides in single-stomached animals",
+    "year": "2011"
+   },
+   "text": "20 Sauer N, Mosenthin R, Bauer E. The role of dietary nucleotides in single-stomached animals. Nutr Res Rev, 2011, 24(1): 46-59. doi: 10.1017/S0954422410000326",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      424.11,
+      296.2,
+      461.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "b21",
+   "block": "b1",
+   "label": "21",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Dietary nucleotides protect thymocyte DNA from damage induced by cyclophosphamide in mice",
+    "year": "2008"
+   },
+   "text": "21 Wang LF, Gong X, Le GW, et al. Dietary nucleotides protect thymocyte DNA from damage induced by cyclophosphamide in mice. J Anim Physiol A ni m Nutr (Berl), 20 08, 92(2): 211-218. doi: 10.1111/ j.1439-0396.2007.00728.x",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      464.35,
+      296.23,
+      515.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "b22",
+   "block": "b1",
+   "label": "22",
+   "fields": {
+    "first_author": "Adjei",
+    "title": "Nucleoside-nucleotide free diet protects rat colonic mucosa from damage induced by trinitrobenzene sulphonic acid",
+    "year": "1996"
+   },
+   "text": "22 Adjei AA, Morioka T, Ameho CK, et al. Nucleoside-nucleotide free diet protects rat colonic mucosa from damage induced by trinitrobenzene sulphonic acid. Gut, 1996, 39(3): 428-433. doi: 10.1136/gut.39.3.428",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      518.35,
+      296.22,
+      555.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "b23",
+   "block": "b1",
+   "label": "23",
+   "fields": {
+    "first_author": "Zhao",
+    "title": "Effects of 5’-nucleotides on modulation of madaptive immunity of mice",
+    "year": "2010"
+   },
+   "text": "23 Zhao M, Yang RY, Zhang ZF, et al. Ef fects of 5’-nucleotides on modulation of madaptive immunity of mice. Keji Daobao, 2010, 28(6): 46-49. [赵明, 杨睿悦, 张召锋, 等. 5’-核苷酸对小鼠获得性免疫调节 作用研究. 科技导报, 2010, 28(6): 46-49.]",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      558.85,
+      296.22,
+      610.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "b24",
+   "block": "b1",
+   "label": "24",
+   "fields": {
+    "first_author": "Chandra",
+    "title": "Nutrition and immunity: an overview",
+    "year": "1994"
+   },
+   "text": "24 Chandra RK, Kumari S. Nutrition and immunity: an overview. J Nutr, 1994, 124(8 Suppl): 1433S-1435S. doi: 10.1093/jn/124.suppl_8.1433S",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.03,
+      613.12,
+      296.21,
+      636.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "b25",
+   "block": "b1",
+   "label": "25",
+   "fields": {
+    "first_author": "Siva",
+    "title": "Radiotherapy for non-small cell lung cancer induces DNA damage response in both irradiated and out-of-field normal tissues",
+    "year": "2016"
+   },
+   "text": "25 Siva S, Lobachevsky P, MacManus MP, et al. Radiotherapy for non\u0002small cell lung cancer induces DNA damage response in both irradiated and out-of-f ield normal tissues. Clin Cancer Res, 2016, 22(19): 4817-4826. doi: 10.1158/1078-0432.CCR-16-0138",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      639.85,
+      296.24,
+      690.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "b26",
+   "block": "b1",
+   "label": "26",
+   "fields": {
+    "first_author": "Amorim",
+    "title": "Irradiation impairs mitochondrial function and skeletal muscle oxidative capacity: significance for metabolic complications in cancer survivors",
+    "year": "2020"
+   },
+   "text": "26 A mor i m N M L , K ee A , Coster ACF, et al . I r rad iat ion i mpa i rs mitochondrial f unction and skeletal muscle ox idative capacit y: sig n i f ica nce for met abol ic compl icat ions i n ca ncer su r v ivors . Metabolism, 2020, 103: 154025. doi: 10.1016/j.metabol.2019.154025",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      693.85,
+      296.24,
+      744.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "b27",
+   "block": "b1",
+   "label": "27",
+   "fields": {
+    "first_author": "Bacarella",
+    "title": "Whole body irradiation induces diabetes and adipose insulin resistance in nonhuman primates",
+    "year": "2020"
+   },
+   "text": "27 Bacarella N, Ruggiero A, Davis AT, et al. W hole body irradiation induces diabetes and adipose insulin resistance in nonhuman primates. Int J Radiat Oncol Biol Phys, 2020, 106(4): 878-886. doi: 10.1016/ j.ijrobp.2019.11.034",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.02,
+      747.85,
+      296.2,
+      758.1
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      332.31,
+      100.12,
+      555.56,
+      137.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "b28",
+   "block": "b1",
+   "label": "28",
+   "fields": {
+    "first_author": "Laiakis",
+    "title": "Serum lipidomic analysis from mixed neutron/X-ray radiation fields reveals a hyperlipidemic and pro-inflammatory phenotype",
+    "year": "2019"
+   },
+   "text": "28 Laiakis EC, Canadell MP, Grilj V, et al. Serum lipidomic analysis from mixed neutron/X-ray radiation fields reveals a hyperlipidemic and pro-inflammatory phenotype. Sci Rep, 2019, 9(1): 4539. doi: 10.1038/ s41598-019-41083-7",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      140.35,
+      555.63,
+      191.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "b29",
+   "block": "b1",
+   "label": "29",
+   "fields": {
+    "first_author": "Arenas",
+    "title": "Metabolite normalization with local radiotherapy following breast tumor resection",
+    "year": "2018"
+   },
+   "text": "29 A rena s M , R od r íg ue z E , Ga rc ía-Hered ia A , et al . Met abol ite normalization with local radiotherapy following breast tumor resection. PLoS One, 2018, 13(11): e0207474. doi: 10.1371/journal.pone.0207474",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      194.35,
+      555.59,
+      231.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "b30",
+   "block": "b1",
+   "label": "30",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Serum metabolic traits reveal therapeutic toxicities and responses of neoadjuvant chemoradiotherapy in patients with rectal cancer",
+    "year": "2022"
+   },
+   "text": "30 Wang H, Jia H, Gao Y, et al. Serum metabolic traits reveal therapeutic toxicities and responses of neoadjuvant chemoradiotherapy in patients with rectal cancer. Nat Commun, 2022, 13(1): 7802. doi: 10.1038/ s41467-022-35511-y",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      234.85,
+      555.58,
+      285.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "b31",
+   "block": "b1",
+   "label": "31",
+   "fields": {
+    "first_author": "Goga",
+    "title": "Therapeutic RNA-silencing oligonucleotides in metabolic diseases",
+    "year": "2022"
+   },
+   "text": "31 Goga A, Stoffel M. Therapeutic R NA-silencing oligonucleotides in metabolic diseases. Nat Rev Drug Discov, 2022, 21(6): 417-439. doi: 10.1038/s41573-022-00407-5",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      289.11,
+      555.59,
+      326.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "b32",
+   "block": "b1",
+   "label": "32",
+   "fields": {
+    "first_author": "Boss",
+    "title": "Decreased methionine synthesis in purine nucleoside-treated T and B lymphoblasts and reversal by homocysteine",
+    "year": "1984"
+   },
+   "text": "32 Boss GR , P i l z R B . Dec rea sed met h ion i ne s y nt hesi s i n pu r i ne nucleoside-treated T and B lymphoblasts and reversal by homocysteine. J Clin Invest, 1984, 74(4): 1262-1268. doi: 10.1172/JCI111536",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      329.61,
+      555.56,
+      366.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "b33",
+   "block": "b1",
+   "label": "33",
+   "fields": {
+    "first_author": "Thauerer",
+    "title": "Purine nucleosides: endogenous neuroprotectants in hypoxic brain",
+    "year": "2012"
+   },
+   "text": "33 Thauerer B, Zur Nedden S, Baier-Bitterlich G. Purine nucleosides: endogenous neuroprotectants in hypoxic brain. J Neurochem, 2012, 121(3): 329-342. doi: 10.1111/j.1471-4159.2012.07692.x",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      370.11,
+      555.57,
+      407.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "b34",
+   "block": "b1",
+   "label": "34",
+   "fields": {
+    "first_author": "Robak",
+    "title": "Older and new purine nucleoside analogs for patients with acute leukemias",
+    "year": "2013"
+   },
+   "text": "34 Robak P, Robak T. Older and new purine nucleoside analogs for patients with acute leukemias. Cancer Treat Rev, 2013, 39(8): 851-861. doi: 10.1016/j.ctrv.2013.03.006",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      410.61,
+      555.56,
+      447.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "b35",
+   "block": "b1",
+   "label": "35",
+   "fields": {
+    "first_author": "Witzig",
+    "title": "A phase I trial of immunostimulatory CpG 7909 oligodeoxynucleotide and 90 yttrium ibritumomab tiuxetan radioimmunotherapy for relapsed B-cell non-Hodgkin lymphoma",
+    "year": "2013"
+   },
+   "text": "35 W it z ig T E , W isema n G A , M au rer M J, et al . A pha se I t r ia l of immunostimulatory CpG 7909 oligodeoxynucleotide and 90 yttrium ibritumomab tiuxetan radioimmunotherapy for relapsed B-cell non\u0002Hodgk in ly mphoma. A m J Hematol, 2013, 88(7): 589-593. doi: 10.1002/ajh.23460",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      450.85,
+      556.35,
+      515.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "b36",
+   "block": "b1",
+   "label": "36",
+   "fields": {
+    "first_author": "Carpentier",
+    "title": "Intracerebral administration of CpG oligonucleotide for patients with recurrent glioblastoma: a phase II study",
+    "year": "2010"
+   },
+   "text": "36 Carpentier A, Metellus P, Ursu R, et al. Intracerebral administration of CpG oligonucleotide for patients with recurrent glioblastoma: a phase II study. Neuro Oncol, 2010, 12(4): 401-408. doi: 10.1093/neuonc/ nop047",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      518.35,
+      556.35,
+      569.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "b37",
+   "block": "b1",
+   "label": "37",
+   "fields": {
+    "first_author": "Dritschilo",
+    "title": "Phase I study of liposome-encapsulated c-raf antisense oligodeoxyribonucleotide infusion in combination with radiation therapy in patients with advanced malignancies",
+    "year": "2006"
+   },
+   "text": "37 Dritschilo A, Huang CH, Rudin CM, et al. Phase I study of liposome\u0002encapsulated c-raf antisense oligodeox y ribonucleotide inf usion in combination with radiation therapy in patients with advanced ma l ig na nc ies . C l i n Ca ncer R es, 2 0 0 6 , 12(4): 1251-1259. doi: 10.1158/1078-0432.CCR-05-1260",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      572.35,
+      555.61,
+      636.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "b38",
+   "block": "b1",
+   "label": "38",
+   "fields": {
+    "first_author": "Falvo",
+    "title": "SNPs in DNA repair or oxidative stress genes and late subcutaneous fibrosis in patients following single shot partial breast irradiation",
+    "year": "2012"
+   },
+   "text": "38 Falvo E, Strigari L, Citro G, et al. SNPs in DNA repair or oxidative stress genes and late subcutaneous fibrosis in patients following single shot partial breast irradiation. J Exp Clin Cancer Res, 2012, 31(1): 7. doi: 10.1186/1756-9966-31-7",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      639.85,
+      555.59,
+      690.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "b39",
+   "block": "b1",
+   "label": "39",
+   "fields": {
+    "first_author": "Fu",
+    "title": "Knockdown of CD36 inhibits leukemia cell culture supernatant-mediated platelet activation",
+    "year": "2024"
+   },
+   "text": "39 Fu R, Li Y, Wang XY, et al. Knockdown of CD36 inhibits leukemia cell culture supernatant-mediated platelet activation. Zhongguo Zhongliu Shengwu Zhiliao Zazhi, 2024, 31(10): 991-996. [付荣, 李瑜, 王旭 颖, 等. 敲降CD36抑制白血病细胞培养上清液介导的血小板活 化. 中国肿瘤生物治疗杂志, 2024, 31(10): 991-996.] doi: 10.3872/",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      310.39,
+      693.85,
+      555.59,
+      758.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "b40",
+   "block": "b1",
+   "label": "40",
+   "fields": {
+    "first_author": "Xu",
+    "title": "Effect of supernatant of cultured mesenchymal stem cells on biological behavior of esophageal cancer cell ECA109",
+    "year": "2024"
+   },
+   "text": "40 Xu P, Zhang Y J, Ma LL , et al. Ef fect of supernatant of cultured mesenchymal stem cells on biological behavior of esophageal cancer cell ECA109. Xiandai Zhongliu Yixue, 2024, 32(11): 1967-1972. [许彭, 张 亚杰, 马莉莉, 等. 培养间充质干细胞的上清液对食管癌细胞ECA109 生物学行为的影响. 现代肿瘤医学, 2024, 32(11): 1967-1972.] doi: 10.3969/j.issn.1672-4992.2024.11.003",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.69,
+      113.49,
+      284.9,
+      191.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "b41",
+   "block": "b1",
+   "label": "41",
+   "fields": {
+    "first_author": "Zheng",
+    "title": "Glycyrrhizin mitigates radiation‐induced acute lung injury by inhibiting the HMGB1/TLR4 signalling pathway",
+    "year": "2020"
+   },
+   "text": "41 Zheng L, Zhu Q , Xu C, et al. Glycyrrhizin mitigates radiation‐induced acute lung injury by inhibiting the HMGB1/TLR4 signalling pathway. J Cell Mol Med, 2020, 24(1): 214-226. doi: 10.1111/jcmm.14703",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.69,
+      194.49,
+      284.86,
+      231.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "b42",
+   "block": "b1",
+   "label": "42",
+   "fields": {
+    "first_author": "Park",
+    "title": "Ionizing radiation promotes epithelial-to-mesenchymal transition in lung epithelial cells by TGF-β-producing M2 macrophages",
+    "year": "2019"
+   },
+   "text": "42 Park HR, Jo SK, Jung U. Ionizing radiation promotes epithelial-to\u0002mesenchymal transition in lung epithelial cells by TGF-β-producing M2 macrophages. In Vivo, 2019, 33(6): 1773-1784. doi: 10.21873/ invivo.11668",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.69,
+      235.26,
+      284.91,
+      258.74
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      321.05,
+      100.26,
+      544.19,
+      123.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "b43",
+   "block": "b1",
+   "label": "43",
+   "fields": {
+    "first_author": "Zhao",
+    "title": "Study on promoting M1 polarization of RAW cells through the pathway of stimulating factor of interferon gene of the death of alveolar epithelial cell of radiation-induced mice",
+    "year": "2022"
+   },
+   "text": "43 Zhao XY, Zhang P, Du LH, et al. Study on promoting M1 polarization of R AW cells through the pathway of stimulating factor of interferon gene of the death of alveolar epithelial cell of radiation-induced mice. Zhongguo Yixue Zhuangbei, 2022, 19(3): 183-186. [赵鑫尧, 张沛, 杜 乐辉, 等. 辐射诱导的小鼠肺泡上皮细胞死亡通过干扰素基因刺 激因子通路促进R AW细胞M1型极化研究. 中国医学装备, 2022, 19(3): 183-186.] doi: 10.3969/J.ISSN.1672-8270.2022.03.040",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      299.05,
+      126.99,
+      544.25,
+      218.24
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       132.38,
+       155.08,
+       135.15,
+       162.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       132.38,
+       155.08,
+       135.15,
+       162.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      130.44,
+      155.08,
+      137.12,
+      162.35
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       260.26,
+       235.08,
+       263.03,
+       242.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       260.26,
+       235.08,
+       263.03,
+       242.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      258.29,
+      235.08,
+      265.01,
+      242.35
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3-5]",
+   "core": {
+    "text": "3-5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       228.55,
+       267.08,
+       236.32,
+       274.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3-5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       228.55,
+       267.08,
+       236.32,
+       274.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      226.47,
+      267.08,
+      238.38,
+      274.35
+     ]
+    }
+   ],
+   "targets": [
+    "r3",
+    "r4",
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       255.58,
+       347.08,
+       258.35,
+       354.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       255.58,
+       347.08,
+       258.35,
+       354.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      253.46,
+      347.08,
+      258.35,
+      354.35
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       259.96,
+       347.08,
+       262.73,
+       354.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       259.96,
+       347.08,
+       262.73,
+       354.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      259.96,
+      347.08,
+      262.73,
+      354.35
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[8",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       247.94,
+       475.08,
+       250.71,
+       482.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       247.94,
+       475.08,
+       250.71,
+       482.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      245.77,
+      475.08,
+      250.71,
+      482.35
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       252.49,
+       475.08,
+       255.26,
+       482.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       252.49,
+       475.08,
+       255.26,
+       482.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      252.49,
+      475.08,
+      255.26,
+      482.35
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[10-12]",
+   "core": {
+    "text": "10-12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       189.0,
+       507.08,
+       202.65,
+       514.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10-12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       189.0,
+       507.08,
+       202.65,
+       514.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      187.05,
+      507.08,
+      204.8,
+      514.35
+     ]
+    }
+   ],
+   "targets": [
+    "r10",
+    "r11",
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       511.89,
+       117.52,
+       517.71,
+       124.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       511.89,
+       117.52,
+       517.71,
+       124.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      509.87,
+      117.52,
+      517.71,
+      124.79
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       519.55,
+       117.52,
+       525.2,
+       124.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       519.55,
+       117.52,
+       525.2,
+       124.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      519.55,
+      117.52,
+      525.2,
+      124.79
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       529.44,
+       595.27,
+       535.26,
+       602.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       529.44,
+       595.27,
+       535.26,
+       602.54
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      527.43,
+      595.27,
+      535.26,
+      602.54
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       537.07,
+       595.27,
+       542.74,
+       602.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       537.07,
+       595.27,
+       542.74,
+       602.54
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      537.07,
+      595.27,
+      542.74,
+      602.54
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[17-19]",
+   "core": {
+    "text": "17-19",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       105.66,
+       707.08,
+       119.44,
+       714.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17-19",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       105.66,
+       707.08,
+       119.44,
+       714.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      103.52,
+      707.08,
+      121.8,
+      714.35
+     ]
+    }
+   ],
+   "targets": [
+    "r17",
+    "r18",
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[20-22]",
+   "core": {
+    "text": "20-22",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       129.86,
+       739.08,
+       144.19,
+       746.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20-22",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       129.86,
+       739.08,
+       144.19,
+       746.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      127.66,
+      739.08,
+      146.4,
+      746.35
+     ]
+    }
+   ],
+   "targets": [
+    "r20",
+    "r21",
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       138.69,
+       755.08,
+       144.51,
+       762.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       138.69,
+       755.08,
+       144.51,
+       762.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      136.64,
+      755.08,
+      146.56,
+      762.35
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       357.01,
+       514.56,
+       362.93,
+       521.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       357.01,
+       514.56,
+       362.93,
+       521.83
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      354.93,
+      514.56,
+      365.07,
+      521.83
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       446.99,
+       675.08,
+       452.71,
+       682.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       446.99,
+       675.08,
+       452.71,
+       682.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      444.86,
+      675.08,
+      455.04,
+      682.35
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       403.48,
+       707.08,
+       409.37,
+       714.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       403.48,
+       707.08,
+       409.37,
+       714.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      401.31,
+      707.08,
+      411.49,
+      714.35
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       356.41,
+       738.56,
+       362.34,
+       745.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       356.41,
+       738.56,
+       362.34,
+       745.83
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      354.28,
+      738.56,
+      364.49,
+      745.83
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       436.59,
+       755.08,
+       442.35,
+       762.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       436.59,
+       755.08,
+       442.35,
+       762.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      434.46,
+      755.08,
+      444.48,
+      762.35
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       80.81,
+       116.29,
+       86.67,
+       123.56
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       80.81,
+       116.29,
+       86.67,
+       123.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      78.74,
+      116.29,
+      88.8,
+      123.56
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       82.37,
+       148.29,
+       88.31,
+       155.56
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       82.37,
+       148.29,
+       88.31,
+       155.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      80.09,
+      148.29,
+      90.62,
+      155.56
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       185.24,
+       180.82,
+       191.18,
+       188.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       185.24,
+       180.82,
+       191.18,
+       188.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      183.07,
+      180.82,
+      193.46,
+      188.09
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[31-34]",
+   "core": {
+    "text": "31-34",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       121.11,
+       276.82,
+       134.85,
+       284.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31-34",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       121.11,
+       276.82,
+       134.85,
+       284.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.93,
+      276.82,
+      137.12,
+      284.09
+     ]
+    }
+   ],
+   "targets": [
+    "r31",
+    "r32",
+    "r33",
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[35-37]",
+   "core": {
+    "text": "35-37",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       121.52,
+       308.82,
+       135.12,
+       316.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "35-37",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       121.52,
+       308.82,
+       135.12,
+       316.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      119.46,
+      308.82,
+      137.22,
+      316.09
+     ]
+    }
+   ],
+   "targets": [
+    "r35",
+    "r36",
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[38]",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       52.63,
+       356.82,
+       58.66,
+       364.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       52.63,
+       356.82,
+       58.66,
+       364.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      50.33,
+      356.82,
+      61.04,
+      364.09
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[39-41]",
+   "core": {
+    "text": "39-41",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       251.15,
+       500.82,
+       265.22,
+       508.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "39-41",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       251.15,
+       500.82,
+       265.22,
+       508.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      248.98,
+      500.82,
+      267.25,
+      508.09
+     ]
+    }
+   ],
+   "targets": [
+    "r39",
+    "r40",
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       91.19,
+       564.82,
+       93.97,
+       572.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       91.19,
+       564.82,
+       93.97,
+       572.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      89.18,
+      564.82,
+      93.97,
+      572.09
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "42",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       95.57,
+       564.82,
+       101.21,
+       572.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       95.57,
+       564.82,
+       101.21,
+       572.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      95.57,
+      564.82,
+      101.21,
+      572.09
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "43",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       102.91,
+       564.82,
+       108.58,
+       572.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       102.91,
+       564.82,
+       108.58,
+       572.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      102.91,
+      564.82,
+      108.58,
+      572.09
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       101.97,
+       644.82,
+       107.7,
+       652.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       101.97,
+       644.82,
+       107.7,
+       652.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      100.05,
+      644.82,
+      107.7,
+      652.09
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       109.33,
+       644.82,
+       114.92,
+       652.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       109.33,
+       644.82,
+       114.92,
+       652.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      109.33,
+      644.82,
+      114.92,
+      652.09
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "1 材料与方法",
+   "level": 1,
+   "page": 1,
+   "y": 666.11,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      39.69,
+      666.11,
+      102.13,
+      678.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.1 主要材料及分析仪器",
+   "level": 2,
+   "page": 1,
+   "y": 698.11,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      39.69,
+      698.11,
+      143.88,
+      710.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.1.1 实验细胞及试剂",
+   "level": 3,
+   "page": 1,
+   "y": 714.11,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      39.69,
+      714.11,
+      142.98,
+      726.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.1.2 主要实验设备",
+   "level": 3,
+   "page": 1,
+   "y": 298.11,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      299.06,
+      298.11,
+      386.71,
+      310.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2 实验方法",
+   "level": 2,
+   "page": 1,
+   "y": 378.11,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      299.06,
+      378.11,
+      355.55,
+      390.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2.1 细胞培养",
+   "level": 3,
+   "page": 1,
+   "y": 394.11,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      299.06,
+      394.11,
+      368.61,
+      406.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2.2 样品采集方案",
+   "level": 3,
+   "page": 1,
+   "y": 458.11,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      299.06,
+      458.11,
+      383.85,
+      470.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2.3 样品处理及制备方案",
+   "level": 3,
+   "page": 1,
+   "y": 586.11,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      299.06,
+      586.11,
+      424.81,
+      598.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2.4 彗星实验方案",
+   "level": 3,
+   "page": 1,
+   "y": 730.11,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      299.06,
+      730.11,
+      383.98,
+      742.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2.5 Western blot实验方案",
+   "level": 3,
+   "page": 2,
+   "y": 132.55,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      132.55,
+      169.73,
+      145.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2.6 CCK-8测定细胞增殖活力方案",
+   "level": 3,
+   "page": 2,
+   "y": 308.55,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      308.55,
+      215.15,
+      321.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3 统计学方法",
+   "level": 2,
+   "page": 2,
+   "y": 404.55,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      404.55,
+      119.85,
+      417.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2 结果",
+   "level": 1,
+   "page": 2,
+   "y": 484.55,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      484.55,
+      83.01,
+      497.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.1 辐射对MLE12细胞影响",
+   "level": 2,
+   "page": 2,
+   "y": 516.55,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.02,
+      516.55,
+      171.29,
+      529.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.2 X射线辐照仪诱导MLE12细胞的非靶向代谢组学分析",
+   "level": 2,
+   "page": 2,
+   "y": 196.55,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      310.04,
+      196.55,
+      554.9,
+      209.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.3 主成分分析",
+   "level": 2,
+   "page": 2,
+   "y": 340.55,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      310.04,
+      340.55,
+      382.45,
+      353.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.4 差异代谢物筛选",
+   "level": 2,
+   "page": 2,
+   "y": 468.55,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      310.04,
+      468.55,
+      400.1,
+      481.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.5 差异代谢物判别",
+   "level": 2,
+   "page": 2,
+   "y": 740.55,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      310.04,
+      740.55,
+      396.22,
+      753.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.6 差异代谢物分析",
+   "level": 2,
+   "page": 3,
+   "y": 755.16,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      299.06,
+      755.16,
+      389.41,
+      767.76
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3 讨论",
+   "level": 1,
+   "page": 5,
+   "y": 706.29,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      40.39,
+      706.29,
+      72.85,
+      718.89
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "参 考 文 献",
+   "level": 1,
+   "page": 7,
+   "y": 252.97,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      396.9,
+      252.97,
+      446.4,
+      262.1
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

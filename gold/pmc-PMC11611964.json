@@ -1,0 +1,2420 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11611964",
+ "pages": [
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "91cdf0f1e5e07b91002a10832cd5ed5947033bef48cf93bbccb786e367d09fe6",
+   "pdf": "9e0d4892780d767bb3063cdf0b34b97af99ff827b7518bf4236ba8ef9ca605f2"
+  }
+ },
+ "metadata": {
+  "title": "Perspektiven auf das Lebensende: eine systematische Erhebung bei Patienten mit amyotropher Lateralsklerose",
+  "authors": [
+   "Clemens Eickhoff",
+   "Bettina Schöne-Seifert",
+   "Dagmar Kettemann",
+   "Eike Bormann",
+   "Torsten Grehl",
+   "Matthias Boentert",
+   "Jan C. Koch",
+   "Carolina Schmitt",
+   "Bertold Schrank",
+   "Carsten Schröter",
+   "Thomas Meyer"
+  ],
+  "doi": "10.1007/s00115-024-01769-4",
+  "arxiv": null,
+  "lang": "de",
+  "journal": "Der Nervenarzt"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "Literatur",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      395.17,
+      686.55,
+      540.03,
+      720.38
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      65.06,
+      544.44,
+      439.46
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Meyer",
+    "title": "Amyotrophe Lateralsklerose (ALS) – Diagnose, Verlauf und neue Behandlungsoptionen",
+    "year": "2021"
+   },
+   "text": "1. Meyer T (2021) Amyotrophe Lateralsklerose (ALS) – Diagnose, Verlauf und neue Behand\u0002lungsoptionen. Dmw – Dtsch Med Wochenschr 146:1613–1618",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      395.17,
+      686.55,
+      540.03,
+      720.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Spittel",
+    "title": "Non-invasive and tracheostomy invasive ventilation in amyotrophic lateral sclerosis: Utilization and survival rates in a cohort study over 12 years in Germany",
+    "year": "2021"
+   },
+   "text": "2. Spittel S, Maier A, Kettemann D et al (2021) Non\u0002invasive and tracheostomy invasive ventilation in amyotrophic lateral sclerosis: Utilization and survival rates in a cohort study over 12 years in Germany. Eur JNeurol28:1160–1171",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.97,
+      65.07,
+      201.56,
+      107.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Coors",
+    "year": "2015",
+    "title": "Advance Care Planning: Von der Patientenverfügung zur gesundheitlichen Vorausplanung"
+   },
+   "text": "3. Coors M, Jox RJ (2015) In: der Schmitten J (Hrsg) Advance Care Planning: Von der Patientenver\u0002fügung zur gesundheitlichen Vorausplanung. Kohlhammer, Stuttgart",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.97,
+      109.83,
+      200.91,
+      143.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Bradley",
+    "title": "Current management of ALS: Comparison of the ALS CARE Database and the AAN Practice Parameter",
+    "year": "2001"
+   },
+   "text": "4. Bradley WG, Anderson F, Bromberg M et al (2001) Current management of ALS: Comparison of the ALS CARE Database and the AAN Practice Parameter.Neurology57:500–504",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.97,
+      145.71,
+      202.38,
+      179.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Ganzini",
+    "title": "The final month of life in patients with ALS",
+    "year": "2002"
+   },
+   "text": "5. Ganzini L, Johnston WS, Silveira MJ (2002) The final month of life in patients with ALS. Neurology 59:428–431",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.97,
+      181.59,
+      203.19,
+      206.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Mandler",
+    "title": "The ALS Patient Care Database: Insights into End-of-Life Care in ALS",
+    "year": "2001"
+   },
+   "text": "6. Mandler RN, Anderson F, Miller R, Clawson L, Cudkowicz M, Del Bene M (2001) The ALS Patient Care Database: Insights into End-of-Life Care in ALS. Amyotroph Lateral Scler Other Motor Neuron Disord2:203–208",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.97,
+      208.47,
+      203.07,
+      251.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Murray",
+    "title": "Advance care planning in motor neuron disease: A systematic review",
+    "year": "2016"
+   },
+   "text": "7. Murray L, Butow PN (2016) Advance care planning in motor neuron disease: A systematic review. PalliatSupport Care14:411–432",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.97,
+      253.35,
+      203.66,
+      278.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Borasio",
+    "title": "Standards of palliative care for patients with amyotrophic lateral sclerosis: results of a European survey",
+    "year": "2001"
+   },
+   "text": "8. Borasio G, Shaw P, Hardiman O, Ludolph A, Sales LM, Silani V (2001) Standards of palliative carefor patientswith amyotrophiclateral sclerosis: results of a European survey. Amyotroph Lateral SclerOtherMotorNeuronDisord2:159–164",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.97,
+      280.23,
+      203.86,
+      322.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Burchardi",
+    "title": "Discussing living wills. A qualitative study of a German sample of neurologists and ALS patients",
+    "year": "2005"
+   },
+   "text": "9. Burchardi N, Rauprich O, Hecht M, Beck M, Voll\u0002mann J (2005) Discussing living wills. A qualitative study of a German sample of neurologists and ALS patients. JNeurol Sci237:67–74",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.97,
+      325.1,
+      203.73,
+      358.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Kühnlein",
+    "title": "Palliative care and circumstances of dying in German ALS patients using non-invasive ventilation",
+    "year": "2008"
+   },
+   "text": "10. Kühnlein P, Kübler A, Raubold S et al (2008) Palliative care and circumstances of dying in German ALS patients using non-invasive ventilation. Amyotroph LateralScler9:91–98",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      360.86,
+      196.62,
+      394.79
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Sukockienė",
+    "title": "Early advance care planning in amyotrophic lateral sclerosis patients: results of a systematic intervention by a palliative care team in a multidisciplinary management programme—a 4-year cohort study",
+    "year": "2021"
+   },
+   "text": "11. Sukockien ˙e E, Iancu-Ferfoglia R, Boegli M et al (2021)Earlyadvance care planning in amyotrophic lateral sclerosis patients: results of a systematic intervention by a palliative care team in a multi\u0002",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      396.67,
+      203.9,
+      430.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Kettemann",
+    "title": "Clinical characteristics and course of dying in patients with amyotrophic lateral sclerosis withdrawing from long-term ventilation",
+    "year": "2017"
+   },
+   "text": "12. Kettemann D, Funke A, Maier A, Rosseau S, Meyer R, Spittel S, Münch A, Meyer T(2017) Clinical characteristics and courseof dying in patientswith amyotrophic lateral sclerosis withdrawing from long-term ventilation. Amyotroph Lateral Scler OtherMotorNeuronDisord18:53–59",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      82.95,
+      374.05,
+      134.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Eickhoff",
+    "year": "2014",
+    "title": "Patientenwille am Lebensende? Ethische Entscheidungskonflikte am Lebensende"
+   },
+   "text": "13. Eickhoff C (2014) Patientenwille am Lebensende? Ethische Entscheidungskonflikte am Lebensende. Campus, Frankfurt/M",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      136.63,
+      373.16,
+      161.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "label": "14.",
+   "fields": {
+    "first_author": "Benditt",
+    "title": "Empowering the individual with ALS at the end-of-life: Disease-specific advance care planning",
+    "year": "2001"
+   },
+   "text": "14. Benditt JO, Smith TS, Tonelli MR (2001) Empo\u0002wering the individual with ALS at the end-of-life: Disease-specific advance care planning. Muscle Nerve24:1706–1709",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      163.71,
+      371.84,
+      197.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "label": "15.",
+   "fields": {
+    "first_author": "Chiò",
+    "title": "Positive effects of tertiary centres for amyotrophic lateral sclerosis on outcome and use of hospital facilities",
+    "year": "2006"
+   },
+   "text": "15. Chiò A, Bottacchi E, Buffa C, Mutani R, Mora G (2006) Positive effects of tertiary centres for amyotrophic lateral sclerosis on outcome and use of hospitalfacilities. J Neurol Neurosurg Psychiatry 77:948–950",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      199.39,
+      373.92,
+      242.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Traynor",
+    "title": "Effect of a multidisciplinary amyotrophic lateral sclerosis (ALS) clinic on ALS survival: a population based study, 1996–2000",
+    "year": "2003"
+   },
+   "text": "16. Traynor BJ, Alexander M, Corr B, Frost, Hardiman O (2003) Effect of a multidisciplinary amyotrophic lateral sclerosis (ALS) clinic on ALS survival: a population based study, 1996–2000. J Neurol NeurosurgPsychiatry74:1258–1261",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      244.35,
+      373.0,
+      287.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "label": "17.",
+   "fields": {
+    "first_author": "Jox",
+    "title": "Der Wunsch nach Lebensverkürzung bei Patienten mit Amyotropher Lateralsklerose",
+    "year": "2008"
+   },
+   "text": "17. JoxRJ,Haarmann-DoetkotteS,WasnerM,KöglerM, Fegg M, Borasio G (2008) Der Wunsch nach Lebensverkürzung beiPatientenmitAmyotropher Lateralsklerose.ZPalliativmedizin9:238",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      289.23,
+      374.28,
+      322.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Stutzki",
+    "title": "Attitudes Toward Assisted Suicide and Life-Prolonging Measures in Swiss ALS Patients and Their Caregivers",
+    "year": "2012"
+   },
+   "text": "18. Stutzki R, Schneider U, Reiter-Theil S, Weber M (2012) Attitudes Toward Assisted Suicide and Life\u0002Prolonging Measures in Swiss ALS Patients and Their Caregivers. FrontPsychol3:443",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      325.1,
+      373.3,
+      358.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "label": "19.",
+   "fields": {
+    "first_author": "Stutzki",
+    "title": "Attitudes towards hastened death in ALS: A prospective study of patients and family caregivers",
+    "year": "2014"
+   },
+   "text": "19. Stutzki R, Weber M, Reiter-Theil S, Simmen U, Borasio GD, Jox RJ (2014) Attitudes towards hastened death in ALS: A prospective study of patients and family caregivers. Amyotroph Lateral Scler FrontotemporalDegener15:68–76",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      360.86,
+      373.03,
+      403.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Death with dignity in Washington patients with amyotrophic lateral sclerosis",
+    "year": "2016"
+   },
+   "text": "20. Wang LH, Elliott MA, Henson JL et al (2016) Death with dignity in Washington patients with amyotrophic lateral sclerosis. Neurology 87:2117–2122",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      405.74,
+      366.77,
+      439.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Maessen",
+    "title": "Trends and determinants of end-of-life practices in ALS in the Netherlands",
+    "year": "2009"
+   },
+   "text": "21. Maessen M, Veldink JH, Onwuteaka-Philipsen BD et al (2009) Trends and determinants of end-of\u0002life practices in ALS in the Netherlands. Neurology 73:954–961",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      65.06,
+      543.16,
+      98.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "label": "22.",
+   "fields": {
+    "first_author": "Eliasen",
+    "title": "Neurological diseases and risk of suicide attempt: a case-control study",
+    "year": "2018"
+   },
+   "text": "22. EliasenA,DalhoffKP,HorwitzH(2018)Neurological diseases and risk of suicide attempt: a case-control study. JNeurol265:1303–1309",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      100.87,
+      544.08,
+      125.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "label": "23.",
+   "fields": {
+    "first_author": "Erdmann",
+    "title": "The wish to die and hastening death in amyotrophic lateral sclerosis: A scoping review",
+    "year": "2021"
+   },
+   "text": "23. Erdmann A, Spoden C, Hirschberg I, Neitzke G (2021) The wish to die and hastening death in amyotrophic lateral sclerosis: A scoping review. BMJSupportPalliat Care11:271–287",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      127.82,
+      539.96,
+      161.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "label": "24.",
+   "fields": {
+    "first_author": "Fang",
+    "title": "Suicide among patients with amyotrophic lateral sclerosis",
+    "year": "2008"
+   },
+   "text": "24. Fang F, Valdimarsdóttir U, Fürst CJ et al (2008) Suicide among patients with amyotrophic lateral sclerosis. Brain131:2729–2733",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      163.7,
+      542.16,
+      188.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "label": "25.",
+   "fields": {
+    "first_author": "Wolf",
+    "title": "Todesursachen bei amyotropher Lateralsklerose: Ergebnisse aus dem ALS-Register Rheinland-Pfalz",
+    "year": "2017"
+   },
+   "text": "25. WolfJ,SaferA,WöhrleJCetal(2017)Todesursachen bei amyotropher Lateralsklerose: Ergebnisse aus dem ALS-Register Rheinland-Pfalz. Nervenarzt 88:911–918",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      190.51,
+      544.44,
+      224.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "label": "26.",
+   "fields": {
+    "first_author": "Rabkin",
+    "title": "Depression and wish to die in a multicenter cohort of ALS patients",
+    "year": "2015"
+   },
+   "text": "26. Rabkin JG, Goetz R, Factor-Litvak P et al (2015) Depression and wish to die in a multicenter cohort of ALS patients. Amyotroph Lateral Scler FrontotemporalDegener16:265–273",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      226.46,
+      540.33,
+      260.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "label": "27.",
+   "fields": {
+    "first_author": "Lulé",
+    "title": "Depression and quality of life in patients with amyotrophic lateral sclerosis",
+    "year": "2008"
+   },
+   "text": "27. Lulé D, Häcker S, Ludolph A, Birbaumer N, Kübler A (2008) Depression and quality of life in patients with amyotrophic lateral sclerosis. Dtsch Arztebl Int105:397–403",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      262.34,
+      543.86,
+      296.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "label": "28.",
+   "fields": {
+    "first_author": "Lulé",
+    "title": "Live and let die: existential decision processes in a fatal disease",
+    "year": "2014"
+   },
+   "text": "28. Lulé D, Nonnenmacher S, Sorg S et al (2014) Live and let die: existential decision processes in a fatal disease. JNeurol261:518–525",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      298.1,
+      543.5,
+      322.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "label": "29.",
+   "fields": {
+    "first_author": "Schöne-Seifert",
+    "year": "2020",
+    "title": "Beim Sterben helfen – dürfen wir das?"
+   },
+   "text": "29. Schöne-Seifert B (2020) Beim Sterben helfen – dürfenwir das? J.B.Metzler, Berlin",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      325.02,
+      539.2,
+      340.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "label": "30.",
+   "fields": {
+    "first_author": "Borasio",
+    "year": "2020",
+    "title": "Selbstbestimmung im Sterben – Fürsorge zum Leben: Ein verfassungskonformer Gesetzesvorschlag zur Regelung des assistierten Suizids"
+   },
+   "text": "30. Borasio GD, Jox RJ, Taupitz J, Wiesing U (2020) Selbstbestimmung im Sterben – Fürsorge zum Leben: Ein verfassungskonformer Gesetzesvor\u0002schlag zur Regelung des assistierten Suizids. Kohlhammer, Stuttgart",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      342.99,
+      539.35,
+      385.69
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       105.74,
+       293.72,
+       110.47,
+       302.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       105.74,
+       293.72,
+       110.47,
+       302.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      102.97,
+      293.72,
+      113.14,
+      302.35
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       137.53,
+       652.4,
+       142.05,
+       661.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       137.53,
+       652.4,
+       142.05,
+       661.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      134.9,
+      652.4,
+      144.71,
+      661.04
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       475.21,
+       664.4,
+       479.73,
+       673.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       475.21,
+       664.4,
+       479.73,
+       673.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      472.58,
+      664.4,
+      482.39,
+      673.04
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       436.82,
+       724.16,
+       441.33,
+       732.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       436.82,
+       724.16,
+       441.33,
+       732.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      434.17,
+      724.16,
+      443.99,
+      732.8
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[4–7]",
+   "core": {
+    "text": "4–7",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       53.66,
+       329.6,
+       67.53,
+       338.24
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4–7",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       53.66,
+       329.6,
+       67.53,
+       338.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.01,
+      329.6,
+      70.19,
+      338.24
+     ]
+    }
+   ],
+   "targets": [
+    "r4",
+    "r5",
+    "r6",
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[8–11]",
+   "core": {
+    "text": "8–11",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       79.22,
+       365.48,
+       97.65,
+       374.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8–11",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       79.22,
+       365.48,
+       97.65,
+       374.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      76.57,
+      365.48,
+      100.31,
+      374.12
+     ]
+    }
+   ],
+   "targets": [
+    "r8",
+    "r9",
+    "r10",
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       151.58,
+       592.64,
+       156.09,
+       601.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       151.58,
+       592.64,
+       156.09,
+       601.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      148.93,
+      592.64,
+      158.75,
+      601.28
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       176.66,
+       616.52,
+       185.73,
+       625.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       176.66,
+       616.52,
+       185.73,
+       625.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      173.99,
+      616.52,
+      185.73,
+      625.16
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       190.58,
+       616.52,
+       199.65,
+       625.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       190.58,
+       616.52,
+       199.65,
+       625.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      190.58,
+      616.52,
+      199.65,
+      625.16
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       239.18,
+       126.45,
+       243.69,
+       135.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       239.18,
+       126.45,
+       243.69,
+       135.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      236.54,
+      126.45,
+      243.69,
+      135.09
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       246.98,
+       126.45,
+       256.05,
+       135.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       246.98,
+       126.45,
+       256.05,
+       135.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      246.98,
+      126.45,
+      256.05,
+      135.09
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       393.85,
+       150.32,
+       402.93,
+       158.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       393.85,
+       150.32,
+       402.93,
+       158.96
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      391.21,
+      150.32,
+      405.59,
+      158.96
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       482.18,
+       210.08,
+       491.25,
+       218.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       482.18,
+       210.08,
+       491.25,
+       218.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      479.55,
+      210.08,
+      493.91,
+      218.72
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[17–19]",
+   "core": {
+    "text": "17–19",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       453.5,
+       305.72,
+       476.49,
+       314.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17–19",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       453.5,
+       305.72,
+       476.49,
+       314.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      450.85,
+      305.72,
+      479.15,
+      314.36
+     ]
+    }
+   ],
+   "targets": [
+    "r17",
+    "r18",
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       537.86,
+       353.6,
+       542.37,
+       362.24
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       537.86,
+       353.6,
+       542.37,
+       362.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      535.23,
+      353.6,
+      542.37,
+      362.24
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       391.22,
+       365.48,
+       400.29,
+       374.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       391.22,
+       365.48,
+       400.29,
+       374.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      391.22,
+      365.48,
+      400.29,
+      374.12
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       499.34,
+       401.37,
+       508.41,
+       410.01
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       499.34,
+       401.37,
+       508.41,
+       410.01
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      496.7,
+      401.37,
+      511.07,
+      410.01
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[22–24]",
+   "core": {
+    "text": "22–24",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       506.54,
+       449.25,
+       529.53,
+       457.89
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22–24",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       506.54,
+       449.25,
+       529.53,
+       457.89
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      503.91,
+      449.25,
+      532.19,
+      457.89
+     ]
+    }
+   ],
+   "targets": [
+    "r22",
+    "r23",
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       500.06,
+       485.13,
+       509.13,
+       493.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       500.06,
+       485.13,
+       509.13,
+       493.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      497.41,
+      485.13,
+      511.79,
+      493.77
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       433.58,
+       580.77,
+       442.65,
+       589.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       433.58,
+       580.77,
+       442.65,
+       589.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      430.94,
+      580.77,
+      445.31,
+      589.41
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       468.14,
+       604.65,
+       477.21,
+       613.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       468.14,
+       604.65,
+       477.21,
+       613.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      465.49,
+      604.65,
+      477.21,
+      613.29
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       481.94,
+       604.65,
+       491.01,
+       613.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       481.94,
+       604.65,
+       491.01,
+       613.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      481.94,
+      604.65,
+      491.01,
+      613.29
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       439.46,
+       724.17,
+       448.53,
+       732.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       439.46,
+       724.17,
+       448.53,
+       732.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      436.82,
+      724.17,
+      448.53,
+      732.81
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       451.7,
+       724.17,
+       460.77,
+       732.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       451.7,
+       724.17,
+       460.77,
+       732.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      451.7,
+      724.17,
+      460.77,
+      732.81
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Methodik",
+   "level": 1,
+   "page": 1,
+   "y": 378.33,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.01,
+      378.33,
+      93.6,
+      388.34
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Studiendesign",
+   "level": 2,
+   "page": 1,
+   "y": 402.33,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.01,
+      402.33,
+      111.94,
+      412.34
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Untersuchte Variablen",
+   "level": 2,
+   "page": 1,
+   "y": 222.93,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      222.93,
+      314.52,
+      232.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Vorhandensein einer Patientenverfügung",
+   "level": 3,
+   "page": 1,
+   "y": 244.89,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      244.89,
+      367.35,
+      266.9
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Unterstützung beim Erstellen einer PV",
+   "level": 3,
+   "page": 1,
+   "y": 328.53,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      328.53,
+      368.4,
+      350.54
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Einstellung zu lebensverlängernden Maßnahmen",
+   "level": 3,
+   "page": 1,
+   "y": 448.17,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      448.17,
+      372.14,
+      470.06
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Suizidüberlegungen",
+   "level": 3,
+   "page": 1,
+   "y": 627.45,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      627.45,
+      306.58,
+      637.46
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ansprechpartner bei psychischer Belastung",
+   "level": 3,
+   "page": 1,
+   "y": 221.01,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      221.01,
+      529.76,
+      242.9
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Demographische und klinische Charakteristika",
+   "level": 3,
+   "page": 1,
+   "y": 316.65,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      316.65,
+      522.29,
+      338.54
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Statistische Analysemethoden",
+   "level": 2,
+   "page": 1,
+   "y": 390.33,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      390.33,
+      518.52,
+      400.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ergebnisse",
+   "level": 1,
+   "page": 1,
+   "y": 473.97,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      473.97,
+      438.95,
+      483.98
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Vorhandensein einer Patientenverfügung",
+   "level": 2,
+   "page": 1,
+   "y": 497.97,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      497.97,
+      537.39,
+      519.86
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Unterstützung beim Erstellen einer PV",
+   "level": 2,
+   "page": 2,
+   "y": 318.57,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.01,
+      318.57,
+      198.36,
+      340.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Planung lebensverlängernder Maßnahmen",
+   "level": 2,
+   "page": 2,
+   "y": 581.61,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.01,
+      581.61,
+      176.23,
+      603.62
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Suiziderwägung",
+   "level": 2,
+   "page": 2,
+   "y": 641.37,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      221.18,
+      641.37,
+      290.04,
+      651.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ansprechpartner bei psychischer Belastung",
+   "level": 2,
+   "page": 2,
+   "y": 545.73,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      391.21,
+      545.73,
+      529.76,
+      567.74
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Demographische und klinische Daten",
+   "level": 2,
+   "page": 3,
+   "y": 665.37,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      391.21,
+      665.37,
+      522.29,
+      687.26
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Diskussion",
+   "level": 1,
+   "page": 4,
+   "y": 557.73,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      221.18,
+      557.73,
+      268.27,
+      567.74
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Fazit für die Praxis",
+   "level": 1,
+   "page": 6,
+   "y": 236.61,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      56.65,
+      236.61,
+      118.49,
+      244.43
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Einhaltung ethischer Richtlinien",
+   "level": 1,
+   "page": 6,
+   "y": 641.37,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      221.18,
+      641.37,
+      362.11,
+      651.38
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Literatur",
+   "level": 1,
+   "page": 6,
+   "y": 665.38,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      391.21,
+      665.38,
+      429.18,
+      675.38
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

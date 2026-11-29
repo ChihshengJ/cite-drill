@@ -1,0 +1,4921 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11349858",
+ "pages": [
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "eecb2390d382e751f0eda83ad59fd9be9e5c4766c1acd19794859c4dfdbddf02",
+   "pdf": "e3bbf3b32fff3740723005f2953a8cfca253a9b373e660af4a60e0bc3a057cf0"
+  }
+ },
+ "metadata": {
+  "title": "Sicherstellung der hausärztlichen Versorgung in Deutschland – Befunde einer quantitativen Befragung von Allgemeinmediziner*innen",
+  "authors": [
+   "Julian Wangler",
+   "Michael Jansky"
+  ],
+  "doi": "10.1007/s00103-024-03896-4",
+  "arxiv": null,
+  "lang": "de",
+  "journal": "Bundesgesundheitsblatt, Gesundheitsforschung, Gesundheitsschutz"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "Literatur",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      395.17,
+      678.07,
+      542.11,
+      729.86
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      51.37,
+      68.46,
+      544.29,
+      729.98
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      51.37,
+      68.55,
+      204.07,
+      200.9
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Starfield",
+    "title": "Contribution of primary care to health systems and health",
+    "year": "2005"
+   },
+   "text": "1. Starfield B, Shi L, Macinko J (2005) Contribution of primary care to health systems and health. Milbank Q 83(3):457–502. https://doi.org/10. 1111/j.1468-0009.2005.00409.x",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      395.17,
+      678.07,
+      540.46,
+      711.88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {},
+   "text": "2. Kassenärztliche Bundesvereinigung (KBV) (2023) Bedarfsplanung. http://www.kbv.de/html/ bedarfsplanung.php. Zugegriffen: 06. Februar 2024",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      395.17,
+      714.03,
+      542.11,
+      729.86
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      62.42,
+      68.47,
+      197.17,
+      84.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Kringos",
+    "year": "2015",
+    "title": "Building primary care in a changing Europe: case studies. Observatory Studies Series"
+   },
+   "text": "3. Kringos DS, Boerma WGW, Hutchinson A et al (Hrsg) (2015) Building primary care in a changing Europe: case studies. Observatory Studies Series Bd. 40. European Observatory on Health Systems andPolicies, Kopenhagen",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      54.98,
+      86.55,
+      202.32,
+      129.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Kopetsch",
+    "year": "2010",
+    "title": "Dem deutschen Gesundheitssystem gehen die Ärzte aus! Studie zur Altersstruktur- und Arztzahlentwicklung"
+   },
+   "text": "4. Kopetsch T (2010) Dem deutschen Gesund\u0002heitssystem gehen die Ärzte aus! Studie zur Altersstruktur- und Arztzahlentwicklung, 5. Aufl. KBV, Berlin",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      54.98,
+      131.31,
+      201.13,
+      165.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {},
+   "text": "5. Robert Bosch Stiftung (2021) Gesundheitszentren für Deutschland. Wie ein Neustart in der Primär\u0002versorgung gelingen kann. https://www.bosch\u0002stiftung.de/sites/default/files/publications/ pdf/2021-05/Studie_Primaerversorgung_ Gesundheitszentren-fuer-Deutschland.pdf. Zugegriffen:06. Februar2024",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      54.98,
+      167.11,
+      203.3,
+      227.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Maiorova",
+    "title": "Shortage in general practice despite the feminisation of themedicalworkforce: a seeming paradox? A cohort study",
+    "year": "2008"
+   },
+   "text": "6. Maiorova T, Stevens F, van der Zee J et al (2008) Shortage in general practice despite the feminisation of themedicalworkforce: a seeming paradox? A cohort study. BMC Health Serv Res 8:262.https://doi.org/10.1186/1472-6963-8-262",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      54.98,
+      229.95,
+      202.07,
+      272.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Ramakrishnan",
+    "title": "Women’s participation in the medical profession: insights from experiences in Japan, Scandinavia, Russia, and Eastern Europe",
+    "year": "2014"
+   },
+   "text": "7. Ramakrishnan A, Sambuco D, Jagsi R (2014) Women’s participation in the medical profession: insights from experiences in Japan, Scandinavia, Russia, and Eastern Europe. J Womens Health 23(11):927–934. https://doi.org/10.1089/jwh. 2014.4736",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      54.97,
+      274.83,
+      201.82,
+      326.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {},
+   "text": "8. Sachverständigenrat zur Begutachtung der Entwicklung im Gesundheitswesen (2018) Be\u0002darfsgerechte Steuerung der Gesundheitsversor\u0002gung. http://www.svr-gesundheit.de/fileadmin/ Gutachten/Gutachten_2018/Gutachten_2018. pdf.Zugegriffen:06. Februar2024",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      54.97,
+      328.58,
+      202.15,
+      380.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Degen",
+    "title": "Job Satisfaction and Chronic Stress of General Practitioners and Their Teams: Baseline Data of a Cluster-Randomised Trial (IMPROVEjob)",
+    "year": "2021"
+   },
+   "text": "9. Degen L, Linden K, Seifried-Dübon T et al (2021) Job Satisfaction and Chronic Stress of General Practitioners and Their Teams: Baseline Data of a Cluster-Randomised Trial (IMPROVEjob). Int J Environ Res Public Health 18(18):9458. https://doi. org/10.3390/ijerph18189458",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      54.97,
+      382.27,
+      203.86,
+      434.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Allen",
+    "title": "Unfulfilled potential of primary care in Europe",
+    "year": "2018"
+   },
+   "text": "10. Allen LN, Barkley S, De Maeseneer J et al (2018) Unfulfilled potentialof primary care in Europe. BMJ 363:k4469.https://doi.org/10.1136/bmj.k4469",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      51.37,
+      436.22,
+      204.28,
+      460.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Kaplan",
+    "title": "Wer oder was motiviert zur Niederlassung in MVZ oder Praxis?",
+    "year": "2013"
+   },
+   "text": "11. Kaplan M (2013) Wer oder was motiviert zur Niederlassung in MVZ oder Praxis? In: Fuchs C, Kurth BM, Scriba PC (Hrsg) Perspektiven junger Ärztinnen und Ärzte in der Patientenversorgung. Deutscher Ärzte-Verlag, Köln, S213–217",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      51.37,
+      463.1,
+      201.82,
+      505.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {},
+   "text": "12. Deutsche Gesellschaft für Allgemein\u0002medizin und Familienmedizin (DEGAM) (2018). Wir brauchen ein Primärarzt\u0002system. Positionspapier. https://www. degam.de/files/inhalt/pdf/positionspapiere_ stellungnahmen/positionspapiere-altes\u0002verzeichnis/2018_degam_positionspapier_ primaerarztversorgung_final_neu.pdf. Zugegrif\u0002fen:06. Februar2024",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      51.37,
+      507.79,
+      201.57,
+      586.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Van den Bussche",
+    "title": "Die Zukunftsprobleme der hausärztlichen Versorgung in Deutschland: Aktuelle Trends und notwendige Maßnahmen",
+    "year": "2019"
+   },
+   "text": "13. Van den Bussche H (2019) Die Zukunftsprobleme der hausärztlichen Versorgung in Deutschland: Aktuelle Trends und notwendige Maßnahmen. Bundesgesundheitsblatt Gesundheitsforschung Gesundheitsschutz 62(9):1129–1137. https://doi. org/10.1007/s00103-019-02997-9",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      51.37,
+      588.54,
+      202.06,
+      640.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "label": "14.",
+   "fields": {
+    "first_author": "Riisgaard",
+    "title": "Relations between task delegation and job satisfaction in general practice: a systematic literature review",
+    "year": "2016"
+   },
+   "text": "14. Riisgaard H, Nexøe J, Le JV et al (2016) Relations between task delegation and job satisfaction in general practice: a systematic literature review. BMCFamPract17(1):168.https://doi.org/10.1186/ s12875-016-0565-1",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      51.37,
+      642.38,
+      204.43,
+      685.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "label": "15.",
+   "fields": {},
+   "text": "15. Gemeinsamer Bundesausschuss (2015) Über die Bedarfsplanung sowie die Maßstäbe zur Feststel\u0002lung von Überversorgung und Unterversorgung in der vertragsärztlichen Versorgung. https:// www.g-ba.de/downloads/62-492-1109/BPL-RL_ 2015-10-15_iK-2016-01-06.pdf. Zugegriffen: 06. Februar2024",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      51.37,
+      686.39,
+      202.98,
+      729.97
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      232.45,
+      68.46,
+      364.3,
+      84.37
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Delker",
+    "title": "Sicherstellung der hausärztlichen Versorgung – eine Erhebung zu bayerischen Fördermaßnahmen",
+    "year": "2021"
+   },
+   "text": "16. Delker P, Gensichen J (2021) Sicherstellung der hausärztlichen Versorgung – eine Erhebung zu bayerischen Fördermaßnahmen. Z Allg Med 97(6):263–268. https://doi.org/10.3238/zfa.2021. 0263-0268",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.53,
+      86.54,
+      372.6,
+      129.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "label": "17.",
+   "fields": {},
+   "text": "17. Capaciteitsorgaan (2017) Year 2018: Annual flows of persons according to ACMMP recom\u0002mendations 2016 and induction 2017 by the Ministry of Health, Welfare and Sport. https:// capaciteitsorgaan.nl/app/uploads/2017/03/ 2017_03_21-Opleidingsstroom-update-2016- English.png.Zugegriffen:06. Februar2024",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.53,
+      131.3,
+      368.25,
+      192.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Kaduszkiewicz",
+    "title": "Ursachen und Abhilfestrategien für den Mangel an Hausärzten und Amtsärzten in unterversorgten Gebieten – Eine kritische Analyse der Evidenz bezüglich der Aus- und Weiterbildung",
+    "year": "2018"
+   },
+   "text": "18. Kaduszkiewicz H, Teichert U, van den Bussche H (2018) Ursachen und Abhilfestrategien für den Mangel an Hausärzten und Amtsärzten in unterversorgten Gebieten – Eine kritische Analyse derEvidenz bezüglich der Aus- undWeiterbildung. Bundesgesundheitsblatt Gesundheitsforschung Gesundheitsschutz 61(2):187–194. https://doi. org/10.1007/s00103-017-2671-1",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.53,
+      194.06,
+      374.6,
+      263.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "label": "19.",
+   "fields": {
+    "first_author": "Van den Bussche",
+    "title": "Was wissen wir über die reale Dauer der ärztlichen Weiterbildung in Deutschland?",
+    "year": "2018"
+   },
+   "text": "19. Van den Bussche H, Nehls S, Boczor S et al (2018) Was wissen wir über die reale Dauer der ärztlichen Weiterbildung in Deutschland? Dtsch Med Wochenschr 143(18):152–158. https://doi. org/10.1055/a-0631-1050",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.53,
+      265.81,
+      370.44,
+      308.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Wangler",
+    "title": "How can primary care be secured in the long term?—a qualitative study from the perspective of general practitioners in Germany",
+    "year": "2023"
+   },
+   "text": "20. Wangler J, Jansky M (2023) How can primary care be secured in the long term?—a qualitative study from the perspective of general practitioners in Germany. Eur J Gen Pract 29(1):2223928. https:// doi.org/10.1080/13814788.2023.2223928",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.53,
+      310.69,
+      373.25,
+      353.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Gronseth",
+    "title": "Why do doctors in Norway choose general practice and remain there? A qualitative study about motivational experiences",
+    "year": "2020"
+   },
+   "text": "21. Gronseth IM, Malterud K, Nilsen S (2020) Why do doctors in Norway choose general practice and remain there? A qualitative study about motivational experiences. Scand J Prim Health Care 38(2):184–191. https://doi.org/10.1080/ 02813432.2020.1753348",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.54,
+      355.47,
+      368.74,
+      407.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "label": "22.",
+   "fields": {
+    "first_author": "Burgmann",
+    "title": "Identifying key policy objectives for strong primary care: a cross-sectional study",
+    "year": "2023"
+   },
+   "text": "22. Burgmann S, Paier-Abuzahra M, Sprenger M (2023) Identifying key policy objectives for strong primary care: a cross-sectional study. Prim Health Care Res Dev 24:e52. https://doi.org/10.1017/ S1463423623000403",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.54,
+      409.35,
+      372.63,
+      451.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "label": "23.",
+   "fields": {},
+   "text": "23. MLP (2022) Gesundheitsreport 2022. Reprä\u0002sentative Umfrage in Kooperation mit dem Institut für Demoskopie Allensbach. https://mlp\u0002se.de/redaktion/mlp-se-de/gesundheitsreport\u0002microsite/2022/report/mlp-gesundheitsreport\u00022022.pdf.Zugegriffen:06. Februar2024",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.54,
+      454.11,
+      371.37,
+      505.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "label": "24.",
+   "fields": {
+    "first_author": "Bortz",
+    "year": "2010",
+    "title": "Statistik für Human- und Sozialwissenschaftler"
+   },
+   "text": "24. Bortz J, Schuster C(2010) Statistik für Human- und Sozialwissenschaftler. Springer,Heidelberg",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.54,
+      507.79,
+      373.73,
+      523.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "label": "25.",
+   "fields": {
+    "first_author": "Mayring",
+    "year": "2010",
+    "title": "Qualitative Inhaltsanalyse. Grundlagen und Techniken"
+   },
+   "text": "25. Mayring P (2010) Qualitative Inhaltsanalyse. Grundlagen und Techniken, 11. Aufl. Beltz, Weinheim",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.54,
+      525.87,
+      365.17,
+      550.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "label": "26.",
+   "fields": {},
+   "text": "26. Haserück A, Lau T (2023) Gesundheitspoli\u0002tik: Ärzteschaft will Verantwortung über\u0002nehmen. https://www.aerzteblatt.de/archiv/ 231583/Gesundheitspolitik-Aerzteschaft-will\u0002Verantwortung-uebernehmen. Zugegriffen: 06. Februar2024",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.54,
+      552.75,
+      364.65,
+      604.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "label": "27.",
+   "fields": {},
+   "text": "27. Sachverständigenrat zur Begutachtung der Entwicklung im Gesundheitswesen (2023) Re\u0002silienz im Gesundheitswesen. Wege zur Be\u0002wältigung künftiger Krisen. https://www.svr\u0002gesundheit.de/fileadmin/Gutachten/Gutachten_ 2023/Gesamtgutachten_ePDF_Final.pdf. Zuge\u0002griffen:06. Februar2024",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.54,
+      606.5,
+      373.02,
+      667.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "label": "28.",
+   "fields": {},
+   "text": "28. Sachverständigenrat zur Begutachtung der Ent\u0002wicklung im Gesundheitswesen (2014) Bedarfs\u0002gerechte Versorgung – Perspektiven für ländliche Regionen und ausgewählte Leistungsberei\u0002che. https://www.svr-gesundheit.de/fileadmin/ Gutachten/Gutachten_2014/Langfassung2014. pdf.Zugegriffen:06. Februar2024",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      221.54,
+      669.26,
+      372.69,
+      729.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "label": "29.",
+   "fields": {
+    "first_author": "Deutsch",
+    "title": "Willingness, concerns, incentives and acceptable remuneration regarding an involvement in teaching undergraduates—a cross-sectional questionnaire survey among German GPs",
+    "year": "2019"
+   },
+   "text": "29. Deutsch T, Winter M, Lippmann S et al (2019) Willingness, concerns, incentives and acceptable remuneration regarding an involvement in teaching undergraduates—a cross-sectional questionnaire survey among German GPs. BMC Med Educ 19(1):33. https://doi.org/10.1186/ s12909-018-1445-2",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      68.54,
+      541.54,
+      129.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "label": "30.",
+   "fields": {
+    "first_author": "Sawicki",
+    "title": "Strong and sustainable primary healthcare is associated with a lower risk of hospitalization in high risk patients",
+    "year": "2021"
+   },
+   "text": "30. Sawicki OA, Mueller A, Klaaßen-Mielke R et al (2021) Strong and sustainable primary healthcare is associated with a lower risk of hospitalization in high risk patients. Sci Rep 11(1):4349. https://doi. org/10.1038/s41598-021-83962-y",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      131.23,
+      543.25,
+      174.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "CR31",
+   "block": "b1",
+   "label": "31.",
+   "fields": {
+    "first_author": "Freytag",
+    "title": "The Impact of GP-Centered Healthcare",
+    "year": "2016"
+   },
+   "text": "31. Freytag A, Biermann J, Ochs A et al (2016) The Impact of GP-Centered Healthcare. Dtsch Ärztebl Int 113(47):791–798. https://doi.org/10.3238/ arztebl.2016.0791",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      176.18,
+      542.18,
+      209.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "CR32",
+   "block": "b1",
+   "label": "32.",
+   "fields": {
+    "first_author": "Wensing",
+    "title": "Continuity in general practice and hospitalization patterns: an observational study",
+    "year": "2021"
+   },
+   "text": "32. Wensing M, Szecsenyi J, Laux G (2021) Continuity in general practice and hospitalization patterns: an observational study. BMC Fam Pract 22(1):21. https://doi.org/10.1186/s12875-020-01361-0",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      212.07,
+      542.36,
+      245.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "CR33",
+   "block": "b1",
+   "label": "33.",
+   "fields": {
+    "first_author": "Velasco Garrido",
+    "title": "The effects of gatekeeping: a systematic review of the literature",
+    "year": "2011"
+   },
+   "text": "33. Velasco Garrido M, Zentner A, Busse R (2011) The effects of gatekeeping: a systematic review of the literature. Scand J Prim Health Care 29(1):28–38. https://doi.org/10.3109/02813432.2010.537015",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      247.94,
+      542.49,
+      281.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "CR34",
+   "block": "b1",
+   "label": "34.",
+   "fields": {
+    "first_author": "Contandriopoulus",
+    "title": "Analytical typology of multiprofessional primary care models",
+    "year": "2018"
+   },
+   "text": "34. Contandriopoulus D, Perroux M, Cockenpot A et al (2018) Analytical typology of multiprofessional primary care models. BMC Fam Pract 19(1):44. https://doi.org/10.1186/s12875-018-0731-8",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      283.7,
+      542.88,
+      317.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "CR35",
+   "block": "b1",
+   "label": "35.",
+   "fields": {
+    "first_author": "Goetz",
+    "title": "At the dawn of delegation? Experiences and attitudes of general practitioners in Germany—a questionnaire survey",
+    "year": "2017"
+   },
+   "text": "35. Goetz K, Kornitzky A, Mahnkopf J et al (2017) At the dawnof delegation? Experiences andattitudes of general practitioners in Germany—a ques\u0002tionnaire survey. BMCFamPract18(1):102.https:// doi.org/10.1186/s12875-017-0697-y",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      319.5,
+      544.29,
+      362.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "CR36",
+   "block": "b1",
+   "label": "36.",
+   "fields": {},
+   "text": "36. Bundesministerium für Bildung und Forschung (2020) Masterplan Medizinstudium. https://www. bmbf.de/bmbf/shareddocs/kurzmeldungen/de/ masterplan-medizinstudium-2020.html. Zuge\u0002griffen:06. Februar2024",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      364.38,
+      543.46,
+      407.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "CR37",
+   "block": "b1",
+   "label": "37.",
+   "fields": {
+    "first_author": "Shah",
+    "title": "Early generalist placements are associated with family medicine career choice: A systematic review and meta-analysis",
+    "year": "2021"
+   },
+   "text": "37. Shah A, Gasner A, Bracken K et al (2021) Early generalist placements are associated with family medicine career choice: A systematic review and meta-analysis. Med Educ 55(11):1242–1252. https://doi.org/10.1111/medu.14578",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      409.34,
+      541.94,
+      451.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "CR38",
+   "block": "b1",
+   "label": "38.",
+   "fields": {
+    "first_author": "Brütting",
+    "title": "Factors promoting willingness to practice medicine in rural regions and awareness of rural regions in the university’s catchment area—cross-sectional survey among medical students in central Germany",
+    "year": "2023"
+   },
+   "text": "38. Brütting C, Herget S, Bauch F et al (2023) Factors promoting willingness to practice medicine in rural regions and awareness of rural regions in the university’s catchment area—cross-sectional survey among medical students in central Germany. GMS J Med Educ 40(4):Doc52. https:// doi.org/10.3205/zma001634",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      454.1,
+      542.03,
+      514.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "CR39",
+   "block": "b1",
+   "label": "39.",
+   "fields": {
+    "first_author": "Roick",
+    "title": "Was ist künftigen Hausärzten bei der Niederlassungsentscheidung wichtig? Ergebnisse einer postalischen Befragung junger Ärzte in Deutschland",
+    "year": "2012"
+   },
+   "text": "39. Roick C, Heider D, Günther O et al (2012) Was ist künftigen Hausärzten bei der Niederlassungsent\u0002scheidung wichtig? Ergebnisse einer postalischen Befragung junger Ärzte in Deutschland. Gesund\u0002heitswesen 74(1):12–20. https://doi.org/10.1055/ s-0030-1268448",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      516.86,
+      543.51,
+      568.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "CR40",
+   "block": "b1",
+   "label": "40.",
+   "fields": {},
+   "text": "40. Buddeberg-Fischer B, Stamm M, Buddeberg C, et al. (2008) The new generation of family physicians—career motivation, life goals and work-life balance. Swiss Med Wkly 138(21– 22): 305–312. https://doi.org/10.4414/smw.2008. 12473",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.57,
+      570.73,
+      543.1,
+      622.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "CR41",
+   "block": "b1",
+   "label": "41.",
+   "fields": {},
+   "text": "41. Royal College of General Practitioners (2013) The 2022 GP: a vision for general practice in the future NHS. Royal College of General Practitioners, London",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.58,
+      624.43,
+      543.76,
+      658.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "CR42",
+   "block": "b1",
+   "label": "42.",
+   "fields": {
+    "first_author": "Huenges",
+    "title": "Weiterbildung aus Sicht der (Haus-)ärzte von morgen",
+    "year": "2010"
+   },
+   "text": "42. Huenges B, Weismann N, Osenberg D et al (2010) Weiterbildung aus Sicht der (Haus-)ärzte von morgen. Z Allg Med 10:369–378. https://doi.org/ 10.3238/zfa.2010.0369",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.58,
+      660.39,
+      542.32,
+      694.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "CR43",
+   "block": "b1",
+   "label": "43.",
+   "fields": {
+    "first_author": "Van den Bussche",
+    "title": "Die Resultate von sechs Jahren Weiterbildung für die hausärztliche Versorgung in Deutschland – Ergebnisse der KarMed",
+    "year": "2019"
+   },
+   "text": "43. Van den Bussche H, Boczor S, Siegert S et al (2019) Die Resultate von sechs Jahren Weiterbildung für die hausärztliche Versorgung in Deutschland – Ergebnisse der KarMed. StudieZ Allgmed;95(1):9– 13.https://doi.org/10.3238/zfa.2019.0009-0013",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      391.58,
+      696.27,
+      543.62,
+      720.98
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      62.42,
+      68.55,
+      204.07,
+      84.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "CR44",
+   "block": "b1",
+   "label": "44.",
+   "fields": {
+    "first_author": "Linde",
+    "title": "How do young general practitioners experience the transition to general practice? A qualitative study",
+    "year": "2020"
+   },
+   "text": "44. Linde K, Huber CM, Barth N et al (2020) How do young general practitioners experience the transition to general practice? A qualitative study. Z Evid Fortbild Qual Gesundhwes 150–152:96– 102.https://doi.org/10.1016/j.zefq.2020.02.001",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      51.37,
+      86.55,
+      203.22,
+      129.28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "CR45",
+   "block": "b1",
+   "label": "45.",
+   "fields": {},
+   "text": "45. DEGAM (2012) Positionspapier der Deutschen Gesellschaft für Allgemeinmedizin und Fa\u0002milienmedizin (DEGAM) zum sogenannten „Quereinstieg“. https://www.degam.de/files/ inhalt/pdf/positionspapiere_stellungnahmen/ positionspapiere-altes-verzeichnis/2011_ degam-positionspapier_wbo_quereinstieg.pdf. Zugegriffen:06. Februar2024",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      51.37,
+      131.31,
+      199.66,
+      200.9
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       54.26,
+       428.77,
+       58.82,
+       437.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       54.26,
+       428.77,
+       58.82,
+       437.96
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      51.01,
+      428.77,
+      62.09,
+      437.96
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       69.5,
+       476.53,
+       74.06,
+       485.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       69.5,
+       476.53,
+       74.06,
+       485.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      66.26,
+      476.53,
+      74.06,
+      485.72
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       79.58,
+       476.53,
+       84.14,
+       485.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       79.58,
+       476.53,
+       84.14,
+       485.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      79.58,
+      476.53,
+      84.14,
+      485.72
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       121.46,
+       548.29,
+       126.02,
+       557.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       121.46,
+       548.29,
+       126.02,
+       557.48
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      118.22,
+      548.29,
+      129.29,
+      557.48
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       181.21,
+       608.05,
+       185.78,
+       617.24
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       181.21,
+       608.05,
+       185.78,
+       617.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      178.03,
+      608.05,
+      185.78,
+      617.24
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       194.05,
+       608.05,
+       198.62,
+       617.24
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       194.05,
+       608.05,
+       198.62,
+       617.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      194.05,
+      608.05,
+      198.62,
+      617.24
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       197.3,
+       715.69,
+       201.86,
+       724.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       197.3,
+       715.69,
+       201.86,
+       724.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      194.04,
+      715.69,
+      201.86,
+      724.88
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       51.02,
+       727.69,
+       55.58,
+       736.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       51.02,
+       727.69,
+       55.58,
+       736.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      51.02,
+      727.69,
+      55.58,
+      736.88
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       364.1,
+       333.14,
+       368.66,
+       342.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       364.1,
+       333.14,
+       368.66,
+       342.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      360.86,
+      333.14,
+      371.93,
+      342.33
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       269.06,
+       392.9,
+       273.62,
+       402.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       269.06,
+       392.9,
+       273.62,
+       402.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      265.82,
+      392.9,
+      273.62,
+      402.09
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       278.66,
+       392.9,
+       283.22,
+       402.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       278.66,
+       392.9,
+       283.22,
+       402.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      278.66,
+      392.9,
+      283.22,
+      402.09
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       224.42,
+       476.54,
+       233.54,
+       485.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       224.42,
+       476.54,
+       233.54,
+       485.73
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      221.18,
+      476.54,
+      236.82,
+      485.73
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       292.34,
+       572.18,
+       301.46,
+       581.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       292.34,
+       572.18,
+       301.46,
+       581.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      289.08,
+      572.18,
+      304.74,
+      581.37
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       239.9,
+       620.06,
+       249.02,
+       629.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       239.9,
+       620.06,
+       249.02,
+       629.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      236.66,
+      620.06,
+      249.02,
+      629.25
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       254.54,
+       620.06,
+       263.66,
+       629.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       254.54,
+       620.06,
+       263.66,
+       629.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      254.54,
+      620.06,
+      263.66,
+      629.25
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       224.42,
+       703.7,
+       233.54,
+       712.89
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       224.42,
+       703.7,
+       233.54,
+       712.89
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      221.18,
+      703.7,
+      236.82,
+      712.89
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       428.78,
+       321.15,
+       437.9,
+       330.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       428.78,
+       321.15,
+       437.9,
+       330.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      425.54,
+      321.15,
+      441.18,
+      330.34
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       437.66,
+       416.79,
+       446.78,
+       425.98
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       437.66,
+       416.79,
+       446.78,
+       425.98
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      434.42,
+      416.79,
+      450.06,
+      425.98
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       467.3,
+       536.41,
+       476.42,
+       545.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       467.3,
+       536.41,
+       476.42,
+       545.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      464.06,
+      536.41,
+      476.42,
+      545.6
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       481.46,
+       536.41,
+       490.58,
+       545.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       481.46,
+       536.41,
+       490.58,
+       545.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      481.46,
+      536.41,
+      490.58,
+      545.6
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       425.54,
+       655.93,
+       434.66,
+       665.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       425.54,
+       655.93,
+       434.66,
+       665.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      422.3,
+      655.93,
+      437.94,
+      665.12
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       529.7,
+       715.69,
+       538.82,
+       724.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       529.7,
+       715.69,
+       538.82,
+       724.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      526.48,
+      715.69,
+      542.1,
+      724.88
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       224.42,
+       464.65,
+       233.54,
+       473.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       224.42,
+       464.65,
+       233.54,
+       473.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      464.65,
+      236.81,
+      473.84
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       322.33,
+       488.53,
+       326.9,
+       497.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       322.33,
+       488.53,
+       326.9,
+       497.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      319.1,
+      488.53,
+      326.9,
+      497.72
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       334.33,
+       488.53,
+       338.9,
+       497.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       334.33,
+       488.53,
+       338.9,
+       497.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      334.33,
+      488.53,
+      338.9,
+      497.72
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       346.33,
+       488.53,
+       355.46,
+       497.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       346.33,
+       488.53,
+       355.46,
+       497.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      346.33,
+      488.53,
+      355.46,
+      497.72
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       362.89,
+       488.53,
+       372.02,
+       497.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       362.89,
+       488.53,
+       372.02,
+       497.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      362.89,
+      488.53,
+      372.02,
+      497.72
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       221.18,
+       500.53,
+       230.3,
+       509.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       221.18,
+       500.53,
+       230.3,
+       509.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      500.53,
+      230.3,
+      509.72
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       307.58,
+       512.41,
+       316.7,
+       521.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       307.58,
+       512.41,
+       316.7,
+       521.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      304.34,
+      512.41,
+      319.98,
+      521.6
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       312.5,
+       596.17,
+       321.62,
+       605.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       312.5,
+       596.17,
+       321.62,
+       605.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      309.28,
+      596.17,
+      324.9,
+      605.36
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       224.41,
+       727.69,
+       233.54,
+       736.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       224.41,
+       727.69,
+       233.54,
+       736.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      221.17,
+      727.69,
+      236.81,
+      736.88
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       498.85,
+       655.93,
+       507.98,
+       665.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       498.85,
+       655.93,
+       507.98,
+       665.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      495.62,
+      655.93,
+      511.25,
+      665.12
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       394.45,
+       118.0,
+       403.58,
+       127.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       394.45,
+       118.0,
+       403.58,
+       127.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.21,
+      118.0,
+      406.85,
+      127.19
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       459.38,
+       345.13,
+       468.5,
+       354.32
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       459.38,
+       345.13,
+       468.5,
+       354.32
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      456.13,
+      345.13,
+      471.77,
+      354.32
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       440.18,
+       512.41,
+       449.3,
+       521.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       440.18,
+       512.41,
+       449.3,
+       521.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      436.93,
+      512.41,
+      452.57,
+      521.6
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       54.26,
+       189.61,
+       63.38,
+       198.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       54.26,
+       189.61,
+       63.38,
+       198.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.01,
+      189.61,
+      66.65,
+      198.8
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       130.45,
+       285.25,
+       139.58,
+       294.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       130.45,
+       285.25,
+       139.58,
+       294.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      127.21,
+      285.25,
+      142.85,
+      294.44
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       124.82,
+       309.25,
+       133.94,
+       318.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       124.82,
+       309.25,
+       133.94,
+       318.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      121.57,
+      309.25,
+      133.94,
+      318.44
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       137.66,
+       309.25,
+       146.78,
+       318.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       137.66,
+       309.25,
+       146.78,
+       318.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      137.66,
+      309.25,
+      146.78,
+      318.44
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       74.06,
+       345.13,
+       83.18,
+       354.32
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       74.06,
+       345.13,
+       83.18,
+       354.32
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      70.82,
+      345.13,
+      86.46,
+      354.32
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "[12]",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       100.22,
+       404.89,
+       109.34,
+       414.08
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       100.22,
+       404.89,
+       109.34,
+       414.08
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      96.98,
+      404.89,
+      112.62,
+      414.08
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       146.3,
+       452.65,
+       155.42,
+       461.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       146.3,
+       452.65,
+       155.42,
+       461.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      143.03,
+      452.65,
+      158.7,
+      461.84
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "[30–33]",
+   "core": {
+    "text": "30–33",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       151.94,
+       536.42,
+       175.1,
+       545.61
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30–33",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       151.94,
+       536.42,
+       175.1,
+       545.61
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      148.69,
+      536.42,
+      178.38,
+      545.61
+     ]
+    }
+   ],
+   "targets": [
+    "r30",
+    "r31",
+    "r32",
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       224.42,
+       93.98,
+       228.98,
+       103.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       224.42,
+       93.98,
+       228.98,
+       103.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      221.18,
+      93.98,
+      228.98,
+      103.17
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "34",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       236.3,
+       93.98,
+       245.42,
+       103.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       236.3,
+       93.98,
+       245.42,
+       103.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      236.3,
+      93.98,
+      245.42,
+      103.17
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "[14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       362.9,
+       117.98,
+       372.02,
+       127.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       362.9,
+       117.98,
+       372.02,
+       127.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      359.65,
+      117.98,
+      372.02,
+      127.17
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       221.18,
+       129.86,
+       230.3,
+       139.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       221.18,
+       129.86,
+       230.3,
+       139.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      221.18,
+      129.86,
+      230.3,
+      139.05
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "[13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       247.22,
+       177.74,
+       256.34,
+       186.93
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       247.22,
+       177.74,
+       256.34,
+       186.93
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      243.98,
+      177.74,
+      256.34,
+      186.93
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       261.38,
+       177.74,
+       270.5,
+       186.93
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       261.38,
+       177.74,
+       270.5,
+       186.93
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      261.38,
+      177.74,
+      270.5,
+      186.93
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "[36]",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       333.62,
+       404.91,
+       342.74,
+       414.1
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       333.62,
+       404.91,
+       342.74,
+       414.1
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      330.41,
+      404.91,
+      346.02,
+      414.1
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       311.18,
+       476.55,
+       320.31,
+       485.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       311.18,
+       476.55,
+       320.31,
+       485.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      307.95,
+      476.55,
+      323.58,
+      485.74
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "[22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       247.33,
+       548.29,
+       256.46,
+       557.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       247.33,
+       548.29,
+       256.46,
+       557.48
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      244.09,
+      548.29,
+      256.46,
+      557.48
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "37",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       262.46,
+       548.29,
+       271.58,
+       557.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       262.46,
+       548.29,
+       271.58,
+       557.48
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      262.46,
+      548.29,
+      271.58,
+      557.48
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "38",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       277.58,
+       548.29,
+       286.7,
+       557.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       277.58,
+       548.29,
+       286.7,
+       557.48
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      277.58,
+      548.29,
+      286.7,
+      557.48
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "[13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       250.46,
+       596.17,
+       259.58,
+       605.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       250.46,
+       596.17,
+       259.58,
+       605.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      247.23,
+      596.17,
+      259.58,
+      605.36
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       267.02,
+       596.17,
+       276.14,
+       605.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       267.02,
+       596.17,
+       276.14,
+       605.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      267.02,
+      596.17,
+      276.14,
+      605.36
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       283.58,
+       596.17,
+       292.7,
+       605.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       283.58,
+       596.17,
+       292.7,
+       605.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      283.58,
+      596.17,
+      292.7,
+      605.36
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "[39–41]",
+   "core": {
+    "text": "39–41",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       480.26,
+       105.98,
+       503.42,
+       115.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "39–41",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       480.26,
+       105.98,
+       503.42,
+       115.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      477.01,
+      105.98,
+      506.7,
+      115.17
+     ]
+    }
+   ],
+   "targets": [
+    "r39",
+    "r40",
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "[42]",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       509.66,
+       129.86,
+       518.78,
+       139.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       509.66,
+       129.86,
+       518.78,
+       139.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      506.42,
+      129.86,
+      522.06,
+      139.05
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "[13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       501.98,
+       141.86,
+       511.1,
+       151.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       501.98,
+       141.86,
+       511.1,
+       151.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      498.74,
+      141.86,
+      511.1,
+      151.05
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       515.9,
+       141.86,
+       525.02,
+       151.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       515.9,
+       141.86,
+       525.02,
+       151.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      515.9,
+      141.86,
+      525.02,
+      151.05
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "43",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       529.7,
+       141.86,
+       538.82,
+       151.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       529.7,
+       141.86,
+       538.82,
+       151.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      529.7,
+      141.86,
+      538.82,
+      151.05
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       529.7,
+       237.5,
+       538.82,
+       246.69
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       529.7,
+       237.5,
+       538.82,
+       246.69
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      526.46,
+      237.5,
+      542.1,
+      246.69
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       394.46,
+       345.14,
+       403.58,
+       354.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       394.46,
+       345.14,
+       403.58,
+       354.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      391.22,
+      345.14,
+      406.86,
+      354.33
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "[44]",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       420.74,
+       369.02,
+       429.86,
+       378.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       420.74,
+       369.02,
+       429.86,
+       378.21
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      417.5,
+      369.02,
+      433.14,
+      378.21
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       394.46,
+       572.18,
+       403.58,
+       581.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       394.46,
+       572.18,
+       403.58,
+       581.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      391.22,
+      572.18,
+      406.86,
+      581.37
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       423.98,
+       632.07,
+       433.1,
+       641.26
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       423.98,
+       632.07,
+       433.1,
+       641.26
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      420.74,
+      632.07,
+      433.1,
+      641.26
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       438.14,
+       632.07,
+       447.26,
+       641.26
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       438.14,
+       632.07,
+       447.26,
+       641.26
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      438.14,
+      632.07,
+      447.26,
+      641.26
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "45",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       452.3,
+       632.07,
+       461.42,
+       641.26
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       452.3,
+       632.07,
+       461.42,
+       641.26
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      452.3,
+      632.07,
+      461.42,
+      641.26
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Einleitung",
+   "level": 1,
+   "page": 0,
+   "y": 357.7,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      51.01,
+      357.7,
+      100.34,
+      368.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methoden",
+   "level": 1,
+   "page": 1,
+   "y": 692.38,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.01,
+      692.38,
+      100.36,
+      702.84
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Erhebungsinstrument",
+   "level": 2,
+   "page": 1,
+   "y": 357.7,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      357.7,
+      317.75,
+      368.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Rekrutierung und Stichprobe",
+   "level": 2,
+   "page": 1,
+   "y": 393.58,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      393.58,
+      519.33,
+      404.04
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Datenanalyse",
+   "level": 2,
+   "page": 2,
+   "y": 668.5,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.01,
+      668.5,
+      110.78,
+      679.1
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ergebnisse",
+   "level": 1,
+   "page": 4,
+   "y": 405.46,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      51.01,
+      405.46,
+      102.9,
+      415.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Status quo und Entwicklung der hausärztlichen Versorgung in längerfristiger Perspektive",
+   "level": 2,
+   "page": 4,
+   "y": 429.46,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      51.01,
+      429.46,
+      192.85,
+      463.8
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Persönliche Belastungserfahrungen sowie Beobachtungen zum Ärzt*innenmangel",
+   "level": 2,
+   "page": 5,
+   "y": 369.46,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.18,
+      369.46,
+      364.44,
+      404.04
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Favorisierte Ansätze bzw. Maßnahmen zur Sicherstellung der Hausarztmedizin",
+   "level": 2,
+   "page": 5,
+   "y": 429.46,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      391.21,
+      429.46,
+      529.09,
+      463.8
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Beurteilung ergriffener Maßnahmen zur Sicherstellung und weitere Optimierungsansätze",
+   "level": 2,
+   "page": 7,
+   "y": 70.66,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.01,
+      70.66,
+      200.76,
+      105.12
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Diskussion",
+   "level": 1,
+   "page": 7,
+   "y": 273.94,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.21,
+      273.94,
+      442.63,
+      284.4
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Gegenüberstellung mit Befunden anderer Studien",
+   "level": 2,
+   "page": 8,
+   "y": 70.66,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.01,
+      70.66,
+      198.71,
+      93.12
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Stärken und Schwächen",
+   "level": 2,
+   "page": 9,
+   "y": 130.54,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      51.01,
+      130.54,
+      157.07,
+      141.0
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Schlussfolgerungen",
+   "level": 2,
+   "page": 9,
+   "y": 118.42,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.18,
+      118.42,
+      308.26,
+      129.0
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Fazit",
+   "level": 1,
+   "page": 9,
+   "y": 501.11,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.18,
+      501.11,
+      244.16,
+      511.56
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Einhaltung ethischer Richtlinien",
+   "level": 1,
+   "page": 9,
+   "y": 273.94,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.21,
+      273.94,
+      544.26,
+      284.4
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Literatur",
+   "level": 1,
+   "page": 9,
+   "y": 656.51,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.21,
+      656.51,
+      433.2,
+      666.96
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

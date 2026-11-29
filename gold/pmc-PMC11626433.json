@@ -1,0 +1,2165 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11626433",
+ "pages": [
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  },
+  {
+   "w": 501.76,
+   "h": 732.8
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "c3768edb7a248df6aabef64034089087b9864d086091d16678bf576ac463123a",
+   "pdf": "ce5b9e5fe210d689ed31224f3b13cc191b935ac4b7aedcab12a2a8df5d44d309"
+  }
+ },
+ "metadata": {
+  "title": "石墨氮化碳/金属有机骨架萃取纤维用于富集肺癌患者呼出气中挥发性有机化合物",
+  "authors": [
+   "Qilong HAO",
+   "Jing WANG",
+   "Liqing YU",
+   "Haixia ZHANG"
+  ],
+  "doi": "10.3724/SP.J.1123.2024.03002",
+  "arxiv": null,
+  "lang": "zh",
+  "journal": "Chinese Journal of Chromatography"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": false,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "参考文献:",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      362.16,
+      492.11,
+      718.11
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "b1",
+   "block": "b1",
+   "label": "[1]",
+   "fields": {
+    "first_author": "Danaher",
+    "year": "2022",
+    "title": "Open Forum Infect Dis"
+   },
+   "text": "［１］ Ｄａｎａｈｅｒ Ｐ Ｊ， Ｐｈｉｌｌｉｐｓ Ｍ， Ｓｃｈｍｉｔｔ Ｐ， ｅｔ ａｌ． Ｏｐｅｎ Ｆｏｒｕｍ Ｉｎｆｅｃｔ Ｄｉｓ， ２０２２， ９（１０）： ４８９",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      536.73,
+      240.36,
+      565.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "b2",
+   "block": "b1",
+   "label": "[2]",
+   "fields": {
+    "first_author": "Phillips",
+    "year": "1999",
+    "title": "Lancet"
+   },
+   "text": "［２］ Ｐｈｉｌｌｉｐｓ Ｍ， Ｇｌｅｅｓｏｎ Ｋ， Ｈｕｇｈｅｓ Ｊ Ｍ， ｅｔ ａｌ． Ｌａｎｃｅｔ， １９９９， ３５３ （９１６８）： １９３０",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      558.46,
+      240.5,
+      587.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "b3",
+   "block": "b1",
+   "label": "[3]",
+   "fields": {
+    "first_author": "Azim",
+    "year": "2019",
+    "title": "Eur Respir J"
+   },
+   "text": "［３］ Ａｚｉｍ Ａ， Ｂａｒｂｅｒ Ｃ， Ｄｅｎｎｉｓｏｎ Ｐ， ｅｔ ａｌ． Ｅｕｒ Ｒｅｓｐｉｒ Ｊ， ２０１９， ５４ （３）： ５６",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      580.2,
+      240.5,
+      609.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "b4",
+   "block": "b1",
+   "label": "[4]",
+   "fields": {
+    "first_author": "Schleich",
+    "year": "2019",
+    "title": "Am J Respir Crit Care Med"
+   },
+   "text": "［４］ Ｓｃｈｌｅｉｃｈ Ｆ， Ｚａｎｅｌｌａ Ｄ， Ｄａｌｌｉｎｇａ Ｊ， ｅｔ ａｌ． Ａｍ Ｊ Ｒｅｓｐｉｒ Ｃｒｉｔ Ｃａｒｅ Ｍｅｄ， ２０１９， ２００： ４４４",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      601.93,
+      240.36,
+      631.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "b5",
+   "block": "b1",
+   "label": "[5]",
+   "fields": {
+    "first_author": "Wilson",
+    "year": "2015",
+    "title": "Metabolites"
+   },
+   "text": "［５］ Ｗｉｌｓｏｎ Ａ Ｄ． Ｍｅｔａｂｏｌｉｔｅｓ， ２０１５， ５（１）： １４０",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      623.67,
+      174.42,
+      642.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "b6",
+   "block": "b1",
+   "label": "[6]",
+   "fields": {
+    "first_author": "Yodsin",
+    "year": "2022",
+    "title": "Microporous Mesoporous Mater"
+   },
+   "text": "［６］ Ｙｏｄｓｉｎ Ｎ， Ｓｒｉｐｈｕｍｒａｔ Ｋ， Ｍａｎｏ Ｐ， ｅｔ ａｌ． Ｍｉｃｒｏｐｏｒｏｕｓ Ｍｅｓｏ⁃ ｐｏｒｏｕｓ Ｍａｔｅｒ， ２０２２， ３４３： １１２１８７",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      634.54,
+      239.64,
+      663.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "b7",
+   "block": "b1",
+   "label": "[7]",
+   "fields": {
+    "first_author": "Ma",
+    "year": "2014",
+    "title": "Anal Methods"
+   },
+   "text": "［７］ Ｍａ Ｈ Ｙ， Ｌｉ Ｘ， Ｃｈｅ Ｊ Ｍ， ｅｔ ａｌ． Ａｎａｌ Ｍｅｔｈｏｄｓ， ２０１４， ６（１７）： ６８４１",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      656.27,
+      240.59,
+      685.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "b8",
+   "block": "b1",
+   "label": "[8]",
+   "fields": {
+    "first_author": "Atanu1",
+    "year": "2021",
+    "title": "Adv Mater Technol"
+   },
+   "text": "［８］ Ａｔａｎｕ１ Ｂ， Ｎａｅ⁃Ｅｕｎｇ Ｌ． Ａｄｖ Ｍａｔｅｒ Ｔｅｃｈｎｏｌ， ２０２１， ６（３）： １",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      678.01,
+      232.44,
+      696.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "b9",
+   "block": "b1",
+   "label": "[9]",
+   "fields": {
+    "first_author": "Chen",
+    "year": "2021",
+    "title": "Clin Chim Acta"
+   },
+   "text": "［９］ Ｃｈｅｎ Ｔ， Ｌｉｕ Ｔ Ｎ， Ｌｉ Ｔ， ｅｔ ａｌ． Ｃｌｉｎ Ｃｈｉｍ Ａｃｔａ， ２０２１， ５１５： ６１",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      688.88,
+      239.43,
+      707.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "b10",
+   "block": "b1",
+   "label": "[10]",
+   "fields": {
+    "first_author": "Arthur",
+    "year": "1990",
+    "title": "Anal Chem"
+   },
+   "text": "［１０］ Ａｒｔｈｕｒ Ｃ Ｌ， Ｐａｗｌｉｓｚｙｎ Ｊ． Ａｎａｌ Ｃｈｅｍ， １９９０， ６２（１９）： ２１４５",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      699.74,
+      231.67,
+      718.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "b11",
+   "block": "b1",
+   "label": "[11]",
+   "fields": {
+    "first_author": "Jia",
+    "year": "2021",
+    "title": "Anal Chem"
+   },
+   "text": "［１１］ Ｊｉａ Ｙ， Ｑｉａｎ Ｊ， Ｐａｎ Ｂ． Ａｎａｌ Ｃｈｅｍ， ２０２１， ９３（３２）： １１１１６",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      362.16,
+      476.39,
+      380.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "b12",
+   "block": "b1",
+   "label": "[12]",
+   "fields": {
+    "first_author": "Iranmanesh",
+    "year": "2018",
+    "title": "Int J Food Prop"
+   },
+   "text": "［１２］ Ｉｒａｎｍａｎｅｓｈ Ｍ， Ｅｚｚａｔｐａｎａｈ Ｈ， Ａｋｂａｒｉ⁃Ａｄｅｒｇａｎｉ Ｂ， ｅｔ ａｌ． Ｉｎｔ Ｊ Ｆｏｏｄ Ｐｒｏｐ， ２０１８， ２１（１）： １０６７",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      373.03,
+      491.87,
+      402.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "b13",
+   "block": "b1",
+   "label": "[13]",
+   "fields": {
+    "first_author": "Huang",
+    "year": "2022",
+    "title": "Sci Total Environ"
+   },
+   "text": "［１３］ Ｈｕａｎｇ Ｙ， Ｆａｎｇ Ｓ， Ｘｉａｎｇ Ｚ， ｅｔ ａｌ． Ｓｃｉ Ｔｏｔａｌ Ｅｎｖｉｒｏｎ， ２０２２， ８４５： ３３５",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      394.76,
+      492.11,
+      424.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "b14",
+   "block": "b1",
+   "label": "[14]",
+   "fields": {
+    "first_author": "Gallidabino",
+    "year": "2022",
+    "title": "Anal Bioanal Chem"
+   },
+   "text": "［１４］ Ｇａｌｌｉｄａｂｉｎｏ Ｍ Ｄ， Ｂｙｌｅｎｇａ Ｋ， Ｅｌｌｉｏｔｔ Ｓ， ｅｔ ａｌ． Ａｎａｌ Ｂｉｏａｎａｌ Ｃｈｅｍ， ２０２２， ４１４（１７）： ４９８７",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      416.5,
+      491.83,
+      445.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "b15",
+   "block": "b1",
+   "label": "[15]",
+   "fields": {
+    "first_author": "Cancelli",
+    "year": "2022",
+    "title": "Environ Biosaf Res"
+   },
+   "text": "［１５］ Ｃａｎｃｅｌｌｉ Ａ Ｍ， Ｇｏｂａｓ Ｆ． Ｅｎｖｉｒｏｎ Ｂｉｏｓａｆ Ｒｅｓ， ２０２２， ２１３： ７５５",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      438.24,
+      490.94,
+      456.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "b16",
+   "block": "b1",
+   "label": "[16]",
+   "fields": {
+    "first_author": "Ren",
+    "year": "2023",
+    "title": "Food Chem"
+   },
+   "text": "［１６］ Ｒｅｎ Ｊ， Ｌｕ Ｙ， Ｈａｎ Ｙ， ｅｔ ａｌ． Ｆｏｏｄ Ｃｈｅｍ， ２０２３， ４００： ４０６２",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      449.1,
+      480.56,
+      467.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "b17",
+   "block": "b1",
+   "label": "[17]",
+   "fields": {
+    "first_author": "Alimzhanova",
+    "year": "2022",
+    "title": "Food Chem-x"
+   },
+   "text": "［１７］ Ａｌｉｍｚｈａｎｏｖａ Ｍ， Ｍａｍｅｄｏｖａ Ｍ， Ａｓｈｉｍｕｌｙ Ｋ， ｅｔ ａｌ． Ｆｏｏｄ Ｃｈｅｍ⁃ｘ， ２０２２， １４： ３４５",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      459.97,
+      491.95,
+      489.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "b18",
+   "block": "b1",
+   "label": "[18]",
+   "fields": {
+    "first_author": "Xu",
+    "year": "2023",
+    "title": "Chem Eng J"
+   },
+   "text": "［１８］ Ｘｕ Ｓ， Ｌｉｕ Ｈ， Ｃｈｅｎ Ｃ， ｅｔ ａｌ． Ｃｈｅｍ Ｅｎｇ Ｊ， ２０２３， ４５１： ５６９",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      481.71,
+      482.99,
+      500.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "b19",
+   "block": "b1",
+   "label": "[19]",
+   "fields": {
+    "first_author": "Hasani",
+    "year": "2022",
+    "title": "Mikrochim Acta"
+   },
+   "text": "［１９］ Ｈａｓａｎｉ Ｆ， Ｒａｏｏｆ Ｊ Ｂ， Ｇｈａｎｉ Ｍ， ｅｔ ａｌ． Ｍｉｋｒｏｃｈｉｍ Ａｃｔａ， ２０２２， １８９（１１）： ４３２",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      492.57,
+      492.11,
+      521.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "b20",
+   "block": "b1",
+   "label": "[20]",
+   "fields": {
+    "first_author": "Han",
+    "year": "2023",
+    "title": "Food Chem"
+   },
+   "text": "［２０］ Ｈａｎ Ｈ， Ｄｉｎｇ Ｓ， Ｇｅｎｇ Ｙ， ｅｔ ａｌ． Ｆｏｏｄ Ｃｈｅｍ， ２０２３， ４０３： １３４３１０",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      514.31,
+      492.11,
+      543.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "b21",
+   "block": "b1",
+   "label": "[21]",
+   "fields": {
+    "first_author": "Yang",
+    "year": "2021",
+    "title": "Res Chem Intermed"
+   },
+   "text": "［２１］ Ｙａｎｇ Ｚ， Ｇｕｏ Ｚ， Ｚｈａｎｇ Ｊ， ｅｔ ａｌ． Ｒｅｓ Ｃｈｅｍ Ｉｎｔｅｒｍｅｄ， ２０２１， ４７（１）： ３２５",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      536.05,
+      492.11,
+      565.28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "b22",
+   "block": "b1",
+   "label": "[22]",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2020",
+    "title": "Chem Eng J"
+   },
+   "text": "［２２］ Ｚｈａｎｇ Ｊ， Ｈｕ Ｙ， Ｑｉｎ Ｊ， ｅｔ ａｌ． Ｃｈｅｍ Ｅｎｇ Ｊ， ２０２０， ３８５： １２３８１４",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      557.78,
+      492.01,
+      576.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "b23",
+   "block": "b1",
+   "label": "[23]",
+   "fields": {
+    "first_author": "Dong",
+    "year": "2020",
+    "title": "Adv Funct Mater"
+   },
+   "text": "［２３］ Ｄｏｎｇ Ｍ， Ｗａｎｇ Ｘ， Ｗｕ Ｃ， ｅｔ ａｌ． Ａｄｖ Ｆｕｎｃｔ Ｍａｔｅｒ， ２０２０， ３０ （７）： １９０８５１９",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      568.65,
+      492.01,
+      597.89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "b24",
+   "block": "b1",
+   "label": "[24]",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2021",
+    "title": "Chem-Asian J"
+   },
+   "text": "［２４］ Ｚｈａｎｇ Ｈ， Ｚｈａｎ Ｇ， Ｌｉｕ Ｚ， ｅｔ ａｌ． Ｃｈｅｍ⁃Ａｓｉａｎ Ｊ， ２０２１， １６ （１１）： １４９９",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      590.39,
+      492.01,
+      619.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "b25",
+   "block": "b1",
+   "label": "[25]",
+   "fields": {
+    "first_author": "Raza",
+    "year": "2019",
+    "title": "TrAC-Trends Anal Chem"
+   },
+   "text": "［２５］ Ｒａｚａ Ｗ， Ｋｕｋｋａｒ Ｄ， Ｓａｕｌａｔ Ｈ， ｅｔ ａｌ． ＴｒＡＣ⁃Ｔｒｅｎｄｓ Ａｎａｌ Ｃｈｅｍ， ２０１９， １２０： １１５６５４",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      612.12,
+      491.83,
+      641.36
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "b26",
+   "block": "b1",
+   "label": "[26]",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2014",
+    "title": "J Am Chem Soc"
+   },
+   "text": "［２６］ Ｚｈａｎｇ Ｗ， Ｈｕ Ｙ， Ｇｅ Ｊ， ｅｔ ａｌ． Ｊ Ａｍ Ｃｈｅｍ Ｓｏｃ， ２０１４， １３６ （４９）： １６９７８",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      633.86,
+      492.01,
+      663.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "b27",
+   "block": "b1",
+   "label": "[27]",
+   "fields": {
+    "first_author": "Chen",
+    "year": "2019",
+    "title": "Angew Chem Int Ed"
+   },
+   "text": "［２７］ Ｃｈｅｎ Ｋ， Ｗｕ Ｃ． Ａｎｇｅｗ Ｃｈｅｍ Ｉｎｔ Ｅｄ， ２０１９， ５８（２４）： ８１１９",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      655.59,
+      482.6,
+      673.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "b28",
+   "block": "b1",
+   "label": "[28]",
+   "fields": {
+    "first_author": "Reyes-Garces",
+    "year": "2018",
+    "title": "Anal Chem"
+   },
+   "text": "［２８］ Ｒｅｙｅｓ⁃Ｇａｒｃｅｓ Ｎ， Ｇｉｏｎｆｒｉｄｄｏ Ｅ， Ｇｏｍｅｚ⁃Ｒｉｏｓ Ｇ Ａ， ｅｔ ａｌ． Ａｎａｌ Ｃｈｅｍ， ２０１８， ９０（１）： ３０２",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      666.46,
+      491.83,
+      695.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "b29",
+   "block": "b1",
+   "label": "[29]",
+   "fields": {
+    "first_author": "Shi",
+    "year": "2015",
+    "title": "Adv Funct Mater"
+   },
+   "text": "［２９］ Ｓｈｉ Ｌ， Ｗａｎｇ Ｔ， Ｚｈａｎｇ Ｈ， ｅｔ ａｌ． Ａｄｖ Ｆｕｎｃｔ Ｍａｔｅｒ， ２０１５， ２５ （３３）： ５３６０",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      261.46,
+      688.2,
+      492.01,
+      717.43
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "１",
+   "core": {
+    "text": "１",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       81.36,
+       488.16,
+       84.32,
+       502.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       81.36,
+       488.16,
+       84.32,
+       502.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      81.36,
+      488.16,
+      84.32,
+      502.17
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "２",
+   "core": {
+    "text": "２",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       87.28,
+       488.16,
+       90.24,
+       502.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "２",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       87.28,
+       488.16,
+       90.24,
+       502.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      87.28,
+      488.16,
+      90.24,
+      502.17
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "３－５",
+   "core": {
+    "text": "３－５",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       182.76,
+       503.4,
+       192.51,
+       517.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "３－５",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       182.76,
+       503.4,
+       192.51,
+       517.7
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      182.76,
+      503.4,
+      192.51,
+      517.7
+     ]
+    }
+   ],
+   "targets": [
+    "r3",
+    "r4",
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "６",
+   "core": {
+    "text": "６",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       150.74,
+       550.75,
+       153.7,
+       564.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "６",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       150.74,
+       550.75,
+       153.7,
+       564.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      150.74,
+      550.75,
+      153.7,
+      564.76
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "７－９",
+   "core": {
+    "text": "７－９",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       151.13,
+       581.71,
+       160.88,
+       596.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "７－９",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       151.13,
+       581.71,
+       160.88,
+       596.0
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      151.13,
+      581.71,
+      160.88,
+      596.0
+     ]
+    }
+   ],
+   "targets": [
+    "r7",
+    "r8",
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "１０",
+   "core": {
+    "text": "１０",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       353.64,
+       456.82,
+       359.51,
+       470.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１０",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       353.64,
+       456.82,
+       359.51,
+       470.83
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      353.64,
+      456.82,
+      359.51,
+      470.83
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "１１",
+   "core": {
+    "text": "１１",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       441.17,
+       488.07,
+       447.04,
+       502.07
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１１",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       441.17,
+       488.07,
+       447.04,
+       502.07
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      441.17,
+      488.07,
+      447.04,
+      502.07
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "１２",
+   "core": {
+    "text": "１２",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       319.97,
+       535.13,
+       325.84,
+       549.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１２",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       319.97,
+       535.13,
+       325.84,
+       549.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      319.97,
+      535.13,
+      325.84,
+      549.13
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "１３",
+   "core": {
+    "text": "１３",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       275.62,
+       550.75,
+       281.49,
+       564.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１３",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       275.62,
+       550.75,
+       281.49,
+       564.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      275.62,
+      550.75,
+      281.49,
+      564.76
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "１４",
+   "core": {
+    "text": "１４",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       341.12,
+       550.75,
+       346.99,
+       564.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１４",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       341.12,
+       550.75,
+       346.99,
+       564.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      341.12,
+      550.75,
+      346.99,
+      564.76
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "１５",
+   "core": {
+    "text": "１５",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       396.63,
+       550.75,
+       402.5,
+       564.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１５",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       396.63,
+       550.75,
+       402.5,
+       564.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      396.63,
+      550.75,
+      402.5,
+      564.76
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "１６",
+   "core": {
+    "text": "１６",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       464.07,
+       550.75,
+       469.94,
+       564.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１６",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       464.07,
+       550.75,
+       469.94,
+       564.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      464.07,
+      550.75,
+      469.94,
+      564.76
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "１７",
+   "core": {
+    "text": "１７",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       275.62,
+       566.38,
+       281.49,
+       580.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１７",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       275.62,
+       566.38,
+       281.49,
+       580.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      275.62,
+      566.38,
+      281.49,
+      580.38
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "１８",
+   "core": {
+    "text": "１８",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       376.05,
+       566.38,
+       381.93,
+       580.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１８",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       376.05,
+       566.38,
+       381.93,
+       580.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      376.05,
+      566.38,
+      381.93,
+      580.38
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "１９",
+   "core": {
+    "text": "１９",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       384.89,
+       566.38,
+       390.76,
+       580.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "１９",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       384.89,
+       566.38,
+       390.76,
+       580.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      384.89,
+      566.38,
+      390.76,
+      580.38
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "２０",
+   "core": {
+    "text": "２０",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       444.66,
+       613.34,
+       450.53,
+       627.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "２０",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       444.66,
+       613.34,
+       450.53,
+       627.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      444.66,
+      613.34,
+      450.53,
+      627.35
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "２１－２４",
+   "core": {
+    "text": "２１－２４",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       154.82,
+       63.73,
+       170.39,
+       78.03
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "２１－２４",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       154.82,
+       63.73,
+       170.39,
+       78.03
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      154.82,
+      63.73,
+      170.39,
+      78.03
+     ]
+    }
+   ],
+   "targets": [
+    "r21",
+    "r22",
+    "r23",
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "２５－２７",
+   "core": {
+    "text": "２５－２７",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       152.97,
+       110.89,
+       168.55,
+       125.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "２５－２７",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       152.97,
+       110.89,
+       168.55,
+       125.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      152.97,
+      110.89,
+      168.55,
+      125.19
+     ]
+    }
+   ],
+   "targets": [
+    "r25",
+    "r26",
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "２８",
+   "core": {
+    "text": "２８",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       34.59,
+       174.06,
+       40.46,
+       188.07
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "２８",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       34.59,
+       174.06,
+       40.46,
+       188.07
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      34.59,
+      174.06,
+      40.46,
+      188.07
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "２９",
+   "core": {
+    "text": "２９",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       196.44,
+       441.82,
+       206.73,
+       466.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "２９",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       196.44,
+       441.82,
+       206.73,
+       466.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      196.44,
+      441.82,
+      206.73,
+      466.16
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "1 实验部分",
+   "level": 1,
+   "page": 2,
+   "y": 415.9,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.65,
+      415.9,
+      75.83,
+      434.31
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.1 仪器、试剂与材料",
+   "level": 2,
+   "page": 2,
+   "y": 440.92,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.65,
+      440.92,
+      112.31,
+      457.09
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2 样品采集",
+   "level": 2,
+   "page": 2,
+   "y": 47.93,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.17,
+      47.93,
+      327.15,
+      63.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3 仪器条件",
+   "level": 2,
+   "page": 2,
+   "y": 251.99,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.17,
+      251.99,
+      327.15,
+      267.99
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.4 g-C3N4/UiO-66材料的合成",
+   "level": 2,
+   "page": 2,
+   "y": 408.8,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.17,
+      408.8,
+      317.69,
+      425.9
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      318.17,
+      408.8,
+      411.47,
+      424.8
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.5 固相微萃取纤维的制备",
+   "level": 2,
+   "page": 2,
+   "y": 659.54,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.17,
+      659.54,
+      390.03,
+      675.54
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.6 固相微萃取实验",
+   "level": 2,
+   "page": 3,
+   "y": 173.69,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      9.65,
+      173.69,
+      107.07,
+      189.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2 结果与讨论",
+   "level": 1,
+   "page": 3,
+   "y": 368.74,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      9.65,
+      368.74,
+      87.86,
+      387.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.1 g-C3N4/UiO-66材料的表征",
+   "level": 2,
+   "page": 3,
+   "y": 393.76,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      9.65,
+      393.76,
+      66.17,
+      410.86
+     ]
+    },
+    {
+     "page": 3,
+     "box": [
+      66.66,
+      393.76,
+      159.96,
+      409.76
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.2 萃取条件优化",
+   "level": 2,
+   "page": 3,
+   "y": 692.05,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      261.17,
+      692.05,
+      348.11,
+      708.04
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.3 萃取纤维的稳定性",
+   "level": 2,
+   "page": 4,
+   "y": 366.2,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      261.17,
+      366.2,
+      369.07,
+      382.2
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.4 g-C3N4/UiO-66涂层纤维与商品化纤维的对比",
+   "level": 2,
+   "page": 5,
+   "y": 47.93,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      261.17,
+      47.93,
+      317.11,
+      65.03
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      317.5,
+      47.93,
+      490.07,
+      63.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.5 萃取机理探讨",
+   "level": 2,
+   "page": 5,
+   "y": 173.69,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      261.17,
+      173.69,
+      348.11,
+      189.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.6 方法学评价",
+   "level": 2,
+   "page": 5,
+   "y": 362.32,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      261.17,
+      362.32,
+      337.63,
+      378.32
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.6.1 相关系数、检出限和定量限",
+   "level": 3,
+   "page": 5,
+   "y": 378.04,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      261.17,
+      378.04,
+      414.09,
+      394.42
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.6.2 精密度",
+   "level": 3,
+   "page": 5,
+   "y": 519.52,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      261.17,
+      519.52,
+      325.02,
+      535.51
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.7 实际样品分析及方法准确度",
+   "level": 2,
+   "page": 5,
+   "y": 613.84,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      261.17,
+      613.84,
+      410.99,
+      629.83
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3 结论",
+   "level": 1,
+   "page": 6,
+   "y": 368.06,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.65,
+      368.06,
+      50.89,
+      386.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "参考文献:",
+   "level": 1,
+   "page": 6,
+   "y": 516.35,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.94,
+      516.35,
+      50.79,
+      528.44
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

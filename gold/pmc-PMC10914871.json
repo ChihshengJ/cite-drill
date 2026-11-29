@@ -1,0 +1,1369 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10914871",
+ "pages": [
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "04fb68ac4cd25a361e452bd1cb601bec6f056ecd9a768bfae4de3e1462aefc99",
+   "pdf": "f6cec581b1a14c80a0c6f4513e3baf6f1f2732c6466ed14a9936cb615ff7c972"
+  }
+ },
+ "metadata": {
+  "title": "Diagnose- und Aufnahmezentrum",
+  "authors": [
+   "Urs Braun",
+   "Oliver Hennig",
+   "Johanna Forstner",
+   "Sarah Gerhardt",
+   "Mirjam Deffaa",
+   "DAZ-Team (die Mitglieder sind am Beitragsende aufgelistet)",
+   "Dusan Hirjak",
+   "Michael Deuschle",
+   "Anne Koopmann",
+   "Christian Wisch",
+   "Melanie Fritz",
+   "Gabriele Ende",
+   "Heike Tost",
+   "Peter Schöfer",
+   "Stefan Bischoff",
+   "Matthias Janta",
+   "Falk Kiefer",
+   "Christian Schmahl",
+   "Tobias Banaschewski",
+   "Andreas Meyer-Lindenberg"
+  ],
+  "doi": "10.1007/s00115-024-01609-5",
+  "arxiv": null,
+  "lang": "de",
+  "journal": "Der Nervenarzt"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "Literatur",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      395.17,
+      662.67,
+      543.52,
+      732.35
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      64.99,
+      204.15,
+      448.46
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Amador",
+    "title": "Awareness of illness in schizophrenia and schizoaffective and mood disorders",
+    "year": "1994"
+   },
+   "text": "1. Amador XF, Flaum M, Andreasen NC et al (1994) Awareness of illness in schizophrenia and schizoaffective and mood disorders. Arch Gen Psychiatry51:826–836",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      395.17,
+      662.67,
+      541.5,
+      696.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Anderson-Schmidt",
+    "title": "The “DGPPN-Cohort”: a national collaboration initiative by the German Association for Psychiatry and Psychotherapy (DGPPN) for establishing a large-scale cohort of psychiatric patients",
+    "year": "2013"
+   },
+   "text": "2. Anderson-Schmidt H, Adler L, Aly C et al (2013) The “DGPPN-Cohort”: a national collaboration initiative by the German Associationfor Psychiatry and Psychotherapy (DGPPN) for establishing a large-scale cohort of psychiatric patients. Eur ArchPsychiatry ClinNeurosci263:695–701",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      395.17,
+      698.55,
+      543.52,
+      732.35
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      62.42,
+      64.99,
+      199.33,
+      80.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Cheng",
+    "title": "REDCap on FHIR: clinical data Interoperability services",
+    "year": "2021"
+   },
+   "text": "3. Cheng AC, Duda SN, Taylor R et al (2021) REDCap on FHIR: clinical data Interoperability services. J BiomedInform121:103871",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      82.95,
+      201.78,
+      107.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Dwyer",
+    "title": "Machine learning approaches for clinical psychology and psychiatry",
+    "year": "2018"
+   },
+   "text": "4. Dwyer DB, Falkai P, Koutsouleris N (2018) Machine learning approaches for clinical psychology and psychiatry. Annu Rev ClinPsychol14:91–118",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      109.83,
+      203.44,
+      134.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Gehring",
+    "title": "German medical informatics initiative: unlocking data for research and fealth care",
+    "year": "2018"
+   },
+   "text": "5. Gehring S, Eulenfeld R (2018) German medical informatics initiative: unlocking data for research andfealth care.Methods InfMed57:e46–e49",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      136.63,
+      201.91,
+      161.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Greulich",
+    "title": "An open-source, standard-compliant, and mobile electronic data capture system for medical research (OpenEDC): design and evaluation study",
+    "year": "2021"
+   },
+   "text": "6. Greulich L, Hegselmann S, Dugas M (2021) An open-source, standard-compliant, and mobile electronic data capture system for medical research (OpenEDC): design and evaluation study. JMIRMedInform9:e29176",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      163.71,
+      203.31,
+      206.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Kalman",
+    "title": "Biobanking in everyday clinical practice in psychiatry-the Munich mental health biobank",
+    "year": "2022"
+   },
+   "text": "7. Kalman JL, Burkhardt G, Adorjan K et al (2022) Biobanking in everyday clinical practice in psychiatry-the Munich mental health biobank. FrontPsychiatry13:934640",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      208.47,
+      199.28,
+      242.27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Kohler",
+    "title": "Innovative outpatient models",
+    "year": "2020"
+   },
+   "text": "8. KohlerS, Roth-Sackenheim C,NavarroUrena Aetal (2020) Innovative outpatient models. Nervenarzt 91:1003–1016",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      244.35,
+      204.03,
+      269.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Lysaker",
+    "title": "Impaired insight in schizophrenia: impact on patient-reported and physician-reported outcome measures in a randomized controlled trial",
+    "year": "2022"
+   },
+   "text": "9. Lysaker PH, Weiden PJ, Sun X et al (2022) Impaired insight in schizophrenia: impact on patient-reportedandphysician-reportedoutcome measures in a randomized controlled trial. BBMC Psychiatry22:574",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      271.23,
+      204.15,
+      314.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Meyer-Lindenberg",
+    "title": "The future German center for mental health (Deutsches Zentrum für Psychische Gesundheit): a model for the co-creation of a national translational research structure",
+    "year": "2023"
+   },
+   "text": "10. Meyer-Lindenberg A, Falkai P, Fallgatter AJ et al (2023) Thefuture German centerformental health (Deutsches Zentrum für Psychische Gesundheit): a model for the co-creation of a national translational research structure. Nat Ment Health 1:153–156",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      316.1,
+      204.02,
+      367.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Ofelein",
+    "title": "Designing a framework of components to support patient engagement in research",
+    "year": "2019"
+   },
+   "text": "11. Ofelein M, Reichold M, Maier C et al (2019) Designing a framework of components to support patient engagement in research. Stud Health Technol Inform267:20–27",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      369.79,
+      203.68,
+      403.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Zenker",
+    "title": "Data protection-compliant broad consent for secondary use of health care data and human biosamples for (bio)medical research: towards a new German national standard",
+    "year": "2022"
+   },
+   "text": "12. Zenker S, Strech D, Ihrig K et al (2022) Data protection-compliantbroadconsentforsecondary use of health care data and human biosamples for (bio)medical research: towards a new German national standard. J BiomedInform131:104096",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      405.74,
+      203.87,
+      448.46
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       188.53,
+       281.84,
+       193.05,
+       290.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       188.53,
+       281.84,
+       193.05,
+       290.48
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      185.88,
+      281.84,
+      195.71,
+      290.48
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       127.45,
+       640.52,
+       131.97,
+       649.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       127.45,
+       640.52,
+       131.97,
+       649.15
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      124.8,
+      640.52,
+      134.63,
+      649.15
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       107.29,
+       688.28,
+       111.81,
+       696.92
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       107.29,
+       688.28,
+       111.81,
+       696.92
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      104.7,
+      688.28,
+      114.47,
+      696.92
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       346.33,
+       245.96,
+       350.85,
+       254.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       346.33,
+       245.96,
+       350.85,
+       254.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      343.69,
+      245.96,
+      353.51,
+      254.6
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[12]",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       235.81,
+       425.25,
+       244.89,
+       433.89
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       235.81,
+       425.25,
+       244.89,
+       433.89
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      233.17,
+      425.25,
+      247.55,
+      433.89
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       360.61,
+       509.01,
+       369.69,
+       517.65
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       360.61,
+       509.01,
+       369.69,
+       517.65
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      357.95,
+      509.01,
+      372.35,
+      517.65
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       223.82,
+       556.76,
+       228.33,
+       565.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       223.82,
+       556.76,
+       228.33,
+       565.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      221.18,
+      556.76,
+      230.99,
+      565.39
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       440.17,
+       688.28,
+       444.69,
+       696.92
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       440.17,
+       688.28,
+       444.69,
+       696.92
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      437.54,
+      688.28,
+      447.35,
+      696.92
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       524.53,
+       162.32,
+       529.05,
+       170.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       524.53,
+       162.32,
+       529.05,
+       170.96
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      521.91,
+      162.32,
+      529.05,
+      170.96
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       535.21,
+       162.32,
+       539.73,
+       170.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       535.21,
+       162.32,
+       539.73,
+       170.96
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      535.21,
+      162.32,
+      539.73,
+      170.96
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       502.57,
+       281.85,
+       511.65,
+       290.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       502.57,
+       281.85,
+       511.65,
+       290.49
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      499.94,
+      281.85,
+      514.31,
+      290.49
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       470.77,
+       377.49,
+       475.29,
+       386.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       470.77,
+       377.49,
+       475.29,
+       386.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      468.13,
+      377.49,
+      475.29,
+      386.13
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       479.77,
+       377.49,
+       484.29,
+       386.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       479.77,
+       377.49,
+       484.29,
+       386.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      479.77,
+      377.49,
+      484.29,
+      386.13
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Hintergrund und Fragestellung",
+   "level": 1,
+   "page": 1,
+   "y": 67.53,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.01,
+      67.53,
+      187.63,
+      77.54
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Klinischer Nutzen",
+   "level": 2,
+   "page": 1,
+   "y": 91.41,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.01,
+      91.41,
+      124.4,
+      101.42
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Wissenschaftlicher Nutzen",
+   "level": 2,
+   "page": 1,
+   "y": 545.62,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.01,
+      545.62,
+      161.88,
+      555.74
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Studiendesign und Untersuchungsmethoden",
+   "level": 1,
+   "page": 1,
+   "y": 593.61,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      593.61,
+      346.06,
+      615.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Diagnose- und Aufnahmezentrum (DAZ) am ZI Mannheim",
+   "level": 2,
+   "page": 1,
+   "y": 629.38,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      629.38,
+      365.39,
+      651.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Eine einheitliche Anlaufstelle",
+   "level": 2,
+   "page": 1,
+   "y": 677.14,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      677.14,
+      512.68,
+      687.26
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Psychometrische, apparative und physiologische Diagnostik",
+   "level": 2,
+   "page": 2,
+   "y": 665.37,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.01,
+      665.37,
+      190.86,
+      687.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Aufsuchende Diagnostik",
+   "level": 2,
+   "page": 3,
+   "y": 402.22,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      221.18,
+      402.22,
+      324.08,
+      412.34
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ergebnisse",
+   "level": 1,
+   "page": 3,
+   "y": 653.37,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      221.18,
+      653.37,
+      268.91,
+      663.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Beschreibung der Stichprobe",
+   "level": 2,
+   "page": 3,
+   "y": 187.05,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      391.21,
+      187.05,
+      513.46,
+      197.06
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Akzeptanz des neu etablierten Prozesses",
+   "level": 2,
+   "page": 4,
+   "y": 677.25,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      221.18,
+      677.25,
+      350.28,
+      699.26
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Diskussion",
+   "level": 1,
+   "page": 4,
+   "y": 246.93,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      391.21,
+      246.93,
+      438.31,
+      256.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Nächste Schritte",
+   "level": 2,
+   "page": 5,
+   "y": 438.21,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      391.21,
+      438.21,
+      459.93,
+      448.22
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Fazit für die Praxis",
+   "level": 1,
+   "page": 6,
+   "y": 463.77,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      56.65,
+      463.77,
+      118.49,
+      471.59
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Einhaltung ethischer Richtlinien",
+   "level": 1,
+   "page": 6,
+   "y": 605.49,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      221.18,
+      605.49,
+      362.11,
+      615.5
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Literatur",
+   "level": 1,
+   "page": 6,
+   "y": 641.38,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      391.21,
+      641.38,
+      429.18,
+      651.38
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

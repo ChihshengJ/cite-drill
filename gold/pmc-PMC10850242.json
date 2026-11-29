@@ -1,0 +1,3204 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10850242",
+ "pages": [
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "ddd2657596635a251cd7486e79b7d8713f02d5e617b8e17140626f2386cdfb76",
+   "pdf": "b73d0c01fb72b5531ae955204100ceebabf57b33a09e6f49b78683e0f2c73d7e"
+  }
+ },
+ "metadata": {
+  "title": "Analyse zur Häufigkeit einer gerinnungshemmenden Medikation bei Patientinnen mit kognitiven Störungen und zerebraler Amyloidangiopathie (CAA)",
+  "authors": [
+   "R. Haußmann",
+   "P. Homeyer",
+   "M. Haußmann",
+   "C. Sauer",
+   "J. Linn",
+   "M. Donix",
+   "M. Brandt",
+   "V. Puetz"
+  ],
+  "doi": "10.1007/s00115-023-01547-8",
+  "arxiv": null,
+  "lang": "de",
+  "journal": "Der Nervenarzt"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "Literatur",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      395.17,
+      710.55,
+      540.69,
+      726.26
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      65.07,
+      544.59,
+      726.37
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Rother",
+    "title": "Stroke and intracerebral hemorrhage under anticoagulation or platelet inhibition—when should treatment be restarted and how?",
+    "year": "2020"
+   },
+   "text": "1. Rother J (2020) Stroke and intracerebral hemor\u0002rhage under anticoagulation or platelet inhibi\u0002 tion—when should treatment be restarted and how? Internist61(4):424–430",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      395.17,
+      710.55,
+      540.69,
+      726.26
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      62.42,
+      65.07,
+      200.21,
+      80.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Haussmann",
+    "title": "Intracerebral hemorrhage under platelet inhibition and oral anticoagulation in patients with cerebral amyloid angiopathy",
+    "year": "2022"
+   },
+   "text": "2. Haussmann R et al (2022) Intracerebral hem\u0002orrhage under platelet inhibition and oral anticoagulation in patients with cerebral amyloid angiopathy.Nervenarzt93(6):599–604",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      54.98,
+      82.95,
+      202.37,
+      116.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Cannistraro",
+    "title": "The clinical dilemma of anticoagulation use in patients with cerebral amyloid angiopathy and atrial fibrillation",
+    "year": "2018"
+   },
+   "text": "3. Cannistraro RJ, Meschia JF (2018) The clinical dilemma of anticoagulation use in patients with cerebral amyloid angiopathy and atrial fibrillation. Curr Cardiol Rep20(11):106",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      54.98,
+      118.83,
+      203.5,
+      152.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Kase",
+    "title": "Lobar intracerebral hematomas: clinical and CT analysis of 22 cases",
+    "year": "1982"
+   },
+   "text": "4. Kase CS et al (1982) Lobar intracerebral hemato\u0002mas: clinical and CTanalysisof22 cases.Neurology 32(10):1146–1150",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      54.98,
+      154.71,
+      203.6,
+      179.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Massaro",
+    "title": "Clinical discriminators of lobar and deep hemorrhages: the Stroke Data Bank",
+    "year": "1991"
+   },
+   "text": "5. Massaro AR et al (1991) Clinical discriminators of lobar and deep hemorrhages: the Stroke Data Bank.Neurology41(12):1881–1885",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      54.98,
+      181.51,
+      201.67,
+      206.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Biffi",
+    "title": "Aspirin and recurrent intracerebral hemorrhage in cerebral amyloid angiopathy",
+    "year": "2010"
+   },
+   "text": "6. Biffi A et al (2010) Aspirin and recurrent intracere\u0002bral hemorrhage in cerebral amyloid angiopathy. Neurology75(8):693–698",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      54.98,
+      208.39,
+      202.52,
+      233.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Vernooij",
+    "title": "Use of antithrombotic drugs and the presence of cerebral microbleeds: the Rotterdam Scan Study",
+    "year": "2009"
+   },
+   "text": "7. Vernooij MW et al (2009) Use of antithrombotic drugs and the presence of cerebral micro\u0002bleeds: the Rotterdam Scan Study. Arch Neurol 66(6):714–720",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      54.98,
+      235.27,
+      199.97,
+      269.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Ponamgi",
+    "title": "High mortality rates among patients with non-traumatic Intracerebral hemorrhage and atrial fibrillation on antithrombotic therapy are independent of the presence of cerebral Amyloid Angiopathy: insights from a population-based study",
+    "year": "2020"
+   },
+   "text": "8. Ponamgi SP et al (2020) High mortality rates among patients with non-traumatic Intracerebral hemorrhage and atrial fibrillation on antithrom\u0002botic therapy are independent of the presence of cerebral Amyloid Angiopathy: insights from a population-based study. J Am Heart Assoc 9(15):e16893",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      54.98,
+      271.23,
+      202.51,
+      331.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Rosand",
+    "title": "Warfarin-associated hemorrhage and cerebral amyloid angiopathy: a genetic and pathologic study",
+    "year": "2000"
+   },
+   "text": "9. Rosand J et al (2000) Warfarin-associated hemor\u0002rhage and cerebral amyloid angiopathy: a genetic and pathologic study.Neurology55(7):947–951",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      54.98,
+      333.91,
+      202.74,
+      358.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Ward",
+    "title": "Utility of HAS-BLED and CHA(2)DS(2)-VAsc scores among patients with atrial fibrillation and imaging evidence of cerebral amyloid angiopathy",
+    "year": "2020"
+   },
+   "text": "10. Ward R et al (2020) Utility of HAS-BLED and CHA(2)DS(2)-VAsc scores among patients with atrial fibrillation and imaging evidence of ce\u0002rebral amyloid angiopathy. Mayo Clin Proc 95(10):2090–2098",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      360.79,
+      198.24,
+      403.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Hart",
+    "title": "Oral anticoagulants and intracranial hemorrhage. Facts and hypotheses",
+    "year": "1995"
+   },
+   "text": "11. Hart RG, Boop BS, Anderson DC (1995) Oral anticoagulants andintracranial hemorrhage. Facts and hypotheses. Stroke26(8):1471–1477",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      405.74,
+      204.08,
+      430.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Schrag",
+    "title": "Left atrial appendage closure for patients with cerebral amyloid angiopathy and atrial fibrillation: the LAA-CAA cohort",
+    "year": "2021"
+   },
+   "text": "12. Schrag M et al(2021) Left atrial appendage closure for patients with cerebral amyloid angiopathy and atrialfibrillation: theLAA-CAAcohort.TranslStroke Res12(2):259–265",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      432.55,
+      204.11,
+      466.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "January",
+    "title": "2014 AHA/ACC/HRS guideline for the management of patients with atrial fibrillation: a report of the American college of cardiology/American heart association task force on practice guidelines and the heart rhythm society",
+    "year": "2014"
+   },
+   "text": "13. January CT et al (2014) 2014 AHA/ACC/HRS guideline for the management of patients with atrial fibrillation: a report of the American college of cardiology/American heart association task force on practice guidelines and the heart rhythm society. JAm Coll Cardiol64(21):e1–e76",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      468.5,
+      203.08,
+      520.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "label": "14.",
+   "fields": {
+    "first_author": "Reddy",
+    "title": "5-year outcomes after left atrial appendage closure: from the PREVAIL and PROTECT AF trials",
+    "year": "2017"
+   },
+   "text": "14. Reddy VY et al (2017) 5-year outcomes after left atrial appendage closure: from the PREVAIL and PROTECT AF trials. J Am Coll Cardiol 70(24):2964–2975",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      522.19,
+      199.97,
+      556.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "label": "15.",
+   "fields": {
+    "first_author": "Sahay",
+    "title": "Efficacy and safety of left atrial appendage closure versus medical treatment in atrial fibrillation: a network meta-analysis from randomised trials",
+    "year": "2017"
+   },
+   "text": "15. Sahay S et al (2017) Efficacy and safety of left atrial appendage closure versus medical treatment in atrial fibrillation: a network meta-analysis from randomised trials.Heart103(2):139–147",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      558.06,
+      202.95,
+      591.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Banerjee",
+    "title": "Cognitive impairment before Intracerebral hemorrhage is associated with cerebral amyloid angiopathy",
+    "year": "2018"
+   },
+   "text": "16. Banerjee G et al (2018) Cognitive impairment beforeIntracerebralhemorrhageisassociatedwith cerebral amyloidangiopathy. Stroke49(1):40–45",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      594.02,
+      204.27,
+      618.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "label": "17.",
+   "fields": {
+    "first_author": "Smith",
+    "title": "Cerebral amyloid angiopathy-related transient focal neurologic episodes",
+    "year": "2021"
+   },
+   "text": "17. Smith EEetal(2021) Cerebral amyloidangiopathy\u0002related transient focal neurologic episodes. Neurology97(5):231–238",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      620.9,
+      203.46,
+      645.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Haller",
+    "title": "Cerebral microbleeds: imaging and clinical significance",
+    "year": "2018"
+   },
+   "text": "18. Haller S et al(2018) Cerebral microbleeds: imaging and clinical significance. Radiology287(1):11–28",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      647.78,
+      203.62,
+      663.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "label": "19.",
+   "fields": {
+    "first_author": "Abdulrab",
+    "title": "Subjective Memory Impairment. A review of its definitions indicates the need for a comprehensive set of standardised and validated criteria",
+    "year": "2008"
+   },
+   "text": "19. Abdulrab K, Heun R (2008) Subjective Memory Impairment.A reviewofitsdefinitionsindicates the need for a comprehensive set of standardised and validated criteria. EurPsychiatry23(5):321–330",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      665.78,
+      204.51,
+      699.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Jessen",
+    "title": "The characterisation of subjective cognitive decline",
+    "year": "2020"
+   },
+   "text": "20. Jessen F et al (2020) The characterisation of subjective cognitive decline. Lancet Neurol 19(3):271–278",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.37,
+      701.58,
+      196.63,
+      726.37
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Albert",
+    "title": "The diagnosis of mild cognitive impairment due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease",
+    "year": "2011"
+   },
+   "text": "21. Albert MS et al (2011) The diagnosis of mild cognitive impairment due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. AlzheimersDement7(3):270–279",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.54,
+      459.43,
+      372.61,
+      511.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "label": "22.",
+   "fields": {
+    "first_author": "Petersen",
+    "title": "Mild cognitive impairment as a diagnostic entity",
+    "year": "2004"
+   },
+   "text": "22. Petersen RC (2004) Mild cognitive impairment as a diagnosticentity. JInternMed256(3):183–194",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.54,
+      513.39,
+      371.73,
+      529.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "label": "23.",
+   "fields": {
+    "first_author": "McKhann",
+    "title": "Clinical diagnosis of Alzheimer’s disease: report of the NINCDS-ADRDA Work Group under the auspices of Department of Health and Human Services Task Force on Alzheimer’s Disease",
+    "year": "1984"
+   },
+   "text": "23. McKhann G et al (1984) Clinical diagnosis of Alzheimer’s disease: report of the NINCDS-ADRDA Work Group under the auspices of Department of Health and Human Services Task Force on Alzheimer’sDisease.Neurology34(7):939–944",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.54,
+      531.19,
+      373.01,
+      574.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "label": "24.",
+   "fields": {
+    "first_author": "Sachdev",
+    "title": "Diagnostic criteria for vascular cognitive disorders: a VASCOG statement",
+    "year": "2014"
+   },
+   "text": "24. Sachdev P et al (2014) Diagnostic criteria for vascular cognitive disorders: a VASCOG statement. AlzheimerDis AssocDisord28(3):206–218",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.54,
+      576.07,
+      373.8,
+      600.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "label": "25.",
+   "fields": {},
+   "text": "25. Jessen F, Spottke A (2016) S3-Leitline „Demen\u0002zen“. Deutsche Gesellschaft für Psychiatrieund Psychotherapie, Psychosomatik und Nervenheil\u0002kunde (DGPPN). https://register.awmf.org/assets/ guidelines/038-013l_S3-Demenzen-2016-07. pdf.Zugegriffen:17.04.2023",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.54,
+      603.03,
+      373.27,
+      654.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "label": "26.",
+   "fields": {
+    "first_author": "Greenberg",
+    "title": "Diagnosis of cerebral amyloid angiopathy: evolution of the boston criteria",
+    "year": "2018"
+   },
+   "text": "26. Greenberg SM, Charidimou A (2018) Diagnosis of cerebral amyloid angiopathy: evolution of the boston criteria. Stroke49(2):491–497",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.54,
+      656.79,
+      371.38,
+      681.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "label": "27.",
+   "fields": {
+    "first_author": "Knudsen",
+    "title": "Clinical diagnosis of cerebral amyloid angiopathy: validation of the Boston criteria",
+    "year": "2001"
+   },
+   "text": "27. Knudsen KA et al (2001) Clinical diagnosis of cerebral amyloid angiopathy: validation of the Boston criteria.Neurology56(4):537–539",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.54,
+      683.59,
+      368.71,
+      708.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "label": "28.",
+   "fields": {
+    "first_author": "Linn",
+    "title": "Prevalence of superficial siderosis in patients with cerebral amyloid angiopathy",
+    "year": "2010"
+   },
+   "text": "28. Linn Jetal(2010)Prevalenceof superficial siderosis in patients with cerebral amyloid angiopathy. Neurology74(17):1346–1350",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      391.57,
+      459.43,
+      544.59,
+      484.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "label": "29.",
+   "fields": {
+    "first_author": "Wilson",
+    "title": "Recurrent stroke risk and cerebral microbleed burden in ischemic stroke and TIA: a meta-analysis",
+    "year": "2016"
+   },
+   "text": "29. Wilson D et al (2016) Recurrent stroke risk and cerebralmicrobleed burden in ischemic stroke and TIA: ameta-analysis.Neurology87(14):1501–1510",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      391.57,
+      486.51,
+      544.16,
+      511.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "label": "30.",
+   "fields": {
+    "first_author": "Kelly",
+    "title": "New horizons: managing antithrombotic dilemmas in patients with cerebral amyloid angiopathy",
+    "year": "2021"
+   },
+   "text": "30. Kelly J (2021) New horizons: managing antithrom\u0002botic dilemmas in patients with cerebral amyloid angiopathy. Age Ageing50(2):347–355",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      391.57,
+      513.38,
+      543.95,
+      538.19
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       314.65,
+       508.99,
+       319.17,
+       517.63
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       314.65,
+       508.99,
+       319.17,
+       517.63
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      312.0,
+      508.99,
+      321.83,
+      517.63
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       339.01,
+       592.64,
+       343.53,
+       601.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       339.01,
+       592.64,
+       343.53,
+       601.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      336.37,
+      592.64,
+      346.19,
+      601.28
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       348.97,
+       664.4,
+       353.49,
+       673.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       348.97,
+       664.4,
+       353.49,
+       673.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      346.33,
+      664.4,
+      356.15,
+      673.04
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       349.94,
+       700.28,
+       354.45,
+       708.92
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       349.94,
+       700.28,
+       354.45,
+       708.92
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      347.35,
+      700.28,
+      357.11,
+      708.92
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[2–5]",
+   "core": {
+    "text": "2–5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       466.21,
+       461.12,
+       480.09,
+       469.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2–5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       466.21,
+       461.12,
+       480.09,
+       469.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      463.57,
+      461.12,
+      482.75,
+      469.76
+     ]
+    }
+   ],
+   "targets": [
+    "r2",
+    "r3",
+    "r4",
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       460.1,
+       520.88,
+       464.61,
+       529.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       460.1,
+       520.88,
+       464.61,
+       529.52
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      457.48,
+      520.88,
+      467.27,
+      529.52
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       462.74,
+       568.76,
+       467.25,
+       577.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       462.74,
+       568.76,
+       467.25,
+       577.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      460.1,
+      568.76,
+      469.91,
+      577.4
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       431.78,
+       616.52,
+       436.29,
+       625.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       431.78,
+       616.52,
+       436.29,
+       625.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      429.15,
+      616.52,
+      438.95,
+      625.16
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       535.22,
+       712.17,
+       539.73,
+       720.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       535.22,
+       712.17,
+       539.73,
+       720.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      532.56,
+      712.17,
+      542.39,
+      720.8
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       108.98,
+       90.55,
+       113.49,
+       99.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       108.98,
+       90.55,
+       113.49,
+       99.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      106.32,
+      90.55,
+      116.15,
+      99.19
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[9–11]",
+   "core": {
+    "text": "9–11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       53.66,
+       138.32,
+       72.09,
+       146.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9–11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       53.66,
+       138.32,
+       72.09,
+       146.95
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.02,
+      138.32,
+      74.75,
+      146.95
+     ]
+    }
+   ],
+   "targets": [
+    "r9",
+    "r10",
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       179.06,
+       198.08,
+       183.57,
+       206.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       179.06,
+       198.08,
+       183.57,
+       206.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      176.4,
+      198.08,
+      186.23,
+      206.72
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[12]",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       53.66,
+       245.96,
+       62.73,
+       254.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       53.66,
+       245.96,
+       62.73,
+       254.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.02,
+      245.96,
+      65.39,
+      254.6
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       161.42,
+       257.96,
+       165.93,
+       266.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       161.42,
+       257.96,
+       165.93,
+       266.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      158.74,
+      257.96,
+      165.93,
+      266.6
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       172.7,
+       257.96,
+       181.77,
+       266.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       172.7,
+       257.96,
+       181.77,
+       266.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      172.7,
+      257.96,
+      181.77,
+      266.6
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       156.98,
+       305.72,
+       166.05,
+       314.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       156.98,
+       305.72,
+       166.05,
+       314.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      154.37,
+      305.72,
+      166.05,
+      314.36
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       170.78,
+       305.72,
+       179.85,
+       314.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       170.78,
+       305.72,
+       179.85,
+       314.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      170.78,
+      305.72,
+      179.85,
+      314.36
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       184.58,
+       305.72,
+       193.65,
+       314.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       184.58,
+       305.72,
+       193.65,
+       314.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      184.58,
+      305.72,
+      193.65,
+      314.36
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       193.22,
+       353.6,
+       202.29,
+       362.24
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       193.22,
+       353.6,
+       202.29,
+       362.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      190.56,
+      353.6,
+      202.29,
+      362.24
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       51.02,
+       365.48,
+       60.09,
+       374.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       51.02,
+       365.48,
+       60.09,
+       374.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.02,
+      365.48,
+      60.09,
+      374.12
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       95.54,
+       389.48,
+       104.61,
+       398.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       95.54,
+       389.48,
+       104.61,
+       398.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      92.9,
+      389.48,
+      107.27,
+      398.12
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       98.42,
+       425.24,
+       107.5,
+       433.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       98.42,
+       425.24,
+       107.5,
+       433.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      95.78,
+      425.24,
+      110.15,
+      433.88
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       158.78,
+       497.0,
+       163.3,
+       505.64
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       158.78,
+       497.0,
+       163.3,
+       505.64
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      156.17,
+      497.0,
+      163.3,
+      505.64
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       168.02,
+       497.0,
+       172.54,
+       505.64
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       168.02,
+       497.0,
+       172.54,
+       505.64
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.02,
+      497.0,
+      172.54,
+      505.64
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       330.5,
+       616.52,
+       339.57,
+       625.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       330.5,
+       616.52,
+       339.57,
+       625.15
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      327.84,
+      616.52,
+      342.23,
+      625.15
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       342.26,
+       664.4,
+       351.33,
+       673.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       342.26,
+       664.4,
+       351.33,
+       673.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      339.64,
+      664.4,
+      351.33,
+      673.04
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       357.98,
+       664.4,
+       367.05,
+       673.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       357.98,
+       664.4,
+       367.05,
+       673.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      357.98,
+      664.4,
+      367.05,
+      673.04
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       343.82,
+       688.28,
+       352.89,
+       696.92
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       343.82,
+       688.28,
+       352.89,
+       696.92
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      341.2,
+      688.28,
+      352.89,
+      696.92
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       357.98,
+       688.28,
+       367.05,
+       696.92
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       357.98,
+       688.28,
+       367.05,
+       696.92
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      357.98,
+      688.28,
+      367.05,
+      696.92
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       223.82,
+       712.16,
+       232.89,
+       720.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       223.82,
+       712.16,
+       232.89,
+       720.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      712.16,
+      232.89,
+      720.8
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       237.38,
+       712.16,
+       246.45,
+       720.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       237.38,
+       712.16,
+       246.45,
+       720.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      237.38,
+      712.16,
+      246.45,
+      720.8
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       357.98,
+       724.16,
+       367.05,
+       732.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       357.98,
+       724.16,
+       367.05,
+       732.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      355.36,
+      724.16,
+      369.71,
+      732.8
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "[26–28]",
+   "core": {
+    "text": "26–28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       53.66,
+       353.59,
+       76.65,
+       362.23
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26–28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       53.66,
+       353.59,
+       76.65,
+       362.23
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.01,
+      353.59,
+      79.31,
+      362.23
+     ]
+    }
+   ],
+   "targets": [
+    "r26",
+    "r27",
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       313.46,
+       365.48,
+       322.53,
+       374.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       313.46,
+       365.48,
+       322.53,
+       374.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      310.8,
+      365.48,
+      325.19,
+      374.12
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       484.46,
+       222.09,
+       488.97,
+       230.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       484.46,
+       222.09,
+       488.97,
+       230.73
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      481.83,
+      222.09,
+      491.63,
+      230.73
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       510.62,
+       245.97,
+       515.13,
+       254.61
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       510.62,
+       245.97,
+       515.13,
+       254.61
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      507.94,
+      245.97,
+      517.79,
+      254.61
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       408.26,
+       293.74,
+       412.77,
+       302.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       408.26,
+       293.74,
+       412.77,
+       302.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      405.62,
+      293.74,
+      415.43,
+      302.38
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[9–11]",
+   "core": {
+    "text": "9–11",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       442.58,
+       341.62,
+       461.01,
+       350.26
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9–11",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       442.58,
+       341.62,
+       461.01,
+       350.26
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      439.94,
+      341.62,
+      463.67,
+      350.26
+     ]
+    }
+   ],
+   "targets": [
+    "r9",
+    "r10",
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       535.21,
+       389.47,
+       539.73,
+       398.11
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       535.21,
+       389.47,
+       539.73,
+       398.11
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      532.62,
+      389.47,
+      542.39,
+      398.11
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       530.78,
+       616.52,
+       539.85,
+       625.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       530.78,
+       616.52,
+       539.85,
+       625.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      528.15,
+      616.52,
+      542.51,
+      625.16
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       393.86,
+       700.28,
+       402.93,
+       708.92
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       393.86,
+       700.28,
+       402.93,
+       708.92
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      391.22,
+      700.28,
+      405.59,
+      708.92
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       167.77,
+       365.47,
+       172.29,
+       374.11
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       167.77,
+       365.47,
+       172.29,
+       374.11
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      165.14,
+      365.47,
+      174.95,
+      374.11
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "[2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       53.66,
+       485.12,
+       58.17,
+       493.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       53.66,
+       485.12,
+       58.17,
+       493.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      51.01,
+      485.12,
+      58.17,
+      493.76
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       62.9,
+       485.12,
+       67.41,
+       493.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       62.9,
+       485.12,
+       67.41,
+       493.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      62.9,
+      485.12,
+      67.41,
+      493.76
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Hintergrund und Fragestellung",
+   "level": 1,
+   "page": 0,
+   "y": 438.21,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      221.18,
+      438.21,
+      357.79,
+      448.22
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Studiendesign und Untersuchungsmethoden",
+   "level": 1,
+   "page": 1,
+   "y": 485.97,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      485.97,
+      336.44,
+      507.98
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Studienteilnehmer",
+   "level": 2,
+   "page": 1,
+   "y": 521.85,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      521.85,
+      300.14,
+      531.86
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "MRT-Evaluation und CAA-Diagnose",
+   "level": 2,
+   "page": 1,
+   "y": 641.37,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      641.37,
+      539.37,
+      651.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Statistische Auswertung",
+   "level": 2,
+   "page": 2,
+   "y": 497.97,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      51.01,
+      497.97,
+      152.76,
+      507.98
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ergebnisse",
+   "level": 1,
+   "page": 2,
+   "y": 294.69,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      221.18,
+      294.69,
+      268.91,
+      304.7
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Diskussion",
+   "level": 1,
+   "page": 3,
+   "y": 438.21,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      51.01,
+      438.21,
+      98.11,
+      448.22
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Fazit für die Praxis",
+   "level": 1,
+   "page": 4,
+   "y": 487.65,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      226.82,
+      487.65,
+      288.53,
+      495.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Einhaltung ethischer Richtlinien",
+   "level": 1,
+   "page": 4,
+   "y": 342.57,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      391.21,
+      342.57,
+      532.15,
+      352.58
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Literatur",
+   "level": 1,
+   "page": 4,
+   "y": 689.46,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      391.21,
+      689.46,
+      429.18,
+      699.26
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

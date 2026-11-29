@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import re
 import statistics
+import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -257,7 +258,8 @@ def _merge_printed_ranges(jp, pdf, citations: list[dict], cit_report: list[dict]
     """MDPI's XML lists "[12,13,14,15,16,17]" where the PDF prints "[12–17]": the inner numbers
     can't be found. When the xrefs between two placed numbers are missing, consecutive and
     comma-separated in the XML, and the PDF has a dash between the two, they become one range
-    citation with every target."""
+    citation with every target. Chinese journals mark each hidden member with "⇓" instead:
+    "[3⇓-5]" is printed "[3-5]"."""
     recs = {(r["unit"], r["k"]): r for r in cit_report}
     cits = {(c["unit"].index, c["k"]): c for c in citations if c["source"] == "xml"}
     drop = set()
@@ -268,26 +270,35 @@ def _merge_printed_ranges(jp, pdf, citations: list[dict], cit_report: list[dict]
 
     for u in jp.units:
         xs = u.xrefs
+        vals: list[int | None] = []
+        for x in xs:  # a "⇓" member is the number after the one before it
+            v = num(x)
+            if v is None and x.xml_text.strip() == "⇓" and vals and vals[-1] is not None:
+                v = vals[-1] + 1
+            vals.append(v)
+        sep = lambda k: u.text[xs[k - 1].end:xs[k].start]  # noqa: E731
         a = 0
         while a < len(xs):
             ca = cits.get((u.index, a))
-            if ca is None or num(xs[a]) is None:
+            if ca is None or vals[a] is None:
                 a += 1
                 continue
             # the PDF right after the placed number: "–17"
             e = ca["chars"][-1] + 1
-            m = re.match(r"\s*[–—‒−-]\s*(\d+)", pdf.text(e, e + 12))
+            m = re.match(r"\s*[–—‒−－-]\s*(\d+)", pdf.text(e, e + 12))
             if not m:
                 a += 1
                 continue
             last = int(m.group(1))
             j = a + 1
-            while (j < len(xs) and num(xs[j]) is not None and num(xs[j]) == num(xs[j - 1]) + 1
-                   and num(xs[j]) <= last and re.fullmatch(r"\s*,\s*", u.text[xs[j - 1].end:xs[j].start])
-                   and (recs.get((u.index, j), {}).get("status") == "not-found" or num(xs[j]) == last)):
+            while (j < len(xs) and vals[j] is not None and vals[j] == vals[j - 1] + 1 and vals[j] <= last
+                   and (re.fullmatch(r"\s*,\s*", sep(j))
+                        or (xs[j].xml_text.strip() == "⇓" or xs[j - 1].xml_text.strip() == "⇓")
+                        and re.fullmatch(r"\s*[–—‒−－-]?\s*", sep(j)))
+                   and (recs.get((u.index, j), {}).get("status") == "not-found" or vals[j] == last)):
                 j += 1
             j -= 1
-            if j <= a or num(xs[j]) != last:
+            if j <= a or vals[j] != last:
                 a += 1
                 continue
             end_chars = list(range(e, e + m.end()))
@@ -622,7 +633,8 @@ def _check_ref(pdf, st: _RefState, th: Thresholds, numeric: bool) -> None:
     st.ok = st.score >= th.ref_score and unique
     # printed label at the start of the entry (numeric styles)
     first_line = pdf.line[st.chars[0]]
-    head = "".join(pdf.chars[c] for c in st.chars if pdf.line[c] == first_line)[:12]
+    # NFKC: Chinese and Japanese typesetting prints "［１］"
+    head = unicodedata.normalize("NFKC", "".join(pdf.chars[c] for c in st.chars if pdf.line[c] == first_line)[:12])
     m = re.match(r"\s*[\[(]?\s*(\d{1,4})\s*[\]).:]?", head)
     st.label_found = m.group(1) if m else None
 

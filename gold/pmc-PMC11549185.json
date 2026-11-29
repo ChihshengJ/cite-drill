@@ -1,0 +1,3466 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11549185",
+ "pages": [
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "9fd5c8aed21e7c29495c4c0d6e9f2669ad66343c0f112d4a7dcd887526cad14d",
+   "pdf": "568ef58c320108cbff1ed1fdeda42511eb60d80546acdd94ab8b90a021c91329"
+  }
+ },
+ "metadata": {
+  "title": "Arbeitsplatzbezogenes Belastungserleben und psychische Gesundheit der Beschäftigten im Gesundheitswesen während der COVID-19-Pandemie: Risiko- und Schutzfaktoren aus der VOICE-Studie",
+  "authors": [
+   "Yesim Erim",
+   "Franziska Geiser",
+   "Petra Beschoner",
+   "Lucia Jerg-Bretzke",
+   "Kerstin Weidner",
+   "Christian Albus",
+   "Andreas M. Baranowski",
+   "Sabine Mogwitz",
+   "Eva Morawa"
+  ],
+  "doi": "10.1007/s00103-024-03954-x",
+  "arxiv": null,
+  "lang": "de",
+  "journal": "Bundesgesundheitsblatt, Gesundheitsforschung, Gesundheitsschutz"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "Literatur",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      395.17,
+      558.63,
+      544.1,
+      735.86
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      68.47,
+      544.79,
+      729.98
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Mata",
+    "title": "Prevalence of depression and depressive symptoms among resident physicians: a systematic review and meta-analysis",
+    "year": "2015"
+   },
+   "text": "1. Mata DA, Ramos MA, Bansal N et al (2015) Pre\u0002valence of depression and depressive symptoms among resident physicians: a systematic review and meta-analysis. JAMA 314:2373–2383. https:// doi.org/10.1001/jama.2015.15845",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      395.17,
+      558.63,
+      543.31,
+      601.36
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Geng",
+    "title": "Prevalence and determinants of depression in caregivers of cancer patients: a systematic review and meta-analysis",
+    "year": "2018"
+   },
+   "text": "2. Geng HM, Chuang DM, Yang F et al (2018) Prevalence and determinants of depression in caregivers of cancer patients: a systematic review and meta-analysis. Medicine 97:e11863. https:// doi.org/10.1097/MD.0000000000011863",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      395.17,
+      603.51,
+      542.51,
+      646.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Hannemann",
+    "title": "The impact of the COVID-19 pandemic on the mental health of medical staff considering the interplay of pandemic burden and psychosocial resources—a rapid systematic review",
+    "year": "2022"
+   },
+   "text": "3. Hannemann J, Abdalrahman A, Erim Y et al (2022) The impact of the COVID-19 pandemic on the mental health of medical staff considering the interplay of pandemic burden and psychosocial resources—a rapid systematic review. PLoS ONE 17:e264290. https://doi.org/10.1371/journal. pone.0264290",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      395.17,
+      648.27,
+      544.1,
+      708.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Limbrecht-Ecklundt",
+    "title": "Psychische Gesundheit und Arbeitsbelastung bei Ärztinnen und Ärzten. Eine Studie zur Erfassung der Effort-Reward-Imbalance",
+    "year": "2015"
+   },
+   "text": "4. Limbrecht-Ecklundt K, Flaig T, Gündel H, Traue HC, Jerg-Bretzke L (2015) Psychische Gesundheit und Arbeitsbelastung bei Ärztinnen und Ärzten. Eine Studie zurErfassungderEffort-Reward-Imbalance. Präv Gesundheitsf 10:11–21. https://doi.org/10. 1007/s11553-014-0465-y",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      395.17,
+      711.03,
+      543.25,
+      735.86
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      62.42,
+      68.47,
+      204.34,
+      93.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Jerg-Bretzke",
+    "title": "Correlations of the “work-family conflict” with occupational stress—a cross-sectional study among university employees",
+    "year": "2020"
+   },
+   "text": "5. Jerg-Bretzke L, Limbrecht-Ecklundt K, Walter S, Spohrs J, Beschoner P (2020) Correlations of the “work-family conflict” with occupational stress—a cross-sectional study among university employees. Front Psychiatry 11:134. https://doi. org/10.3389/fpsyt.2020.00134",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      95.43,
+      202.36,
+      147.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {},
+   "text": "6. Techniker Krankenkasse (2022) Gesund\u0002heitsreport 2018–Arbeitsunfähigkeiten. https://www.tk.de/resource/blob/2125010/ da11bbb6e19aa012fde9723c8008e394/ gesundheitsreport-au-2022-data.pdf. Zuge\u0002griffen:30. Apr.2024",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      149.31,
+      192.69,
+      200.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Collins",
+    "title": "COVID-19 and the gender gap in work hours",
+    "year": "2021"
+   },
+   "text": "7. Collins C, Landivar LC, Ruppanner L, Scarbo\u0002rough WJ (2021) COVID-19 and the gender gap in workhours.GendWorkOrgan28:101–112.https:// doi.org/10.1111/gwao.12506",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      203.07,
+      204.19,
+      236.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Josephson",
+    "title": "The same factors influence job turnover and long spells of sick leave—a 3-year follow-up of Swedish nurses",
+    "year": "2008"
+   },
+   "text": "8. Josephson M, Lindberg P, Voss M, Alfredsson L, Vingard E (2008) The same factors influence job turnover and long spells of sick leave—a 3-year follow-up of Swedish nurses. Eur J Public Health 18:380–385. https://doi.org/10.1093/eurpub/ ckn009",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      238.87,
+      200.78,
+      290.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Siegrist",
+    "title": "Adverse health effects of high-effort/low-reward conditions",
+    "year": "1996"
+   },
+   "text": "9. Siegrist J (1996) Adverse health effects of high\u0002effort/low-reward conditions. J Occup Health Psychol 1:27–41. https://doi.org/10.1037/1076- 8998.1.1.27",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      54.98,
+      292.63,
+      200.02,
+      326.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Fourie",
+    "title": "Moral distress and moral conflict in clinical ethics",
+    "year": "2015"
+   },
+   "text": "10. Fourie C(2015) Moral distress andmoral conflict in clinical ethics. bioethics 29:91–97. https://doi.org/ 10.1111/bioe.12064",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      328.51,
+      203.71,
+      353.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Borges",
+    "title": "A contextual behavioral approach for responding to moral dilemmas in the age of COVID-19",
+    "year": "2020"
+   },
+   "text": "11. Borges LM, Barnes SM, Farnsworth JK,Drescher KD, WalserRD(2020)Acontextualbehavioralapproach for responding to moral dilemmas in the age of COVID-19. J Contextual Behav Sci 17:95–101. https://doi.org/10.1016/j.jcbs.2020.06.006",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      355.46,
+      204.51,
+      398.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Hiebel",
+    "title": "Resilience in adult health science revisited—a narrative review synthesis of process-oriented approaches",
+    "year": "2021"
+   },
+   "text": "12. HiebelN,RabeM,MausK,PeusquensF, RadbruchL, Geiser F (2021) Resilience in adult health science revisited—a narrative review synthesis of process\u0002oriented approaches. Front Psychol 12:659395. https://doi.org/10.3389/fpsyg.2021.659395",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      400.34,
+      204.33,
+      443.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Hu",
+    "title": "A meta-analysis of the trait resilience and mental health",
+    "year": "2015"
+   },
+   "text": "13. HuT,ZhangD,Wang J(2015)Ameta-analysisof the trait resilience and mental health. Pers Individ Dif 76:18–27. https://doi.org/10.1016/j.paid.2014.11. 039",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      445.03,
+      203.75,
+      478.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "label": "14.",
+   "fields": {
+    "first_author": "Huffman",
+    "title": "How resilient is your team? Exploring healthcare providers’ well-being during the COVID-19 pandemic",
+    "year": "2021"
+   },
+   "text": "14. Huffman EM, Athanasiadis DI, Anton NE et al (2021) How resilient is your team? Exploring healthcare providers’ well-being during the COVID-19 pandemic. Am J Surg 221:277–284. https://doi.org/10.1016/j.amjsurg.2020.09.005",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      480.91,
+      198.09,
+      523.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "label": "15.",
+   "fields": {
+    "first_author": "Lakey",
+    "title": "Relational regulation theory: a new approach to explain the link between perceived social support and mental health",
+    "year": "2011"
+   },
+   "text": "15. Lakey B, Orehek E (2011) Relational regulation theory: a new approach to explain the link between perceived social support and mental health.Psychol Rev118:482–495",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      525.86,
+      198.85,
+      559.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Antonovsky",
+    "year": "1987",
+    "title": "Unraveling the mystery of health: how people manage stress and stay well"
+   },
+   "text": "16. Antonovsky A (1987) Unraveling the mystery of health: how people manage stress and stay well. Jossey-Bass, San Francisco, CA",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      561.66,
+      201.45,
+      586.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "label": "17.",
+   "fields": {
+    "first_author": "Morawa",
+    "title": "Psychosocial burden and working conditions during the COVID-19 pandemic in Germany: the VOICE survey among 3678 health care workers in hospitals",
+    "year": "2021"
+   },
+   "text": "17. Morawa E, Schug C, Geiser F et al (2021) Psychosocial burden and working conditions during the COVID-19 pandemic in Germany: the VOICE survey among 3678 health care workers in hospitals. J Psychosom Res 144:110415. https:// doi.org/10.1016/j.jpsychores.2021.110415",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      588.62,
+      202.1,
+      640.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Löwe",
+    "title": "A 4-item measure of depression and anxiety: validation and standardization of the Patient Health Questionnaire-4 (PHQ-4) in the general population",
+    "year": "2010"
+   },
+   "text": "18. LöweB,WahlI,RoseMetal(2010)A4-itemmeasure of depression and anxiety: validation and stan\u0002dardization of the Patient Health Questionnaire-4 (PHQ-4) in the general population. J Affect Disord 122:86–95. https://doi.org/10.1016/j.jad.2009.06. 019",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      642.38,
+      204.11,
+      694.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "label": "19.",
+   "fields": {
+    "first_author": "Petzold",
+    "title": "Risk, resilience, psychological distress, and anxiety at the beginning of the COVID-19 pandemic in Germany",
+    "year": "2020"
+   },
+   "text": "19. Petzold MB, Bendau A, Plag J et al (2020) Risk, resilience, psychological distress, and anxiety at the beginning of the COVID-19 pandemic in Germany. Brain Behav 10:e1745. https://doi.org/ 10.1002/brb3.1745",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.37,
+      696.26,
+      199.38,
+      720.97
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      232.45,
+      68.54,
+      371.11,
+      84.37
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Morawa",
+    "title": "Depressive and anxiety symptoms in the course of the COVID-19 pandemic among physicians in hospitals: results of the longitudinal, multicenter VOICE-EgePan survey over two years",
+    "year": "2023"
+   },
+   "text": "20. Morawa E, AdlerW, Schug C et al(2023) Depressive and anxiety symptoms in the course of the COVID\u000219 pandemic among physicians in hospitals: results of the longitudinal, multicenter VOICE\u0002EgePan surveyover twoyears.BMCPsychol11:327. https://doi.org/10.1186/s40359-023-01354-5",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.53,
+      86.54,
+      374.12,
+      138.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Wicke",
+    "title": "Update of the standardization of the Patient Health Questionnaire-4 (PHQ-4) in the general population",
+    "year": "2022"
+   },
+   "text": "21. Wicke FS, Krakau L, Löwe B, Beutel ME, Brähler E (2022)Updateof the standardizationof thePatient Health Questionnaire-4 (PHQ-4) in the general population. J Affect Disord 312:310–314. https:// doi.org/10.1016/j.jad.2022.06.054",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.53,
+      140.3,
+      374.18,
+      183.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "label": "22.",
+   "fields": {
+    "first_author": "Grasmann",
+    "title": "Depression and anxiety among nurses during the COVID-19 pandemic: longitudinal results over 2 years from the multicentre VOICE-EgePan study",
+    "year": "2024"
+   },
+   "text": "22. Grasmann L, Morawa E, Adler W et al (2024) Depression and anxiety among nurses during the COVID-19 pandemic: longitudinal results over 2 years from the multicentre VOICE-EgePan study. J Clin Nurs. https://doi.org/10.1111/jocn.1707910. 1111/jocn.17079",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.53,
+      185.18,
+      374.14,
+      236.79
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "label": "23.",
+   "fields": {
+    "first_author": "American Psychiatric Association",
+    "year": "2013",
+    "title": "Diagnostic and statistical manual of mental disorders (DSM-5R)"
+   },
+   "text": "23. American Psychiatric Association (2013) Diagnos\u0002ticandstatisticalmanualofmentaldisorders(DSM\u00025R). AmericanPsychiatricPublishing, Arlington, VA",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.53,
+      238.94,
+      374.42,
+      263.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "label": "24.",
+   "fields": {
+    "first_author": "Steudte-Schmiedgen",
+    "title": "Correlates and predictors of PTSD symptoms among healthcare workers during the COVID-19 pandemic: results of the egepan-VOICE study",
+    "year": "2021"
+   },
+   "text": "24. Steudte-SchmiedgenS, Stieler L, ErimYetal(2021) Correlates and predictors of PTSD symptoms among healthcare workers during the COVID-19 pandemic: results of the egepan-VOICE study. Front Psychiatry 12:686667. https://doi.org/10. 3389/fpsyt.2021.686667",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.53,
+      265.82,
+      374.19,
+      317.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "label": "25.",
+   "fields": {
+    "first_author": "Schneider",
+    "title": "Moral distress in hospitals during the first wave of the COVID-19 pandemic: a web-based survey among 3,293 healthcare workers within the German network university medicine",
+    "year": "2021"
+   },
+   "text": "25. Schneider JN, Hiebel N, Kriegsmann-Rabe M et al (2021) Moral distress in hospitals during the first wave of the COVID-19 pandemic: a web-based survey among 3,293 healthcare workers within the German network university medicine. Front Psychol12:775204.https://doi.org/10.3389/fpsyg. 2021.775204",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      319.59,
+      374.36,
+      380.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "label": "26.",
+   "fields": {
+    "first_author": "Wagnild",
+    "title": "Development and psychometric evaluation of the resilience scale",
+    "year": "1993"
+   },
+   "text": "26. Wagnild GM, Young HM (1993) Development and psychometric evaluation of the resilience scale. JNursMeas1:165–178",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      382.35,
+      372.52,
+      407.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "label": "27.",
+   "fields": {
+    "first_author": "Schmuck",
+    "title": "Individual stress burden and mental health in health care workers during the COVID-19 pandemic: moderating and mediating effects of resilience",
+    "year": "2022"
+   },
+   "text": "27. Schmuck J, Hiebel N, Kriegsmann-Rabe M et al (2022) Individual stress burden and mental health in health care workers during the COVID-19 pandemic: moderating and mediating effects of resilience. Int J Environ Res Public Health. https:// doi.org/10.3390/ijerph19116545",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      409.35,
+      373.32,
+      460.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "label": "28.",
+   "fields": {
+    "first_author": "Schmuck",
+    "title": "Sense of coherence, social support and religiosity as resources for medical personnel during the COVID-19 pandemic: a web-based survey among 4324 health care workers within the German network university medicine",
+    "year": "2021"
+   },
+   "text": "28. Schmuck J, Hiebel N, Rabe M et al (2021) Sense of coherence, social support and religiosity as resourcesformedical personnel during the COVID\u000219 pandemic: a web-based survey among 4324 health care workers within the German network university medicine. PLoS ONE 16:e255211. https://doi.org/10.1371/journal.pone.0255211",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      463.11,
+      374.01,
+      523.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "label": "29.",
+   "fields": {
+    "first_author": "Schug",
+    "title": "Social support and optimism as protective factors for mental health among 7765 healthcare workers in Germany during the COVID-19 pandemic: results of the VOICE study",
+    "year": "2021"
+   },
+   "text": "29. Schug C, Morawa E, Geiser F et al (2021) Social support and optimism as protective factors for mental health among 7765 healthcare workers in Germany during the COVID-19 pandemic: results of the VOICE study. Int J Environ Res Public Health. https://doi.org/10.3390/ijerph18073827",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      525.87,
+      372.49,
+      577.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "label": "30.",
+   "fields": {
+    "first_author": "Mogwitz",
+    "title": "Mental distress of physicians in the outpatient care throughout the COVID-19 pandemic: emotional and supportive human relations matter—cross-sectional results of the VOICE-study",
+    "year": "2023"
+   },
+   "text": "30. Mogwitz S, Albus C, Beschoner P et al (2023) Mental distressof physicians in theoutpatient care throughout the COVID-19 pandemic: emotional and supportive human relations matter—cross\u0002sectional results of the VOICE-study. BMC Health Serv Res 23:481. https://doi.org/10.1186/s12913- 023-09361-3",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      579.62,
+      373.55,
+      640.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "CR31",
+   "block": "b1",
+   "label": "31.",
+   "fields": {
+    "first_author": "Beschoner",
+    "title": "The prevalence of effort-reward imbalance and its associations with working conditions, psychosocial resources and burden among health care workers during the COVID-19 pandemic: results of the egePan-voice study",
+    "year": "2023"
+   },
+   "text": "31. Beschoner P, Jerg-Bretzke L, Erim Y et al (2023) The prevalence of effort-reward imbalance and its associations with working conditions, psychosocial resources and burden among health care workers during the COVID-19 pandemic: results of the egePan-Voice study. PLoS ONE 18:e287509. https://doi.org/10.1371/journal. pone.0287509",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      642.38,
+      372.73,
+      711.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "CR32",
+   "block": "b1",
+   "label": "32.",
+   "fields": {
+    "first_author": "Borusiak",
+    "title": "The impact of the COVID-19 pandemic on pediatric developmental services: a cross-sectional study on overall burden and mental health status",
+    "year": "2022"
+   },
+   "text": "32. Borusiak P, Mazheika Y, Bauer S et al (2022) The impact of the COVID-19 pandemic on pediatric developmental services: a cross-sectional study on overall burden and mental health status. Arch Public Health 80:113. https://doi.org/10.1186/ s13690-022-00876-5",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      221.54,
+      714.14,
+      370.08,
+      729.98
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      402.49,
+      68.54,
+      541.99,
+      102.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "CR33",
+   "block": "b1",
+   "label": "33.",
+   "fields": {
+    "first_author": "Herold",
+    "title": "The mental health of first- and second-generation migrant vs. native healthcare workers during the COVID-19 pandemic: the VOICE survey of 7187 employees in the German healthcare sector",
+    "year": "2024"
+   },
+   "text": "33. HeroldR,MorawaE,SchugCetal(2024)Themental health of first- and second-generation migrant vs. native healthcare workers during the COVID-19 pandemic: the VOICE survey of 7187 employees in theGermanhealthcaresector.TranscultPsychiatry. https://doi.org/10.1177/13634615241253153",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      104.42,
+      544.42,
+      156.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "CR34",
+   "block": "b1",
+   "label": "34.",
+   "fields": {
+    "first_author": "Schug",
+    "title": "Vaccination willingness against COVID-19 among healthcare workers in Germany : results from a&nbsp;university medicine network survey between november 2020 and january 2021",
+    "year": "2022"
+   },
+   "text": "34. Schug C, Erim Y, Geiser F et al (2022) Vaccination willingness against COVID-19 among healthcare workers in Germany: results from a university medicine network survey between November 2020 and January 2021. Bundesgesundheitsblatt Gesundheitsforschung Gesundheitsschutz 65:74– 85.https://doi.org/10.1007/s00103-021-03418-6",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      158.18,
+      544.17,
+      218.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "CR35",
+   "block": "b1",
+   "label": "35.",
+   "fields": {
+    "first_author": "Schug",
+    "title": "Sick leave and intention to quit the job among nursing staff in German hospitals during the COVID-19 pandemic",
+    "year": "2022"
+   },
+   "text": "35. Schug C, Geiser F, Hiebel N et al (2022) Sick leave andintention to quit the jobamong nursing staff in German hospitals during the COVID-19 pandemic. Int J Environ Res Public Health. https://doi.org/10. 3390/ijerph19041947",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      220.94,
+      544.79,
+      263.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "CR36",
+   "block": "b1",
+   "label": "36.",
+   "fields": {
+    "first_author": "Lieb",
+    "title": "Development and validation of a questionnaire for measuring team cohesion: the Erlangen Team Cohesion at Work Scale (ETC)",
+    "year": "2024"
+   },
+   "text": "36. Lieb M, Erim Y, Morawa E (2024) Development and validation of a questionnaire for measuring team cohesion: the Erlangen Team Cohesion at Work Scale(ETC). BMCPsychol 12:91. https://doi.org/10. 1186/s40359-024-01583-2",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.57,
+      265.82,
+      543.82,
+      308.53
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       197.29,
+       548.29,
+       201.86,
+       557.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       197.29,
+       548.29,
+       201.86,
+       557.48
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      194.03,
+      548.29,
+      201.86,
+      557.48
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       51.02,
+       560.29,
+       55.58,
+       569.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       51.02,
+       560.29,
+       55.58,
+       569.48
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      51.02,
+      560.29,
+      55.58,
+      569.48
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       333.61,
+       667.81,
+       338.18,
+       677.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       333.61,
+       667.81,
+       338.18,
+       677.0
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      330.38,
+      667.81,
+      341.45,
+      677.0
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       479.05,
+       679.82,
+       483.62,
+       689.01
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       479.05,
+       679.82,
+       483.62,
+       689.01
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      475.82,
+      679.82,
+      486.89,
+      689.01
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       54.26,
+       105.97,
+       58.82,
+       115.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       54.26,
+       105.97,
+       58.82,
+       115.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.01,
+      105.97,
+      62.09,
+      115.16
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[6–8]",
+   "core": {
+    "text": "6–8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       85.34,
+       153.85,
+       99.38,
+       163.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6–8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       85.34,
+       153.85,
+       99.38,
+       163.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      82.1,
+      153.85,
+      102.65,
+      163.04
+     ]
+    }
+   ],
+   "targets": [
+    "r6",
+    "r7",
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       132.14,
+       177.73,
+       136.7,
+       186.92
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       132.14,
+       177.73,
+       136.7,
+       186.92
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      128.89,
+      177.73,
+      139.98,
+      186.92
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       54.26,
+       380.89,
+       63.38,
+       390.08
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       54.26,
+       380.89,
+       63.38,
+       390.08
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.02,
+      380.89,
+      66.66,
+      390.08
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       156.62,
+       524.42,
+       165.74,
+       533.61
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       156.62,
+       524.42,
+       165.74,
+       533.61
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      153.37,
+      524.42,
+      169.02,
+      533.61
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[12]",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       54.26,
+       596.18,
+       63.38,
+       605.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       54.26,
+       596.18,
+       63.38,
+       605.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.02,
+      596.18,
+      66.66,
+      605.37
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       191.66,
+       620.06,
+       200.78,
+       629.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       191.66,
+       620.06,
+       200.78,
+       629.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      188.41,
+      620.06,
+      204.06,
+      629.25
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       100.34,
+       643.94,
+       109.46,
+       653.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       100.34,
+       643.94,
+       109.46,
+       653.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      97.1,
+      643.94,
+      112.74,
+      653.13
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       154.34,
+       655.94,
+       163.46,
+       665.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       154.34,
+       655.94,
+       163.46,
+       665.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      151.13,
+      655.94,
+      166.74,
+      665.13
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       224.42,
+       93.98,
+       233.54,
+       103.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       224.42,
+       93.98,
+       233.54,
+       103.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      93.98,
+      236.82,
+      103.17
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       473.53,
+       512.41,
+       482.66,
+       521.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       473.53,
+       512.41,
+       482.66,
+       521.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      470.31,
+      512.41,
+      485.93,
+      521.6
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       191.65,
+       596.17,
+       200.78,
+       605.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       191.65,
+       596.17,
+       200.78,
+       605.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      188.39,
+      596.17,
+      204.05,
+      605.36
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       133.69,
+       691.81,
+       142.82,
+       701.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       133.69,
+       691.81,
+       142.82,
+       701.0
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      130.47,
+      691.81,
+      146.09,
+      701.0
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       416.05,
+       715.69,
+       425.18,
+       724.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       416.05,
+       715.69,
+       425.18,
+       724.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      412.81,
+      715.69,
+      428.45,
+      724.88
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       132.13,
+       153.85,
+       141.26,
+       163.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       132.13,
+       153.85,
+       141.26,
+       163.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      128.89,
+      153.85,
+      144.53,
+      163.04
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       113.65,
+       213.61,
+       122.78,
+       222.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       113.65,
+       213.61,
+       122.78,
+       222.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      110.41,
+      213.61,
+      126.05,
+      222.8
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       81.25,
+       488.53,
+       90.38,
+       497.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       81.25,
+       488.53,
+       90.38,
+       497.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      78.02,
+      488.53,
+      93.65,
+      497.72
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       141.37,
+       512.41,
+       150.5,
+       521.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       141.37,
+       512.41,
+       150.5,
+       521.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      138.12,
+      512.41,
+      153.77,
+      521.6
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       317.41,
+       189.61,
+       326.54,
+       198.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       317.41,
+       189.61,
+       326.54,
+       198.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      314.17,
+      189.61,
+      329.81,
+      198.8
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       262.57,
+       309.25,
+       271.7,
+       318.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       262.57,
+       309.25,
+       271.7,
+       318.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      259.33,
+      309.25,
+      274.97,
+      318.44
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       224.42,
+       452.65,
+       233.54,
+       461.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       224.42,
+       452.65,
+       233.54,
+       461.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      221.18,
+      452.65,
+      236.81,
+      461.84
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       361.7,
+       464.65,
+       370.82,
+       473.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       361.7,
+       464.65,
+       370.82,
+       473.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      358.46,
+      464.65,
+      374.09,
+      473.84
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       272.06,
+       536.41,
+       281.18,
+       545.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       272.06,
+       536.41,
+       281.18,
+       545.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      268.81,
+      536.41,
+      284.45,
+      545.6
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       299.42,
+       691.82,
+       308.54,
+       701.01
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       299.42,
+       691.82,
+       308.54,
+       701.01
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      296.18,
+      691.82,
+      311.81,
+      701.01
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       394.46,
+       129.86,
+       403.58,
+       139.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       394.46,
+       129.86,
+       403.58,
+       139.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      391.22,
+      129.86,
+      403.58,
+      139.05
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "30",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       408.14,
+       129.86,
+       417.26,
+       139.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       408.14,
+       129.86,
+       417.26,
+       139.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      408.14,
+      129.86,
+      417.26,
+      139.05
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       534.25,
+       237.49,
+       538.82,
+       246.68
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       534.25,
+       237.49,
+       538.82,
+       246.68
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      531.04,
+      237.49,
+      542.09,
+      246.68
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[31]",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       468.97,
+       297.25,
+       478.1,
+       306.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       468.97,
+       297.25,
+       478.1,
+       306.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      465.76,
+      297.25,
+      481.37,
+      306.44
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "[32]",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       144.37,
+       285.25,
+       153.5,
+       294.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       144.37,
+       285.25,
+       153.5,
+       294.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      141.14,
+      285.25,
+      156.77,
+      294.44
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       78.85,
+       572.17,
+       87.98,
+       581.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       78.85,
+       572.17,
+       87.98,
+       581.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      75.61,
+      572.17,
+      91.25,
+      581.36
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[33]",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       284.29,
+       357.01,
+       293.42,
+       366.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       284.29,
+       357.01,
+       293.42,
+       366.2
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      281.06,
+      357.01,
+      296.69,
+      366.2
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[34]",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       338.89,
+       703.69,
+       348.02,
+       712.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       338.89,
+       703.69,
+       348.02,
+       712.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      335.64,
+      703.69,
+      351.29,
+      712.88
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "[35]",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       481.09,
+       357.02,
+       490.22,
+       366.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       481.09,
+       357.02,
+       490.22,
+       366.21
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      477.86,
+      357.02,
+      493.49,
+      366.21
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[36]",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       54.26,
+       643.93,
+       63.38,
+       653.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       54.26,
+       643.93,
+       63.38,
+       653.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.01,
+      643.93,
+      66.65,
+      653.13
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       277.57,
+       584.17,
+       282.14,
+       593.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       277.57,
+       584.17,
+       282.14,
+       593.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      274.35,
+      584.17,
+      285.41,
+      593.36
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       501.01,
+       464.65,
+       510.14,
+       473.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       501.01,
+       464.65,
+       510.14,
+       473.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      497.76,
+      464.65,
+      513.41,
+      473.84
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Hintergrund",
+   "level": 1,
+   "page": 0,
+   "y": 477.22,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      51.01,
+      477.22,
+      110.21,
+      487.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "In der VOICE-Studie untersuchte Risiko- und protektive Faktoren von medizinischem Personal während der COVID-19-Pandemie",
+   "level": 2,
+   "page": 0,
+   "y": 513.1,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      221.18,
+      513.1,
+      370.06,
+      559.44
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Fragestellungen",
+   "level": 2,
+   "page": 1,
+   "y": 154.42,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      154.42,
+      292.55,
+      164.88
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methode",
+   "level": 1,
+   "page": 1,
+   "y": 345.7,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      345.7,
+      264.3,
+      356.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ergebnisse",
+   "level": 1,
+   "page": 1,
+   "y": 297.94,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      297.94,
+      443.1,
+      308.4
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Prävalenz und Prädiktoren klinisch relevanter Depressions- und Angstsymptome zu Beginn der COVID-19-Pandemie",
+   "level": 2,
+   "page": 1,
+   "y": 453.34,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      453.34,
+      542.52,
+      499.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Entwicklung der psychischen Belastung während der Pandemie bei Ärztinnen und Ärzten und Pflegekräften",
+   "level": 2,
+   "page": 2,
+   "y": 596.74,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      391.21,
+      596.74,
+      540.52,
+      643.08
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Zeichen von traumatischer Belastung",
+   "level": 2,
+   "page": 3,
+   "y": 357.7,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      51.01,
+      357.7,
+      170.06,
+      380.04
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "MD",
+   "level": 2,
+   "page": 3,
+   "y": 644.63,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      51.01,
+      644.63,
+      66.42,
+      655.08
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Moderatoren und psychische Ressourcen in der Pandemie",
+   "level": 2,
+   "page": 3,
+   "y": 214.18,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      221.18,
+      214.18,
+      350.19,
+      236.64
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ERI",
+   "level": 2,
+   "page": 3,
+   "y": 190.31,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      391.21,
+      190.31,
+      404.74,
+      200.76
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "WFC",
+   "level": 2,
+   "page": 3,
+   "y": 548.99,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      391.21,
+      548.99,
+      411.33,
+      559.44
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Besondere Gruppen und ihre mentale Belastung während der Pandemie",
+   "level": 2,
+   "page": 4,
+   "y": 70.78,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      51.01,
+      70.78,
+      192.99,
+      105.12
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Sozialpädiatrische Zentren",
+   "level": 3,
+   "page": 4,
+   "y": 212.61,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      51.01,
+      212.61,
+      168.62,
+      222.62
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Niedergelassene Ärztinnen und Ärzte",
+   "level": 3,
+   "page": 4,
+   "y": 486.12,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      51.01,
+      486.12,
+      170.83,
+      509.54
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Beschäftigte mit Migrationshintergrund",
+   "level": 3,
+   "page": 4,
+   "y": 200.5,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      221.18,
+      200.5,
+      347.46,
+      222.62
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Reaktionen auf die Pandemiebedingungen",
+   "level": 2,
+   "page": 4,
+   "y": 536.86,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      221.18,
+      536.86,
+      354.55,
+      559.44
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Diskussion",
+   "level": 1,
+   "page": 4,
+   "y": 584.86,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      391.21,
+      584.86,
+      442.63,
+      595.32
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ausmaß und Verlauf der psychischen Belastung während der Pandemie",
+   "level": 2,
+   "page": 5,
+   "y": 214.06,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.01,
+      214.06,
+      193.39,
+      248.52
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ERI",
+   "level": 2,
+   "page": 5,
+   "y": 692.39,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      51.01,
+      692.39,
+      64.54,
+      702.84
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "WFC/FWC",
+   "level": 2,
+   "page": 5,
+   "y": 477.23,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.18,
+      477.23,
+      265.17,
+      487.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Protektive Faktoren",
+   "level": 2,
+   "page": 5,
+   "y": 70.78,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      391.21,
+      70.78,
+      476.75,
+      81.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Fazit",
+   "level": 1,
+   "page": 6,
+   "y": 70.79,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      221.18,
+      70.79,
+      244.16,
+      81.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Einhaltung ethischer Richtlinien",
+   "level": 1,
+   "page": 6,
+   "y": 130.54,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      391.21,
+      130.54,
+      544.26,
+      141.0
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Interessenkonflikt",
+   "level": 1,
+   "page": 6,
+   "y": 185.71,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      391.21,
+      185.71,
+      442.72,
+      192.62
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Literatur",
+   "level": 1,
+   "page": 6,
+   "y": 536.99,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      391.21,
+      536.99,
+      433.2,
+      547.44
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

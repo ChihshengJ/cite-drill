@@ -1,0 +1,3199 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11399456",
+ "pages": [
+  {
+   "w": 595.32,
+   "h": 841.92
+  },
+  {
+   "w": 595.32,
+   "h": 841.92
+  },
+  {
+   "w": 595.32,
+   "h": 841.92
+  },
+  {
+   "w": 595.32,
+   "h": 841.92
+  },
+  {
+   "w": 595.32,
+   "h": 841.92
+  },
+  {
+   "w": 595.32,
+   "h": 841.92
+  },
+  {
+   "w": 595.32,
+   "h": 841.92
+  },
+  {
+   "w": 595.32,
+   "h": 841.92
+  },
+  {
+   "w": 595.32,
+   "h": 841.92
+  },
+  {
+   "w": 595.32,
+   "h": 841.92
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "0250dee78f18b47416ba3ee86a382bf3a4969185410fc6ed5bce4aff7392bdf1",
+   "pdf": "6a3f84a325615e9acfc4601e2e709dfbf4d85997f27fa26a33cba9505b6e6660"
+  }
+ },
+ "metadata": {
+  "title": "Caractérisation des blessures sur une saison sportive chez des footballeurs d'élite au Burkina Faso: cas de la saison 2019-2020",
+  "authors": [
+   "Adama Tiama",
+   "Alain Traoré",
+   "Abdoul Rahamane Cissé",
+   "André Kaboré",
+   "Amidou Sawadogo",
+   "Brigitte Nana",
+   "Bertin Koné",
+   "Zakaridja Soré"
+  ],
+  "doi": "10.11604/pamj.2024.48.33.39254",
+  "arxiv": null,
+  "lang": "fr",
+  "journal": "The Pan African Medical Journal"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": null,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      84.66,
+      555.5,
+      741.24
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      22.5,
+      84.66,
+      555.37,
+      506.86
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "ref1",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Bizzini",
+    "title": "FIFA 11+: an effective programme to prevent football injuries in various player groups worldwide a narrative review",
+    "year": "2015"
+   },
+   "text": "1. Bizzini M, Dvorak J. FIFA 11+: an effective programme to prevent football injuries in various player groups worldwide a narrative review. Br J Sports Med. 2015;49(9):577-9. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      526.24,
+      271.14,
+      596.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "ref2",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Owoeye",
+    "title": "Injuries in male and female semi-professional football (soccer) players in Nigeria: prospective study of a national tournament",
+    "year": "2017"
+   },
+   "text": "2. Owoeye OBA, Aiyegbusi AI, Fapojuwo OA, Badru OA, Babalola AR. Injuries in male and female semi-professional football (soccer) players in Nigeria: prospective study of a national tournament. MC Res Notes. 2017;10(1):133. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      599.44,
+      271.2,
+      684.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "ref3",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Silvers-Granelli",
+    "title": "Efficacy of the FIFA 11+ Injury Prevention Program in the Collegiate Male Soccer Player",
+    "year": "2015"
+   },
+   "text": "3. Silvers-Granelli H, Mandelbaum B, Adeniji O, Insler S, Bizzini M, Pohlig R et al. Efficacy of the FIFA 11+ Injury Prevention Program in the Collegiate Male Soccer Player. Am J Sports Med. 2015;43(11):2628-37. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      306.64,
+      84.66,
+      555.4,
+      169.88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "ref4",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Shalaj",
+    "title": "Injuries in professional male football players in Kosovo: a descriptive epidemiological study",
+    "year": "2016"
+   },
+   "text": "4. Shalaj I, Tishukaj F, Bachl N, Tschan H, Wessner, Csapo R. Injuries in professional male football players in Kosovo: a descriptive epidemiological study. BMC Musculoskeletal Disord. 2016;17:338. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      306.64,
+      172.58,
+      555.41,
+      243.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "ref5",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Gebert",
+    "title": "A comparison of injuries in different non-professional soccer settings: incidence rates, causes and characteristics",
+    "year": "2019"
+   },
+   "text": "5. Gebert A, Gerber M, Pühse U, Gassmann P, Stamm H, Lamprecht M. A comparison of injuries in different non-professional soccer settings: incidence rates, causes and characteristics. Open Sports Sci J. 2019;12:28- 34. Google Scholar",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      306.64,
+      245.78,
+      555.35,
+      331.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "ref6",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Stubbe",
+    "title": "Injuries in professional male soccer players in the Netherlands: a prospective cohort study",
+    "year": "2015"
+   },
+   "text": "6. Stubbe JH, van Beijsterveldt AM, van der Knaap S, Stege J, Verhagen EA, van Mechelen W, et al. Injuries in professional male soccer players in the Netherlands: a prospective cohort study. J Athl Train. 2015;50(2):211-. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      306.64,
+      333.68,
+      555.34,
+      418.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "ref7",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Bengtsson",
+    "title": "Muscle injury rates in professional football increase with fixture congestion: an 11-year follow-up of the UEFA Champions League injury study",
+    "year": "2013"
+   },
+   "text": "7. Bengtsson H, Ekstrand J, Hägglund M. Muscle injury rates in professional football increase with fixture congestion: an 11-year follow-up of the UEFA Champions League injury study. Br J Sports Med. 2013;47(12):743-7. PubMed Google Scholar",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      306.64,
+      421.6,
+      555.5,
+      506.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "ref8",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Roos",
+    "title": "Epidemiology of 3825 injuries sustained in six seasons of national collegiate athletic association men's and women's soccer (2009/2010-2014/2015)",
+    "year": "2017"
+   },
+   "text": "8. Roos KG, Wasserman EB, Dalton SL, Gray A, Djoko A, Dompier TP et al. Epidemiology of 3825 injuries sustained in six seasons of national collegiate athletic association men's and women's soccer (2009/2010-2014/2015). British J Sports Med. 2017;51(13):1029-34. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      306.64,
+      509.5,
+      555.46,
+      609.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "ref9",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Calligeris",
+    "title": "The incidence of injuries and exposure time of professional football club players in the premier soccer league during football season",
+    "year": "2015"
+   },
+   "text": "9. Calligeris T, Burgess T, Lambert M. The incidence of injuries and exposure time of professional football club players in the premier soccer league during football season. S Afr J Sports Med. 2015;27(1):16-1. Google Scholar",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      306.64,
+      612.04,
+      555.34,
+      682.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "ref10",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Njyonsenga",
+    "title": "Factors associated with injuries among first-division Rwandan female soccer players",
+    "year": "2013"
+   },
+   "text": "10. Njyonsenga JD, Phillips JS. Factors associated with injuries among first-division Rwandan female soccer players. Afr Health Sci. 2013;13(4):1021-6. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      306.64,
+      685.26,
+      555.38,
+      741.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "ref11",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "AMM (Association Médicale Mondiale)",
+    "title": "Déclaration d'Helsinki de l'AMM, principes éthiques applicables à la recherche médicale impliquant des êtres humains, 64e Assemblée Générale de l´AMM",
+    "year": "2013"
+   },
+   "text": "11. AMM (Association Médicale Mondiale). Déclaration d'Helsinki de l'AMM, principes éthiques applicables à la recherche médicale impliquant des êtres humains. 64e Assemblée Générale de l´AMM. Fortaleza, Brésil, Octobre 2013.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      22.5,
+      84.66,
+      271.26,
+      169.88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "ref12",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Bennet",
+    "title": "Trauma injuries sustained by female footballers",
+    "year": "2006"
+   },
+   "text": "12. Bennet P, Fawcett L. Trauma injuries sustained by female footballers. Trauma. 2006;8(2):69- 76. Google Scholar",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      22.5,
+      172.58,
+      271.21,
+      213.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "ref13",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Kuzuhara",
+    "title": "Injuries in japanese junior soccer players during games and practices",
+    "year": "2017"
+   },
+   "text": "13. Kuzuhara K, Shibata M, Uchida R. Injuries in japanese junior soccer players during games and practices. J Ath Train. 2017;52(12):1147- 52. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      22.5,
+      216.5,
+      271.25,
+      272.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "ref14",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Fuller",
+    "title": "Consensus statement on injury definitions and data collection procedures in studies of football (soccer) injuries",
+    "year": "2006"
+   },
+   "text": "14. Fuller CW, Ekstrand J, Junge A, Andersen TE, Bahr R, Dvorak J et al. Consensus statement on injury definitions and data collection procedures in studies of football (soccer) injuries. Clin J Sport Med. 2006;16(2):97- 106. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      22.5,
+      275.12,
+      271.2,
+      360.32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "ref15",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Dvorak",
+    "title": "The influence of time from injury to surgery on motor recovery and length of hospital stay in acute traumatic spinal cord injury: an observational Canadian cohort study",
+    "year": "2015"
+   },
+   "text": "15. Dvorak MF, Noonan VK, Fallah N, Fisher CG, Finkelstein J, Kwon BK et al. The influence of time from injury to surgery on motor recovery and length of hospital stay in acute traumatic spinal cord injury: an observational Canadian cohort study. J Neurotrauma. 2015;32(9):645- 54. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      22.5,
+      362.96,
+      271.3,
+      462.88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "ref16",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Andersen Floerenes",
+    "title": "Video analysis of the mechanisms for ankle injuries in football",
+    "year": "2004"
+   },
+   "text": "16. Andersen, Floerenes TW, Arnason A. Video analysis of the mechanisms for ankle injuries in football. Am J Sports Med. 2004;32(1 Suppl):69S-79S. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.64,
+      84.66,
+      555.27,
+      140.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "ref17",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "Brito",
+    "title": "Injuries in Portuguese youth soccer players during training and match play",
+    "year": "2012"
+   },
+   "text": "17. Brito J, Malina RM, Seabra A, Massada J, Soares JM, Krustrup P et al. Injuries in Portuguese youth soccer players during training and match play. J Athl Train. 2012;47(2):191-7. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.64,
+      143.24,
+      555.37,
+      213.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "ref18",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "Söderman",
+    "title": "Risk factors for leg injuries in female soccer players: a prospective investigation during one out-door season",
+    "year": "2001"
+   },
+   "text": "18. Söderman K, Alfredson H, Pietilä T, Werner S. Risk factors for leg injuries in female soccer players: a prospective investigation during one out-door season. Knee Surg Sports Traumatol Arthrosc. 2001 Sep;9(5):313-21. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.64,
+      216.5,
+      555.36,
+      301.76
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "ref19",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "Mtshali",
+    "title": "Common lower extremity injuries in female high school soccer players in Johannesburg east district",
+    "year": "2009"
+   },
+   "text": "19. Mtshali P, Mbambo-kekana N, Stewart A, Musenge E. Common lower extremity injuries in female high school soccer players in Johannesburg east district. SAJMS. 2009;21(4):163-6. Google Scholar",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.64,
+      304.4,
+      555.36,
+      374.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "ref20",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Ekstrand",
+    "title": "Epidemiology of muscle injuries in professional football (soccer)",
+    "year": "2011"
+   },
+   "text": "20. Ekstrand J, Hägglund M, Waldén M. Epidemiology of muscle injuries in professional football (soccer). Am J Sports Med. 2011;39(6):1226-32. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.64,
+      377.66,
+      555.29,
+      433.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "ref21",
+   "block": "b1",
+   "label": "21",
+   "fields": {
+    "first_author": "Pfirrmann",
+    "title": "Analysis of injury incidences in male professional adult and elite youth soccer players: A systematic revie",
+    "year": "2016"
+   },
+   "text": "21. Pfirrmann D, Herbst M, Ingelfinger P, Simon P, Tug S. Analysis of injury incidences in male professional adult and elite youth soccer players: A systematic revie. J Athl Train. 2016;51(5):410-24. PubMed | Google Scholar",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.64,
+      436.24,
+      555.34,
+      506.86
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       459.69,
+       521.5,
+       465.77,
+       533.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       459.69,
+       521.5,
+       465.77,
+       533.5
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      456.0,
+      521.5,
+      469.41,
+      533.5
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       402.84,
+       550.84,
+       408.93,
+       562.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       402.84,
+       550.84,
+       408.93,
+       562.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      399.16,
+      550.84,
+      412.56,
+      562.84
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       343.79,
+       565.48,
+       349.88,
+       577.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       343.79,
+       565.48,
+       349.88,
+       577.48
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      340.11,
+      565.48,
+      353.51,
+      577.48
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       451.2,
+       624.04,
+       457.29,
+       636.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       451.2,
+       624.04,
+       457.29,
+       636.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      447.52,
+      624.04,
+      460.91,
+      636.04
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       522.2,
+       680.02,
+       528.28,
+       692.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       522.2,
+       680.02,
+       528.28,
+       692.02
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      518.51,
+      680.02,
+      531.92,
+      692.02
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       497.64,
+       753.24,
+       503.73,
+       765.24
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       497.64,
+       753.24,
+       503.73,
+       765.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      493.96,
+      753.24,
+      507.36,
+      765.24
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       144.67,
+       128.6,
+       150.76,
+       140.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       144.67,
+       128.6,
+       150.76,
+       140.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      140.99,
+      128.6,
+      154.38,
+      140.6
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       60.55,
+       199.22,
+       66.64,
+       211.22
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       60.55,
+       199.22,
+       66.64,
+       211.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      56.87,
+      199.22,
+      70.32,
+      211.22
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       258.36,
+       257.78,
+       264.44,
+       269.78
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       258.36,
+       257.78,
+       264.44,
+       269.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      254.67,
+      257.78,
+      268.08,
+      269.78
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       71.35,
+       301.76,
+       77.44,
+       313.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       71.35,
+       301.76,
+       77.44,
+       313.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      67.67,
+      301.76,
+      81.07,
+      313.76
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       227.37,
+       331.04,
+       233.46,
+       343.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       227.37,
+       331.04,
+       233.46,
+       343.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      223.69,
+      331.04,
+      237.09,
+      343.04
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       111.18,
+       374.96,
+       117.26,
+       386.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       111.18,
+       374.96,
+       117.26,
+       386.96
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      107.5,
+      374.96,
+      120.9,
+      386.96
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       241.74,
+       445.6,
+       247.82,
+       457.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       241.74,
+       445.6,
+       247.82,
+       457.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      238.05,
+      445.6,
+      251.46,
+      457.6
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       66.13,
+       489.52,
+       72.22,
+       501.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       66.13,
+       489.52,
+       72.22,
+       501.52
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      62.45,
+      489.52,
+      75.85,
+      501.52
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       258.34,
+       548.14,
+       264.42,
+       560.14
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       258.34,
+       548.14,
+       264.42,
+       560.14
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      254.65,
+      548.14,
+      268.06,
+      560.14
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       67.2,
+       606.7,
+       79.32,
+       618.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       67.2,
+       606.7,
+       79.32,
+       618.7
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      63.52,
+      606.7,
+      83.0,
+      618.7
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       90.41,
+       694.62,
+       102.58,
+       706.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       90.41,
+       694.62,
+       102.58,
+       706.62
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      86.77,
+      694.62,
+      106.26,
+      706.62
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       410.46,
+       540.82,
+       422.6,
+       552.82
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       410.46,
+       540.82,
+       422.6,
+       552.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      406.77,
+      540.82,
+      426.32,
+      552.82
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       84.56,
+       113.94,
+       96.7,
+       125.94
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       84.56,
+       113.94,
+       96.7,
+       125.94
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      80.86,
+      113.94,
+      96.7,
+      125.94
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       99.68,
+       113.94,
+       111.88,
+       125.94
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       99.68,
+       113.94,
+       111.88,
+       125.94
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      99.68,
+      113.94,
+      111.88,
+      125.94
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       153.2,
+       259.82,
+       165.34,
+       271.82
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       153.2,
+       259.82,
+       165.34,
+       271.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      149.47,
+      259.82,
+      169.06,
+      271.82
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       219.62,
+       318.38,
+       231.76,
+       330.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       219.62,
+       318.38,
+       231.76,
+       330.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      215.89,
+      318.38,
+      235.42,
+      330.38
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       252.28,
+       756.6,
+       264.48,
+       768.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       252.28,
+       756.6,
+       264.48,
+       768.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      248.52,
+      756.6,
+      268.14,
+      768.6
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       78.83,
+       552.82,
+       90.95,
+       564.82
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       78.83,
+       552.82,
+       90.95,
+       564.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      75.14,
+      552.82,
+      94.63,
+      564.82
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       75.6,
+       670.0,
+       87.72,
+       682.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       75.6,
+       670.0,
+       87.72,
+       682.0
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      71.92,
+      670.0,
+      91.4,
+      682.0
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       76.14,
+       728.64,
+       88.26,
+       740.64
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       76.14,
+       728.64,
+       88.26,
+       740.64
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      72.46,
+      728.64,
+      88.26,
+      740.64
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       91.26,
+       728.64,
+       103.38,
+       740.64
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       91.26,
+       728.64,
+       103.38,
+       740.64
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      91.26,
+      728.64,
+      103.38,
+      740.64
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       364.4,
+       99.3,
+       370.48,
+       111.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       364.4,
+       99.3,
+       370.48,
+       111.3
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      360.78,
+      99.3,
+      374.16,
+      111.3
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       355.31,
+       272.42,
+       361.4,
+       284.42
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       355.31,
+       272.42,
+       361.4,
+       284.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      351.63,
+      272.42,
+      365.03,
+      284.42
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       410.01,
+       287.12,
+       422.13,
+       299.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       410.01,
+       287.12,
+       422.13,
+       299.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      406.32,
+      287.12,
+      422.13,
+      299.12
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       425.13,
+       287.12,
+       437.25,
+       299.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       425.13,
+       287.12,
+       437.25,
+       299.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      425.13,
+      287.12,
+      437.25,
+      299.12
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       524.86,
+       316.4,
+       530.94,
+       328.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       524.86,
+       316.4,
+       530.94,
+       328.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      521.18,
+      316.4,
+      534.58,
+      328.4
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       355.9,
+       360.32,
+       361.98,
+       372.32
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       355.9,
+       360.32,
+       361.98,
+       372.32
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      352.24,
+      360.32,
+      365.64,
+      372.32
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "[4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       368.07,
+       504.16,
+       374.15,
+       516.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       368.07,
+       504.16,
+       374.15,
+       516.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      364.38,
+      504.16,
+      374.15,
+      516.16
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       377.1,
+       504.16,
+       383.19,
+       516.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       377.1,
+       504.16,
+       383.19,
+       516.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      377.1,
+      504.16,
+      383.19,
+      516.16
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       366.18,
+       562.78,
+       378.35,
+       574.78
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       366.18,
+       562.78,
+       378.35,
+       574.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      362.58,
+      562.78,
+      381.99,
+      574.78
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       421.14,
+       621.4,
+       433.26,
+       633.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       421.14,
+       621.4,
+       433.26,
+       633.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      417.46,
+      621.4,
+      436.95,
+      633.4
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       496.64,
+       636.04,
+       502.72,
+       648.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       496.64,
+       636.04,
+       502.72,
+       648.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      492.95,
+      636.04,
+      502.72,
+      648.04
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       505.67,
+       636.04,
+       511.76,
+       648.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       505.67,
+       636.04,
+       511.76,
+       648.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      505.67,
+      636.04,
+      511.76,
+      648.04
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       514.78,
+       636.04,
+       520.86,
+       648.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       514.78,
+       636.04,
+       520.86,
+       648.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      514.78,
+      636.04,
+      520.86,
+      648.04
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       82.56,
+       128.6,
+       88.64,
+       140.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       82.56,
+       128.6,
+       88.64,
+       140.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      78.88,
+      128.6,
+      92.28,
+      140.6
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       205.54,
+       157.88,
+       211.62,
+       169.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       205.54,
+       157.88,
+       211.62,
+       169.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      201.85,
+      157.88,
+      215.26,
+      169.88
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       129.06,
+       301.76,
+       141.18,
+       313.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       129.06,
+       301.76,
+       141.18,
+       313.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      125.38,
+      301.76,
+      144.86,
+      313.76
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "[13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       81.98,
+       345.68,
+       94.15,
+       357.68
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       81.98,
+       345.68,
+       94.15,
+       357.68
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      78.38,
+      345.68,
+      94.15,
+      357.68
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       97.1,
+       345.68,
+       109.27,
+       357.68
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       97.1,
+       345.68,
+       109.27,
+       357.68
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      97.1,
+      345.68,
+      109.27,
+      357.68
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       112.27,
+       345.68,
+       124.44,
+       357.68
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       112.27,
+       345.68,
+       124.44,
+       357.68
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      112.27,
+      345.68,
+      124.44,
+      357.68
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       104.08,
+       448.24,
+       116.2,
+       460.24
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       104.08,
+       448.24,
+       116.2,
+       460.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      100.39,
+      448.24,
+      119.88,
+      460.24
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       88.33,
+       580.06,
+       100.44,
+       592.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       88.33,
+       580.06,
+       100.44,
+       592.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      84.65,
+      580.06,
+      104.12,
+      592.06
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 430.18,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.64,
+      430.18,
+      400.31,
+      448.18
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Méthodes",
+   "level": 1,
+   "page": 2,
+   "y": 259.04,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      306.64,
+      259.04,
+      382.92,
+      277.04
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Résultats",
+   "level": 1,
+   "page": 3,
+   "y": 246.38,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      306.64,
+      246.38,
+      375.67,
+      264.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 4,
+   "y": 127.22,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      22.5,
+      127.22,
+      100.76,
+      145.22
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusion",
+   "level": 1,
+   "page": 5,
+   "y": 85.92,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.64,
+      85.92,
+      388.09,
+      103.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Etat des connaissances sur le sujet",
+   "level": 2,
+   "page": 5,
+   "y": 306.38,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.64,
+      306.38,
+      476.98,
+      318.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Contribution de notre étude à la connaissance",
+   "level": 2,
+   "page": 5,
+   "y": 406.3,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.64,
+      406.3,
+      535.02,
+      418.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conflits d'intérêts",
+   "level": 1,
+   "page": 5,
+   "y": 551.38,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.64,
+      551.38,
+      439.68,
+      569.38
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Contributions des auteurs",
+   "level": 1,
+   "page": 5,
+   "y": 612.04,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.64,
+      612.04,
+      500.18,
+      630.04
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Remerciements",
+   "level": 1,
+   "page": 6,
+   "y": 125.24,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      125.24,
+      139.63,
+      143.24
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  }
+ ],
+ "crossrefs": []
+}

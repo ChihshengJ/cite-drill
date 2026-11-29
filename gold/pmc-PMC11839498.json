@@ -1,0 +1,1906 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11839498",
+ "pages": [
+  {
+   "w": 612.28,
+   "h": 853.23
+  },
+  {
+   "w": 612.28,
+   "h": 853.23
+  },
+  {
+   "w": 612.28,
+   "h": 853.23
+  },
+  {
+   "w": 612.28,
+   "h": 853.23
+  },
+  {
+   "w": 612.28,
+   "h": 853.23
+  },
+  {
+   "w": 612.28,
+   "h": 853.23
+  },
+  {
+   "w": 612.28,
+   "h": 853.23
+  },
+  {
+   "w": 612.28,
+   "h": 853.23
+  },
+  {
+   "w": 612.28,
+   "h": 853.23
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "ea0d7596c0ae42b8f31f78758a5fbd383ad373e49dad306d44ec3bacf328fe6b",
+   "pdf": "9df721324ef8e838459b350fb8230eeec98e3d5a130cd52510827d378262c609"
+  }
+ },
+ "metadata": {
+  "title": "支气管肺泡灌洗液中免疫细胞亚群与晚期非小细胞肺癌一线免疫治疗疗效相关性的分析：一项病例对照研究",
+  "authors": [
+   "Kai ZHANG",
+   "Liang SHI",
+   "Tongmei ZHANG",
+   "Li TONG",
+   "Song WEI",
+   "Hongxia LI"
+  ],
+  "doi": "10.3779/j.issn.1009-3419.2024.101.32",
+  "arxiv": null,
+  "lang": "zh",
+  "journal": "Chinese Journal of Lung Cancer"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": false,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "参考文献",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      319.61,
+      428.55,
+      565.55,
+      776.14
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      47.48,
+      108.62,
+      552.07,
+      510.1
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "b1",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Zheng",
+    "title": "Cancer incidence and mortality in China, 2022"
+   },
+   "text": "1 Zheng RS, Chen R, Han BF, et al. Cancer incidence and mortality in China, 2022. Zhonghua Zhongliu Zazhi, 2024, 46(3): 221-231. [郑荣 寿, 陈茹, 韩冰峰, 等. 2022年中国恶性肿瘤流行情况分析. 中华肿瘤 杂志, 2024, 46(3): 221-231.] doi: 10.1016/j.jncc.2024.01.006",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      319.61,
+      428.55,
+      564.83,
+      479.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "b2",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Relli",
+    "title": "Abandoning the notion of non-small cell lung cancer",
+    "year": "2019"
+   },
+   "text": "2 Relli V, Trerotola M, Guerra E, et al. Abandoning the notion of non\u0002small cell lung cancer. Trends Mol Med, 2019, 25(7): 585-594. doi: 10.1016/j.molmed.2019.04.012",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      319.61,
+      482.55,
+      564.76,
+      519.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "b3",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Bodor",
+    "title": "Biomarkers for immune checkpoint inhibition in non-small cell lung cancer (NSCLC)",
+    "year": "2020"
+   },
+   "text": "3 Bodor NJ, Boumber Y, Borghaei H. Biomarkers for immune checkpoint inhibition in non-small cell lung cancer (NSCLC). Cancer, 2020, 126(2): 260-270. doi: 10.1002/cncr.32468",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      319.61,
+      523.12,
+      564.79,
+      560.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "b4",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Dudley",
+    "year": "2019",
+    "title": "Detection and surveillance of bladder cancer using urine tumor DNA. Cancer Discov"
+   },
+   "text": "4 Dudley CJ, Schroers-MartinJ, Lazzareschi VD, et al. Detection and surveillance of bladder cancer using urine tumor DNA. Cancer Discov, 2019, 9(4): 500-509. doi: 10.1158/2159-8290.Cd-18-0825",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      319.61,
+      563.55,
+      564.79,
+      600.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "b5",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Evaluation of liquid from the Papanicolaou test and other liquid biopsies for the detection of endometrial and ovarian cancers",
+    "year": "2018"
+   },
+   "text": "5 Wa ng Y, Li L , Douv i l le C , et al. Eva luat ion of l iqu id f rom t he Papanicolaou test and other liquid biopsies for the detection of endometrial and ovarian cancers. Sci Transl Med, 2018, 10(433): eaap8793. doi: 10.1126/scitranslmed.aap8793",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      319.61,
+      604.05,
+      565.55,
+      654.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "b6",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Nair",
+    "title": "Genomic profiling of bronchoalveolar lavage fluid in lung cancer",
+    "year": "2022"
+   },
+   "text": "6 Nair SV, Hui BA, Chabon JJ, et al. Genomic profiling of bronchoalveolar lavage fluid in lung cancer. Cancer Res, 2022, 82(16): 2838-2847. doi: 10.1158/0008-5472.Can-22-0554",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      319.61,
+      658.05,
+      564.76,
+      695.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "b7",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Mok",
+    "title": "Pembrolizumab versus chemotherapy for previously untreated, PD-L1-expressing, locally advanced or metastatic non-small-cell lung cancer (KEYNOTE-042): a randomised, open-label, controlled, phase 3 trial",
+    "year": "2019"
+   },
+   "text": "7 Mok KST, Wu LY, Kudaba I, et al. Pembrolizumab versus chemotherapy for prev iously untreated, PD-L1-expressing, locally advanced or metastatic non-small-cell lung cancer (KEYNOTE-042): a randomised, open-label, controlled, phase 3 trial. Lancet, 2019, 393(10183): 1819-1830. doi: 10.1016/s0140-6736(18)32409-7",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      319.61,
+      698.55,
+      564.98,
+      762.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "b8",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Gandhi",
+    "title": "Pembrolizumab plus chemotherapy in metastatic non-small-cell lung cancer",
+    "year": "2018"
+   },
+   "text": "8 Gandhi L, Rodriguez-Abreu D, Gadgeel S, et al. Pembrolizumab plus chemotherapy in metastatic non-small-cell lung cancer. N Engl J Med, 2018, 378(22): 2078-2092. doi: 10.1056/NEJMoa1801005",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      319.61,
+      766.05,
+      564.8,
+      776.14
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      69.48,
+      108.62,
+      292.6,
+      132.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "b9",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Garon",
+    "title": "Pembrolizumab for the treatment of non-small-cell lung cancer",
+    "year": "2015"
+   },
+   "text": "9 Garon BE, Rizvi AN, Hui R, et al. Pembrolizumab for the treatment of non-small-cell lung cancer. N Engl J Med, 2015, 372(21): 2018-2028. doi: 10.1056/NEJMoa1501824",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.48,
+      135.55,
+      293.43,
+      172.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "b10",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Reck",
+    "title": "Pembrolizumab versus chemotherapy for PD-L1-positive non-small-cell lung cancer",
+    "year": "2016"
+   },
+   "text": "10 Reck M, Rodriguez-Abreu D, Robinson GA, et al. Pembrolizumab versus chemotherapy for PD-L1-positive non-small-cell lung cancer. N Engl J Med, 2016, 375(19): 1823-1833. doi: 10.1056/NEJMoa1606774",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.48,
+      176.05,
+      292.66,
+      213.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "b11",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Socinski",
+    "title": "Atezolizumab for first-line treatment of metastatic nonsquamous NSCLC",
+    "year": "2018"
+   },
+   "text": "11 Socinski AM, Jotte MR, Cappuzzo F, et al. Atezolizumab for first-line treatment of metastatic nonsquamous NSCLC. N Engl J Med, 2018, 378(24): 2288-2301. doi: 10.1056/NEJMoa1716948",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.48,
+      216.55,
+      292.67,
+      253.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "b12",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Luo",
+    "title": "Peripheral blood laboratory test results combined with TCF1+CD8+ T lymphocytes ratio to predict the response and prognosis of immunotherapy to advanced lung cancer",
+    "year": "2023"
+   },
+   "text": "12 Luo H, Dai SS, Li Y L, et al. Peripheral blood laboratory test results combined w ith TCF1+CD8+ T ly mphoc y tes ratio to predict the re s pon se a nd prog nosi s of i m mu not her ap y to ad v a nc ed lu ng cancer. Zhongguo Feiai Zazhi, 2023, 26(8): 605-614. [罗宏, 代思 思, 李亚伦, 等. 外周血检测指标联合TCF1+CD8+ T淋巴细胞占比预 测中晚期肺癌免疫治疗疗效及预后的临床队列研究. 中国肺癌杂 志, 2023, 26(8): 605-614.] doi: 10.3779/j.issn.1009-3419.2023.102.29",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.48,
+      257.05,
+      292.7,
+      348.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "b13",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Zhou",
+    "title": "Chinese experts consensus on immune checkpoint inhibitors for non-small cell lung cancer (2020 version)",
+    "year": "2021"
+   },
+   "text": "13 Zhou CC, Wang J, Wang BC, et al. Chinese experts consensus on immune checkpoint inhibitors for non-small cell lung cancer (2020 version). Zhongguo Feiai Zazhi, 2021, 24(4): 217-235. [周彩存, 王 洁, 王宝成, 等. 中国非小细胞肺癌免疫检查点抑制剂治疗专家共 识(2020年版). 中国肺癌杂志, 2021, 24(4): 217-235.] doi: 10.3779/ j.issn.1009-3419.2021.101.13",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.48,
+      351.55,
+      292.7,
+      429.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "b14",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Yang",
+    "title": "Camrelizumab in different PD-L 1 expression cohorts of pre-treated advanced or metastatic non-small cell lung cancer: a phase II study",
+    "year": "2022"
+   },
+   "text": "14 Yang JJ, Huang C, Fan Y, et al. Camrelizumab in different PD-L1 expression cohorts of pre-treated advanced or metastatic non-small cell lung cancer: a phase II study. Cancer Immunol Immunother, 2022, 71(6): 1393-1402. doi: 10.1007/s00262-021-03091-3",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.48,
+      432.55,
+      292.66,
+      483.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "b15",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Herbst",
+    "title": "Pembrolizumab versus docetaxel for previously treated, PD-L1-positive, advanced non-small-cell lung cancer (KEYNOTE-010): a randomised controlled trial",
+    "year": "2016"
+   },
+   "text": "15 Herbst SR, Baas P, Kim WD, et al. Pembrolizumab versus docetaxel for previously treated, PD-L1-positive, advanced non-small-cell lung cancer (KEYNOTE-010): a randomised controlled trial. Lancet, 2016, 387(10027): 1540-1550. doi: 10.1016/s0140-6736(15)01281-7",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      47.48,
+      486.55,
+      292.7,
+      510.1
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      328.85,
+      108.62,
+      552.03,
+      132.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "b16",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Jiang",
+    "title": "Peripheral blood biomarkers associated with outcome in non-small cell lung cancer patients treated with nivolumab and durvalumab monotherapy",
+    "year": "2020"
+   },
+   "text": "16 Jiang M, Peng W, Pu X, et al. Peripheral blood biomarkers associated with outcome in non-small cell lung cancer patients treated with nivolumab and durvalumab monotherapy. Front Oncol, 2020, 10: 913. doi: 10.3389/fonc.2020.00913",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.85,
+      135.55,
+      552.05,
+      186.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "b17",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "Tanaka",
+    "title": "Prognostic role of modified Glasgow prognostic score in elderly non-small cell lung cancer patients treated with anti-PD-1 antibodies",
+    "year": "2023"
+   },
+   "text": "17 Tanaka T, Yoshida T, Masuda K, et al. Prognostic role of modified Glasgow prognostic score in elderly non-small cell lung cancer patients treated with anti-PD-1 antibodies. Respir Investig, 2023, 61(1): 74-81. doi: 10.1016/j.resinv.2022.10.003",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.85,
+      189.55,
+      552.06,
+      240.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "b18",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "Baughman",
+    "title": "Technical aspects of bronchoalveolar lavage: recommendations for a standard procedure",
+    "year": "2007"
+   },
+   "text": "18 B aug h m a n PR . Tec h n ic a l a s pec t s of bronc hoa l veol a r l av age: recommendations for a standard procedure. Semin Respir Crit Care Med, 2007, 28(5): 475-485. doi: 10.1055/s-2007-991520",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.85,
+      243.62,
+      552.07,
+      280.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "b19",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "Domagala-Kulawik",
+    "title": "How to evaluate the immune status of lung cancer patients before immunotherapy",
+    "year": "2017"
+   },
+   "text": "19 Domagala-Kulawik J, Raniszewska A. How to evaluate the immune status of lung cancer patients before immunotherapy. Breathe (Sheff), 2017, 13(4): 291-296. doi: 10.1183/20734735.001917",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.85,
+      284.12,
+      552.02,
+      321.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "b20",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Domagała-Kulawik",
+    "title": "Immune cells in bronchoalveolar lavage in peripheral lung cancer--analysis of 140 cases",
+    "year": "2003"
+   },
+   "text": "20 Domaga ł a-Ku law i k J, Guzma n J, Costabel U. I m mu ne cel ls i n bronchoalveolar lavage in peripheral lung cancer--analysis of 140 cases. Respiration, 2003, 70(1): 43-48. doi: 10.1159/000068414",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.85,
+      324.62,
+      552.03,
+      361.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "b21",
+   "block": "b1",
+   "label": "21",
+   "fields": {
+    "first_author": "Domagała-Kulawik",
+    "title": "T-cell subtypes in bronchoalveolar lavage fluid and in peripheral blood from patients with primary lung cancer",
+    "year": "2001"
+   },
+   "text": "21 Domagała-Kulawik J, Hoser G, Droszcz P, et al. T-cell subtypes in bronchoalveolar lavage fluid and in peripheral blood from patients with primary lung cancer. Diagn Cytopathol, 2001, 25(4): 208-213. doi: 10.1002/dc.2040",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.85,
+      365.05,
+      552.03,
+      415.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "b22",
+   "block": "b1",
+   "label": "22",
+   "fields": {
+    "first_author": "Domagala-Kulawik",
+    "title": "The relevance of bronchoalveolar lavage fluid analysis for lung cancer patients",
+    "year": "2020"
+   },
+   "text": "22 Domagala-Kulawik J. The relevance of bronchoalveolar lavage f luid analysis for lung cancer patients. Expert Rev Respir Med, 2020, 14(3): 329-337. doi: 10.1080/17476348.2020.1708720",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.85,
+      419.12,
+      552.07,
+      456.1
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       261.76,
+       252.47,
+       264.53,
+       259.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       261.76,
+       252.47,
+       264.53,
+       259.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      259.84,
+      252.47,
+      266.48,
+      259.74
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       241.03,
+       299.95,
+       243.8,
+       307.22
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       241.03,
+       299.95,
+       243.8,
+       307.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      238.82,
+      299.95,
+      246.02,
+      307.22
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       282.02,
+       348.47,
+       284.8,
+       355.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       282.02,
+       348.47,
+       284.8,
+       355.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      279.98,
+      348.47,
+      286.86,
+      355.74
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       70.89,
+       412.47,
+       73.67,
+       419.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       70.89,
+       412.47,
+       73.67,
+       419.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      68.81,
+      412.47,
+      73.67,
+      419.74
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       75.41,
+       412.47,
+       78.19,
+       419.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       75.41,
+       412.47,
+       78.19,
+       419.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      75.41,
+      412.47,
+      78.19,
+      419.74
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       234.9,
+       540.47,
+       237.68,
+       547.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       234.9,
+       540.47,
+       237.68,
+       547.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      232.69,
+      540.47,
+      239.88,
+      547.74
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[7-9]",
+   "core": {
+    "text": "7-9",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       71.62,
+       732.22,
+       79.6,
+       739.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7-9",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       71.62,
+       732.22,
+       79.6,
+       739.49
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      69.31,
+      732.22,
+      81.95,
+      739.49
+     ]
+    }
+   ],
+   "targets": [
+    "r7",
+    "r8",
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       458.02,
+       540.06,
+       460.8,
+       547.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       458.02,
+       540.06,
+       460.8,
+       547.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      455.71,
+      540.06,
+      460.8,
+      547.33
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "10 -12",
+   "core": {
+    "text": "10 -12",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       462.41,
+       540.06,
+       476.72,
+       547.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10 -12",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       462.41,
+       540.06,
+       476.72,
+       547.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      462.41,
+      540.06,
+      476.72,
+      547.33
+     ]
+    }
+   ],
+   "targets": [
+    "r10",
+    "r11",
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       439.13,
+       588.06,
+       445.0,
+       595.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       439.13,
+       588.06,
+       445.0,
+       595.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      437.06,
+      588.06,
+      447.25,
+      595.33
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       498.47,
+       588.06,
+       504.24,
+       595.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       498.47,
+       588.06,
+       504.24,
+       595.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      496.4,
+      588.06,
+      504.24,
+      595.33
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       506.14,
+       588.06,
+       511.85,
+       595.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       506.14,
+       588.06,
+       511.85,
+       595.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      506.14,
+      588.06,
+      511.85,
+      595.33
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       546.97,
+       635.54,
+       549.74,
+       642.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       546.97,
+       635.54,
+       549.74,
+       642.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      544.7,
+      635.54,
+      552.04,
+      642.81
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       544.23,
+       699.54,
+       549.79,
+       706.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       544.23,
+       699.54,
+       549.79,
+       706.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      541.98,
+      699.54,
+      552.04,
+      706.81
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       123.31,
+       157.32,
+       128.87,
+       164.59
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       123.31,
+       157.32,
+       128.87,
+       164.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      121.42,
+      157.32,
+      128.87,
+      164.59
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       130.45,
+       157.32,
+       135.93,
+       164.59
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       130.45,
+       157.32,
+       135.93,
+       164.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      130.45,
+      157.32,
+      135.93,
+      164.59
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       204.57,
+       237.32,
+       210.29,
+       244.59
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       204.57,
+       237.32,
+       210.29,
+       244.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      202.54,
+      237.32,
+      210.29,
+      244.59
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       212.16,
+       237.32,
+       217.88,
+       244.59
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       212.16,
+       237.32,
+       217.88,
+       244.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      212.16,
+      237.32,
+      217.88,
+      244.59
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       289.55,
+       237.32,
+       295.55,
+       244.59
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       289.55,
+       237.32,
+       295.55,
+       244.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      287.34,
+      237.32,
+      295.55,
+      244.59
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       297.61,
+       237.32,
+       303.37,
+       244.59
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       297.61,
+       237.32,
+       303.37,
+       244.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      297.61,
+      237.32,
+      303.37,
+      244.59
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       161.11,
+       269.32,
+       167.01,
+       276.59
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       161.11,
+       269.32,
+       167.01,
+       276.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      158.94,
+      269.32,
+      169.18,
+      276.59
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "1 资料与方法",
+   "level": 1,
+   "page": 1,
+   "y": 667.62,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      58.96,
+      667.62,
+      119.53,
+      680.06
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.1 一般资料",
+   "level": 2,
+   "page": 1,
+   "y": 699.62,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      58.96,
+      699.62,
+      116.46,
+      712.06
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.2 资料收集",
+   "level": 2,
+   "page": 1,
+   "y": 715.62,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.33,
+      715.62,
+      381.42,
+      728.06
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1.3 统计学方法",
+   "level": 2,
+   "page": 2,
+   "y": 635.37,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      48.19,
+      635.37,
+      118.35,
+      647.81
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2 结果",
+   "level": 1,
+   "page": 2,
+   "y": 555.37,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      307.56,
+      555.37,
+      338.7,
+      567.81
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.1 患者临床、病理特征及疗效评价分组",
+   "level": 2,
+   "page": 2,
+   "y": 587.37,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      307.56,
+      587.37,
+      486.03,
+      599.81
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.2 晚期NSCLC一线免疫治疗疗效相关影响因素的探索",
+   "level": 2,
+   "page": 4,
+   "y": 557.95,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      46.77,
+      557.95,
+      292.33,
+      586.09
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.3 不同指标的预测价值评价",
+   "level": 2,
+   "page": 4,
+   "y": 525.99,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.5,
+      525.99,
+      434.79,
+      538.43
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.4 预测指标的敏感性验证",
+   "level": 2,
+   "page": 5,
+   "y": 728.3,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      60.24,
+      728.3,
+      180.55,
+      740.74
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3 讨论",
+   "level": 1,
+   "page": 6,
+   "y": 475.21,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      311.1,
+      475.21,
+      342.58,
+      487.65
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "参考文献",
+   "level": 1,
+   "page": 7,
+   "y": 405.41,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      417.45,
+      405.41,
+      466.95,
+      414.55
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

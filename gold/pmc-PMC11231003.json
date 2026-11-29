@@ -1,0 +1,3675 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11231003",
+ "pages": [
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  },
+  {
+   "w": 595.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "4a3c964cfb4e144400af81ec19acb1a92854be52e0f940d9a3353f5cb5ff7daf",
+   "pdf": "73c33ddad9d6d0bead7fd78c437904988e3cc05e0dc7518954c18e98d6ec9451"
+  }
+ },
+ "metadata": {
+  "title": "Subjektive Gesundheit in der Frühphase der COVID-19-Pandemie – ein Vergleich von soziodemografischen Gruppen und pandemiebezogenen Risikofaktoren",
+  "authors": [
+   "Carolin Heil",
+   "Florian Beese",
+   "Yong Du",
+   "Claudia Hövener",
+   "Niels Michalski"
+  ],
+  "doi": "10.1007/s00103-024-03889-3",
+  "arxiv": null,
+  "lang": "de",
+  "journal": "Bundesgesundheitsblatt, Gesundheitsforschung, Gesundheitsschutz"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "multilingual"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "Literatur",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      395.17,
+      606.51,
+      544.42,
+      729.86
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      51.37,
+      68.46,
+      544.6,
+      729.99
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Wachtler",
+    "title": "Sozioökonomische Ungleichheit im Infektionsrisiko mit SARS-CoV-2 – Erste Ergebnisse einer Analyse der Meldedaten für Deutschland",
+    "year": "2020"
+   },
+   "text": "1. WachtlerB,MichalskiN,NowossadeckEetal(2020) Sozioökonomische Ungleichheit im Infektions\u0002risiko mit SARS-CoV-2 – Erste Ergebnisse einer Analyse der Meldedaten für Deutschland. J Health MonitS7:19–31.https://doi.org/10.25646/7056",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      395.17,
+      606.51,
+      544.36,
+      649.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Dehning",
+    "title": "Inferring change points in the spread of COVID-19 reveals the effectiveness of interventions",
+    "year": "2020"
+   },
+   "text": "2. Dehning J, Zierenberg J, Spitzner FP et al (2020) Inferring change points in the spread of COVID-19 reveals the effectiveness of interventions. Science 369:eabb9789. https://doi.org/10.1126/science.a bb9789",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      395.18,
+      651.27,
+      543.48,
+      693.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Grote",
+    "title": "Maßnahmen zur Bewältigung der COVID-19-Pandemie in Deutschland: nichtpharmakologische und pharmakologische Ansätze",
+    "year": "2021"
+   },
+   "text": "3. Grote U, Arvand M, Brinkwirth S et al (2021) Maß\u0002nahmen zur Bewältigung der COVID-19-Pandemie in Deutschland: nichtpharmakologische und pharmakologische Ansätze. Bundesgesundheits\u0002 bl 64:435–445. https://doi.org/10.1007/s00103- 021-03306-z",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      395.18,
+      696.07,
+      544.42,
+      729.86
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      62.42,
+      68.55,
+      199.89,
+      84.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Schilling",
+    "title": "Retrospektive Phaseneinteilung der COVID-19-Pandemie in Deutschland bis Februar 2021",
+    "year": "2021"
+   },
+   "text": "4. Schilling J, Buda S, Fischer M et al (2021) Retrospektive Phaseneinteilung der COVID-19- Pandemie in Deutschland bis Februar 2021. Epid Bull15:8–17.https://doi.org/10.25646/8149",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      54.98,
+      86.55,
+      201.4,
+      120.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Clemente-Suárez",
+    "title": "Social and Psychophysiological Consequences of the COVID-19 Pandemic: An Extensive Literature Review",
+    "year": "2020"
+   },
+   "text": "5. Clemente-Suárez VJ,Dalamitros AA, Beltran-Velas\u0002co AI, Mielgo-Ayuso J, Tornero-Aguilera JF (2020) Social and Psychophysiological Consequences of the COVID-19 Pandemic: An Extensive Literature Review. Front Psychol. https://doi.org/10.3389/ fpsyg.2020.580225",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      54.97,
+      122.43,
+      204.12,
+      174.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Damerow",
+    "title": "Gesundheitliche Lage in Deutschland in der COVID-19-Pandemie. Zeitliche Entwicklung ausgewählter Indikatoren der Studie GEDA 2019/2020-EHIS – Ein Update",
+    "year": "2022"
+   },
+   "text": "6. Damerow S, Rommel A, Beyer A-K et al (2022) GesundheitlicheLageinDeutschlandinderCOVID\u000219-Pandemie.Zeitliche Entwicklung ausgewählter Indikatoren derStudieGEDA 2019/2020-EHIS–Ein Update. J Health Monit 7(S3): 2–21. https://doi. org/10.25646/9880",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      54.97,
+      176.19,
+      204.85,
+      227.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Peters",
+    "title": "The Impact of the COVID-19 Pandemic on Self-Reported Health",
+    "year": "2020"
+   },
+   "text": "7. Peters A, Rospleszcz S, Greiser KH, Dallavalle M, Berger K (2020) The Impact of the COVID-19 Pandemic on Self-Reported Health. Dtsch Arztebl Int 117:861–867. https://doi.org/10.3238/arztebl. 2020.0861",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      54.97,
+      229.95,
+      203.14,
+      272.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Hulsegge",
+    "title": "Educational inequalities in self-rated health and emotional exhaustion among workers during the COVID-19 pandemic: a longitudinal study",
+    "year": "2023"
+   },
+   "text": "8. Hulsegge G, Eekhout I, van de Ven HA, Burdorf A, Hengel OKM (2023) Educational inequalities in self-rated health and emotional exhaustion among workers during the COVID-19 pandemic: a longitudinal study. IntArchOccupEnvironHealth 96:401–410. https://doi.org/10.1007/s00420- 022-01931-y",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      54.97,
+      274.75,
+      204.38,
+      335.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Tušl",
+    "title": "Impact of the COVID-19 crisis on work and private life, mental well-being and self-rated health in German and Swiss employees: a&nbsp;cross-sectional online survey",
+    "year": "2021"
+   },
+   "text": "9. Tušl M, Brauchli R, Kerksieck P, Bauer GF (2021) Impact of the COVID-19 crisis on work and private life, mental well-being and self-rated health in German and Swiss employees: a cross-sectional online survey. BMC Public Health 21:741. https:// doi.org/10.1186/s12889-021-10788-8",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      54.97,
+      337.58,
+      202.92,
+      389.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Recchi",
+    "title": "The „Eye of the Hurricane“ Paradox: An Unexpected and Unequal Rise of Well-Being During the Covid-19 Lockdown in France",
+    "year": "2020"
+   },
+   "text": "10. Recchi E, Ferragina E, Helmeid E et al (2020) The „Eye of the Hurricane“ Paradox: An Unexpected and Unequal Rise of Well-Being During the Covid\u000219 Lockdown in France. Res Soc Stratif Mobil 68:100508. https://doi.org/10.1016/j.rssm.2020.1 00508",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      51.37,
+      391.34,
+      203.39,
+      443.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {},
+   "text": "11. Entringer T, Kröger H, Schupp J et al (2020) Psychische Krise durch Covid-19? Sorgen sinken, Einsamkeit steigt, Lebenszufriedenheit bleibt stabil. SOEPpapers on Multidisciplinary Panel Data Research, 1087. Deutsches Institut für Wirtschaftsforschung (DIW), Berlin. https://hdl. handle.net/10419/222647",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      51.37,
+      445.1,
+      201.37,
+      505.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {},
+   "text": "12. Hoffmann B, Dragano N, Bolte G et al (2020) Hintergrundpapier: Indirekte Gesundheitsfolgen der aktuellen Maßnahmen zum Infektions\u0002schutz in Deutschland. In: Kompetenznetz Public Health COVID. https://www.public\u0002health-covid19.de/images/2020/Ergebnisse/ Hintergrundpapier_Indirekte_Folgen_von_ Manahmen_des_Infektionsschutzes_Version01_ 23042020.pdf.Zugegriffen:14.November2023",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      51.37,
+      507.79,
+      202.24,
+      586.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Bambra",
+    "title": "The COVID-19 pandemic and health inequalities",
+    "year": "2020"
+   },
+   "text": "13. Bambra C, Riordan R, Ford J, Matthews F (2020) The COVID-19 pandemic and health inequalities. J Epidemiol Community Health 74:964–968. https://doi.org/10.1136/jech-2020-214401",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      51.37,
+      588.62,
+      201.67,
+      622.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "label": "14.",
+   "fields": {},
+   "text": "14. Kaplan G, Baron-Epel O (2003) What lies behind the subjective evaluation of health status? Social Science & Medicine 56:1669–1676. https://doi. org/10.1016/S0277-9536(02)00179-X",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      51.37,
+      624.5,
+      201.6,
+      658.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "label": "15.",
+   "fields": {
+    "first_author": "Heidemann",
+    "title": "Gesundheitliche Lage von Erwachsenen in Deutschland – Ergebnisse zu ausgewählten Indikatoren der Studie GEDA 2019/2020-EHIS",
+    "year": "2021"
+   },
+   "text": "15. Heidemann C, Scheidt-Nave C, Beyer A-K et al (2021) Gesundheitliche Lage von Erwachsenen in Deutschland – Ergebnisse zu ausgewählten Indikatoren der Studie GEDA 2019/2020-EHIS. J Health Monit 6(3): 3–27. https://doi.org/10.2564 6/8456",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      51.37,
+      660.38,
+      202.91,
+      711.97
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Lampert",
+    "title": "The subjective health of adults in Germany",
+    "year": "2018"
+   },
+   "text": "16. Lampert T, Schmidtke C, Borgmann L-S, Poethko\u0002Müller C, Kuntz B (2018) The subjective health of adults in Germany. J Health Monit 3(2):61–68. https://doi.org/10.17886/RKI-GBE-2018-073",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      51.37,
+      714.14,
+      202.15,
+      729.99
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      232.45,
+      68.46,
+      371.36,
+      84.37
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "label": "17.",
+   "fields": {
+    "first_author": "Wachtler",
+    "title": "Trends in socioeconomic inequalities in self-rated health in Germany: a&nbsp;time-trend analysis of repeated cross-sectional health surveys between 2003 and 2012",
+    "year": "2019"
+   },
+   "text": "17. Wachtler B, Hoebel J, Lampert T (2019) Trends in socioeconomic inequalities in self-rated health in Germany: a time-trend analysis of repeated cross-sectional health surveys between 2003 and 2012. BMJ Open 9:e30216. https://doi.org/10. 1136/bmjopen-2019-030216",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.53,
+      86.54,
+      372.4,
+      138.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Koppe",
+    "title": "COVID-19-Patientinnen und -Patienten in Deutschland: Expositionsrisiken und assoziierte Faktoren für Hospitalisierungen und schwere Krankheitsverläufe",
+    "year": "2021"
+   },
+   "text": "18. Koppe U, Wilking H, Harder T, Haas W, Rexroth U, Hamouda O (2021) COVID-19-Patientinnen und -Patienten in Deutschland: Expositionsrisiken und assoziierte Faktoren für Hospitalisierungen und schwere Krankheitsverläufe. Bundesgesund\u0002heitsbl 64:1107–1115. https://doi.org/10.1007/ s00103-021-03391-0",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.53,
+      140.3,
+      372.33,
+      200.89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "label": "19.",
+   "fields": {},
+   "text": "19. Lampert T, Hoebel J, Kuntz B, Müters S, Kroll LE (2017) Gesundheitliche Ungleichheit in verschie\u0002denen Lebensphasen. Robert Koch-Institut, Berlin. https://edoc.rki.de/bitstream/handle/176904/ 3266/25xIYiGiDQ6x2w.pdf?sequence=1",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.53,
+      203.06,
+      374.15,
+      245.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Koschollek",
+    "title": "Menschen mit Migrationsgeschichte in der COVID-19-Pandemie",
+    "year": "2023"
+   },
+   "text": "20. Koschollek C, Bartig S, Müters S et al (2023) MenschenmitMigrationsgeschichte in der COVID\u000219-Pandemie. Bundesgesundheitsbl 66:901–910. https://doi.org/10.1007/s00103-023-03741-0",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.53,
+      247.93,
+      374.03,
+      281.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Wahrendorf",
+    "title": "Berufsbedingte Unterschiede bei COVID-19-Morbidität und -Mortalität in Deutschland. Eine Analyse von Krankenkassendaten von 3,17 Mio. Versicherten",
+    "year": "2023"
+   },
+   "text": "21. Wahrendorf M, Schaps V, Reuter M et al (2023) Berufsbedingte Unterschiede bei COVID-19- Morbidität und -Mortalität in Deutschland. Eine Analyse von Krankenkassendaten von 3,17 Mio. Versicherten. Bundesgesundheitsbl 66:857–868. https://doi.org/10.1007/s00103-023-03738-9",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.53,
+      283.62,
+      371.4,
+      335.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "label": "22.",
+   "fields": {
+    "first_author": "Goebel",
+    "title": "The German Socio-Economic Panel",
+    "year": "2019"
+   },
+   "text": "22. Goebel J, Grabka MM, Liebig S et al (2019) The German Socio-Economic Panel. SOEP 239:345– 360.https://doi.org/10.1515/jbnst-2018-0022",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.53,
+      337.57,
+      369.59,
+      362.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "label": "23.",
+   "fields": {
+    "first_author": "Siegers",
+    "year": "2022",
+    "title": "SOEP-Core v37 – Documentation of Sample. Sizes and Panel Attrition in the German Socio-Economic Panel (SOEP) (1984 until 2020)"
+   },
+   "text": "23. Siegers R, Steinhauer HW, Schütt J (2022) SOEP\u0002Core v37 – Documentation of Sample. Sizes and Panel Attrition in the German Socio-Economic Panel(SOEP)(1984until2020).SOEPSurveyPapers, 1106. Deutsches Institut für Wirtschaftsforschung (DIW), Berlin. http://hdl.handle.net/10419/25955 4",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.54,
+      364.47,
+      374.24,
+      425.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "label": "24.",
+   "fields": {},
+   "text": "24. Brauns H, Steinmann S (1999) Educational reform in France,West-Germanyand theUnited Kingdom: updating the CASMIN educational classification. ZUMA Nachrichten 23(44):7–44. https://nbn\u0002resolving.org/urn:nbn:de:0168-ssoar-208169",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.54,
+      427.15,
+      374.35,
+      469.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "label": "25.",
+   "fields": {},
+   "text": "25. Robert Koch-Institut, Ständige Impfkommission (2022) Beschluss der STIKO zur 24. Aktualisierung der COVID-19-Impfempfehlung. Epid Bull50:3–21.",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.54,
+      472.03,
+      374.4,
+      496.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "label": "26.",
+   "fields": {},
+   "text": "26. Bauer A, Grienberger K, Matthes B, Jucknewitz R, SchrammA(2021)BerufeundCovid-19-Pandemie: Wie hoch ist das berufsspezifische Ansteckungs\u0002risiko? In: IAB-Forum https://www.iab-forum.de/ berufe-und-covid-19-pandemie-wie-hoch-ist\u0002das-berufsspezifische-ansteckungsrisiko/. Zuge\u0002griffen:07.März2023",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.54,
+      498.99,
+      374.36,
+      559.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "label": "27.",
+   "fields": {
+    "first_author": "Kühne",
+    "year": "2020",
+    "title": "Gesellschaftlicher Zusammenhalt in Zeiten von Corona: Eine Chance in der Krise? SOEPpapers on Multidisciplinary Panel Data Research"
+   },
+   "text": "27. Kühne S, Kroh M, Liebig S et al (2020) Gesellschaft\u0002licher Zusammenhalt in Zeiten von Corona: Eine Chance in der Krise? SOEPpapers on Multidiscipli\u0002nary Panel Data Research, 1091. Deutsches Institut fürWirtschaftsforschung(DIW), Berlin. https://hdl. handle.net/10419/222650",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.54,
+      561.67,
+      374.35,
+      613.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "label": "28.",
+   "fields": {
+    "first_author": "Scherke",
+    "title": "Sozialer Zusammenhalt in der Krise Überlegungen zu Heterogenität und Kohäsion moderner Gesellschaften im Lichte des Solidaritätskonzeptes Émile Durkheims",
+    "year": "2023"
+   },
+   "text": "28. Scherke K (2023) Sozialer Zusammenhalt in der Krise Überlegungen zu Heterogenität und Kohäsion moderner Gesellschaften im Lichte des Solidaritätskonzeptes Émile Durkheims. In: Ratzenböck B, Scherke K, Sprung A, Suppanz W (Hrsg) Sozialer Zusammenhalt in der Krise Interdisziplinäre Perspektiven auf Heterogenität undKohäsionmodernerGesellschaften. transcript, Bielefeld",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.54,
+      615.5,
+      374.5,
+      694.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "label": "29.",
+   "fields": {},
+   "text": "29. Bertelsmann-Stiftung (2020) Gesellschaftlicher Zusammenhalt in Deutschland 2020 Eine Her\u0002ausforderung für uns alle. Ergebnisse einer repräsentativen Bevölkerungsstudie. In: Bertels\u0002mann-Stiftung, Gütersloh https://www.bertelsm ann-stiftung.de/fileadmin/files/BSt/Publikatione n/GrauePublikationen/ST-LW_Studie_Gesellsch aftlicher_Zusammenhalt_2020.pdf. Zugegriffen: 10.November2023",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      221.54,
+      696.19,
+      370.8,
+      729.98
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      402.49,
+      68.47,
+      542.95,
+      111.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "label": "30.",
+   "fields": {},
+   "text": "30. Cummings MJ, Baldwin MR, Abrams D et al. (2020) Epidemiology, clinical course, and outcomes of critically ill adults with COVID-19 in New York City: a prospective cohort study. The Lancet 395:1763–1770. https://doi.org/10.1016/S0140- 6736(20)31189-2",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      113.42,
+      543.4,
+      165.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "CR31",
+   "block": "b1",
+   "label": "31.",
+   "fields": {
+    "first_author": "Treskova-Schwarzbach",
+    "title": "Pre-existing health conditions and severe COVID-19 outcomes: an umbrella review approach and meta-analysis of global evidence",
+    "year": "2021"
+   },
+   "text": "31. Treskova-Schwarzbach M, Haas L, Reda S et al (2021) Pre-existing health conditions and severe COVID-19outcomes: an umbrella review approach and meta-analysis of global evidence. BMC Med 19:212. https://doi.org/10.1186/s12916- 021-02058-6",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      167.18,
+      544.19,
+      218.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "CR32",
+   "block": "b1",
+   "label": "32.",
+   "fields": {
+    "first_author": "Moor",
+    "title": "Educational inequalities in subjective health in Germany from 1994 to 2014: a trend analysis using the German socio-economic panel study (GSOEP)",
+    "year": "2018"
+   },
+   "text": "32. Moor I, Günther S, Knöchelmann A et al (2018) Educational inequalities in subjective health in Germany from 1994 to 2014: a trend analysis using the German socio-economic panel study (GSOEP). BMJ Open 8:e19755. https://doi.org/10. 1136/bmjopen-2017-019755",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      220.94,
+      541.9,
+      272.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "CR33",
+   "block": "b1",
+   "label": "33.",
+   "fields": {
+    "first_author": "Pförtner",
+    "title": "Erwerbsarmut und subjektive Gesundheit während der COVID-19-Pandemie: Eine Zeitvergleichsstudie mit Daten des Sozio-oekonomischen Panels 1995–2021",
+    "year": "2023"
+   },
+   "text": "33. Pförtner T-K, Demirer I (2023) Erwerbsarmut und subjektive Gesundheit während der COVID-19- Pandemie: Eine Zeitvergleichsstudie mit Daten des Sozio-oekonomischen Panels 1995–2021. Bundesgesundheitsbl 66:869–881. https://doi. org/10.1007/s00103-023-03734-z",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      274.75,
+      541.95,
+      326.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "CR34",
+   "block": "b1",
+   "label": "34.",
+   "fields": {
+    "first_author": "Finne",
+    "title": "Folgen der COVID-19-Pandemie: Gibt es Risikogruppen für ein verringertes subjektives Wohlbefinden nach dem ersten Lockdown?",
+    "year": "2023"
+   },
+   "text": "34. Finne E, Razum O (2023) Folgen der COVID\u000219-Pandemie: Gibt es Risikogruppen für ein verringertes subjektives Wohlbefinden nach dem ersten Lockdown? Bundesgesundheitsbl 66:824– 834. https://doi.org/10.1007/s00103-023-03737- w",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      328.58,
+      543.12,
+      380.29
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "CR35",
+   "block": "b1",
+   "label": "35.",
+   "fields": {
+    "first_author": "Holst",
+    "title": "Covid-19, Ungleichheit und (Erwerbs‑)Arbeit – zur Relevanz sozialer Klasse in der Pandemie",
+    "year": "2022"
+   },
+   "text": "35. Holst H, Fessler A, Niehoff S (2022) Covid-19, Ungleichheit und (Erwerbs-)Arbeit – zur Relevanz sozialer Klasse in der Pandemie. Z Soziol 51:41–65. https://doi.org/10.1515/zfsoz-2022-0004",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      382.26,
+      543.6,
+      416.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "CR36",
+   "block": "b1",
+   "label": "36.",
+   "fields": {
+    "first_author": "Goßner",
+    "title": "SARS-CoV-2-Infektionen von Erwerbstätigen: Erhöhtes Risiko bei Personen mit Migrationserfahrung und in Gesundheitsberufen",
+    "year": "2023"
+   },
+   "text": "36. Goßner L, Hoebel J, Kassam K et al (2023) SARS\u0002CoV-2-Infektionen von Erwerbstätigen: Erhöhtes Risiko bei Personen mit Migrationserfahrung und in Gesundheitsberufen. IAB-Kurzbericht. https://d oi.org/10.48720/IAB.KB.2316",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      418.14,
+      543.4,
+      460.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "CR37",
+   "block": "b1",
+   "label": "37.",
+   "fields": {},
+   "text": "37. Kohlrausch B,ZuccoA(2020)Die Corona-Krise trifft Frauen doppelt:WenigerErwerbseinkommen und mehr Sorgearbeit. In: WSI Policy Brief https:// www.boeckler.de/pdf/p_wsi_pb_40_2020.pdf. Zugegriffen:20.Oktober2023",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      463.02,
+      544.6,
+      505.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "CR38",
+   "block": "b1",
+   "label": "38.",
+   "fields": {
+    "first_author": "Jessen",
+    "title": "Sorgearbeit während der Corona-Pandemie: Mütter übernehmen größeren Anteil - vor allem bei schon zuvor ungleicher Aufteilung",
+    "year": "2021"
+   },
+   "text": "38. Jessen J, Spieß CK, Wrohlich K (2021) Sorgearbeit während der Corona-Pandemie: Mütter über\u0002nehmen größeren Anteil – vor allem bei schon zuvor ungleicher Aufteilung. DIW Wochenbericht 88:131–139. Deutsches Institut für Wirtschafts\u0002forschung(DIW), Berlin. https://doi.org/10.18723/ diw_wb:2021-9-1",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      507.78,
+      544.16,
+      568.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "CR39",
+   "block": "b1",
+   "label": "39.",
+   "fields": {
+    "first_author": "Hipp",
+    "title": "Parenthood as a driver of increased gender inequality during COVID-19? Exploratory evidence from Germany",
+    "year": "2021"
+   },
+   "text": "39. Hipp L, Bünning M (2021) Parenthood as a driver of increased gender inequality during COVID\u000219? Exploratory evidence from Germany. Eur Soc 23:658–S673. https://doi.org/10.1080/14616696. 2020.1833229",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      570.73,
+      542.74,
+      613.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "CR40",
+   "block": "b1",
+   "label": "40.",
+   "fields": {
+    "first_author": "Zinn",
+    "title": "Subjektive Belastung der Eltern durch die Beschulung ihrer Kinder zu Hause zu Zeiten des Corona-bedingten Lockdowns im Frühjahr 2020",
+    "year": "2021"
+   },
+   "text": "40. Zinn S, Bayer M (2021) Subjektive Belastung der Eltern durch die Beschulung ihrer Kinder zu Hause zu Zeiten des Corona-bedingten Lockdowns im Frühjahr 2020. ZfE 24:339–365. https://doi.org/10. 1007/s11618-021-01012-9",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.57,
+      615.49,
+      544.42,
+      658.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "CR41",
+   "block": "b1",
+   "label": "41.",
+   "fields": {},
+   "text": "41. Koebe J, Samtleben C, Schrenker A, Zucco A(2020) Systemrelevant, aber dennoch kaum anerkannt: Entlohnung unverzichtbarer Berufe in der Corona\u0002Krise unterdurchschnittlich. DIW aktuell, 48, Deutsches InstitutfürWirtschaftsforschung(DIW), Berlinhttp://hdl.handle.net/10419/222878",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      391.58,
+      660.39,
+      543.94,
+      711.98
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       140.89,
+       512.41,
+       145.46,
+       521.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       140.89,
+       512.41,
+       145.46,
+       521.6
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      137.66,
+      512.41,
+      148.73,
+      521.6
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       184.93,
+       572.17,
+       189.5,
+       581.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       184.93,
+       572.17,
+       189.5,
+       581.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      181.7,
+      572.17,
+      189.5,
+      581.36
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       194.05,
+       572.17,
+       198.62,
+       581.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       194.05,
+       572.17,
+       198.62,
+       581.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      194.05,
+      572.17,
+      198.62,
+      581.36
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       54.26,
+       691.81,
+       58.82,
+       701.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       54.26,
+       691.81,
+       58.82,
+       701.0
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      51.02,
+      691.81,
+      62.1,
+      701.0
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       147.14,
+       727.69,
+       151.7,
+       736.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       147.14,
+       727.69,
+       151.7,
+       736.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      143.9,
+      727.69,
+      154.97,
+      736.88
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       304.45,
+       416.78,
+       309.02,
+       425.97
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       304.45,
+       416.78,
+       309.02,
+       425.97
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      301.19,
+      416.78,
+      309.02,
+      425.97
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       314.06,
+       416.78,
+       318.62,
+       425.97
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       314.06,
+       416.78,
+       318.62,
+       425.97
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      314.06,
+      416.78,
+      318.62,
+      425.97
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       282.26,
+       488.54,
+       286.82,
+       497.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       282.26,
+       488.54,
+       286.82,
+       497.73
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      279.02,
+      488.54,
+      290.09,
+      497.73
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[8–10]",
+   "core": {
+    "text": "8–10",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       253.22,
+       512.42,
+       271.82,
+       521.61
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8–10",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       253.22,
+       512.42,
+       271.82,
+       521.61
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      249.98,
+      512.42,
+      275.1,
+      521.61
+     ]
+    }
+   ],
+   "targets": [
+    "r8",
+    "r9",
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       250.46,
+       620.06,
+       259.58,
+       629.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       250.46,
+       620.06,
+       259.58,
+       629.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      247.23,
+      620.06,
+      262.86,
+      629.25
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       426.5,
+       345.14,
+       435.62,
+       354.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       426.5,
+       345.14,
+       435.62,
+       354.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      423.26,
+      345.14,
+      435.62,
+      354.34
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       440.66,
+       345.14,
+       449.78,
+       354.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       440.66,
+       345.14,
+       449.78,
+       354.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      440.66,
+      345.14,
+      449.78,
+      354.34
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       515.9,
+       512.43,
+       525.02,
+       521.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       515.9,
+       512.43,
+       525.02,
+       521.62
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      512.65,
+      512.43,
+      528.3,
+      521.62
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[15–17]",
+   "core": {
+    "text": "15–17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       54.26,
+       249.49,
+       77.42,
+       258.68
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15–17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       54.26,
+       249.49,
+       77.42,
+       258.68
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      51.01,
+      249.49,
+      80.7,
+      258.68
+     ]
+    }
+   ],
+   "targets": [
+    "r15",
+    "r16",
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       154.46,
+       369.01,
+       163.58,
+       378.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       154.46,
+       369.01,
+       163.58,
+       378.2
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      151.22,
+      369.01,
+      166.85,
+      378.2
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       173.18,
+       452.65,
+       182.3,
+       461.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       173.18,
+       452.65,
+       182.3,
+       461.85
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      169.92,
+      452.65,
+      182.3,
+      461.85
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       186.02,
+       452.65,
+       195.14,
+       461.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       186.02,
+       452.65,
+       195.14,
+       461.85
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      186.02,
+      452.65,
+      195.14,
+      461.85
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       126.26,
+       548.3,
+       135.38,
+       557.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       126.26,
+       548.3,
+       135.38,
+       557.49
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      123.03,
+      548.3,
+      138.66,
+      557.49
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       156.02,
+       620.06,
+       165.14,
+       629.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       156.02,
+       620.06,
+       165.14,
+       629.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      152.79,
+      620.06,
+      168.42,
+      629.25
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       302.29,
+       297.25,
+       311.42,
+       306.44
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       302.29,
+       297.25,
+       311.42,
+       306.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      299.06,
+      297.25,
+      314.69,
+      306.44
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       224.42,
+       345.13,
+       233.54,
+       354.32
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       224.42,
+       345.13,
+       233.54,
+       354.32
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      345.13,
+      236.81,
+      354.32
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       258.49,
+       488.53,
+       263.06,
+       497.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       258.49,
+       488.53,
+       263.06,
+       497.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      255.26,
+      488.53,
+      266.33,
+      497.72
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       394.45,
+       225.5,
+       403.58,
+       234.69
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       394.45,
+       225.5,
+       403.58,
+       234.69
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      225.5,
+      406.85,
+      234.69
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       495.49,
+       452.66,
+       504.62,
+       461.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       495.49,
+       452.66,
+       504.62,
+       461.85
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      492.25,
+      452.66,
+      504.62,
+      461.85
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "25",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       509.65,
+       452.66,
+       518.78,
+       461.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       509.65,
+       452.66,
+       518.78,
+       461.85
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      509.65,
+      452.66,
+      518.78,
+      461.85
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       465.25,
+       572.18,
+       474.38,
+       581.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       465.25,
+       572.18,
+       474.38,
+       581.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      462.02,
+      572.18,
+      477.65,
+      581.37
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       172.33,
+       261.37,
+       176.9,
+       270.56
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       172.33,
+       261.37,
+       176.9,
+       270.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      169.08,
+      261.37,
+      180.17,
+      270.56
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       197.29,
+       333.13,
+       201.86,
+       342.32
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       197.29,
+       333.13,
+       201.86,
+       342.32
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      194.06,
+      333.13,
+      201.86,
+      342.32
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       51.02,
+       345.13,
+       60.14,
+       354.32
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       51.02,
+       345.13,
+       60.14,
+       354.32
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.02,
+      345.13,
+      60.14,
+      354.32
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[27–29]",
+   "core": {
+    "text": "27–29",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       54.26,
+       416.77,
+       77.42,
+       425.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27–29",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       54.26,
+       416.77,
+       77.42,
+       425.96
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.02,
+      416.77,
+      80.7,
+      425.96
+     ]
+    }
+   ],
+   "targets": [
+    "r27",
+    "r28",
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       54.26,
+       536.42,
+       63.38,
+       545.61
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       54.26,
+       536.42,
+       63.38,
+       545.61
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.02,
+      536.42,
+      66.66,
+      545.61
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[30",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       192.74,
+       691.82,
+       201.86,
+       701.01
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       192.74,
+       691.82,
+       201.86,
+       701.01
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      189.5,
+      691.82,
+      201.86,
+      701.01
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "31",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       51.02,
+       703.7,
+       60.14,
+       712.89
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       51.02,
+       703.7,
+       60.14,
+       712.89
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      51.02,
+      703.7,
+      60.14,
+      712.89
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       340.34,
+       141.86,
+       349.46,
+       151.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       340.34,
+       141.86,
+       349.46,
+       151.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      337.11,
+      141.86,
+      352.74,
+      151.05
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[32]",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       341.54,
+       237.51,
+       350.66,
+       246.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       341.54,
+       237.51,
+       350.66,
+       246.7
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      338.3,
+      237.51,
+      353.94,
+      246.7
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[33]",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       298.7,
+       345.15,
+       307.82,
+       354.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       298.7,
+       345.15,
+       307.82,
+       354.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      295.46,
+      345.15,
+      311.1,
+      354.34
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "[34]",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       276.74,
+       404.91,
+       285.86,
+       414.1
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       276.74,
+       404.91,
+       285.86,
+       414.1
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      273.49,
+      404.91,
+      289.14,
+      414.1
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       345.13,
+       655.93,
+       349.7,
+       665.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       345.13,
+       655.93,
+       349.7,
+       665.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      341.91,
+      655.93,
+      352.97,
+      665.12
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       394.46,
+       189.62,
+       403.58,
+       198.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       394.46,
+       189.62,
+       403.58,
+       198.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.22,
+      189.62,
+      403.58,
+      198.81
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "36",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       408.62,
+       189.62,
+       417.74,
+       198.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       408.62,
+       189.62,
+       417.74,
+       198.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      408.62,
+      189.62,
+      417.74,
+      198.81
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "[37]",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       439.82,
+       249.5,
+       448.94,
+       258.69
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       439.82,
+       249.5,
+       448.94,
+       258.69
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      436.58,
+      249.5,
+      452.22,
+      258.69
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[38",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       394.46,
+       285.26,
+       403.58,
+       294.45
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       394.46,
+       285.26,
+       403.58,
+       294.45
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.22,
+      285.26,
+      403.58,
+      294.45
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "39",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       409.7,
+       285.26,
+       418.82,
+       294.45
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       409.7,
+       285.26,
+       418.82,
+       294.45
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      409.7,
+      285.26,
+      418.82,
+      294.45
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "[37]",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       488.78,
+       309.26,
+       497.9,
+       318.45
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       488.78,
+       309.26,
+       497.9,
+       318.45
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      485.55,
+      309.26,
+      501.18,
+      318.45
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "[40]",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       394.46,
+       369.02,
+       403.58,
+       378.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       394.46,
+       369.02,
+       403.58,
+       378.21
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      391.22,
+      369.02,
+      406.86,
+      378.21
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "[41]",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       497.18,
+       691.82,
+       506.3,
+       701.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       497.18,
+       691.82,
+       506.3,
+       701.02
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      493.93,
+      691.82,
+      509.58,
+      701.02
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       223.45,
+       708.54,
+       231.57,
+       716.27
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       223.45,
+       708.54,
+       231.57,
+       716.27
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      221.17,
+      708.54,
+      233.95,
+      716.27
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Einleitung",
+   "level": 1,
+   "page": 0,
+   "y": 405.46,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      51.01,
+      405.46,
+      100.34,
+      415.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methodik",
+   "level": 1,
+   "page": 1,
+   "y": 166.42,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      166.42,
+      267.54,
+      176.88
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Datengrundlage",
+   "level": 2,
+   "page": 1,
+   "y": 190.3,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      190.3,
+      293.42,
+      200.76
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Indikatoren",
+   "level": 2,
+   "page": 1,
+   "y": 572.86,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.18,
+      572.86,
+      272.16,
+      583.32
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Statistische Auswertungen",
+   "level": 2,
+   "page": 1,
+   "y": 668.5,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.21,
+      668.5,
+      508.9,
+      678.96
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ergebnisse",
+   "level": 1,
+   "page": 4,
+   "y": 118.54,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      51.01,
+      118.54,
+      102.9,
+      129.0
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Bi- und multivariate Ergebnisse",
+   "level": 2,
+   "page": 4,
+   "y": 142.42,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      51.01,
+      142.42,
+      188.19,
+      152.88
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Trends der subjektiven Gesundheit in der Frühphase der Pandemie",
+   "level": 2,
+   "page": 4,
+   "y": 668.5,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      221.18,
+      668.5,
+      373.72,
+      690.96
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Diskussion",
+   "level": 1,
+   "page": 6,
+   "y": 465.22,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      391.21,
+      465.22,
+      442.63,
+      475.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Zusammenfassung",
+   "level": 2,
+   "page": 6,
+   "y": 489.1,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      391.21,
+      489.1,
+      474.97,
+      499.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Stärken und Limitationen",
+   "level": 2,
+   "page": 8,
+   "y": 238.06,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      51.01,
+      238.06,
+      163.12,
+      248.52
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Fazit",
+   "level": 2,
+   "page": 8,
+   "y": 345.71,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      221.18,
+      345.71,
+      241.64,
+      356.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Einhaltung ethischer Richtlinien",
+   "level": 1,
+   "page": 8,
+   "y": 238.06,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      391.21,
+      238.06,
+      544.26,
+      248.52
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Literatur",
+   "level": 1,
+   "page": 8,
+   "y": 584.87,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      391.21,
+      584.87,
+      433.2,
+      595.32
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}
