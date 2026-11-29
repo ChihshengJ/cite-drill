@@ -82,7 +82,8 @@ kbd{font:11px ui-monospace,Menlo,monospace;border:1px solid var(--line);border-b
   <h2>Quality filter</h2><table class="m" id="checks"></table>
   <h2>In the XML but not placed</h2><div id="fails"></div>
   <h2>Keys</h2>
-  <div style="color:var(--mute);font-size:12px"><kbd>c</kbd> <kbd>r</kbd> <kbd>h</kbd> add citation / reference / heading ·
+  <div style="color:var(--mute);font-size:12px"><kbd>c</kbd> <kbd>r</kbd> <kbd>h</kbd> add citation / reference / heading
+    (<kbd>Shift</kbd>+drag adds a box for text that wraps) ·
     <kbd>j</kbd> <kbd>k</kbd> next / previous citation · <kbd>Esc</kbd> cancel</div>
 </aside>
 <main id="main">
@@ -256,7 +257,8 @@ function renderPick() {
   const list = [...state.picked].map(t => `<div class="item">${t} ${esc((refs[t]?.text || "").slice(0, 140))}</div>`).join("") || '<div class="item" style="color:var(--mute)">none picked</div>';
   const head = state.purpose === "retarget"
     ? `<div><b>Change targets of ${state.cit.id}</b> “${esc(state.cit.text)}”</div>`
-    : `<div><b>New citation</b> “${esc(state.snap.text)}”</div>`;
+    : `<div><b>New citation</b> “${esc(state.snap.text)}”</div>
+       <div style="color:var(--mute);font-size:12px">Wraps onto another line? <kbd>Shift</kbd>+drag over the rest to add it.</div>`;
   $("#panel").innerHTML = head + `<div style="color:var(--mute);margin:4px 0">Click the reference box(es) it points to; click again to remove.</div>${list}
     <textarea id="f-note" placeholder="note (needed if the target is not in the list)"></textarea>
     <div class="row"><button class="primary" id="pick-save">Save</button><button onclick="idle()">Cancel</button></div>`;
@@ -271,10 +273,13 @@ function startDraw(type) { idle(); setMode("draw", {type});
 document.querySelectorAll("[data-draw]").forEach(b => b.onclick = () => startDraw(b.dataset.draw));
 
 function svgPoint(svg, e) { const pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; return pt.matrixTransform(svg.getScreenCTM().inverse()); }
+// Shift+drag while a new item is pending adds another box to it (a citation that wraps lines)
+const canExtend = e => e.shiftKey && state.snap && (state.mode === "draw" || (state.mode === "pick" && state.purpose === "add"));
 function attachDrag(svg) {
-  let start = null, box = null;
+  let start = null, box = null, extend = false;
   svg.addEventListener("mousedown", e => {
-    if (state.mode !== "draw" || e.button !== 0) return; e.preventDefault();
+    if (e.button !== 0 || !(state.mode === "draw" || canExtend(e))) return; e.preventDefault();
+    extend = canExtend(e);
     start = svgPoint(svg, e); box = document.createElementNS(NS, "rect"); box.setAttribute("class", "drag"); svg.appendChild(box);
   });
   svg.addEventListener("mousemove", e => {
@@ -287,13 +292,14 @@ function attachDrag(svg) {
     if (Math.abs(p.x - s.x) < 2 && Math.abs(p.y - s.y) < 2) return;
     const page = +svg.dataset.page;
     try {
-      const snap = await api("POST", `/api/paper/${encodeURIComponent(G.id)}/snap`, {page, box: [s.x, s.y, p.x, p.y], type: state.type});
+      let snap = await api("POST", `/api/paper/${encodeURIComponent(G.id)}/snap`, {page, box: [s.x, s.y, p.x, p.y], type: state.type});
       if (!snap.regions.length) { alertPanel("No text inside that box — try again."); return; }
+      if (extend && state.snap) snap = {regions: [...state.snap.regions, ...snap.regions], text: (state.snap.text + " " + snap.text).trim()};
       document.querySelectorAll("rect.pending").forEach(r => r.remove());
       snap.regions.forEach(r => { const rc = document.createElementNS(NS, "rect"); const [x0, y0, x1, y1] = r.box;
         rc.setAttribute("x", x0); rc.setAttribute("y", y0); rc.setAttribute("width", x1 - x0); rc.setAttribute("height", y1 - y0);
         rc.setAttribute("class", "pending"); svgs[r.page].appendChild(rc); });
-      afterSnap(snap);
+      if (extend && state.mode === "pick") { state.snap = snap; renderPick(); } else afterSnap(snap);
     } catch (err) { alertPanel(err.message); }
   };
   svg.addEventListener("mouseup", finish); svg.addEventListener("mouseleave", e => { if (start) finish(e); });
@@ -304,7 +310,7 @@ function afterSnap(snap) {
   setMode("draw", {type, snap});
   $("#panel").innerHTML = `<div><b>New ${type}</b></div><div class="item t">${esc(snap.text)}</div>` +
     (type === "heading" ? `<div class="row">level <input type="number" id="f-level" min="1" max="6" value="1" style="width:60px"></div>` : "") +
-    `<div style="color:var(--mute);font-size:12px">Wrong extent? Drag again to replace it.</div>
+    `<div style="color:var(--mute);font-size:12px">Wrong extent? Drag again to replace it. <kbd>Shift</kbd>+drag adds another box (for text that wraps onto another line).</div>
     <textarea id="f-note" placeholder="note (optional)"></textarea>
     <div class="row"><button class="primary" id="add-save">Save</button><button onclick="idle()">Cancel</button></div>`;
   $("#add-save").onclick = () => save({kind: "add", type, regions: state.snap.regions, text: state.snap.text,

@@ -647,42 +647,6 @@
  "citations": [
   {
    "id": "c1",
-   "text": "1855",
-   "core": {
-    "text": "1855",
-    "regions": [
-     {
-      "page": 0,
-      "box": [
-       87.62,
-       362.56,
-       110.82,
-       375.75
-      ]
-     }
-    ]
-   },
-   "style": "author-year",
-   "regions": [
-    {
-     "page": 0,
-     "box": [
-      87.62,
-      362.56,
-      110.82,
-      375.75
-     ]
-    }
-   ],
-   "targets": [
-    "r5"
-   ],
-   "tier": "contextual",
-   "source": "human",
-   "context": "body"
-  },
-  {
-   "id": "c2",
    "text": "(1854)",
    "core": {
     "text": "1854",
@@ -716,6 +680,42 @@
    "tier": "contextual",
    "source": "xml",
    "context": "abstract"
+  },
+  {
+   "id": "c2",
+   "text": "1855",
+   "core": {
+    "text": "1855",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       87.62,
+       362.56,
+       110.82,
+       375.75
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      87.62,
+      362.56,
+      110.82,
+      375.75
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "contextual",
+   "source": "human",
+   "context": "body"
   },
   {
    "id": "c3",
@@ -863,6 +863,42 @@
   },
   {
    "id": "c7",
+   "text": "1855",
+   "core": {
+    "text": "1855",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       438.77,
+       205.25,
+       461.38,
+       218.52
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      438.77,
+      205.25,
+      461.38,
+      218.52
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "contextual",
+   "source": "human",
+   "context": "body"
+  },
+  {
+   "id": "c8",
    "text": "(Burke, 1823: 45–46)",
    "core": {
     "text": "Burke, 1823: 45–46",
@@ -898,7 +934,7 @@
    "context": "body"
   },
   {
-   "id": "c8",
+   "id": "c9",
    "text": "(Kant, 1914)",
    "core": {
     "text": "Kant, 1914",
@@ -934,7 +970,7 @@
    "context": "body"
   },
   {
-   "id": "c9",
+   "id": "c10",
    "text": "(1994: xiii)",
    "core": {
     "text": "1994: xiii",
@@ -970,7 +1006,7 @@
    "context": "body"
   },
   {
-   "id": "c10",
+   "id": "c11",
    "text": "(2011: 373)",
    "core": {
     "text": "2011: 373",
@@ -1003,42 +1039,6 @@
    ],
    "tier": "contextual",
    "source": "xml",
-   "context": "body"
-  },
-  {
-   "id": "c11",
-   "text": "1855",
-   "core": {
-    "text": "1855",
-    "regions": [
-     {
-      "page": 1,
-      "box": [
-       438.77,
-       205.25,
-       461.38,
-       218.52
-      ]
-     }
-    ]
-   },
-   "style": "author-year",
-   "regions": [
-    {
-     "page": 1,
-     "box": [
-      438.77,
-      205.25,
-      461.38,
-      218.52
-     ]
-    }
-   ],
-   "targets": [
-    "r5"
-   ],
-   "tier": "contextual",
-   "source": "human",
    "context": "body"
   },
   {

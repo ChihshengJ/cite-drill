@@ -86,16 +86,28 @@ def _tokens(s: str, base: int = 0):
     return [(m.start() + base, m.end() + base, m.group()) for m in TOKEN_RE.finditer(s)]
 
 
-def extend_back(text: str, start: int, limit: int, keys: list[RefKey]) -> int:
-    """Start of the full extent: walk back over the targets' author names and connectors."""
+def extend_back(text: str, start: int, limit: int, keys: list[RefKey], other_names: set[str] = frozenset()) -> int:
+    """Start of the full extent: walk back over the targets' author names and connectors.
+
+    ``other_names`` are author names of any entry; they count only when capitalised in the
+    text. They let "Cavalcante, <xref>Brito e Zavam (2017)</xref>" extend over "Cavalcante"
+    when the publisher pointed the xref at a Brito entry, so the wrong target shows."""
     names = set().union(*(k.names for k in keys)) if keys else set()
     lo = max(limit, start - BACK_GAP)
     toks = _tokens(text[lo:start], lo)
     new = start
+    # a marker that already starts with a name ("(Holman & Fisco, 2025") is parenthetical: a
+    # name before its bracket is running text ("Moon (Holman & …"), not part of it
+    named_core = text[start:start + 1].isalpha()
+    crossed = False
     for s, _e, tok in reversed(toks):
         f = fold(tok)
-        if f in names:
+        if tok in OPEN:
+            crossed = True
+        if (f in names or (f in other_names and tok[:1].isupper())) and not (crossed and named_core):
             new = s
+        elif crossed and named_core and f.isalpha():
+            break
         elif f in CONNECTORS or tok in {",", ".", "’", "'", "-", "‐", "(", "[", "［"} or (f == "s" and new != start):
             continue
         else:
@@ -136,13 +148,14 @@ def extend_forward(text: str, start: int, end: int, limit: int) -> int:
     return e
 
 
-def full_span(u: jats.Unit, k: int, keys: list[RefKey], numeric: bool = False) -> tuple[int, int]:
+def full_span(u: jats.Unit, k: int, keys: list[RefKey], numeric: bool = False,
+              other_names: set[str] = frozenset()) -> tuple[int, int]:
     """Full extent of the unit's k-th xref, bounded by its neighbours. A numeric marker is the
     number itself (plus its brackets): "Risman²⁰" does not extend over "Risman"."""
     x = u.xrefs[k]
     lo = u.xrefs[k - 1].end if k > 0 else 0
     hi = u.xrefs[k + 1].start if k + 1 < len(u.xrefs) else len(u.text)
-    s = extend_back(u.text, x.start, lo, [] if numeric else keys)
+    s = extend_back(u.text, x.start, lo, [] if numeric else keys, frozenset() if numeric else other_names)
     e = extend_forward(u.text, s, x.end, hi)
     return s, e
 
@@ -174,19 +187,35 @@ def tier(full_text: str, keys: list[RefKey], numeric: bool, group_text: str = ""
     return "explicit" if all(k.first & words for k in keys) else "contextual"
 
 
-def named_refs(text: str, keys: list[RefKey]) -> list[str]:
-    """References a marker names on its own: first-author surname and year (and suffix) in
-    the text, or the surname alone when only one entry has it. Used to catch publisher
-    xrefs that point at the wrong entry, e.g. "Piègay-Gros (2010)" linked to a Cavalcante entry."""
+def name_score(text: str, k: RefKey) -> tuple[int, int, int]:
+    """How well a marker names an entry: (year matches, first author named, author names named)."""
     words = {fold(w) for w in re.findall(r"\w+", text)}
-    by_name = [k for k in keys if k.first & words]
-    hits = [k for k in by_name if k.year and k.year in text]
-    if len(hits) > 1:
-        hits = [k for k in hits if k.suffix and (k.year + k.suffix) in text] or hits
-    if not hits and len(by_name) == 1:
-        # the only entry by that author, cited with another year (e.g. a translation's date)
-        hits = by_name
-    return [k.id for k in hits]
+    caps = {fold(w) for w in re.findall(r"\w+", text) if w[:1].isupper()}
+    year_ok = 0
+    if k.year:
+        m = re.search(r"(?<!\d)" + k.year + r"([a-z])?(?![a-z\d])", text)
+        year_ok = int(bool(m) and (not m.group(1) or not k.suffix or m.group(1) == k.suffix))
+    return year_ok, int(bool(k.first & words)), len(k.names & caps)
+
+
+def better_ref(text: str, target: RefKey | None, keys: list[RefKey]) -> str | None:
+    """The entry a marker names better than its publisher target, when exactly one does.
+
+    Catches xrefs pointing at the wrong entry: "Piègay-Gros (2010)" linked to a Cavalcante
+    entry, or "Cavalcante, Brito e Zavam (2017)" linked to a Brito entry. The candidate must
+    name the first author and beat the target on (year, first author, number of names)."""
+    have = name_score(text, target) if target else (0, 0, 0)
+    scored = [(name_score(text, k), k.id) for k in keys if target is None or k.id != target.id]
+    scored = [(s, i) for s, i in scored if s[1] and s > have]
+    if not scored:
+        return None
+    top = max(s for s, _ in scored)
+    best = [i for s, i in scored if s == top]
+    if len(best) != 1:
+        return None
+    if not top[0] and sum(1 for k in keys if name_score(text, k)[1]) > 1:
+        return None  # no year match: only when that author has a single entry
+    return best[0]
 
 
 @dataclass

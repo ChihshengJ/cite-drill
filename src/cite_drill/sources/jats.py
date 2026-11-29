@@ -99,6 +99,9 @@ class Unit:
     context: str  # "abstract" | "body" | "back" | "float"
     sec_path: tuple[int, ...]  # heading indices of enclosing secs
     direct_in_sec: bool  # a <p> directly under a <sec> (used for heading order)
+    # translated abstracts (<trans-abstract>, a translation <sub-article>'s abstract): the PDF
+    # may or may not print them, so their citations count only when they are found
+    optional: bool = False
 
 
 @dataclass
@@ -265,6 +268,7 @@ class _Walker:
         self.sec_stack: list[int] = []
         self.empty_xrefs = 0
         self.dangling_xrefs = 0
+        self.optional = False  # units being walked are optional (see Unit.optional)
 
     # -- headings
     def heading(self, el, context: str, level: int, tag: str = "sec") -> bool:
@@ -352,7 +356,7 @@ class _Walker:
         walk(el)
         text = b.text()
         self.units[idx] = Unit(idx, local(el.tag), text, self._merge_ranges(text, xrefs), context,
-                               tuple(self.sec_stack), direct)
+                               tuple(self.sec_stack), direct, self.optional)
         for n in nested:
             self.container(n, "float" if local(n.tag) in ("fig", "table-wrap", "boxed-text", "table") else context)
 
@@ -417,9 +421,22 @@ def parse(path: Path) -> JatsPaper:
         for ab in front.iter("{*}abstract", "abstract", "{*}trans-abstract", "trans-abstract"):
             if any(local(a.tag) == "sub-article" for a in ab.iterancestors()):
                 continue
-            if local(ab.tag) == "trans-abstract" or ab.get("abstract-type") in ("graphical", "teaser", "web-summary"):
+            if ab.get("abstract-type") in ("graphical", "teaser", "web-summary"):
                 continue
+            w.optional = local(ab.tag) == "trans-abstract"
             w.container(ab, "abstract")
+            w.optional = False
+    # abstracts of translations (SciELO prints them on the first pages; the translated body is a
+    # separate PDF)
+    for sub in root.iter("{*}sub-article", "sub-article"):
+        if sub.get("article-type") != "translation":
+            continue
+        for ab in sub.iter("{*}abstract", "abstract", "{*}trans-abstract", "trans-abstract"):
+            if ab.get("abstract-type") in ("graphical", "teaser", "web-summary"):
+                continue
+            w.optional = True
+            w.container(ab, "abstract")
+            w.optional = False
     if body is not None:
         w.container(body, "body")
     if back is not None:

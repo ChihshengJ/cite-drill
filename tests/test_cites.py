@@ -84,4 +84,30 @@ def test_marker_naming_another_entry_is_detected(tmp_path):
     text, t = _full(jp)
     assert t == "contextual"  # the marker does not name its (wrong) target...
     keys = [cites.ref_key(r) for r in jp.references]
-    assert cites.named_refs(text, keys) == ["B51"]  # ...it names exactly one other entry
+    by_id = {k.id: k for k in keys}
+    assert cites.better_ref(text, by_id["B10"], keys) == "B51"  # ...it names exactly one other entry
+
+
+def test_marker_naming_more_authors_of_another_entry(tmp_path):
+    # the publisher linked "Brito e Zavam (2017)" to a Brito 2017 entry; the printed citation
+    # is "Cavalcante, Brito e Zavam (2017)"
+    refs = [jats.Reference("B3", 0, None, "BRITO, Mariza; FALCÃO, Maria. Apelo. 2017.", "mixed", {}, 0),
+            jats.Reference("B5", 1, None, "CAVALCANTE, Mônica. Por uma análise. 2019.", "mixed", {}, 0),
+            jats.Reference("B7", 2, None, "CAVALCANTE, Mônica; BRITO, Mariza; ZAVAM, Aurea. Intertextualidade. 2017.",
+                           "mixed", {}, 0)]
+    keys = {r.id: cites.ref_key(r) for r in refs}
+    text = "segundo Cavalcante, Brito e Zavam (2017)."
+    s = cites.extend_back(text, text.index("Brito"), 0, [keys["B3"]], frozenset().union(*(k.names for k in keys.values())))
+    assert text[s:] .startswith("Cavalcante, Brito")
+    assert cites.better_ref("Cavalcante, Brito e Zavam (2017)", keys["B3"], list(keys.values())) == "B7"
+    assert cites.better_ref("Cavalcante, Brito e Zavam (2017)", keys["B5"], list(keys.values())) == "B7"
+    assert cites.better_ref("Cavalcante, Brito e Zavam (2017)", keys["B7"], list(keys.values())) is None
+    assert cites.better_ref("Cavalcante (2019)", keys["B5"], list(keys.values())) is None
+
+
+def test_name_before_a_parenthetical_marker_is_not_absorbed():
+    r = jats.Reference("B23", 0, None, "Holman, B and Moon, H P 2025 We Are the Dinosaur", "mixed", {}, 0)
+    k = cites.ref_key(r)
+    text = "with Hannah Moon (Holman & Author, 2025)"
+    s = cites.extend_back(text, text.index("Holman"), 0, [k], frozenset(k.names))
+    assert text[s:].startswith("(Holman")

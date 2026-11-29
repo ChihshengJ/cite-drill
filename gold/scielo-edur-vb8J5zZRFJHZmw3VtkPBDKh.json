@@ -112,6 +112,11 @@
   "sha256": {
    "xml": "3e0e2396159ddf939a84be15f2b4daefe119e49189c700bffdccc46e7771534a",
    "pdf": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+  },
+  "annotations": {
+   "covered": 14,
+   "applied": 3,
+   "resolved": 1
   }
  },
  "metadata": {
@@ -1011,7 +1016,7 @@
   },
   {
    "id": "c7",
-   "text": "Brito e Zavam (2017)",
+   "text": "Cavalcante, Brito e Zavam (2017)",
    "core": {
     "text": "Brito e Zavam (2017",
     "regions": [
@@ -1031,7 +1036,7 @@
     {
      "page": 0,
      "box": [
-      173.12,
+      118.15,
       454.62,
       270.74,
       465.66
@@ -1039,10 +1044,11 @@
     }
    ],
    "targets": [
-    "r3"
+    "r7"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "abstract"
   },
   {
@@ -1083,6 +1089,654 @@
   },
   {
    "id": "c9",
+   "text": "Piègay-Gros (2010)",
+   "core": {
+    "text": "Piègay-Gros (2010)",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       481.0,
+       113.18,
+       538.73,
+       124.19
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       56.62,
+       126.6,
+       86.1,
+       137.6
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      481.0,
+      113.18,
+      538.73,
+      124.19
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      126.6,
+      86.1,
+      137.6
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "human",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "Marcuschi (2008)",
+   "core": {
+    "text": "Marcuschi (2008",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       408.72,
+       424.85,
+       484.73,
+       435.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      408.72,
+      424.85,
+      488.17,
+      435.86
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c11",
+   "text": "Marquesi, Pauliukonis y Elias (2017)",
+   "core": {
+    "text": "Marquesi, Pauliukonis y Elias (2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       493.26,
+       424.85,
+       538.48,
+       435.86
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       56.62,
+       438.45,
+       177.91,
+       449.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      493.26,
+      424.85,
+      538.48,
+      435.86
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      438.45,
+      181.35,
+      449.46
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c12",
+   "text": "Santos y Teixeira (2017)",
+   "core": {
+    "text": "Santos y Teixeira (2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       188.62,
+       438.45,
+       301.35,
+       449.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      188.62,
+      438.45,
+      304.8,
+      449.46
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c13",
+   "text": "Cavalcante (2019)",
+   "core": {
+    "text": "Cavalcante (2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       319.05,
+       438.45,
+       399.85,
+       449.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      319.05,
+      438.45,
+      403.29,
+      449.46
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c14",
+   "text": "Genette (2010)",
+   "core": {
+    "text": "Genette (2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       422.54,
+       451.85,
+       489.14,
+       462.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      422.54,
+      451.85,
+      492.58,
+      462.86
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c15",
+   "text": "Piègay-Gros (2010)",
+   "core": {
+    "text": "Piègay-Gros (2010)",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       504.4,
+       451.85,
+       534.4,
+       462.86
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       56.62,
+       465.45,
+       116.08,
+       476.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      504.4,
+      451.85,
+      534.4,
+      462.86
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      465.45,
+      116.08,
+      476.46
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "human",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "Cavalcante, Brito y Zavam (2017)",
+   "core": {
+    "text": "Cavalcante, Brito y Zavam (2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       123.96,
+       478.82,
+       276.09,
+       489.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      123.96,
+      478.82,
+      279.6,
+      489.86
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c17",
+   "text": "Nobre (2014)",
+   "core": {
+    "text": "Nobre (2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       211.06,
+       492.39,
+       273.04,
+       503.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      211.06,
+      492.39,
+      276.55,
+      503.46
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c18",
+   "text": "Cavalcante (2019)",
+   "core": {
+    "text": "Cavalcante (2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       56.62,
+       99.57,
+       136.82,
+       110.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      99.57,
+      140.26,
+      110.58
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c19",
+   "text": "Marcuschi (2008)",
+   "core": {
+    "text": "Marcuschi (2008",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       146.94,
+       99.57,
+       224.93,
+       110.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      146.94,
+      99.57,
+      228.37,
+      110.58
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c20",
+   "text": "Marquesi, Pauliukonis and Elias (2017)",
+   "core": {
+    "text": "Marquesi, Pauliukonis and Elias (2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       235.04,
+       99.52,
+       416.06,
+       110.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      235.04,
+      99.52,
+      419.51,
+      110.58
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c21",
+   "text": "Santos and Teixeira (2017)",
+   "core": {
+    "text": "Santos and Teixeira (2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       444.75,
+       99.52,
+       538.31,
+       110.58
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       56.62,
+       113.18,
+       82.67,
+       124.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      444.75,
+      99.52,
+      538.31,
+      110.58
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      113.18,
+      86.11,
+      124.19
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c22",
+   "text": "Genette (2010)",
+   "core": {
+    "text": "Genette (2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       384.35,
+       113.18,
+       451.94,
+       124.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      384.35,
+      113.18,
+      455.39,
+      124.19
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c23",
+   "text": "Cavalcante, Brito, and Zavam (2017)",
+   "core": {
+    "text": "Cavalcante, Brito, and Zavam (2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       56.62,
+       140.13,
+       224.93,
+       151.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      140.13,
+      228.37,
+      151.19
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c24",
+   "text": "Nobre (2014)",
+   "core": {
+    "text": "Nobre (2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       147.36,
+       153.51,
+       206.58,
+       164.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      147.36,
+      153.51,
+      210.02,
+      164.58
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c25",
    "text": "Bakhtin (1997)",
    "core": {
     "text": "Bakhtin (1997",
@@ -1118,7 +1772,7 @@
    "context": "body"
   },
   {
-   "id": "c10",
+   "id": "c26",
    "text": "VAL, 2006",
    "core": {
     "text": "VAL, 2006",
@@ -1154,7 +1808,7 @@
    "context": "body"
   },
   {
-   "id": "c11",
+   "id": "c27",
    "text": "Kristeva (2005)",
    "core": {
     "text": "Kristeva (2005",
@@ -1190,7 +1844,7 @@
    "context": "body"
   },
   {
-   "id": "c12",
+   "id": "c28",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -1226,7 +1880,7 @@
    "context": "body"
   },
   {
-   "id": "c13",
+   "id": "c29",
    "text": "Koch, Bentes e Cavalcante (2008)",
    "core": {
     "text": "Koch, Bentes e Cavalcante (2008",
@@ -1262,7 +1916,7 @@
    "context": "body"
   },
   {
-   "id": "c14",
+   "id": "c30",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -1298,7 +1952,7 @@
    "context": "body"
   },
   {
-   "id": "c15",
+   "id": "c31",
    "text": "Cavalcante, Brito e Zavam (2017)",
    "core": {
     "text": "Brito e Zavam (2017",
@@ -1336,14 +1990,15 @@
     }
    ],
    "targets": [
-    "r8"
+    "r7"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c16",
+   "id": "c32",
    "text": "Cavalcante (2012)",
    "core": {
     "text": "Cavalcante (2012",
@@ -1379,7 +2034,7 @@
    "context": "body"
   },
   {
-   "id": "c17",
+   "id": "c33",
    "text": "Cavalcante e Brito (2011)",
    "core": {
     "text": "Cavalcante e Brito (2011)",
@@ -1408,14 +2063,15 @@
     }
    ],
    "targets": [
-    "r5"
+    "r6"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c18",
+   "id": "c34",
    "text": "Cavalcante, Brito e Zavam (2017)",
    "core": {
     "text": "Cavalcante, Brito e Zavam (2017)",
@@ -1451,7 +2107,7 @@
    "context": "body"
   },
   {
-   "id": "c19",
+   "id": "c35",
    "text": "Faria (2014)",
    "core": {
     "text": "Faria (2014",
@@ -1487,7 +2143,7 @@
    "context": "body"
   },
   {
-   "id": "c20",
+   "id": "c36",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -1523,7 +2179,7 @@
    "context": "body"
   },
   {
-   "id": "c21",
+   "id": "c37",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -1559,7 +2215,7 @@
    "context": "body"
   },
   {
-   "id": "c22",
+   "id": "c38",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -1596,7 +2252,7 @@
    "context": "body"
   },
   {
-   "id": "c23",
+   "id": "c39",
    "text": "Souza-Santos (2020)",
    "core": {
     "text": "Souza-Santos (2020)",
@@ -1625,14 +2281,15 @@
     }
    ],
    "targets": [
-    "r25"
+    "r23"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c24",
+   "id": "c40",
    "text": "Souza-Santos e Nobre (2019)",
    "core": {
     "text": "Souza-Santos e Nobre (2019)",
@@ -1679,14 +2336,15 @@
     }
    ],
    "targets": [
-    "r24"
+    "r26"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c25",
+   "id": "c41",
    "text": "Goldenberg (2004)",
    "core": {
     "text": "Goldenberg (2004",
@@ -1740,7 +2398,7 @@
    "context": "body"
   },
   {
-   "id": "c26",
+   "id": "c42",
    "text": "Gil (2002)",
    "core": {
     "text": "Gil (2002",
@@ -1776,7 +2434,7 @@
    "context": "body"
   },
   {
-   "id": "c27",
+   "id": "c43",
    "text": "Gil (2002)",
    "core": {
     "text": "Gil (2002",
@@ -1812,7 +2470,7 @@
    "context": "body"
   },
   {
-   "id": "c28",
+   "id": "c44",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -1848,7 +2506,7 @@
    "context": "body"
   },
   {
-   "id": "c29",
+   "id": "c45",
    "text": "Cavalcante (2012)",
    "core": {
     "text": "Cavalcante (2012",
@@ -1884,7 +2542,7 @@
    "context": "body"
   },
   {
-   "id": "c30",
+   "id": "c46",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -1920,7 +2578,7 @@
    "context": "body"
   },
   {
-   "id": "c31",
+   "id": "c47",
    "text": "Koch (2009)",
    "core": {
     "text": "Koch (2009",
@@ -1956,7 +2614,7 @@
    "context": "body"
   },
   {
-   "id": "c32",
+   "id": "c48",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -1992,7 +2650,7 @@
    "context": "body"
   },
   {
-   "id": "c33",
+   "id": "c49",
    "text": "Sant’Anna (2003)",
    "core": {
     "text": "Sant’Anna (2003)",
@@ -2028,7 +2686,7 @@
    "context": "body"
   },
   {
-   "id": "c34",
+   "id": "c50",
    "text": "Cavalcante (2019)",
    "core": {
     "text": "Cavalcante (2019",
@@ -2064,7 +2722,7 @@
    "context": "body"
   },
   {
-   "id": "c35",
+   "id": "c51",
    "text": "Marcuschi (2008)",
    "core": {
     "text": "Marcuschi (2008",
@@ -2100,7 +2758,7 @@
    "context": "body"
   },
   {
-   "id": "c36",
+   "id": "c52",
    "text": "Marquesi, Pauliukonis e Elias (2017)",
    "core": {
     "text": "Marquesi, Pauliukonis e Elias (2017",
@@ -2154,7 +2812,7 @@
    "context": "body"
   },
   {
-   "id": "c37",
+   "id": "c53",
    "text": "Santos e Teixeira (2017)",
    "core": {
     "text": "Santos e Teixeira (2017",
@@ -2190,7 +2848,7 @@
    "context": "body"
   },
   {
-   "id": "c38",
+   "id": "c54",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -2226,7 +2884,7 @@
    "context": "body"
   },
   {
-   "id": "c39",
+   "id": "c55",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -2262,8 +2920,8 @@
    "context": "body"
   },
   {
-   "id": "c40",
-   "text": "Brito e Zavam (2017)",
+   "id": "c56",
+   "text": "Cavalcante, Brito e Zavam (2017)",
    "core": {
     "text": "Brito e Zavam (2017",
     "regions": [
@@ -2283,7 +2941,7 @@
     {
      "page": 3,
      "box": [
-      433.06,
+      378.48,
       720.69,
       530.55,
       731.73
@@ -2291,14 +2949,15 @@
     }
    ],
    "targets": [
-    "r3"
+    "r7"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c41",
+   "id": "c57",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -2334,7 +2993,7 @@
    "context": "body"
   },
   {
-   "id": "c42",
+   "id": "c58",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -2370,7 +3029,7 @@
    "context": "body"
   },
   {
-   "id": "c43",
+   "id": "c59",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -2406,7 +3065,7 @@
    "context": "body"
   },
   {
-   "id": "c44",
+   "id": "c60",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -2442,7 +3101,7 @@
    "context": "body"
   },
   {
-   "id": "c45",
+   "id": "c61",
    "text": "Cavalcante (2019, p. 319)",
    "core": {
     "text": "Cavalcante (2019",
@@ -2478,7 +3137,7 @@
    "context": "body"
   },
   {
-   "id": "c46",
+   "id": "c62",
    "text": "(MARQUESI; PAULIUKONIS; ELIAS, 2017, p. 7)",
    "core": {
     "text": "MARQUESI; PAULIUKONIS; ELIAS, 2017",
@@ -2532,7 +3191,7 @@
    "context": "body"
   },
   {
-   "id": "c47",
+   "id": "c63",
    "text": "Marcuschi (2008)",
    "core": {
     "text": "Marcuschi (2008",
@@ -2568,7 +3227,7 @@
    "context": "body"
   },
   {
-   "id": "c48",
+   "id": "c64",
    "text": "(MARCUSCHI, 2008, p. 229-230, grifo do autor)",
    "core": {
     "text": "MARCUSCHI, 2008",
@@ -2604,7 +3263,7 @@
    "context": "body"
   },
   {
-   "id": "c49",
+   "id": "c65",
    "text": "Marcuschi (2008)",
    "core": {
     "text": "Marcuschi (2008",
@@ -2640,7 +3299,7 @@
    "context": "body"
   },
   {
-   "id": "c50",
+   "id": "c66",
    "text": "Santos e Teixeira (2017, p. 426)",
    "core": {
     "text": "Santos e Teixeira (2017",
@@ -2694,7 +3353,7 @@
    "context": "body"
   },
   {
-   "id": "c51",
+   "id": "c67",
    "text": "(SANTOS; TEIXEIRA, 2017)",
    "core": {
     "text": "SANTOS; TEIXEIRA, 2017",
@@ -2730,7 +3389,7 @@
    "context": "body"
   },
   {
-   "id": "c52",
+   "id": "c68",
    "text": "(MARQUESI; PAULIUKONIS; ELIAS, 2017, p. 8)",
    "core": {
     "text": "MARQUESI; PAULIUKONIS; ELIAS, 2017",
@@ -2766,7 +3425,7 @@
    "context": "body"
   },
   {
-   "id": "c53",
+   "id": "c69",
    "text": "Santos e Teixeira (2017)",
    "core": {
     "text": "Santos e Teixeira (2017",
@@ -2802,7 +3461,7 @@
    "context": "body"
   },
   {
-   "id": "c54",
+   "id": "c70",
    "text": "(SANTOS; TEIXEIRA, 2017, p. 428- 429)",
    "core": {
     "text": "SANTOS; TEIXEIRA, 2017",
@@ -2847,7 +3506,7 @@
    "context": "body"
   },
   {
-   "id": "c55",
+   "id": "c71",
    "text": "Julia Kristeva (2005)",
    "core": {
     "text": "Kristeva (2005",
@@ -2883,7 +3542,7 @@
    "context": "body"
   },
   {
-   "id": "c56",
+   "id": "c72",
    "text": "Kristeva (2005, p. 68)",
    "core": {
     "text": "Kristeva (2005",
@@ -2919,7 +3578,7 @@
    "context": "body"
   },
   {
-   "id": "c57",
+   "id": "c73",
    "text": "Kristeva (2005)",
    "core": {
     "text": "Kristeva (2005",
@@ -2955,7 +3614,7 @@
    "context": "body"
   },
   {
-   "id": "c58",
+   "id": "c74",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -2991,7 +3650,7 @@
    "context": "body"
   },
   {
-   "id": "c59",
+   "id": "c75",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -3027,7 +3686,7 @@
    "context": "body"
   },
   {
-   "id": "c60",
+   "id": "c76",
    "text": "Cavalcante (2012)",
    "core": {
     "text": "Cavalcante (2012",
@@ -3063,7 +3722,7 @@
    "context": "body"
   },
   {
-   "id": "c61",
+   "id": "c77",
    "text": "Cavalcante e Brito (2011)",
    "core": {
     "text": "Cavalcante e Brito (2011)",
@@ -3100,7 +3759,7 @@
    "context": "body"
   },
   {
-   "id": "c62",
+   "id": "c78",
    "text": "Cavalcante, Brito e Zavam (2017)",
    "core": {
     "text": "Cavalcante, Brito e Zavam (2017)",
@@ -3129,14 +3788,15 @@
     }
    ],
    "targets": [
-    "r5"
+    "r7"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c63",
+   "id": "c79",
    "text": "Faria (2014)",
    "core": {
     "text": "Faria (2014",
@@ -3172,7 +3832,7 @@
    "context": "body"
   },
   {
-   "id": "c64",
+   "id": "c80",
    "text": "Koch, Bentes e Cavalcante (2008)",
    "core": {
     "text": "Koch, Bentes e Cavalcante (2008",
@@ -3226,7 +3886,7 @@
    "context": "body"
   },
   {
-   "id": "c65",
+   "id": "c81",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -3262,7 +3922,7 @@
    "context": "body"
   },
   {
-   "id": "c66",
+   "id": "c82",
    "text": "Souza-Santos (2020)",
    "core": {
     "text": "Souza-Santos (2020)",
@@ -3291,14 +3951,15 @@
     }
    ],
    "targets": [
-    "r25"
+    "r23"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c67",
+   "id": "c83",
    "text": "Souza-Santos e Nobre (2019)",
    "core": {
     "text": "Souza-Santos e Nobre (2019)",
@@ -3327,14 +3988,15 @@
     }
    ],
    "targets": [
-    "r24"
+    "r26"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c68",
+   "id": "c84",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -3370,7 +4032,7 @@
    "context": "body"
   },
   {
-   "id": "c69",
+   "id": "c85",
    "text": "(GENETTE, 2010, p. 11)",
    "core": {
     "text": "GENETTE, 2010",
@@ -3406,7 +4068,7 @@
    "context": "body"
   },
   {
-   "id": "c70",
+   "id": "c86",
    "text": "(GENETTE, 2010, p. 12)",
    "core": {
     "text": "GENETTE, 2010",
@@ -3442,7 +4104,7 @@
    "context": "body"
   },
   {
-   "id": "c71",
+   "id": "c87",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -3478,7 +4140,7 @@
    "context": "body"
   },
   {
-   "id": "c72",
+   "id": "c88",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -3514,7 +4176,7 @@
    "context": "body"
   },
   {
-   "id": "c73",
+   "id": "c89",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -3550,7 +4212,7 @@
    "context": "body"
   },
   {
-   "id": "c74",
+   "id": "c90",
    "text": "Genette [2010]",
    "core": {
     "text": "2010",
@@ -3586,7 +4248,7 @@
    "context": "body"
   },
   {
-   "id": "c75",
+   "id": "c91",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -3622,7 +4284,7 @@
    "context": "body"
   },
   {
-   "id": "c76",
+   "id": "c92",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -3658,7 +4320,7 @@
    "context": "body"
   },
   {
-   "id": "c77",
+   "id": "c93",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -3694,7 +4356,7 @@
    "context": "body"
   },
   {
-   "id": "c78",
+   "id": "c94",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010)",
@@ -3730,7 +4392,7 @@
    "context": "body"
   },
   {
-   "id": "c79",
+   "id": "c95",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -3766,7 +4428,7 @@
    "context": "body"
   },
   {
-   "id": "c80",
+   "id": "c96",
    "text": "Souza-Santos (2020)",
    "core": {
     "text": "Souza-Santos (2020)",
@@ -3795,14 +4457,15 @@
     }
    ],
    "targets": [
-    "r26"
+    "r23"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c81",
+   "id": "c97",
    "text": "OUZA-SANTOS, 2020",
    "core": {
     "text": "OUZA-SANTOS, 2020",
@@ -3838,7 +4501,7 @@
    "context": "body"
   },
   {
-   "id": "c82",
+   "id": "c98",
    "text": "Cavalcante (2012)",
    "core": {
     "text": "Cavalcante (2012",
@@ -3874,7 +4537,7 @@
    "context": "body"
   },
   {
-   "id": "c83",
+   "id": "c99",
    "text": "Cavalcante, Faria e Carvalho (2017)",
    "core": {
     "text": "Cavalcante, Faria e Carvalho (2017)",
@@ -3903,14 +4566,15 @@
     }
    ],
    "targets": [
-    "r5"
+    "r8"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c84",
+   "id": "c100",
    "text": "Souza-Santos (2020)",
    "core": {
     "text": "Souza-Santos (2020)",
@@ -3939,14 +4603,15 @@
     }
    ],
    "targets": [
-    "r25"
+    "r23"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c85",
+   "id": "c101",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -3982,7 +4647,7 @@
    "context": "body"
   },
   {
-   "id": "c86",
+   "id": "c102",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -4018,7 +4683,7 @@
    "context": "body"
   },
   {
-   "id": "c87",
+   "id": "c103",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -4072,7 +4737,7 @@
    "context": "body"
   },
   {
-   "id": "c88",
+   "id": "c104",
    "text": "Cavalcante (2012)",
    "core": {
     "text": "Cavalcante (2012",
@@ -4108,7 +4773,7 @@
    "context": "body"
   },
   {
-   "id": "c89",
+   "id": "c105",
    "text": "Koch (2009)",
    "core": {
     "text": "Koch (2009",
@@ -4144,7 +4809,7 @@
    "context": "body"
   },
   {
-   "id": "c90",
+   "id": "c106",
    "text": "Sant’Anna (2003)",
    "core": {
     "text": "Sant’Anna (2003)",
@@ -4180,7 +4845,7 @@
    "context": "body"
   },
   {
-   "id": "c91",
+   "id": "c107",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -4216,7 +4881,7 @@
    "context": "body"
   },
   {
-   "id": "c92",
+   "id": "c108",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -4252,7 +4917,7 @@
    "context": "body"
   },
   {
-   "id": "c93",
+   "id": "c109",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -4288,7 +4953,7 @@
    "context": "body"
   },
   {
-   "id": "c94",
+   "id": "c110",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -4342,7 +5007,7 @@
    "context": "body"
   },
   {
-   "id": "c95",
+   "id": "c111",
    "text": "Souza-Santos (2020)",
    "core": {
     "text": "Souza-Santos (2020)",
@@ -4371,15 +5036,16 @@
     }
    ],
    "targets": [
-    "r25"
+    "r23"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c96",
-   "text": "Cavalcante (2019)",
+   "id": "c112",
+   "text": "Souza-Santos, Brito e Cavalcante (2019)",
    "core": {
     "text": "Cavalcante (2019",
     "regions": [
@@ -4399,7 +5065,7 @@
     {
      "page": 10,
      "box": [
-      455.88,
+      353.1,
       59.18,
       538.37,
       70.19
@@ -4407,14 +5073,15 @@
     }
    ],
    "targets": [
-    "r5"
+    "r24"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c97",
+   "id": "c113",
    "text": "Souza-Santos e Cavalcante (2019)",
    "core": {
     "text": "Souza-Santos e Cavalcante (2019)",
@@ -4450,7 +5117,7 @@
    "context": "body"
   },
   {
-   "id": "c98",
+   "id": "c114",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -4486,7 +5153,7 @@
    "context": "body"
   },
   {
-   "id": "c99",
+   "id": "c115",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -4522,7 +5189,7 @@
    "context": "body"
   },
   {
-   "id": "c100",
+   "id": "c116",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -4558,7 +5225,7 @@
    "context": "body"
   },
   {
-   "id": "c101",
+   "id": "c117",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -4587,15 +5254,14 @@
     }
    ],
    "targets": [
-    "r20"
+    "r10"
    ],
-   "tier": "explicit",
+   "tier": "contextual",
    "source": "xml",
-   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c102",
+   "id": "c118",
    "text": "Nobre (2014)",
    "core": {
     "text": "Nobre (2014",
@@ -4631,7 +5297,7 @@
    "context": "body"
   },
   {
-   "id": "c103",
+   "id": "c119",
    "text": "Cavalcante, Faria e Carvalho (2017)",
    "core": {
     "text": "Cavalcante, Faria e Carvalho (2017",
@@ -4685,7 +5351,7 @@
    "context": "body"
   },
   {
-   "id": "c104",
+   "id": "c120",
    "text": "Cavalcante (2012)",
    "core": {
     "text": "Cavalcante (2012)",
@@ -4714,14 +5380,15 @@
     }
    ],
    "targets": [
-    "r6"
+    "r4"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c105",
+   "id": "c121",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -4757,7 +5424,7 @@
    "context": "body"
   },
   {
-   "id": "c106",
+   "id": "c122",
    "text": "Brito, Falcão e Souza-Santos (2017)",
    "core": {
     "text": "Brito, Falcão e Souza-Santos (2017",
@@ -4804,14 +5471,15 @@
     }
    ],
    "targets": [
-    "r22"
+    "r3"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c107",
+   "id": "c123",
    "text": "Souza-Santos e Nobre (2019)",
    "core": {
     "text": "Souza-Santos e Nobre (2019",
@@ -4847,7 +5515,7 @@
    "context": "body"
   },
   {
-   "id": "c108",
+   "id": "c124",
    "text": "(KOCH; BENTES; CAVALCANTE, 2008)",
    "core": {
     "text": "KOCH; BENTES; CAVALCANTE, 2008",
@@ -4901,7 +5569,7 @@
    "context": "body"
   },
   {
-   "id": "c109",
+   "id": "c125",
    "text": "(CAVALCANTE, 2012)",
    "core": {
     "text": "CAVALCANTE, 2012",
@@ -4937,7 +5605,7 @@
    "context": "body"
   },
   {
-   "id": "c110",
+   "id": "c126",
    "text": "Genette [2010, p. 39]",
    "core": {
     "text": "Genette [2010",
@@ -4973,7 +5641,7 @@
    "context": "body"
   },
   {
-   "id": "c111",
+   "id": "c127",
    "text": "Faria (2014)",
    "core": {
     "text": "Faria (2014",
@@ -5009,7 +5677,7 @@
    "context": "body"
   },
   {
-   "id": "c112",
+   "id": "c128",
    "text": "Cavalcante, Brito e Zavam (2017)",
    "core": {
     "text": "Brito e Zavam (2017",
@@ -5038,14 +5706,15 @@
     }
    ],
    "targets": [
-    "r8"
+    "r7"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {
-   "id": "c113",
+   "id": "c129",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010",
@@ -5081,7 +5750,43 @@
    "context": "body"
   },
   {
-   "id": "c114",
+   "id": "c130",
+   "text": "Piègay-Gros (2010)",
+   "core": {
+    "text": "Piègay-Gros (2010)",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       391.58,
+       440.45,
+       481.2,
+       451.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      391.58,
+      440.45,
+      481.2,
+      451.46
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "human",
+   "context": "body"
+  },
+  {
+   "id": "c131",
    "text": "Genette (2010)",
    "core": {
     "text": "Genette (2010)",
@@ -5117,7 +5822,7 @@
    "context": "body"
   },
   {
-   "id": "c115",
+   "id": "c132",
    "text": "Piègay-Gros (2010)",
    "core": {
     "text": "Piègay-Gros (2010)",
@@ -5153,7 +5858,7 @@
    "context": "body"
   },
   {
-   "id": "c116",
+   "id": "c133",
    "text": "Koch e Elias (2016)",
    "core": {
     "text": "Koch e Elias (2016",
@@ -5189,7 +5894,7 @@
    "context": "body"
   },
   {
-   "id": "c117",
+   "id": "c134",
    "text": "Koch, Bentes e Cavalcante (2008)",
    "core": {
     "text": "Koch, Bentes e Cavalcante (2008",
@@ -5225,7 +5930,7 @@
    "context": "float"
   },
   {
-   "id": "c118",
+   "id": "c135",
    "text": "Cavalcante, Faria e Carvalho (2017)",
    "core": {
     "text": "Cavalcante, Faria e Carvalho (2017",
@@ -5261,7 +5966,7 @@
    "context": "float"
   },
   {
-   "id": "c119",
+   "id": "c136",
    "text": "(BNCC)",
    "core": {
     "text": "BNCC",

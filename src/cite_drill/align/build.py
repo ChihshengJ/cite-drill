@@ -72,6 +72,7 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
     lines = build_lines(pdf)
 
     keys = {r.id: cites.ref_key(r) for r in jp.references}
+    all_names = frozenset().union(*(k.names for k in keys.values())) if keys else frozenset()
 
     # ------------------------------------------------------------ untagged mentions
     mentions: dict[int, list[cites.Mention]] = {}
@@ -94,6 +95,7 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
     # ------------------------------------------------------------ citations
     numeric_votes = []
     citations, cit_report = [], []
+    placed: set[int] = set()
     for u in jp.units:
         for k, x in enumerate(u.xrefs):
             numeric_votes.append(_is_numeric_marker(x, jp))
@@ -101,7 +103,18 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
             found = None
             if u.index in unit_align:
                 un, u2x, al = unit_align[u.index]
-                found = _place_xref(pdf, n2p, un, u2x, al, x.start, x.end, x.xml_text, th)
+                # a translated abstract must align as a whole: its names and years alone would
+                # otherwise land on the same citations in the original-language abstract
+                if not u.optional or al.score >= 0.6:
+                    found = _place_xref(pdf, n2p, un, u2x, al, x.start, x.end, x.xml_text, th)
+            if found is not None and placed & set(found[0]):
+                rec["status"] = "duplicate"
+                cit_report.append(rec)
+                continue
+            if found is None and u.optional:
+                rec["status"] = "unprinted"  # a translated abstract this PDF does not print
+                cit_report.append(rec)
+                continue
             if found is None:
                 rec["status"] = "unit-unaligned" if u.index not in unit_align else "not-found"
                 rec["unit_score"] = round(unit_align[u.index][2].score, 3) if u.index in unit_align else None
@@ -109,19 +122,18 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
                 cit_report.append(rec)
                 continue
             chars, text, sim = found
+            placed.update(chars)
             is_num = _is_numeric_marker(x, jp)
-            fs, fe = cites.full_span(u, k, [keys[r] for r in x.rids if r in keys], is_num)
+            fs, fe = cites.full_span(u, k, [keys[r] for r in x.rids if r in keys], is_num, all_names)
             full = _place_full(pdf, n2p, un, u2x, al, u.text, fs, fe, chars, th)
             rec.update(status="ok", similarity=sim, pdf_text=text, full_xml=u.text[fs:fe], full_pdf=full[1])
             rids, targets_source = x.rids, None
-            ks = [keys[r] for r in x.rids if r in keys]
-            if not is_num and ks and cites.tier(u.text[fs:fe], ks, False,
-                                                 u.text[cites.group_start(u.text, fs):fs]) == "contextual":
-                named = cites.named_refs(u.text[fs:fe], list(keys.values()))
-                if len(named) == 1 and named != x.rids:
-                    # the marker names exactly one other entry: the publisher's rid is wrong
-                    rids, targets_source = named, "corrected"
-                    rec["corrected_rids"] = named
+            if not is_num and len(x.rids) == 1 and x.rids[0] in keys:
+                better = cites.better_ref(u.text[fs:fe], keys[x.rids[0]], list(keys.values()))
+                if better:
+                    # the marker names another entry better than its target: the publisher's rid is wrong
+                    rids, targets_source = [better], "corrected"
+                    rec["corrected_rids"] = [better]
             cit_report.append(rec)
             citations.append({"chars": chars, "text": text, "full_chars": full[0], "full_text": full[1],
                               "rids": rids, "targets_source": targets_source,
@@ -140,10 +152,11 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
             if uidx in unit_align:
                 un, u2x, al = unit_align[uidx]
                 found = _place_xref(pdf, n2p, un, u2x, al, mt.start, mt.end, rec["xml_text"], th)
-            if found is None:
-                rec["status"] = "not-found"
+            if found is None or placed & set(found[0]):
+                rec["status"] = "not-found" if found is None else "duplicate"
                 mention_report.append(rec)
                 continue
+            placed.update(found[0])
             chars, text, sim = found
             fs = cites.extend_back(u.text, mt.start, 0, [keys[mt.ref]])
             fe = cites.extend_forward(u.text, fs, mt.end, len(u.text))
@@ -652,7 +665,10 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
              mention_report=(), ambiguous_mentions=0) -> dict:
     n_refs = len(states)
     refs_ok = sum(s.ok for s in states)
-    n_x = len(cit_report)
+    n_x = sum(r["status"] not in ("unprinted", "duplicate") for r in cit_report)
+    # untagged mentions in translated abstracts mirror the tagged original: they are added
+    # (as inferred citations) but don't count against the paper's tagging
+    n_m = sum(r["status"] != "duplicate" and not jp.units[r["unit"]].optional for r in mention_report)
     x_ok = sum(r["status"] == "ok" for r in cit_report)
     body_heads = [h for h in head_states if h["heading"].context == "body" and not h["heading"].optional]
     found_heads = [h for h in body_heads if h["status"] == "ok"]
@@ -709,8 +725,8 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
         "units_aligned": len(unit_scores),
         "unit_score_median": round(statistics.median(unit_scores), 4) if unit_scores else None,
         "link_annotations": pdf.n_link_annots,
-        "untagged_mentions": len(mention_report),
-        "untagged_share": round(len(mention_report) / (n_x + len(mention_report)), 4) if n_x + len(mention_report) else 0.0,
+        "untagged_mentions": n_m,
+        "untagged_share": round(n_m / (n_x + n_m), 4) if n_x + n_m else 0.0,
         "ambiguous_mentions": ambiguous_mentions,
         "corrected_targets": sum(1 for c in cit_report if c.get("corrected_rids")),
     }

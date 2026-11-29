@@ -1626,7 +1626,7 @@
   },
   {
    "id": "c11",
-   "text": "(2017)",
+   "text": "French Slam Ligue (2017)",
    "core": {
     "text": "2017",
     "regions": [
@@ -1646,7 +1646,7 @@
     {
      "page": 3,
      "box": [
-      214.47,
+      117.22,
       664.96,
       246.66,
       678.23
@@ -1656,7 +1656,7 @@
    "targets": [
     "r17"
    ],
-   "tier": "contextual",
+   "tier": "explicit",
    "source": "xml",
    "context": "body"
   },
@@ -2884,7 +2884,7 @@
   },
   {
    "id": "c45",
-   "text": "Fisco, 2025: min. 00:31–00:36",
+   "text": "(Holman & Fisco, 2025: min. 00:31–00:36)",
    "core": {
     "text": "Fisco, 2025: min. 00:31–00:36",
     "regions": [
@@ -2904,18 +2904,28 @@
     {
      "page": 18,
      "box": [
+      455.89,
+      584.12,
+      510.29,
+      597.39
+     ]
+    },
+    {
+     "page": 18,
+     "box": [
       85.04,
       600.12,
-      234.6,
+      238.9,
       613.39
      ]
     }
    ],
    "targets": [
-    "r13"
+    "r22"
    ],
    "tier": "explicit",
    "source": "xml",
+   "targets_source": "corrected",
    "context": "body"
   },
   {

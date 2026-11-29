@@ -1,0 +1,554 @@
+{
+ "paper": "scielo-edur-vb8J5zZRFJHZmw3VtkPBDKh",
+ "annotations": [
+  {
+   "id": "a1",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      99.57,
+      140.26,
+      110.58
+     ]
+    }
+   ],
+   "text": "Cavalcante (2019)",
+   "targets": [
+    {
+     "id": "r5",
+     "xml_id": "B5",
+     "text": "CAVALCANTE, Mônica Magalhães. Por uma análise argumentativa na Linguística Textual. 2018. In: VITALE, María Alejandra et al. (Org.). Estudios sobre discurso y argumentación. Coimbra: Grácio, 2019. p. "
+    }
+   ],
+   "created": "2026-11-29T08:40:11+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a2",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      146.94,
+      99.57,
+      228.37,
+      110.58
+     ]
+    }
+   ],
+   "text": "Marcuschi (2008)",
+   "targets": [
+    {
+     "id": "r17",
+     "xml_id": "B17",
+     "text": "MARCUSCHI, Luiz Antônio. Produção textual, análise de gêneros e compreensão. São Paulo: Parábola, 2008."
+    }
+   ],
+   "created": "2026-11-29T08:40:32+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a3",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      235.04,
+      99.52,
+      419.51,
+      110.58
+     ]
+    }
+   ],
+   "text": "Marquesi, Pauliukonis and Elias (2017)",
+   "targets": [
+    {
+     "id": "r18",
+     "xml_id": "B18",
+     "text": "MARQUESI, Sueli Cristina; PAULIUKONIS, Aparecida Lino; ELIAS, Vanda Maria. Linguística Textual e ensino. São Paulo: Contexto, 2017."
+    }
+   ],
+   "created": "2026-11-29T08:40:51+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a4",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      444.75,
+      99.52,
+      538.31,
+      110.58
+     ]
+    }
+   ],
+   "text": "Santos and Teixeira",
+   "targets": [
+    {
+     "id": "r22",
+     "xml_id": "B22",
+     "text": "SANTOS, Leonor Werneck dos; TEIXEIRA, Cláudia de Souza. Linguística Textual e ensino: panorama e perspectivas. In: CAPISTRANO JÚNIOR, Rivaldo; LINS, Maria da Penha Pereira; ELIAS, Vanda Maria (Org.). "
+    }
+   ],
+   "note": "I didn't tag the year cuz I can't tag multiple lines at the same time",
+   "created": "2026-11-29T08:41:47+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a5",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      384.35,
+      113.18,
+      455.39,
+      124.19
+     ]
+    }
+   ],
+   "text": "Genette (2010)",
+   "targets": [
+    {
+     "id": "r10",
+     "xml_id": "B10",
+     "text": "GENETTE, Gérard. Palimpsestos: a literatura de segunda mão. Tradução de Cibele Braga, Erika Viviane Costa Vieira, Luciene Guimarães, Maria Antônia Ramos Coutinho, Mariana Mendes Arruda e Mirian Vieira"
+    }
+   ],
+   "created": "2026-11-29T08:42:04+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a6",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      481.0,
+      113.18,
+      538.73,
+      124.19
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      126.6,
+      86.1,
+      137.6
+     ]
+    }
+   ],
+   "text": "Piègay-Gros (2010)",
+   "targets": [
+    {
+     "id": "r20",
+     "xml_id": "B20",
+     "text": "PIÈGAY-GROS, Nathalie. Introduction à l’intertextualité. Paris: Dunod, 1996. Traduzido por Mônica Magalhães Cavalcante; Mônica Maria Feitosa Braga Gentil; Vicência Maria Freitas Jaguaribe. Interseções"
+    }
+   ],
+   "note": "I didn't tag the year as well cuz like the previous one, it's on the second line [Claude, 2026-11-29: extended to the year on the next line]",
+   "created": "2026-11-29T08:43:15+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a7",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      140.13,
+      228.37,
+      151.19
+     ]
+    }
+   ],
+   "text": "Cavalcante, Brito, and Zavam (2017)",
+   "targets": [
+    {
+     "id": "r7",
+     "xml_id": "B7",
+     "text": "CAVALCANTE, Mônica Magalhães; BRITO, Mariza Angélica Paiva; ZAVAM, Aurea. Intertextualidade e ensino. In: MARQUESI, Sueli Cristina; PAULIUKONIS, Aparecida Lino; ELIAS, Vanda Maria (Org.). Linguística "
+    }
+   ],
+   "created": "2026-11-29T08:43:42+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a8",
+   "kind": "flag",
+   "item": {
+    "type": "citation",
+    "id": "c7",
+    "text": "Brito e Zavam (2017)",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       173.12,
+       454.62,
+       270.74,
+       465.66
+      ]
+     }
+    ],
+    "targets": [
+     {
+      "id": "r3",
+      "xml_id": "B3",
+      "text": "BRITO, Mariza Angélica Paiva; FALCÃO, Maria Dayanne Sampaio; SOUZA-SANTOS, José Elderson de. Apelo a um exterior: as alusões como estratégias argumentativas. Revista de Letras, Araraquara, v. 2, n. 36"
+     }
+    ]
+   },
+   "problem": "wrong-extent",
+   "note": "didn't include Cavalcante at the front",
+   "created": "2026-11-29T08:44:02+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a9",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      147.36,
+      153.51,
+      210.02,
+      164.58
+     ]
+    }
+   ],
+   "text": "Nobre (2014)",
+   "targets": [
+    {
+     "id": "r19",
+     "xml_id": "B19",
+     "text": "NOBRE, Kennedy Cabral. Critérios classificatórios para processos intertextuais. 2014. 128 f. Tese (Doutorado em Linguística) – Programa de Pós-Graduação em Linguística, Universidade Federal do Ceará, "
+    }
+   ],
+   "created": "2026-11-29T08:44:15+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a10",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      408.72,
+      424.85,
+      488.17,
+      435.86
+     ]
+    }
+   ],
+   "text": "Marcuschi (2008)",
+   "targets": [
+    {
+     "id": "r17",
+     "xml_id": "B17",
+     "text": "MARCUSCHI, Luiz Antônio. Produção textual, análise de gêneros e compreensão. São Paulo: Parábola, 2008."
+    }
+   ],
+   "created": "2026-11-29T08:44:52+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a11",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      438.45,
+      177.91,
+      449.46
+     ]
+    }
+   ],
+   "text": "Pauliukonis y Elias (2017",
+   "targets": [
+    {
+     "id": "r18",
+     "xml_id": "B18",
+     "text": "MARQUESI, Sueli Cristina; PAULIUKONIS, Aparecida Lino; ELIAS, Vanda Maria. Linguística Textual e ensino. São Paulo: Contexto, 2017."
+    }
+   ],
+   "note": "I didn't tag the Marquesi cuz it's on the previous line",
+   "created": "2026-11-29T08:45:55+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a12",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      188.62,
+      438.45,
+      304.8,
+      449.46
+     ]
+    }
+   ],
+   "text": "Santos y Teixeira (2017)",
+   "targets": [
+    {
+     "id": "r22",
+     "xml_id": "B22",
+     "text": "SANTOS, Leonor Werneck dos; TEIXEIRA, Cláudia de Souza. Linguística Textual e ensino: panorama e perspectivas. In: CAPISTRANO JÚNIOR, Rivaldo; LINS, Maria da Penha Pereira; ELIAS, Vanda Maria (Org.). "
+    }
+   ],
+   "created": "2026-11-29T08:46:17+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a13",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      319.05,
+      438.45,
+      403.29,
+      449.46
+     ]
+    }
+   ],
+   "text": "Cavalcante (2019)",
+   "targets": [
+    {
+     "id": "r5",
+     "xml_id": "B5",
+     "text": "CAVALCANTE, Mônica Magalhães. Por uma análise argumentativa na Linguística Textual. 2018. In: VITALE, María Alejandra et al. (Org.). Estudios sobre discurso y argumentación. Coimbra: Grácio, 2019. p. "
+    }
+   ],
+   "created": "2026-11-29T08:46:38+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a14",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      422.54,
+      451.85,
+      492.58,
+      462.86
+     ]
+    }
+   ],
+   "text": "Genette (2010)",
+   "targets": [
+    {
+     "id": "r10",
+     "xml_id": "B10",
+     "text": "GENETTE, Gérard. Palimpsestos: a literatura de segunda mão. Tradução de Cibele Braga, Erika Viviane Costa Vieira, Luciene Guimarães, Maria Antônia Ramos Coutinho, Mariana Mendes Arruda e Mirian Vieira"
+    }
+   ],
+   "created": "2026-11-29T08:46:55+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a15",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      504.4,
+      451.85,
+      534.4,
+      462.86
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      56.62,
+      465.45,
+      116.08,
+      476.46
+     ]
+    }
+   ],
+   "text": "Piègay-Gros (2010)",
+   "targets": [
+    {
+     "id": "r20",
+     "xml_id": "B20",
+     "text": "PIÈGAY-GROS, Nathalie. Introduction à l’intertextualité. Paris: Dunod, 1996. Traduzido por Mônica Magalhães Cavalcante; Mônica Maria Feitosa Braga Gentil; Vicência Maria Freitas Jaguaribe. Interseções"
+    }
+   ],
+   "note": "I didn't tag the \"Piegay\" cuz it's on the previous line [Claude, 2026-11-29: extended to \"Piègay-\" on the previous line and pointed at B20]",
+   "created": "2026-11-29T08:47:25+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a16",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      123.96,
+      478.82,
+      279.6,
+      489.86
+     ]
+    }
+   ],
+   "text": "Cavalcante, Brito y Zavam (2017)",
+   "targets": [
+    {
+     "id": "r7",
+     "xml_id": "B7",
+     "text": "CAVALCANTE, Mônica Magalhães; BRITO, Mariza Angélica Paiva; ZAVAM, Aurea. Intertextualidade e ensino. In: MARQUESI, Sueli Cristina; PAULIUKONIS, Aparecida Lino; ELIAS, Vanda Maria (Org.). Linguística "
+    }
+   ],
+   "created": "2026-11-29T08:47:40+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a17",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      211.06,
+      492.39,
+      276.55,
+      503.46
+     ]
+    }
+   ],
+   "text": "Nobre (2014)",
+   "targets": [
+    {
+     "id": "r19",
+     "xml_id": "B19",
+     "text": "NOBRE, Kennedy Cabral. Critérios classificatórios para processos intertextuais. 2014. 128 f. Tese (Doutorado em Linguística) – Programa de Pós-Graduação em Linguística, Universidade Federal do Ceará, "
+    }
+   ],
+   "created": "2026-11-29T08:47:59+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  },
+  {
+   "id": "a18",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      391.58,
+      440.45,
+      481.2,
+      451.46
+     ]
+    }
+   ],
+   "text": "Piègay-Gros (2010)",
+   "targets": [
+    {
+     "id": "r20",
+     "xml_id": "B20",
+     "text": "PIÈGAY-GROS, Nathalie. Introduction à l’intertextualité. Paris: Dunod, 1996. Traduzido por Mônica Magalhães Cavalcante; Mônica Maria Feitosa Braga Gentil; Vicência Maria Freitas Jaguaribe. Interseções"
+    }
+   ],
+   "created": "2026-11-29T08:51:34+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b7858cfc0bcae16b351bbfb4432bb0ac59b788015694b3220b6a4aff15e48005"
+   }
+  }
+ ]
+}

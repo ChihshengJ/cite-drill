@@ -36,7 +36,8 @@ Corrections are saved to `annotations/<id>.json` (committed). They sit on top of
 gold and never edit it:
 
 - **Add missing**: press `c` / `r` / `h` (or use the toolbar) and drag a box over the citation,
-  reference or heading. The box snaps to the characters inside it. For a citation, then click the
+  reference or heading. The box snaps to the characters inside it. If the item wraps onto another
+  line, <kbd>Shift</kbd>+drag over the rest to add a second box. For a citation, then click the
   reference(s) it points to.
 - **Change targets**: select a citation, choose *Change targets…*, then click the right
   reference(s).
@@ -90,12 +91,12 @@ in the XML: *inferred* ones (i) and ones you added (h).
 | `pmc-PMC8692330` (Nat Commun) | superscript | 96 | 134 / 0 / 0, +1 i | 39 (+4) |
 | `pmc-PMC8716107` (eLife) | author-year | 127 | 187 / 0 / 0 | 31 (+5) |
 | `pmc-PMC9377526` (Front Psychol) | APA | 128 | 172 / 0 / 0 | 14 (+5) |
-| `pmc-PMC9734790` (ÖZS, de) | author-year, year-only xrefs | 60 | 165 / 6 / 0, +2 i | 15 |
+| `pmc-PMC9734790` (ÖZS, de) | author-year, year-only xrefs | 60 | 166 / 6 / 0, +3 i | 15 |
 | `scielo-ha-…` (pt) | author-year, `2020a` | 34 | 45 / 4 / 0 | 6 |
 | `scielo-csp-…` (es, no links) | superscript | 46 | 57 / 0 / 0 | 8 (+3) |
-| `olh-28294` | author-year, `n.d.`, `2015: 9` | 46 | 42 / 19 / 1, +2 h | 6 (+3) |
+| `olh-28294` | author-year, `n.d.`, `2015: 9` | 46 | 43 / 18 / 1, +2 h, 1 corrected target | 6 (+3) |
 | `olh-28610` | author-year, 19th-century sources | 21 | 30 / 30 / 0, +2 h | 6 (+1) |
-| `scielo-edur-…` (pt, no links) | ABNT `(CAVALCANTE, 2012)` | 27 | 118 / 1 / 0, +4 i, 3 corrected targets | 13 |
+| `scielo-edur-…` (pt, no links) | ABNT `(CAVALCANTE, 2012)` | 27 | 134 / 2 / 0, +18 i, +3 h, 19 corrected targets | 13 |
 | ~~`scielo-ref-…`~~ (pt, no links) | ABNT | 103 | rejected: 17 untagged mentions (11.5%) | |
 
 ### Decisions taken in P0
@@ -123,9 +124,17 @@ in the XML: *inferred* ones (i) and ones you added (h).
   `<xref>`, is a mention the publisher didn't tag. It is added as `"source": "inferred"` when
   exactly one entry fits. A paper fails the new `untagged` check when these exceed 5% of its
   citations.
-- **Wrong publisher targets.** When a marker doesn't name its target but does name exactly one
-  other entry (for example `Piègay-Gros (2010)` linked to a Cavalcante entry), the target is
-  replaced and marked `"targets_source": "corrected"`. Only `scielo-edur-…` needed this (3 xrefs).
+- **Wrong publisher targets.** The target is replaced and marked `"targets_source": "corrected"`
+  when exactly one other entry beats it on (year, first author named, number of author names named).
+  Examples: `Piègay-Gros (2010)` linked to a Cavalcante entry, and `Cavalcante, Brito e Zavam (2017)`
+  linked to a Brito entry. To catch the second, the full extent also extends over capitalised names
+  of *any* entry, but never past the bracket of a marker that starts with a name. Without a year
+  match, a correction is made only when that author has a single entry. Counts: 19 of 115 xrefs in
+  `scielo-edur-…` (each checked against its reference list) and 1 in `olh-28294`.
+- **Translated abstracts.** `<trans-abstract>`s and the abstracts of `translation` sub-articles are
+  parsed too (SciELO prints them on the first pages). Their citations count only if the abstract
+  aligns as a whole. Untagged mentions in them are added, but don't count toward the 5% limit,
+  because they mirror the tagged original.
 - **Back-matter headings are optional.** Acknowledgements, funding, contributions, data and
   ethics statements, and supplementary material are often missing from JATS, named differently,
   or nested differently from the printed page. A prediction that matches one is neither rewarded

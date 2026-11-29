@@ -50,7 +50,7 @@ def _find(items: list[dict], regions: list[dict], min_overlap: float = 0.3) -> i
 
 def _pos(regions: list[dict]) -> tuple:
     r = regions[0]
-    return (r["page"], r["box"][0] > 300, r["box"][1], r["box"][0])  # page, column, y, x
+    return (r["page"], round(r["box"][1]), r["box"][0])  # page, line, x
 
 
 def _first_tokens(ref: dict) -> set[str]:
