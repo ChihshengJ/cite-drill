@@ -1,0 +1,2627 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10756882",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "partial",
+  "outline": "partial",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 0.9211,
+   "labels": 1.0,
+   "headings": 0.9333,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "2f7c2e8409f35dc61cbba84ab43965e9b0566fc639c576eeaf04357efb65e5c1",
+   "pdf": "417a5a4f5508d2edd866e051c088a317bf2e80c194dd2799709495c1c3f3aa76"
+  }
+ },
+ "metadata": {
+  "title": "Reversible data hiding in encrypted images with multi-prediction and adaptive huffman encoding",
+  "authors": [
+   "Hua Ren",
+   "Guang-rong Bai",
+   "Tong-tong Chen",
+   "Zhen Yue",
+   "Ru-yong Ren"
+  ],
+  "doi": "10.1038/s41598-023-50186-1",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Scientific Reports"
+ },
+ "tags": {
+  "style": "superscript",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      160.27,
+      672.61,
+      554.23,
+      725.48
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      155.91,
+      48.53,
+      554.43,
+      629.19
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Tian",
+    "title": "Reversible data embedding using a difference expansion",
+    "year": "2003"
+   },
+   "text": "1. Tian, J. Reversible data embedding using a difference expansion. IEEE Trans. Circuits Syst. Video Technol. 13(8), 890–896 (2003).",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      160.27,
+      672.61,
+      554.18,
+      682.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Ni",
+    "title": "Reversible data hiding",
+    "year": "2003"
+   },
+   "text": "2. Ni, Z. C., Shi, Y. Q., Ansari, N. & Su, W. Reversible data hiding. IEEE Trans. Circuits Syst. Video Technol. 16(3), 354–362 (2003).",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      160.27,
+      681.11,
+      550.27,
+      691.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Thodi",
+    "title": "Expansion embedding techniques for reversible watermarking",
+    "year": "2007"
+   },
+   "text": "3. Thodi, D. M. & Rodriguez, J. J. Expansion embedding techniques for reversible watermarking. IEEE Trans. Image Process. 16(3), 721–730 (2007).",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      160.27,
+      689.61,
+      554.17,
+      708.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Li",
+    "title": "High-fidelity reversible data hiding scheme based on pixel-value-ordering and prediction-error expansion",
+    "year": "2013"
+   },
+   "text": "4. Li, X. L., Li, J., Li, B. & Yang, B. High-fidelity reversible data hiding scheme based on pixel-value-ordering and prediction-error expansion. Signal Process. 93(1), 198–205 (2013).",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      160.27,
+      706.87,
+      554.23,
+      725.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Fu",
+    "title": "Effective reversible data hiding in encrypted image with adaptive encoding strategy",
+    "year": "2019"
+   },
+   "text": "5. Fu, Y. J., Kong, P., Yao, H., Tang, Z. J. & Qin, C. Effective reversible data hiding in encrypted image with adaptive encoding strategy. Inf. Sci. 494, 21–36 (2019).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      160.27,
+      48.53,
+      554.22,
+      67.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Li",
+    "title": "Reversible data hiding in encrypted color images using cross-channel correlations",
+    "year": "2021"
+   },
+   "text": "6. Li, M., Ren, H., Xiang, Y. & Zhang, Y. S. Reversible data hiding in encrypted color images using cross-channel correlations. J. Visual Commun. Image R. 78, 103166 (2021).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      160.27,
+      65.43,
+      554.4,
+      84.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Reversible data hiding in encrypted image",
+    "year": "2011"
+   },
+   "text": "7. Zhang, X. P. Reversible data hiding in encrypted image. IEEE Signal Process. Lett. 4(18), 255–258 (2011).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      160.27,
+      82.26,
+      482.61,
+      92.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Hong",
+    "title": "An improved reversible data hiding in encrypted images using side match",
+    "year": "2012"
+   },
+   "text": "8. Hong, W., Chen, T. S. & Wu, H. Y. An improved reversible data hiding in encrypted images using side match. IEEE Signal Process. Lett. 19(4), 199–202 (2012).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      160.26,
+      90.92,
+      554.19,
+      109.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Li",
+    "title": "Improved reversible data hiding for encrypted images using full embedding strategy",
+    "year": "2015"
+   },
+   "text": "9. Li, M., Xiao, D., Kulsoom, A. & Zhang, Y. S. Improved reversible data hiding for encrypted images using full embedding strategy. Electron. Lett. 51(9), 690–691 (2015).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      160.26,
+      108.02,
+      554.12,
+      126.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Separable reversible data hiding in encrypted image",
+    "year": "2012"
+   },
+   "text": "10. Zhang, X. P. Separable reversible data hiding in encrypted image. IEEE Trans. Inf. Forensics Secur. 7(2), 826–832 (2012).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.63,
+      124.75,
+      527.76,
+      135.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Liu",
+    "title": "Reversible data-hiding in encrypted images by redundant space transfer",
+    "year": "2018"
+   },
+   "text": "11. Liu, Z. L. & Pun, C. M. Reversible data-hiding in encrypted images by redundant space transfer. Inf. Sci. 433, 188–203 (2018).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.64,
+      133.25,
+      545.95,
+      143.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Qin",
+    "title": "An efficient coding scheme for reversible data hiding in encrypted image with redundancy transfer",
+    "year": "2019"
+   },
+   "text": "12. Qin, C., Qian, X. K., Hong, E. & Zhang, X. P. An efficient coding scheme for reversible data hiding in encrypted image with redun\u0002dancy transfer. Inf. Sci. 487, 176–192 (2019).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.65,
+      142.01,
+      554.19,
+      160.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Yi",
+    "title": "Separable and reversible data hiding in encrypted images using parametric binary tree labeling",
+    "year": "2019"
+   },
+   "text": "13. Yi, S. & Zhou, Y. C. Separable and reversible data hiding in encrypted images using parametric binary tree labeling. IEEE Trans. Multimedia 21(1), 51–64 (2019).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.66,
+      158.9,
+      554.21,
+      177.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "label": "14.",
+   "fields": {
+    "first_author": "Fu",
+    "title": "Effective reversible data hiding in encrypted image with adaptive encoding strategy",
+    "year": "2019"
+   },
+   "text": "14. Fu, Y. J., Kong, P., Yao, H., Tang, Z. J. & Qin, C. Effective reversible data hiding in encrypted image with adaptive encoding strategy. Inf. Sci. 494, 21–36 (2019).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.66,
+      176.0,
+      554.25,
+      194.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "label": "15.",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Reversible data hiding in encrypted images with block-based adaptive MSB encoding",
+    "year": "2021"
+   },
+   "text": "15. Wang, X., Chang, C. C. & Lin, C. C. Reversible data hiding in encrypted images with block-based adaptive MSB encoding. Inf. Sci. 567, 375–394 (2021).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.67,
+      192.89,
+      554.38,
+      211.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Zhou",
+    "title": "Reversible data hiding in encrypted image with local-correlation-based classification and adaptive encoding strategy",
+    "year": "2023"
+   },
+   "text": "16. Zhou, H. & Chen, G. H. Reversible data hiding in encrypted image with local-correlation-based classification and adaptive encod\u0002ing strategy. Signal Process. 205, 108847 (2023).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.68,
+      209.99,
+      554.22,
+      228.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "label": "17.",
+   "fields": {
+    "first_author": "Wang",
+    "title": "High-capacity reversible data hiding in encrypted images based on pixel-value-ordering and histogram shifting",
+    "year": "2023"
+   },
+   "text": "17. Wang, Y. M., Xiong, G. Q. & He, W. G. High-capacity reversible data hiding in encrypted images based on pixel-value-ordering and histogram shifting. Expert Syst. Appl. 211, 118600 (2023).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.69,
+      226.98,
+      554.27,
+      245.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Anushiadevi",
+    "title": "Separable reversible data hiding in an encrypted image using the adjacency pixel difference histogram",
+    "year": "2023"
+   },
+   "text": "18. Anushiadevi, R. & Amirtharajan, R. Separable reversible data hiding in an encrypted image using the adjacency pixel difference histogram. J. Inf. Secur. Appl. 72, 103407 (2023).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.69,
+      243.98,
+      554.23,
+      262.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "label": "19.",
+   "fields": {
+    "first_author": "Xu",
+    "title": "A steganography based on optimal multi-threshold block labeling",
+    "year": "2022"
+   },
+   "text": "19. Xu, S. Y., Chang, C. C. & Horng, J. W. A steganography based on optimal multi-threshold block labeling. Comput. Syst. Sci. Eng. 44(1), 721–739 (2022).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.7,
+      260.87,
+      554.22,
+      279.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Ma",
+    "title": "Reversible data hiding in encrypted images by reserving room before encryption",
+    "year": "2013"
+   },
+   "text": "20. Ma, K. D., Zhang, W. M., Zhao, X. F., Yu, N. H. & Li, F. H. Reversible data hiding in encrypted images by reserving room before encryption. IEEE Trans. Inf. Forensics Secur. 8(3), 553–562 (2013).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.71,
+      277.97,
+      554.35,
+      296.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Malik",
+    "title": "A reversible data hiding in encrypted image based on prediction-error estimation and location map",
+    "year": "2020"
+   },
+   "text": "21. Malik, A., Wang, H. X., Chen, Y. L. & Khan, A. N. A reversible data hiding in encrypted image based on prediction-error estima\u0002tion and location map. Multimed. Tools Appl. 79(17/18), 11591–11614 (2020).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.71,
+      294.96,
+      554.25,
+      313.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "label": "22.",
+   "fields": {
+    "first_author": "Cao",
+    "title": "High capacity reversible data hiding in encrypted images by patch-level sparse representation",
+    "year": "2016"
+   },
+   "text": "22. Cao, X. C., Du, L., Wei, X. X., Meng, D. & Guo, X. J. High capacity reversible data hiding in encrypted images by patch-level sparse representation. IEEE Trans. Cybernet. 46(5), 1132–1143 (2016).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.72,
+      311.96,
+      554.4,
+      330.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "label": "23.",
+   "fields": {
+    "first_author": "Yin",
+    "title": "Reversible data hiding in encrypted images based on pixel prediction and multi-MSB planes rearrangement",
+    "year": "2021"
+   },
+   "text": "23. Yin, Z. X., She, X. M., Tang, J. & Luo, B. Reversible data hiding in encrypted images based on pixel prediction and multi-MSB planes rearrangement. Signal Process. 187, 108146 (2021).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.72,
+      328.95,
+      554.23,
+      347.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "label": "24.",
+   "fields": {
+    "first_author": "Puteaux",
+    "title": "An efficient MSB prediction-based method for high-capacity reversible data hiding in encrypted images",
+    "year": "2018"
+   },
+   "text": "24. Puteaux, P. & Puech, W. An efficient MSB prediction-based method for high-capacity reversible data hiding in encrypted images. IEEE Trans. Inf. Forensics Secur. 13(7), 1670–1681 (2018).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.72,
+      345.95,
+      554.15,
+      364.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "label": "25.",
+   "fields": {
+    "first_author": "Qiu",
+    "title": "High-capacity framework for reversible data hiding in encrypted image using pixel prediction and entropy encoding",
+    "year": "2022"
+   },
+   "text": "25. Qiu, Y. Q. et al. High-capacity framework for reversible data hiding in encrypted image using pixel prediction and entropy encod\u0002ing. IEEE Trans. Circuits Syst. Video Technol. 32(9), 5874–5887 (2022).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.73,
+      362.84,
+      554.25,
+      381.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "label": "26.",
+   "fields": {
+    "first_author": "Jeena",
+    "title": "High capacity reversible data hiding in encrypted images using block labeling",
+    "year": "2023"
+   },
+   "text": "26. Jeena, P. & Shreelekshmi, R. High capacity reversible data hiding in encrypted images using block labeling. Multimed. Tools Appl.https://doi.org/10.1007/s11042-023-14455-5 (2023).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.73,
+      379.84,
+      554.18,
+      398.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "label": "27.",
+   "fields": {
+    "first_author": "Deshmukh",
+    "title": "High capacity reversible data hiding in encrypted images using multi-MSB data hiding mechanism with elliptic curve cryptography",
+    "year": "2023"
+   },
+   "text": "27. Deshmukh, P. V., Kapse, A. S., Thakare, V. M. & Kapse, A. S. High capacity reversible data hiding in encrypted images using multi\u0002MSB data hiding mechanism with elliptic curve cryptography. Multimed. Tools Appl.https://doi.org/10.1007/s11042-023-14683-9 (2023).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.74,
+      396.93,
+      554.43,
+      424.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "label": "28.",
+   "fields": {
+    "first_author": "Wu",
+    "title": "An improved reversible data hiding in encrypted images using parametric binary tree labeling",
+    "year": "2020"
+   },
+   "text": "28. Wu, Y. Q., Xiang, Y. Z., Guo, Y. T., Tang, J. & Yin, Z. X. An improved reversible data hiding in encrypted images using parametric binary tree labeling. IEEE Trans. Multimed. 22(8), 1929–1938 (2020).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.75,
+      422.42,
+      554.34,
+      441.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "label": "29.",
+   "fields": {
+    "first_author": "Wu",
+    "title": "Reversible data hiding in encrypted images based on joint fixed-length coding and Huffman coding",
+    "year": "2022"
+   },
+   "text": "29. Wu, Y. Q., Zhang, R. L., Tang, J. & Yin, Z. X. Reversible data hiding in encrypted images based on joint fixed-length coding and Huffman coding. J. Image Graphics 27(1), 277–288 (2022).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.75,
+      439.42,
+      554.34,
+      458.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "label": "30.",
+   "fields": {
+    "first_author": "Ma",
+    "title": "High-capacity reversible data hiding in encrypted images using adaptive encoding",
+    "year": "2023"
+   },
+   "text": "30. Ma, W. J., Wu, Y. Q. & Yin, Z. X. High-capacity reversible data hiding in encrypted images using adaptive encoding. J. Softw. 33(12), 4746–4757 (2023).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.76,
+      456.15,
+      554.3,
+      475.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "CR31",
+   "block": "b1",
+   "label": "31.",
+   "fields": {
+    "first_author": "Feng",
+    "title": "Reversible data hiding in encrypted images with extended parametric binary tree labeling",
+    "year": "2023"
+   },
+   "text": "31. Feng, Q., Leng, L., Chang, C. C., Horng, J. H. & Wu, M. H. Reversible data hiding in encrypted images with extended parametric binary tree labeling. Appl. Sci. 13(4), 2458 (2023).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.77,
+      473.41,
+      554.34,
+      492.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "CR32",
+   "block": "b1",
+   "label": "32.",
+   "fields": {
+    "first_author": "Yin",
+    "title": "Reversible data hiding in encrypted images based on multi-MSB prediction and huffman coding",
+    "year": "2020"
+   },
+   "text": "32. Yin, Z. X., Xiang, Y. Z. & Zhang, X. P. Reversible data hiding in encrypted images based on multi-MSB prediction and huffman coding. IEEE Trans. Multimed. 22(4), 874–884 (2020).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.78,
+      490.4,
+      554.28,
+      509.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "CR33",
+   "block": "b1",
+   "label": "33.",
+   "fields": {},
+   "text": "33. http://sipi.usc.edu/database/",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.78,
+      507.4,
+      255.1,
+      517.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "CR34",
+   "block": "b1",
+   "label": "34.",
+   "fields": {},
+   "text": "34. Patrick B., et al. Break our steganographic system: the ins and outs of organizing boss. In International workshop on information hiding 59-70 (2011).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.79,
+      515.8,
+      554.38,
+      534.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "CR35",
+   "block": "b1",
+   "label": "35.",
+   "fields": {},
+   "text": "35. Bas, P. & Furon, T. Image database of bows-2. http://bows2.ec-lille.fr/ (2017).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.8,
+      532.89,
+      400.37,
+      543.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "CR36",
+   "block": "b1",
+   "label": "36.",
+   "fields": {
+    "first_author": "Schaefer",
+    "title": "Ucid: An uncompressed color image database",
+    "year": "2003"
+   },
+   "text": "36. Schaefer, G. & Stich, M. Ucid: An uncompressed color image database. Int. Soc. Opti. Photon. 5307, 472–481 (2003).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      156.81,
+      541.13,
+      517.59,
+      551.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "CR37",
+   "block": "b1",
+   "label": "37.",
+   "fields": {},
+   "text": "37. Avramović A. & Reljin B. Gradient edge detection predictor for image lossless compression. Proceedings ELMAR-2010, Zadar, Croatia 131-134 (2010). Acknowledgements This work is supported by the start-up grant for doctoral research at Henan Normal University (QD2021096). Author contributions Hua Ren conceived the experiment(s), Guang-rong Bai, Tong-tong chen, and Zhen Yue conducted the",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      155.91,
+      549.79,
+      554.23,
+      629.19
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       482.27,
+       509.38,
+       485.08,
+       517.27
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      482.27,
+      509.38,
+      485.08,
+      517.27
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       173.39,
+       519.38,
+       176.2,
+       527.27
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      173.39,
+      519.38,
+      176.2,
+      527.27
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       300.2,
+       519.38,
+       303.0,
+       527.27
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      300.2,
+      519.38,
+      303.0,
+      527.27
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       417.83,
+       519.38,
+       420.64,
+       527.27
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      417.83,
+      519.38,
+      420.64,
+      527.27
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       216.07,
+       559.38,
+       218.87,
+       567.27
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      216.07,
+      559.38,
+      218.87,
+      567.27
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       220.21,
+       559.38,
+       223.02,
+       567.27
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      220.21,
+      559.38,
+      223.02,
+      567.27
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       224.35,
+       559.38,
+       229.97,
+       567.27
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      224.35,
+      559.38,
+      229.97,
+      567.27
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "7–19",
+   "core": {
+    "text": "7–19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       291.54,
+       220.51,
+       303.09,
+       228.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      291.54,
+      220.51,
+      303.09,
+      228.4
+     ]
+    }
+   ],
+   "targets": [
+    "r7",
+    "r8",
+    "r9",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17",
+    "r18",
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       315.21,
+       220.51,
+       318.02,
+       228.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      315.21,
+      220.51,
+      318.02,
+      228.4
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "8",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       452.92,
+       260.51,
+       455.73,
+       268.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      452.92,
+      260.51,
+      455.73,
+      268.4
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       526.77,
+       260.51,
+       529.58,
+       268.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      526.77,
+      260.51,
+      529.58,
+      268.4
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       476.47,
+       280.51,
+       482.1,
+       288.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      476.47,
+      280.51,
+      482.1,
+      288.4
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       480.1,
+       300.51,
+       485.74,
+       308.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      480.1,
+      300.51,
+      485.74,
+      308.4
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       301.87,
+       320.51,
+       307.49,
+       328.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      301.87,
+      320.51,
+      307.49,
+      328.4
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       461.17,
+       330.51,
+       466.81,
+       338.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      461.17,
+      330.51,
+      466.81,
+      338.4
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       405.68,
+       350.51,
+       411.35,
+       358.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      405.68,
+      350.51,
+      411.35,
+      358.4
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       172.77,
+       380.51,
+       178.4,
+       388.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      172.77,
+      380.51,
+      178.4,
+      388.4
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       548.53,
+       390.51,
+       554.17,
+       398.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      548.53,
+      390.51,
+      554.17,
+      398.4
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "20–32",
+   "core": {
+    "text": "20–32",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       398.17,
+       430.51,
+       412.39,
+       438.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      398.17,
+      430.51,
+      412.39,
+      438.4
+     ]
+    }
+   ],
+   "targets": [
+    "r20",
+    "r21",
+    "r22",
+    "r23",
+    "r24",
+    "r25",
+    "r26",
+    "r27",
+    "r28",
+    "r29",
+    "r30",
+    "r31",
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       513.2,
+       430.51,
+       518.8,
+       438.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      513.2,
+      430.51,
+      518.8,
+      438.4
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       548.51,
+       440.51,
+       554.17,
+       448.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      548.51,
+      440.51,
+      554.17,
+      448.4
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       500.3,
+       470.51,
+       505.95,
+       478.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      500.3,
+      470.51,
+      505.95,
+      478.4
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       411.3,
+       480.51,
+       416.94,
+       488.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      411.3,
+      480.51,
+      416.94,
+      488.4
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       548.53,
+       510.51,
+       554.17,
+       518.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      548.53,
+      510.51,
+      554.17,
+      518.4
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       340.12,
+       560.51,
+       345.8,
+       568.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      340.12,
+      560.51,
+      345.8,
+      568.4
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "37",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       281.35,
+       229.51,
+       286.99,
+       237.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      281.35,
+      229.51,
+      286.99,
+      237.4
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       342.04,
+       383.51,
+       347.69,
+       391.4
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      342.04,
+      383.51,
+      347.69,
+      391.4
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       199.62,
+       268.41,
+       205.22,
+       276.3
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      199.62,
+      268.41,
+      205.22,
+      276.3
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "34",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       432.81,
+       298.41,
+       438.45,
+       306.3
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      432.81,
+      298.41,
+      438.45,
+      306.3
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       474.9,
+       298.41,
+       480.54,
+       306.3
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      474.9,
+      298.41,
+      480.54,
+      306.3
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "36",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       522.42,
+       298.41,
+       528.06,
+       306.3
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      522.42,
+      298.41,
+      528.06,
+      306.3
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "37",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       394.67,
+       318.41,
+       400.31,
+       326.3
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      394.67,
+      318.41,
+      400.31,
+      326.3
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       433.98,
+       600.72,
+       439.58,
+       608.61
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      433.98,
+      600.72,
+      439.58,
+      608.61
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "31",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       440.89,
+       600.72,
+       446.5,
+       608.61
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      440.89,
+      600.72,
+      446.5,
+      608.61
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       447.81,
+       600.72,
+       453.41,
+       608.61
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      447.81,
+      600.72,
+      453.41,
+      608.61
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Predictors",
+   "level": 1,
+   "page": 2,
+   "y": 270.33,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      155.91,
+      270.33,
+      204.51,
+      283.44
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The proposed method",
+   "level": 1,
+   "page": 3,
+   "y": 249.97,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      155.91,
+      249.97,
+      260.67,
+      263.07
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Label map generation",
+   "level": 2,
+   "page": 3,
+   "y": 372.92,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      155.91,
+      372.92,
+      250.28,
+      384.83
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Image encryption",
+   "level": 2,
+   "page": 4,
+   "y": 399.52,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      155.91,
+      399.52,
+      231.63,
+      411.43
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Adaptive Huffman coding",
+   "level": 2,
+   "page": 5,
+   "y": 136.72,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      155.91,
+      136.72,
+      266.14,
+      148.63
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Label map embedding",
+   "level": 2,
+   "page": 5,
+   "y": 649.69,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      155.91,
+      649.69,
+      252.0,
+      661.6
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Data embedding",
+   "level": 2,
+   "page": 6,
+   "y": 333.33,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      155.91,
+      333.33,
+      228.0,
+      345.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Data extraction and image recovery",
+   "level": 2,
+   "page": 6,
+   "y": 602.53,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      155.91,
+      602.53,
+      310.02,
+      614.44
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Experiments and Analysis",
+   "level": 1,
+   "page": 7,
+   "y": 246.87,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      155.91,
+      246.87,
+      277.54,
+      259.97
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The security performance",
+   "level": 2,
+   "page": 8,
+   "y": 48.42,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      155.91,
+      48.42,
+      265.82,
+      60.33
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The compression performance",
+   "level": 2,
+   "page": 8,
+   "y": 360.42,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      155.91,
+      360.42,
+      286.33,
+      372.33
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The prediction performance",
+   "level": 2,
+   "page": 10,
+   "y": 216.93,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      155.91,
+      216.93,
+      275.65,
+      228.84
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Comparison analysis",
+   "level": 2,
+   "page": 11,
+   "y": 408.85,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      155.91,
+      408.85,
+      244.32,
+      420.76
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusions and future work",
+   "level": 1,
+   "page": 13,
+   "y": 458.32,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      155.91,
+      458.32,
+      290.24,
+      471.42
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 14,
+   "y": 575.48,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      155.91,
+      575.48,
+      250.96,
+      588.58
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 14,
+   "y": 605.48,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      155.91,
+      605.48,
+      256.1,
+      618.58
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data Availibility Statement",
+   "level": 1,
+   "page": 13,
+   "y": 598.32,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      155.91,
+      598.32,
+      285.51,
+      611.42
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing interest",
+   "level": 1,
+   "page": 14,
+   "y": 646.46,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      155.91,
+      646.46,
+      248.45,
+      659.56
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 13,
+   "y": 661.32,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      155.91,
+      661.32,
+      208.64,
+      674.42
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

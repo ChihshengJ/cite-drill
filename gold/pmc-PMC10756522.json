@@ -1,0 +1,2496 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10756522",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "e58b3f8bccce695e57e826a6f8434e7cdd176c478b6c2def367bc989e92cd679",
+   "pdf": "d26d16d730140a986aeed48ee152b5efe5d2e89f2c9c5ee3569337ae75e365f6"
+  }
+ },
+ "metadata": {
+  "title": "Short-term effects of ambient temperature on acute exacerbation of inflammatory bowel disease: A nationwide case-crossover study with external validation",
+  "authors": [
+   "Yeong Chan Lee",
+   "Tae Jun Kim",
+   "Jong-Hun Kim",
+   "Eunjin Lee",
+   "Woong-Yang Park",
+   "Kyunga Kim",
+   "Hee Jung Son"
+  ],
+  "doi": "10.1371/journal.pone.0291713",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "PLOS ONE"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      441.13,
+      575.98,
+      710.74
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      77.39,
+      576.12,
+      709.19
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      77.39,
+      575.66,
+      231.95
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "pone.0291713.ref001",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Alatab",
+    "title": "The global, regional, and national burden of inflammatory bowel disease in 195 countries and territories, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017",
+    "year": "2020"
+   },
+   "text": "1. Alatab S, Sepanlou SG, Ikuta K, Vahedi H, Bisignano C, Safiri S, et al. The global, regional, and national burden of inflammatory bowel disease in 195 countries and territories, 1990–2017: a systematic analy\u0002sis for the Global Burden of Disease Study 2017. The Lancet gastroenterology & hepatology. 2020; 5 (1):17–30. https://doi.org/10.1016/S2468-1253(19)30333-4 PMID: 31648971",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      441.13,
+      575.98,
+      477.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "pone.0291713.ref002",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Kwak",
+    "title": "Emerging trends of inflammatory bowel disease in South Korea: a nationwide population‐based study",
+    "year": "2019"
+   },
+   "text": "2. Kwak MS, Cha JM, Lee HH, Choi YS, Seo SI, Ko KJ, et al. Emerging trends of inflammatory bowel dis\u0002ease in South Korea: a nationwide population-based study. Journal of gastroenterology and hepatol\u0002ogy. 2019; 34(6):1018–26. https://doi.org/10.1111/jgh.14542 PMID: 30447025",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      482.63,
+      570.9,
+      509.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "pone.0291713.ref003",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Freeman",
+    "title": "The incidence and prevalence of inflammatory bowel disease in UK primary care: a retrospective cohort study of the IQVIA Medical Research Database",
+    "year": "2021"
+   },
+   "text": "3. Freeman K, Ryan R, Parsons N, Taylor-Phillips S, Willis BH, Clarke A. The incidence and prevalence of inflammatory bowel disease in UK primary care: a retrospective cohort study of the IQVIA Medical Research Database. BMC gastroenterology. 2021; 21(1):1–7.",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      514.6,
+      574.85,
+      541.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "pone.0291713.ref004",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Molodecky",
+    "title": "Environmental risk factors for inflammatory bowel disease",
+    "year": "2010"
+   },
+   "text": "4. Molodecky NA, Kaplan GG. Environmental risk factors for inflammatory bowel disease. Gastroenterol\u0002ogy & hepatology. 2010; 6(5):339. PMID: 20567592",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      546.58,
+      571.05,
+      563.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "pone.0291713.ref005",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Piovani",
+    "title": "Environmental risk factors for inflammatory bowel diseases: an umbrella review of meta-analyses",
+    "year": "2019"
+   },
+   "text": "5. Piovani D, Danese S, Peyrin-Biroulet L, Nikolopoulos GK, Lytras T, Bonovas S. Environmental risk fac\u0002tors for inflammatory bowel diseases: an umbrella review of meta-analyses. Gastroenterology. 2019; 157(3):647–59.e4. Epub 2019/04/25. https://doi.org/10.1053/j.gastro.2019.04.016 PMID: 31014995.",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      569.08,
+      573.16,
+      595.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "pone.0291713.ref006",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Moon",
+    "title": "Effects of temperature, weather, seasons, atmosphere, and climate on the exacerbation of inflammatory bowel diseases: A systematic review and meta-analysis",
+    "year": "2022"
+   },
+   "text": "6. Moon SJ, Lee YC, Kim TJ, Kim K, Son HJ. Effects of temperature, weather, seasons, atmosphere, and climate on the exacerbation of inflammatory bowel diseases: A systematic review and meta-analysis. Plos one. 2022; 17(12):e0279277. https://doi.org/10.1371/journal.pone.0279277 PMID: 36538512",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      601.11,
+      572.44,
+      627.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "pone.0291713.ref007",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Manser",
+    "title": "The impact of cold spells on the incidence of infectious gastroenteritis and relapse rates of inflammatory bowel disease: a retrospective controlled observational study",
+    "year": "2017"
+   },
+   "text": "7. Manser CN, Kraus A, Frei T, Rogler G, Held L. The impact of cold spells on the incidence of infectious gastroenteritis and relapse rates of inflammatory bowel disease: a retrospective controlled observa\u0002tional study. Inflammatory intestinal diseases. 2017; 2(2):124–30. https://doi.org/10.1159/000477807 PMID: 30018963",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      633.09,
+      568.01,
+      668.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "pone.0291713.ref008",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Manser",
+    "title": "Heat waves, incidence of infectious gastroenteritis, and relapse rates of inflammatory bowel disease: a retrospective controlled observational study",
+    "year": "2013"
+   },
+   "text": "8. Manser CN, Paul M, Rogler G, Held L, Frei T. Heat waves, incidence of infectious gastroenteritis, and relapse rates of inflammatory bowel disease: a retrospective controlled observational study. Official journal of the American College of Gastroenterology| ACG. 2013; 108(9):1480–5. https://doi.org/10. 1038/ajg.2013.186 PMID: 23939628",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      674.59,
+      567.51,
+      710.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "pone.0291713.ref009",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Lee",
+    "title": "Seasonality and pediatric inflammatory bowel disease",
+    "year": "2014"
+   },
+   "text": "9. Lee GJ, Dotson JL, Kappelman MD, King E, Pratt JM, Colletti RB, et al. Seasonality and pediatric inflammatory bowel disease. Journal of pediatric gastroenterology and nutrition. 2014; 59(1):25–8. https://doi.org/10.1097/MPG.0000000000000362 PMID: 24614123",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      204.89,
+      77.39,
+      557.38,
+      104.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "pone.0291713.ref010",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Jung",
+    "title": "Seasonal variation in months of birth and symptom flares in Korean patients with inflammatory bowel disease",
+    "year": "2013"
+   },
+   "text": "10. Jung YS, Song CS, Kim ER, Park DI, Kim YH, Cha JM, et al. Seasonal variation in months of birth and symptom flares in Korean patients with inflammatory bowel disease. Gut and liver. 2013; 7(6):661. https://doi.org/10.5009/gnl.2013.7.6.661 PMID: 24312706",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      109.36,
+      569.1,
+      136.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "pone.0291713.ref011",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Sudlow",
+    "title": "UK biobank: an open access resource for identifying the causes of a wide range of complex diseases of middle and old age",
+    "year": "2015"
+   },
+   "text": "11. Sudlow C, Gallacher J, Allen N, Beral V, Burton P, Danesh J, et al. UK biobank: an open access resource for identifying the causes of a wide range of complex diseases of middle and old age. PLoS medicine. 2015; 12(3):e1001779. https://doi.org/10.1371/journal.pmed.1001779 PMID: 25826379",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      141.39,
+      559.87,
+      177.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "pone.0291713.ref012",
+   "block": "b1",
+   "label": "12",
+   "fields": {},
+   "text": "12. Hollis D, McCarthy M, Kendon M, Legg T, Simpson I. Had UK-Grid gridded and regional average cli\u0002mate observations for the UK. Centre for Environmental Data Analysis, 20202018.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      182.89,
+      563.01,
+      199.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "pone.0291713.ref013",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Jaakkola",
+    "title": "Case-crossover design in air pollution epidemiology",
+    "year": "2003"
+   },
+   "text": "13. Jaakkola J. Case-crossover design in air pollution epidemiology. European Respiratory Journal. 2003; 21(40 suppl):81s–5s. https://doi.org/10.1183/09031936.03.00402703 PMID: 12762580",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      205.4,
+      570.41,
+      222.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "pone.0291713.ref014",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Lee",
+    "title": "Bidirectional case-crossover studies of air pollution: bias from skewed and incomplete waves",
+    "year": "2000"
+   },
+   "text": "14. Lee J-T, Kim H, Schwartz J. Bidirectional case-crossover studies of air pollution: bias from skewed and incomplete waves. Environmental Health Perspectives. 2000; 108(12):1107–11. https://doi.org/10. 1289/ehp.001081107 PMID: 11133389",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      227.9,
+      572.16,
+      254.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "pone.0291713.ref015",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Lee",
+    "title": "Regression analysis for continuous independent variables in medical research: statistical standard and guideline of Life Cycle Committee",
+    "year": "2022"
+   },
+   "text": "15. Lee SW. Regression analysis for continuous independent variables in medical research: statistical stan\u0002dard and guideline of Life Cycle Committee. Life Cycle. 2022; 2.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      259.88,
+      576.06,
+      277.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "pone.0291713.ref016",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Abegunde",
+    "title": "Environmental risk factors for inflammatory bowel diseases: Evidence based literature review",
+    "year": "2016"
+   },
+   "text": "16. Abegunde AT, Muhammad BH, Bhatti O, Ali T. Environmental risk factors for inflammatory bowel dis\u0002eases: Evidence based literature review. World J Gastroenterol. 2016; 22(27):6296–317. Epub 2016/ 07/29. https://doi.org/10.3748/wjg.v22.i27.6296 PMID: 27468219.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      282.39,
+      567.4,
+      309.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "pone.0291713.ref017",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "Aamodt",
+    "title": "Can temperature explain the latitudinal gradient of ulcerative colitis? Cohort of Norway",
+    "year": "2013"
+   },
+   "text": "17. Aamodt G, Bengtson MB, Vatn MH. Can temperature explain the latitudinal gradient of ulcerative coli\u0002tis? Cohort of Norway. BMC Public Health. 2013; 13:530. Epub 2013/06/04. https://doi.org/10.1186/ 1471-2458-13-530 PMID: 23724802.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      314.36,
+      568.24,
+      340.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "pone.0291713.ref018",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "Haines",
+    "title": "Climate change and human health: impacts, vulnerability and public health",
+    "year": "2006"
+   },
+   "text": "18. Haines A, Kovats RS, Campbell-Lendrum D, Corvala´n C. Climate change and human health: impacts, vulnerability and public health. Public health. 2006; 120(7):585–96. https://doi.org/10.1016/j.puhe.2006. 01.002 PMID: 16542689",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      346.13,
+      575.66,
+      372.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "pone.0291713.ref019",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "Shi",
+    "title": "Impacts of temperature and its variability on mortality in New England",
+    "year": "2015"
+   },
+   "text": "19. Shi L, Kloog I, Zanobetti A, Liu P, Schwartz JD. Impacts of temperature and its variability on mortality in New England. Nature climate change. 2015; 5(11):988–91. https://doi.org/10.1038/nclimate2704 PMID: 26640524",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      378.37,
+      572.71,
+      404.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "pone.0291713.ref020",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Wolf",
+    "title": "Air temperature and the occurrence of myocardial infarction in Augsburg",
+    "year": "2009"
+   },
+   "text": "20. Wolf K, Schneider A, Breitner S, von Klot S, Meisinger C, Cyrys J, et al. Air temperature and the occur\u0002rence of myocardial infarction in Augsburg, Germany. Circulation. 2009; 120(9):735–42.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      410.4,
+      570.8,
+      427.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "pone.0291713.ref021",
+   "block": "b1",
+   "label": "21",
+   "fields": {
+    "first_author": "Schneider",
+    "title": "Temperature effects on health-current findings and future implications",
+    "year": "2016"
+   },
+   "text": "21. Schneider A, Breitner S. Temperature effects on health-current findings and future implications. EBio\u0002Medicine. 2016; 6:29–30. https://doi.org/10.1016/j.ebiom.2016.04.003 PMID: 27211545",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      432.91,
+      568.62,
+      450.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "pone.0291713.ref022",
+   "block": "b1",
+   "label": "22",
+   "fields": {
+    "first_author": "Gasparrini",
+    "title": "Mortality risk attributable to high and low ambient temperature: a multicountry observational study",
+    "year": "2015"
+   },
+   "text": "22. Gasparrini A, Guo Y, Hashizume M, Lavigne E, Zanobetti A, Schwartz J, et al. Mortality risk attributable to high and low ambient temperature: a multicountry observational study. The lancet. 2015; 386 (9991):369–75. https://doi.org/10.1016/S0140-6736(14)62114-0 PMID: 26003380",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      455.36,
+      573.39,
+      482.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "pone.0291713.ref023",
+   "block": "b1",
+   "label": "23",
+   "fields": {
+    "first_author": "Ahima",
+    "title": "Global warming threatens human thermoregulation and survival",
+    "year": "2020"
+   },
+   "text": "23. Ahima RS. Global warming threatens human thermoregulation and survival. The Journal of clinical investigation. 2020; 130(2):559–61. https://doi.org/10.1172/JCI135006 PMID: 31904587",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      487.39,
+      557.57,
+      504.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "pone.0291713.ref024",
+   "block": "b1",
+   "label": "24",
+   "fields": {
+    "first_author": "Leddin",
+    "title": "Climate change: Implications for gastrointestinal health and disease",
+    "year": "2020"
+   },
+   "text": "24. Leddin D, Macrae F. Climate change: Implications for gastrointestinal health and disease. Journal of clinical gastroenterology. 2020; 54(5):393–7. https://doi.org/10.1097/MCG.0000000000001336 PMID: 32235149",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      509.89,
+      571.65,
+      536.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "pone.0291713.ref025",
+   "block": "b1",
+   "label": "25",
+   "fields": {
+    "first_author": "Ghazani",
+    "title": "Temperature variability and gastrointestinal infections: a review of impacts and future perspectives",
+    "year": "2018"
+   },
+   "text": "25. Ghazani M, FitzGerald G, Hu W, Toloo GS, Xu Z. Temperature variability and gastrointestinal infec\u0002tions: a review of impacts and future perspectives. International journal of environmental research and public health. 2018; 15(4):766. https://doi.org/10.3390/ijerph15040766 PMID: 29659519",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      541.87,
+      569.72,
+      568.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "pone.0291713.ref026",
+   "block": "b1",
+   "label": "26",
+   "fields": {
+    "first_author": "Harper",
+    "title": "Temperature regulates NF-κB dynamics and function through timing of A20 transcription",
+    "year": "2018"
+   },
+   "text": "26. Harper C, Woodcock D, Lam C, Garcia-Albornoz M, Adamson A, Ashall L, et al. Temperature regulates NF-κB dynamics and function through timing of A20 transcription. Proceedings of the National Academy of Sciences. 2018; 115(22):E5243–E9.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      573.9,
+      576.12,
+      600.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "pone.0291713.ref027",
+   "block": "b1",
+   "label": "27",
+   "fields": {
+    "first_author": "Atreya",
+    "title": "NF‐κB in inflammatory bowel disease",
+    "year": "2008"
+   },
+   "text": "27. Atreya I, Atreya R, Neurath M. NF-κB in inflammatory bowel disease. Journal of internal medicine. 2008; 263(6):591–6.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      605.95,
+      555.71,
+      622.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "pone.0291713.ref028",
+   "block": "b1",
+   "label": "28",
+   "fields": {
+    "first_author": "Rogler",
+    "title": "Nuclear factor κB is activated in macrophages and epithelial cells of inflamed intestinal mucosa",
+    "year": "1998"
+   },
+   "text": "28. Rogler G, Brand K, Vogl D, Page S, Hofmeister R, Andus T, et al. Nuclear factor κB is activated in macrophages and epithelial cells of inflamed intestinal mucosa. Gastroenterology. 1998; 115(2):357– 69.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      628.38,
+      575.84,
+      654.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "pone.0291713.ref029",
+   "block": "b1",
+   "label": "29",
+   "fields": {
+    "first_author": "Evans",
+    "title": "Fever and the thermal regulation of immunity: the immune system feels the heat",
+    "year": "2015"
+   },
+   "text": "29. Evans SS, Repasky EA, Fisher DT. Fever and the thermal regulation of immunity: the immune system feels the heat. Nature Reviews Immunology. 2015; 15(6):335–49. https://doi.org/10.1038/nri3843 PMID: 25976513",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      660.36,
+      569.66,
+      686.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "pone.0291713.ref030",
+   "block": "b1",
+   "label": "30",
+   "fields": {},
+   "text": "30. Polderman KH, editor Is therapeutic hypothermia immunosuppressive? Critical Care; 2012: BioMed Central.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      692.39,
+      562.08,
+      709.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "pone.0291713.ref031",
+   "block": "b1",
+   "label": "31",
+   "fields": {
+    "first_author": "De Mattos",
+    "title": "Inflammatory bowel disease: an overview of immune mechanisms and biological treatments",
+    "year": "2015"
+   },
+   "text": "31. De Mattos B, Garcia M, Nogueira JB, Paiatto LN, Albuquerque CG, Souza CL, et al. Inflammatory bowel disease: an overview of immune mechanisms and biological treatments. Mediators Inflamm. 2015; 493012(1155):2015. https://doi.org/10.1155/2015/493012 PMID: 26339135",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      77.39,
+      559.08,
+      104.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "pone.0291713.ref032",
+   "block": "b1",
+   "label": "32",
+   "fields": {
+    "first_author": "Lee",
+    "title": "An investigation on attributes of ambient temperature and diurnal temperature range on mortality in five east-Asian countries",
+    "year": "2017"
+   },
+   "text": "32. Lee W-H, Lim Y-H, Dang TN, Seposo X, Honda Y, Guo Y-LL, et al. An investigation on attributes of ambient temperature and diurnal temperature range on mortality in five east-Asian countries. Scientific reports. 2017; 7(1):1–9.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      109.36,
+      571.53,
+      135.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "pone.0291713.ref033",
+   "block": "b1",
+   "label": "33",
+   "fields": {
+    "first_author": "Morral-Puigmal",
+    "title": "Weather and gastrointestinal disease in Spain: A retrospective time series regression study",
+    "year": "2018"
+   },
+   "text": "33. Morral-Puigmal C, Martı´nez-Solanas E`, Villanueva CM, Basagaña X. Weather and gastrointestinal dis\u0002ease in Spain: A retrospective time series regression study. Environment international. 2018; 121:649– 57. https://doi.org/10.1016/j.envint.2018.10.003 PMID: 30316180",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      139.66,
+      573.36,
+      168.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "pone.0291713.ref034",
+   "block": "b1",
+   "label": "34",
+   "fields": {
+    "first_author": "Lewis",
+    "title": "Seasonal variation in flares of inflammatory bowel disease",
+    "year": "2004"
+   },
+   "text": "34. Lewis JD, Aberra FN, Lichtenstein GR, Bilker WB, Brensinger C, Strom BL. Seasonal variation in flares of inflammatory bowel disease. Gastroenterology. 2004; 126(3):665–73. https://doi.org/10.1053/j. gastro.2003.12.003 PMID: 14988820",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      173.37,
+      573.23,
+      200.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "pone.0291713.ref035",
+   "block": "b1",
+   "label": "35",
+   "fields": {
+    "first_author": "Aratari",
+    "title": "Seasonal variations in onset of symptoms in Crohn’s disease",
+    "year": "2006"
+   },
+   "text": "35. Aratari A, Papi C, Galletti B, Angelucci E, Viscido A, D’Ovidio V, et al. Seasonal variations in onset of symptoms in Crohn’s disease. Digestive and liver disease. 2006; 38(5):319–23. https://doi.org/10.1016/ j.dld.2005.10.002 PMID: 16289974",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      205.4,
+      575.66,
+      231.95
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       203.4,
+       134.7,
+       208.19,
+       143.7
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      134.7,
+      211.58,
+      143.7
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       278.12,
+       147.74,
+       282.91,
+       156.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      274.73,
+      147.74,
+      286.3,
+      156.74
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       256.07,
+       160.72,
+       260.86,
+       169.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      252.68,
+      160.72,
+      264.25,
+      169.72
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       357.94,
+       225.69,
+       362.73,
+       234.69
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      354.55,
+      225.69,
+      362.73,
+      234.69
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       367.14,
+       225.69,
+       371.93,
+       234.69
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      367.14,
+      225.69,
+      371.93,
+      234.69
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       559.88,
+       238.73,
+       564.67,
+       247.73
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      556.49,
+      238.73,
+      568.06,
+      247.73
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       255.95,
+       290.72,
+       260.74,
+       299.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      252.56,
+      290.72,
+      264.13,
+      299.72
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       532.56,
+       329.72,
+       537.35,
+       338.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      529.17,
+      329.72,
+      540.74,
+      338.72
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       231.18,
+       355.69,
+       235.97,
+       364.69
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      227.79,
+      355.69,
+      239.36,
+      364.69
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       346.21,
+       368.73,
+       351.0,
+       377.73
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      342.82,
+      368.73,
+      354.39,
+      377.73
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       432.61,
+       394.69,
+       442.15,
+       403.69
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      429.22,
+      394.69,
+      445.54,
+      403.69
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       353.47,
+       155.39,
+       363.01,
+       164.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      350.08,
+      155.39,
+      366.4,
+      164.39
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[12]",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       403.24,
+       220.42,
+       412.78,
+       229.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      399.85,
+      220.42,
+      416.17,
+      229.42
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       375.35,
+       383.07,
+       384.89,
+       392.07
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      371.96,
+      383.07,
+      388.28,
+      392.07
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       348.87,
+       487.1,
+       358.41,
+       496.1
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      345.48,
+      487.1,
+      361.8,
+      496.1
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       478.02,
+       523.22,
+       487.56,
+       532.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      474.63,
+      523.22,
+      490.95,
+      532.22
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       372.91,
+       593.29,
+       382.45,
+       602.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      369.52,
+      593.29,
+      385.84,
+      602.29
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       427.79,
+       632.29,
+       432.58,
+       641.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      424.4,
+      632.29,
+      432.58,
+      641.29
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       436.99,
+       632.29,
+       446.53,
+       641.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      436.99,
+      632.29,
+      446.53,
+      641.29
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       268.14,
+       671.3,
+       277.68,
+       680.3
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      264.75,
+      671.3,
+      281.07,
+      680.3
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[18–22]",
+   "core": {
+    "text": "18–22",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       203.4,
+       77.39,
+       227.6,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      200.01,
+      77.39,
+      230.99,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r18",
+    "r19",
+    "r20",
+    "r21",
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       220.81,
+       103.41,
+       230.35,
+       112.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      217.42,
+      103.41,
+      233.74,
+      112.41
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       365.71,
+       129.37,
+       375.25,
+       138.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      362.32,
+      129.37,
+      375.25,
+      138.37
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "25",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       379.67,
+       129.37,
+       389.21,
+       138.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      379.67,
+      129.37,
+      389.21,
+      138.37
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       362.48,
+       181.42,
+       372.02,
+       190.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      359.09,
+      181.42,
+      375.41,
+      190.42
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       358.63,
+       220.42,
+       368.17,
+       229.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      355.24,
+      220.42,
+      371.56,
+      229.42
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       494.57,
+       233.4,
+       504.11,
+       242.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      491.18,
+      233.4,
+      504.11,
+      242.4
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       508.53,
+       233.4,
+       518.07,
+       242.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      508.53,
+      233.4,
+      518.07,
+      242.4
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       476.15,
+       246.39,
+       485.69,
+       255.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      472.76,
+      246.39,
+      485.69,
+      255.39
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "30",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       490.11,
+       246.39,
+       499.65,
+       255.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      490.11,
+      246.39,
+      499.65,
+      255.39
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[31]",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       394.11,
+       259.42,
+       403.65,
+       268.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      390.72,
+      259.42,
+      407.04,
+      268.42
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       343.94,
+       467.37,
+       353.48,
+       476.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      340.55,
+      467.37,
+      353.48,
+      476.37
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       357.9,
+       467.37,
+       367.44,
+       476.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      357.9,
+      467.37,
+      367.44,
+      476.37
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       371.85,
+       467.37,
+       381.39,
+       476.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      371.85,
+      467.37,
+      381.39,
+      476.37
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       459.82,
+       506.38,
+       464.61,
+       515.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      456.43,
+      506.38,
+      464.61,
+      515.38
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "34",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       469.07,
+       506.38,
+       478.61,
+       515.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      469.07,
+      506.38,
+      478.61,
+      515.38
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       483.02,
+       506.38,
+       492.56,
+       515.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      483.02,
+      506.38,
+      492.56,
+      515.38
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 77.25,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      77.25,
+      269.76,
+      88.11
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Materials and methods",
+   "level": 1,
+   "page": 1,
+   "y": 509.3,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      509.3,
+      327.69,
+      520.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Data sources",
+   "level": 2,
+   "page": 1,
+   "y": 527.33,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      527.33,
+      264.05,
+      538.13
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Study design",
+   "level": 2,
+   "page": 2,
+   "y": 351.64,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      351.64,
+      263.81,
+      363.2
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Study population",
+   "level": 2,
+   "page": 2,
+   "y": 553.36,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      553.36,
+      286.75,
+      564.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Statistical analysis",
+   "level": 2,
+   "page": 3,
+   "y": 465.77,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      200.01,
+      465.77,
+      291.3,
+      477.32
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 3,
+   "y": 657.39,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      200.01,
+      657.39,
+      243.0,
+      668.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 8,
+   "y": 618.32,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      200.01,
+      618.32,
+      263.62,
+      629.18
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusions",
+   "level": 1,
+   "page": 11,
+   "y": 245.93,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      245.93,
+      271.69,
+      256.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Supporting information",
+   "level": 1,
+   "page": 11,
+   "y": 381.15,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      381.15,
+      332.13,
+      392.57
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 12,
+   "y": 424.75,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.01,
+      424.75,
+      264.0,
+      435.63
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

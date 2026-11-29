@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from pathlib import Path
 import json
 import sys
 
@@ -93,6 +94,28 @@ def cmd_review(args) -> int:
     return 0
 
 
+def cmd_run(args) -> int:
+    from .runner import run
+
+    return run(args.adapter, args.ids, args.tag)
+
+
+def cmd_score(args) -> int:
+    from .runner import RESULTS_DIR, print_result, score
+
+    out = Path(args.out) if args.out else (RESULTS_DIR / f"{args.adapter}.json" if args.save else None)
+    print_result(score(args.adapter, args.ids, out, args.tag))
+    if out:
+        print(f"\nwrote {out}")
+    return 0
+
+
+def cmd_compare(args) -> int:
+    from .runner import compare
+
+    return compare(Path(args.a), Path(args.b))
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="cite-drill")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -107,6 +130,24 @@ def main(argv: list[str] | None = None) -> int:
     a.add_argument("--unicode-scope", choices=["page", "gold-text"], default="gold-text",
                    help="where unmapped glyphs count against a paper (default: only text the gold is read from)")
     a.set_defaults(fn=cmd_align)
+    from .runner import ADAPTERS
+
+    ru = sub.add_parser("run", help="run an extractor over the gold papers → runs/pred/<adapter>/")
+    ru.add_argument("--adapter", required=True, choices=sorted(ADAPTERS))
+    ru.add_argument("ids", nargs="*")
+    ru.add_argument("--tag", help="only papers with this manifest tag (e.g. easy)")
+    ru.set_defaults(fn=cmd_run)
+    sc = sub.add_parser("score", help="score runs/pred/<adapter>/ against gold")
+    sc.add_argument("--adapter", required=True, choices=sorted(ADAPTERS))
+    sc.add_argument("ids", nargs="*")
+    sc.add_argument("--tag", help="only papers with this manifest tag (e.g. easy)")
+    sc.add_argument("--save", action="store_true", help="write results/<adapter>.json (the committed baseline)")
+    sc.add_argument("--out", help="write the results to this path instead")
+    sc.set_defaults(fn=cmd_score)
+    co = sub.add_parser("compare", help="compare two results files (A = baseline, B = new)")
+    co.add_argument("a")
+    co.add_argument("b")
+    co.set_defaults(fn=cmd_compare)
     r = sub.add_parser("review", help="local review app: gold over the pages, add / re-point / flag")
     r.add_argument("--port", type=int, default=8765)
     r.set_defaults(fn=cmd_review)

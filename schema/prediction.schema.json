@@ -184,14 +184,18 @@
               "x",
               "y"
             ],
-            "description": "Where a click on the citation jumps to.",
+            "description": "Where a click on the citation jumps to. y is the top of the view after the jump (gold coordinates).",
             "properties": {
               "page": {
                 "type": "integer",
                 "minimum": 0
               },
               "x": {
-                "type": "number"
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "description": "null when the destination gives no horizontal position"
               },
               "y": {
                 "type": "number"

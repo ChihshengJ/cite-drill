@@ -198,7 +198,6 @@ def name_score(text: str, k: RefKey, all_names: frozenset[str] = frozenset()) ->
     The first author counts only when no other entry's name comes before it in the marker:
     "Hausendorf and Mondada, 2017" does not name a Mondada-only entry first."""
     toks = re.findall(r"\w+", text)
-    words = {fold(w) for w in toks}
     first_ok = 0
     for w in toks:
         f = fold(w)

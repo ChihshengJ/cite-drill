@@ -1,0 +1,1630 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10740263",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "53ffc84eb2128cb991db75ffe790d3b0b979744a3436e25edd22ed567df87860",
+   "pdf": "8d3fc893623b250dd0043c6967c6538cd53f3ea3d6ed1ec776ae0fc4bc98b223"
+  }
+ },
+ "metadata": {
+  "title": "IgMAT: immunoglobulin sequence multi-species annotation tool for any species including those with incomplete antibody annotation or unusual characteristics",
+  "authors": [
+   "Daniel Dorey-Robinson",
+   "Giuseppe Maccari",
+   "John A. Hammond"
+  ],
+  "doi": "10.1186/s12859-023-05624-2",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "BMC Bioinformatics"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      171.74,
+      477.66,
+      477.23
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Adolf-Bryfogle",
+    "title": "PyIgClassify: a database of antibody CDR structural classifications",
+    "year": "2015"
+   },
+   "text": "1. Adolf-Bryfogle J, Xu Q, North B, Lehmann A, Dunbrack RL Jr. PyIgClassify: a database of antibody CDR structural clas‑ sifications. Nucleic Acids Res. 2015;43:D432–8.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      171.74,
+      475.62,
+      189.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Arakawa",
+    "title": "Requirement of the activation-induced deaminase (AID) gene for immunoglobulin gene conversion",
+    "year": "2002"
+   },
+   "text": "2. Arakawa H, Hauschild J, Buerstedde J-M. Requirement of the activation-induced deaminase (AID) gene for immuno‑ globulin gene conversion. Science. 2002;295:1301–6.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      189.74,
+      476.9,
+      207.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Deiss",
+    "title": "Immunogenetic factors driving formation of ultralong VH CDR3 in Bos taurus antibodies",
+    "year": "2019"
+   },
+   "text": "3. Deiss TC, Vadnais M, Wang F, Chen PL, Torkamani A, Mwangi W, Lefranc M-P, Criscitiello MF, Smider VV. Immunoge‑ netic factors driving formation of ultralong VH CDR3 in Bos taurus antibodies. Cell Mol Immunol. 2019;16:53–64.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      207.74,
+      469.61,
+      225.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Dunbar",
+    "title": "ANARCI: antigen receptor numbering and receptor classification",
+    "year": "2016"
+   },
+   "text": "4. Dunbar J, Deane CM. ANARCI: antigen receptor numbering and receptor classification. Bioinformatics. 2016;32:298–300.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      225.74,
+      434.75,
+      243.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Dunbar",
+    "title": "SAbDab: the structural antibody database",
+    "year": "2014"
+   },
+   "text": "5. Dunbar J, Krawczyk K, Leem J, Baker T, Fuchs A, Georges G, Shi J, Deane CM. SAbDab: the structural antibody data‑ base. Nucleic Acids Res. 2014;42:D1140–6.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      243.74,
+      469.89,
+      261.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Galson",
+    "title": "Deep sequencing of B cell receptor repertoires from COVID-19 patients reveals strong convergent immune signatures",
+    "year": "2020"
+   },
+   "text": "6. Galson JD, Schaetzle S, Bashford-Rogers RJ, Raybould MI, Kovaltsuk A, Kilpatrick GJ, Minter R, Finch DK, Dias J, James LK. Deep sequencing of B cell receptor repertoires from COVID-19 patients reveals strong convergent immune signatures. Front Immunol. 2020;11:3283.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      261.74,
+      473.79,
+      288.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Giudicelli",
+    "title": "IMGT/GENE-DB: a comprehensive database for human and mouse immunoglobulin and T cell receptor genes",
+    "year": "2005"
+   },
+   "text": "7. Giudicelli V, Chaume D, Lefranc M-P. IMGT/GENE-DB: a comprehensive database for human and mouse immuno‑ globulin and T cell receptor genes. Nucleic Acids Res. 2005;33:D256–61.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      288.74,
+      466.85,
+      306.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Lefranc",
+    "title": "IMGT unique numbering for immunoglobulin and T cell receptor variable domains and Ig superfamily V-like domains",
+    "year": "2003"
+   },
+   "text": "8. Lefranc M-P, Pommié C, Ruiz M, Giudicelli V, Foulquier E, Truong L, Thouvenin-Contet V, Lefranc G. IMGT unique numbering for immunoglobulin and T cell receptor variable domains and Ig superfamily V-like domains. Dev Comp Immunol. 2003;27:55–77.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      306.74,
+      475.21,
+      333.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Li",
+    "title": "Development of foot-and-mouth disease virus-neutralizing monoclonal antibodies derived from plasmablasts of infected cattle and their germline gene usage",
+    "year": "2020"
+   },
+   "text": "9. Li K, Wang S, Cao Y, Bao H, Li P, Sun P, Bai X, Fu Y, Ma X, Zhang J. Development of foot-and-mouth disease virus-neu‑ tralizing monoclonal antibodies derived from plasmablasts of infected cattle and their germline gene usage. Front Immunol. 2020;10:2870.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      333.74,
+      472.88,
+      360.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Li",
+    "title": "Reduction of protein sequence complexity by residue grouping",
+    "year": "2003"
+   },
+   "text": "10. Li T, Fan K, Wang J, Wang W. Reduction of protein sequence complexity by residue grouping. Protein Eng. 2003;16:323–30.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      360.74,
+      443.75,
+      378.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Li",
+    "title": "Comparative analysis of immune repertoires between bactrian camel's conventional and heavy-chain antibodies",
+    "year": "2016"
+   },
+   "text": "11. Li X, Duan X, Yang K, Zhang W, Zhang C, Fu L, Ren Z, Wang C, Wu J, Lu R. Comparative analysis of immune repertoires between bactrian camel’s conventional and heavy-chain antibodies. PLoS ONE. 2016;11:e0161801.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      378.74,
+      477.66,
+      396.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Manso",
+    "title": "Next-generation sequencing reveals new insights about gene usage and CDR-H3 composition in the horse antibody repertoire",
+    "year": "2019"
+   },
+   "text": "12. Manso TC, Groenner-Penna M, Minozzo JC, Antunes BC, Ippolito GC, Molina F, Felicori LF. Next-generation sequenc‑ ing reveals new insights about gene usage and CDR-H3 composition in the horse antibody repertoire. Mol Immu‑ nol. 2019;105:251–9.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.64,
+      396.74,
+      474.06,
+      423.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Olimpieri",
+    "title": "Prediction of site-specific interactions in antibody-antigen complexes: the proABC method and server",
+    "year": "2013"
+   },
+   "text": "13. Olimpieri PP, Chailyan A, Tramontano A, Marcatili P. Prediction of site-specific interactions in antibody-antigen com‑ plexes: the proABC method and server. Bioinformatics. 2013;29:2285–91.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.65,
+      423.74,
+      473.66,
+      441.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "label": "14.",
+   "fields": {
+    "first_author": "Rettig",
+    "title": "Characterization of the naive murine antibody repertoire using unamplified high-throughput sequencing",
+    "year": "2018"
+   },
+   "text": "14. Rettig TA, Ward C, Bye BA, Pecaut MJ, Chapes SK. Characterization of the naive murine antibody repertoire using unamplified high-throughput sequencing. PLoS ONE. 2018;13:e0190982.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.65,
+      441.74,
+      463.69,
+      459.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "label": "15.",
+   "fields": {},
+   "text": "15. Schwartz JC. Antibody repertoire dynamics in the changing landscape of infection; 2013. Retrieved from the Univer‑ sity of Minnesota Digital Conservancy. https://hdl.handle.net/11299/156189.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      118.65,
+      459.74,
+      477.08,
+      477.23
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       229.28,
+       100.63,
+       234.2,
+       115.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      226.08,
+      100.63,
+      237.39,
+      115.16
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       229.45,
+       128.93,
+       234.36,
+       143.46
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      226.25,
+      128.93,
+      237.56,
+      143.46
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       170.44,
+       185.53,
+       175.36,
+       200.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      167.25,
+      185.53,
+      178.55,
+      200.06
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       145.41,
+       227.98,
+       150.33,
+       242.51
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      142.22,
+      227.98,
+      153.53,
+      242.51
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       328.79,
+       424.28,
+       333.71,
+       438.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      325.59,
+      424.28,
+      333.71,
+      438.81
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       338.57,
+       424.28,
+       343.49,
+       438.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      338.57,
+      424.28,
+      343.49,
+      438.81
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       348.35,
+       424.28,
+       358.19,
+       438.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      348.35,
+      424.28,
+      358.19,
+      438.81
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       179.6,
+       452.58,
+       184.52,
+       467.11
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      176.41,
+      452.58,
+      187.72,
+      467.11
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       256.49,
+       480.88,
+       261.41,
+       495.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      253.3,
+      480.88,
+      264.61,
+      495.41
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       155.64,
+       700.1,
+       165.67,
+       714.63
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      152.25,
+      700.1,
+      169.06,
+      714.63
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[12]",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       361.83,
+       129.45,
+       371.67,
+       143.98
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      358.63,
+      129.45,
+      374.86,
+      143.98
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       120.83,
+       143.6,
+       130.67,
+       158.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      117.64,
+      143.6,
+      133.87,
+      158.13
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       261.9,
+       143.6,
+       271.74,
+       158.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      258.71,
+      143.6,
+      274.94,
+      158.13
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       382.15,
+       143.6,
+       387.07,
+       158.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      378.95,
+      143.6,
+      390.26,
+      158.13
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       464.62,
+       143.6,
+       474.46,
+       158.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      461.43,
+      143.6,
+      477.66,
+      158.13
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       190.15,
+       171.9,
+       195.07,
+       186.43
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      186.95,
+      171.9,
+      198.26,
+      186.43
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       269.13,
+       355.85,
+       274.05,
+       370.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      265.93,
+      355.85,
+      274.05,
+      370.39
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       278.72,
+       355.85,
+       288.56,
+       370.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      278.72,
+      355.85,
+      288.56,
+      370.39
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       293.25,
+       355.85,
+       303.09,
+       370.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      293.25,
+      355.85,
+      303.09,
+      370.39
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       307.79,
+       355.85,
+       317.63,
+       370.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      307.79,
+      355.85,
+      317.63,
+      370.39
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       290.89,
+       701.29,
+       294.8,
+       710.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      288.77,
+      701.29,
+      294.8,
+      710.36
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c22",
+   "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       297.94,
+       701.29,
+       305.75,
+       710.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      297.94,
+      701.29,
+      305.75,
+      710.36
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c23",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       308.89,
+       701.29,
+       316.7,
+       710.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      308.89,
+      701.29,
+      316.7,
+      710.36
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c24",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       319.84,
+       701.29,
+       327.65,
+       710.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      319.84,
+      701.29,
+      327.65,
+      710.36
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c25",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       224.34,
+       100.63,
+       229.26,
+       115.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.01,
+      100.63,
+      232.59,
+      115.16
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Background",
+   "level": 1,
+   "page": 0,
+   "y": 561.34,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      178.58,
+      561.34,
+      234.34,
+      574.1
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Implementation",
+   "level": 1,
+   "page": 1,
+   "y": 380.95,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      117.64,
+      380.95,
+      191.88,
+      393.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 3,
+   "y": 86.12,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      117.64,
+      86.12,
+      150.74,
+      98.88
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusion",
+   "level": 1,
+   "page": 6,
+   "y": 86.12,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      86.12,
+      168.3,
+      98.88
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Availability and requirements",
+   "level": 2,
+   "page": 6,
+   "y": 312.12,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      312.12,
+      235.01,
+      323.36
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Supplementary Information",
+   "level": 2,
+   "page": 6,
+   "y": 458.92,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      458.92,
+      245.91,
+      471.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 6,
+   "y": 517.82,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      517.82,
+      182.23,
+      526.99
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 6,
+   "y": 541.82,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      541.82,
+      185.81,
+      550.98
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Funding",
+   "level": 1,
+   "page": 6,
+   "y": 583.82,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      583.82,
+      144.65,
+      592.99
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Availability of data and materials",
+   "level": 1,
+   "page": 6,
+   "y": 616.82,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      616.82,
+      223.92,
+      625.99
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Declarations",
+   "level": 1,
+   "page": 6,
+   "y": 661.47,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      661.47,
+      167.52,
+      672.71
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Ethics approval and consent to participate",
+   "level": 1,
+   "page": 6,
+   "y": 678.12,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      678.12,
+      253.89,
+      687.28
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Consent for publication",
+   "level": 1,
+   "page": 6,
+   "y": 702.12,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      702.12,
+      193.74,
+      711.28
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing interests",
+   "level": 1,
+   "page": 7,
+   "y": 86.92,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      117.64,
+      86.92,
+      183.46,
+      96.08
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 7,
+   "y": 162.07,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      117.64,
+      162.07,
+      153.04,
+      171.23
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

@@ -1,0 +1,5366 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10763962",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "partial",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 0.9804,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "bea7e86c7a9e9d76ba3e21f2fc4d2ab4cca4e16e0d2de6566e09d8557676b463",
+   "pdf": "57dddd36798a5a6b1a1547ad0a59877714087c52e3440038c1300835413f0ae5"
+  }
+ },
+ "metadata": {
+  "title": "Novel metrics reveal new structure and unappreciated heterogeneity in Caenorhabditis elegans development",
+  "authors": [
+   "Gunalan Natesan",
+   "Timothy Hamilton",
+   "Eric J. Deeds",
+   "Pavak K. Shah"
+  ],
+  "doi": "10.1371/journal.pcbi.1011733",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "PLOS Computational Biology"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      204.89,
+      671.13,
+      573.29,
+      710.64
+     ]
+    },
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      77.39,
+      576.02,
+      696.51
+     ]
+    },
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      77.46,
+      576.23,
+      699.72
+     ]
+    },
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      77.39,
+      570.91,
+      226.02
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "pcbi.1011733.ref001",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Stent",
+    "title": "The role of cell lineage in development",
+    "year": "1985"
+   },
+   "text": "1. Stent GS. The role of cell lineage in development. Philos Trans R Soc Lond B Biol Sci. 1985 Dec 17; 312(1153):3–19. https://doi.org/10.1098/rstb.1985.0174 PMID: 2869528",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      204.89,
+      671.13,
+      562.56,
+      688.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "pcbi.1011733.ref002",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Conklin",
+    "year": "1905",
+    "title": "The Organization and Cell-lineage of the Ascidian Egg."
+   },
+   "text": "2. Conklin EG. The Organization and Cell-lineage of the Ascidian Egg. Philadelphia: Academy of Natural Sciences; 1905. 186 p.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      204.89,
+      693.58,
+      573.29,
+      710.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "pcbi.1011733.ref003",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Sulston",
+    "title": "The embryonic cell lineage of the nematode Caenorhabditis elegans",
+    "year": "1983"
+   },
+   "text": "3. Sulston JE, Schierenberg E, White JG, Thomson JN. The embryonic cell lineage of the nematode Cae\u0002norhabditis elegans. Dev Biol. 1983 Nov; 100(1):64–119. https://doi.org/10.1016/0012-1606(83)90201- 4 PMID: 6684600",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      204.89,
+      77.39,
+      574.5,
+      103.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "pcbi.1011733.ref004",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Santella",
+    "title": "WormGUIDES: an interactive single cell developmental atlas and tool for collaborative multidimensional data exploration.",
+    "year": "2015"
+   },
+   "text": "4. Santella A, Catena R, Kovacevic I, Shah P, Yu Z, Marquina-Solis J, et al. WormGUIDES: an interactive single cell developmental atlas and tool for collaborative multidimensional data exploration. BMC Bioin\u0002formatics. 2015 Jun 9; 16(1):189. https://doi.org/10.1186/s12859-015-0627-8 PMID: 26051157",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      204.89,
+      109.36,
+      573.32,
+      136.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "pcbi.1011733.ref005",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Murray",
+    "title": "Multidimensional regulation of gene expression in the C. elegans embryo",
+    "year": "2012"
+   },
+   "text": "5. Murray JI, Boyle TJ, Preston E, Vafeados D, Mericle B, Weisdepp P, et al. Multidimensional regulation of gene expression in the C. elegans embryo. Genome Res. 2012 Jul 1; 22(7):1282–94. https://doi.org/ 10.1101/gr.131920.111 PMID: 22508763",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      204.89,
+      141.46,
+      572.76,
+      168.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "pcbi.1011733.ref006",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Ma",
+    "title": "A 4D single-cell protein atlas of transcription factors delineates spatiotemporal patterning during embryogenesis.",
+    "year": "2021"
+   },
+   "text": "6. Ma X, Zhao Z, Xiao L, Xu W, Kou Y, Zhang Y, et al. A 4D single-cell protein atlas of transcription factors delineates spatiotemporal patterning during embryogenesis. Nat Methods. 2021 Aug; 18(8):893–902. https://doi.org/10.1038/s41592-021-01216-1 PMID: 34312566",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      204.89,
+      173.44,
+      573.39,
+      200.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "pcbi.1011733.ref007",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Zhao",
+    "title": "Single-cell dynamics of chromatin activity during cell lineage differentiation in Caenorhabditis elegans embryos",
+    "year": "2021"
+   },
+   "text": "7. Zhao Z, Fan R, Xu W, Kou Y, Wang Y, Ma X, et al. Single-cell dynamics of chromatin activity during cell lineage differentiation in Caenorhabditis elegans embryos. Molecular Systems Biology. 2021 Apr; 17 (4):e10075. https://doi.org/10.15252/msb.202010075 PMID: 33900055",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      204.89,
+      205.4,
+      573.44,
+      232.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "pcbi.1011733.ref008",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Cao",
+    "title": "Establishment of a morphological atlas of the Caenorhabditis elegans embryo using deep-learning-based 4D segmentation.",
+    "year": "2020"
+   },
+   "text": "8. Cao J, Guan G, Ho VWS, Wong MK, Chan LY, Tang C, et al. Establishment of a morphological atlas of the Caenorhabditis elegans embryo using deep-learning-based 4D segmentation. Nat Commun. 2020 Dec 7; 11(1):6254. https://doi.org/10.1038/s41467-020-19863-x PMID: 33288755",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      204.89,
+      237.37,
+      571.85,
+      264.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "pcbi.1011733.ref009",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Du",
+    "title": "De Novo Inference of Systems-Level Mechanistic Models of Development from Live-Imaging-Based Phenotype Analysis",
+    "year": "2014"
+   },
+   "text": "9. Du Z, Santella A, He F, Tiongson M, Bao Z. De Novo Inference of Systems-Level Mechanistic Models of Development from Live-Imaging-Based Phenotype Analysis. Cell. 2014 Jan 16; 156(1):359–72. https://doi.org/10.1016/j.cell.2013.11.046 PMID: 24439388",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      204.89,
+      269.4,
+      568.29,
+      296.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "pcbi.1011733.ref010",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Du",
+    "title": "The Regulatory Landscape of Lineage Differentiation in a Metazoan Embryo",
+    "year": "2015"
+   },
+   "text": "10. Du Z, Santella A, He F, Shah PK, Kamikawa Y, Bao Z. The Regulatory Landscape of Lineage Differenti\u0002ation in a Metazoan Embryo. Developmental Cell. 2015 Sep 14; 34(5):592–607. https://doi.org/10. 1016/j.devcel.2015.07.014 PMID: 26321128",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      301.38,
+      576.02,
+      327.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "pcbi.1011733.ref011",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Ho",
+    "title": "Systems-level quantification of division timing reveals a common genetic architecture controlling asynchrony and fate asymmetry",
+    "year": "2015"
+   },
+   "text": "11. Ho VW, Wong M, An X, et al. Systems-level quantification of division timing reveals a common genetic architecture controlling asynchrony and fate asymmetry. Molecular Systems Biology 2015; 11. Epub ahead of print 2015. https://doi.org/10.15252/msb.20145857 PMID: 26063786",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      333.41,
+      570.23,
+      360.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "pcbi.1011733.ref012",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Guan",
+    "title": "System-level quantification and phenotyping of early embryonic morphogenesis of Caenorhabditis elegans.",
+    "year": "2019"
+   },
+   "text": "12. Guan G, Wong M-K, Ho VW, et al. System-level quantification and phenotyping of early embryonic mor\u0002phogenesis of Caenorhabditis elegans. Bioarxiv,org 2019. Epub ahead of print 19 September 2019. https://doi.org/10.1101/776062",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      365.38,
+      576.01,
+      392.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "pcbi.1011733.ref013",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Xiao",
+    "title": "Defect-buffering cellular plasticity increases robustness of metazoan embryogenesis",
+    "year": "2022"
+   },
+   "text": "13. Xiao L, Fan D, Qi H, Cong Y, Du Z. Defect-buffering cellular plasticity increases robustness of metazoan embryogenesis. Cell Systems. 2022 Aug 17; 13(8):615–630.e9. https://doi.org/10.1016/j.cels.2022.07. 001 PMID: 35882226",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      397.36,
+      576.01,
+      423.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "pcbi.1011733.ref014",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Kapli",
+    "title": "Phylogenetic tree building in the genomic age",
+    "year": "2020"
+   },
+   "text": "14. Kapli P, Yang Z, Telford MJ. Phylogenetic tree building in the genomic age. Nat Rev Genet. 2020 Jul; 21(7):428–44. https://doi.org/10.1038/s41576-020-0233-0 PMID: 32424311",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      429.39,
+      566.06,
+      446.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "pcbi.1011733.ref015",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Vaz",
+    "title": "Distance-based phylogenetic inference from typing data: a unifying view",
+    "year": "2021"
+   },
+   "text": "15. Vaz C, Nascimento M, Carric¸o JA, Rocher T, Francisco AP. Distance-based phylogenetic inference from typing data: a unifying view. Brief Bioinform. 2021 May 20; 22(3):bbaa147. https://doi.org/10.1093/ bib/bbaa147 PMID: 32734294",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      451.9,
+      574.85,
+      478.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "pcbi.1011733.ref016",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Bao",
+    "title": "Control of cell cycle timing during C. elegans embryogenesis",
+    "year": "2008"
+   },
+   "text": "16. Bao Z, Zhao Z, Boyle TJ, Murray JI, Waterston RH. Control of cell cycle timing during C. elegans embryogenesis. Developmental Biology. 2008 Jun 1; 318(1):65–72. https://doi.org/10.1016/j.ydbio. 2008.02.054 PMID: 18430415",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      483.87,
+      560.65,
+      510.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "pcbi.1011733.ref017",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "Richards",
+    "title": "A quantitative model of normal Caenorhabditis elegans embryogenesis and its disruption after stress.",
+    "year": "2013"
+   },
+   "text": "17. Richards JL, Zacharias AL, Walton T, et al. A quantitative model of normal Caenorhabditis elegans embryogenesis and its disruption after stress. Developmental Biology 2013; 374. Epub ahead of print 29 November 2013. https://doi.org/10.1016/j.ydbio.2012.11.034 PMID: 23220655",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      515.9,
+      566.72,
+      542.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "pcbi.1011733.ref018",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "Gong",
+    "title": "Benchmarked approaches for reconstruction of in vitro cell lineages and in silico models of C",
+    "year": "2021"
+   },
+   "text": "18. Gong W, Granados AA, Hu J, Jones MG, Raz O, Salvador-Martı´nez I, et al. Benchmarked approaches for reconstruction of in vitro cell lineages and in silico models of C. elegans and M. musculus develop\u0002mental trees. Cell Systems. 2021 Aug 18; 12(8):810–826.e4.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      547.73,
+      572.02,
+      574.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "pcbi.1011733.ref019",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "Bille",
+    "title": "A survey on tree edit distance and related problems",
+    "year": "2005"
+   },
+   "text": "19. Bille P. A survey on tree edit distance and related problems. Theoretical Computer Science. 2005 Jun 9; 337(1):217–39.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      579.91,
+      568.11,
+      596.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "pcbi.1011733.ref020",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Heumann",
+    "title": "The tree-edit-distance, a measure for quantifying neuronal morphology.",
+    "year": "2009"
+   },
+   "text": "20. Heumann H, Wittum G. The tree-edit-distance, a measure for quantifying neuronal morphology. Neu\u0002roinformatics. 2009 Sep; 7(3):179–90. https://doi.org/10.1007/s12021-009-9051-4 PMID: 19475518",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      602.36,
+      567.04,
+      619.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "pcbi.1011733.ref022",
+   "block": "b1",
+   "label": "22",
+   "fields": {
+    "first_author": "Bischoff",
+    "title": "Global cell sorting is mediated by local cell–cell interactions in the C. elegans embryo",
+    "year": "2006"
+   },
+   "text": "22. Bischoff M, Schnabel R. Global cell sorting is mediated by local cell–cell interactions in the C. elegans embryo. Developmental Biology. 2006 Jun 15; 294(2):432–44. https://doi.org/10.1016/j.ydbio.2006.03. 005 PMID: 16626685",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      647.37,
+      572.95,
+      673.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "pcbi.1011733.ref023",
+   "block": "b1",
+   "label": "23",
+   "fields": {
+    "first_author": "Kwak",
+    "title": "Central limit theorem: the cornerstone of modern statistics.",
+    "year": "2017"
+   },
+   "text": "23. Kwak SG, Kim JH. Central limit theorem: the cornerstone of modern statistics. Korean J Anesthesiol. 2017 Feb 21; 70(2):144–56. https://doi.org/10.4097/kjae.2017.70.2.144 PMID: 28367284",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      679.4,
+      565.09,
+      696.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "pcbi.1011733.ref024",
+   "block": "b1",
+   "label": "24",
+   "fields": {
+    "first_author": "Begasse",
+    "title": "Temperature dependence of cell division timing accounts for a shift in the thermal limits of C. elegans and C"
+   },
+   "text": "24. Begasse ML, Leaver M, Vazquez F, et al. Temperature dependence of cell division timing accounts for a shift in the thermal limits of C. elegans and C. Briggsae. Cell Reports; 10:647–653.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      77.46,
+      571.41,
+      94.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "pcbi.1011733.ref025",
+   "block": "b1",
+   "label": "25",
+   "fields": {
+    "first_author": "Raj",
+    "title": "Variability in gene expression underlies incomplete penetrance",
+    "year": "2010"
+   },
+   "text": "25. Raj A, Rifkin SA, Andersen E, van Oudenaarden A. Variability in gene expression underlies incomplete penetrance. Nature. 2010 Feb; 463(7283):913–8. https://doi.org/10.1038/nature08781 PMID: 20164922",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      99.89,
+      572.45,
+      126.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "pcbi.1011733.ref026",
+   "block": "b1",
+   "label": "26",
+   "fields": {
+    "first_author": "Schnabel",
+    "title": "Assessing Normal Embryogenesis inCaenorhabditis elegansUsing a 4D Microscope: Variability of Development and Regional Specification",
+    "year": "1997"
+   },
+   "text": "26. Schnabel R, Hutter H, Moerman D, Schnabel H. Assessing Normal Embryogenesis inCaenorhabditis elegansUsing a 4D Microscope: Variability of Development and Regional Specification. Developmental Biology. 1997 Apr 15; 184(2):234–65. https://doi.org/10.1006/dbio.1997.8509 PMID: 9133433",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      131.87,
+      573.58,
+      158.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "pcbi.1011733.ref027",
+   "block": "b1",
+   "label": "27",
+   "fields": {
+    "first_author": "Hutter",
+    "title": "glp-1 and inductions establishing embryonic axes in C. elegans",
+    "year": "1994"
+   },
+   "text": "27. Hutter H, Schnabel R. glp-1 and inductions establishing embryonic axes in C. elegans. Development. 1994 Jul 1; 120(7):2051–64. https://doi.org/10.1242/dev.120.7.2051 PMID: 7925009",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      163.9,
+      566.76,
+      181.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "pcbi.1011733.ref028",
+   "block": "b1",
+   "label": "28",
+   "fields": {
+    "first_author": "Mello",
+    "title": "The maternal genes apx-1 and glp-1 and establishment of dorsal-ventral polarity in the early C. elegans embryo",
+    "year": "1994"
+   },
+   "text": "28. Mello CC, Draper BW, Prless JR. The maternal genes apx-1 and glp-1 and establishment of dorsal-ven\u0002tral polarity in the early C. elegans embryo. Cell. 1994 Apr 8; 77(1):95–106. https://doi.org/10.1016/ 0092-8674(94)90238-0 PMID: 8156602",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      186.41,
+      576.02,
+      212.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "pcbi.1011733.ref029",
+   "block": "b1",
+   "label": "29",
+   "fields": {
+    "first_author": "Priess",
+    "year": "2005",
+    "title": "Notch signaling in the C. elegans embryo. WormBook"
+   },
+   "text": "29. Priess JR. Notch signaling in the C. elegans embryo. WormBook. 2005 Jun 25;1–16.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      218.38,
+      510.67,
+      226.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "pcbi.1011733.ref030",
+   "block": "b1",
+   "label": "30",
+   "fields": {
+    "first_author": "Zacharias",
+    "title": "Quantitative Differences in Nuclear β-catenin and TCF Pattern Embryonic Cells in C. elegans",
+    "year": "2015"
+   },
+   "text": "30. Zacharias AL, Walton T, Preston E, Murray JI. Quantitative Differences in Nuclear β-catenin and TCF Pattern Embryonic Cells in C. elegans. PLOS Genetics. 2015 Oct 21; 11(10):e1005585.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      231.35,
+      567.5,
+      248.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "pcbi.1011733.ref031",
+   "block": "b1",
+   "label": "31",
+   "fields": {
+    "first_author": "Gilbert",
+    "title": "Phylogenetic Distance Metrics for Studies of Focal Species in Communities: Quantiles and Cumulative Curves.",
+    "year": "2022"
+   },
+   "text": "31. Gilbert GS, Parker IM. Phylogenetic Distance Metrics for Studies of Focal Species in Communities: Quantiles and Cumulative Curves. Diversity. 2022 Jul; 14(7):521.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      253.87,
+      559.71,
+      270.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "pcbi.1011733.ref032",
+   "block": "b1",
+   "label": "32",
+   "fields": {
+    "first_author": "Hicks",
+    "title": "Maps of variability in cell lineage trees",
+    "year": "2019"
+   },
+   "text": "32. Hicks DG, Speed TP, Yassin M, Russell SM. Maps of variability in cell lineage trees. PLOS Computa\u0002tional Biology. 2019 Feb 12; 15(2):e1006745. https://doi.org/10.1371/journal.pcbi.1006745 PMID: 30753182",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      276.38,
+      567.22,
+      302.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "pcbi.1011733.ref033",
+   "block": "b1",
+   "label": "33",
+   "fields": {
+    "first_author": "Bao",
+    "title": "Automated cell lineage tracing in Caenorhabditis elegans",
+    "year": "2006"
+   },
+   "text": "33. Bao Z, Murray JI, Boyle T, Ooi SL, Sandel MJ, Waterston RH. Automated cell lineage tracing in Caenor\u0002habditis elegans. Proc Natl Acad Sci USA. 2006 Feb 21; 103(8):2707–12.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      308.41,
+      576.23,
+      325.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "pcbi.1011733.ref034",
+   "block": "b1",
+   "label": "34",
+   "fields": {
+    "first_author": "Amat",
+    "title": "Fast, accurate reconstruction of cell lineages from large-scale fluorescence microscopy data",
+    "year": "2014"
+   },
+   "text": "34. Amat F, Lemon W, Mossing DP, McDole K, Wan Y, Branson K, et al. Fast, accurate reconstruction of cell lineages from large-scale fluorescence microscopy data. Nat Methods. 2014 Sep; 11(9):951–8. https://doi.org/10.1038/nmeth.3036 PMID: 25042785",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      330.93,
+      566.41,
+      357.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "pcbi.1011733.ref035",
+   "block": "b1",
+   "label": "35",
+   "fields": {
+    "first_author": "Keller",
+    "title": "Reconstruction of Zebrafish Early Embryonic Development by Scanned Light Sheet Microscopy",
+    "year": "2008"
+   },
+   "text": "35. Keller PJ, Schmidt AD, Wittbrodt J, Stelzer EHK. Reconstruction of Zebrafish Early Embryonic Develop\u0002ment by Scanned Light Sheet Microscopy. Science. 2008 Nov 14; 322(5904):1065–9. https://doi.org/ 10.1126/science.1162493 PMID: 18845710",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      362.89,
+      576.07,
+      389.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "pcbi.1011733.ref036",
+   "block": "b1",
+   "label": "36",
+   "fields": {
+    "first_author": "Strnad",
+    "title": "Inverted light-sheet microscope for imaging mouse pre-implantation development",
+    "year": "2016"
+   },
+   "text": "36. Strnad P, Gunther S, Reichmann J, Krzic U, Balazs B, de Medeiros G, et al. Inverted light-sheet micro\u0002scope for imaging mouse pre-implantation development. Nat Methods. 2016 Feb; 13(2):139–42. https://doi.org/10.1038/nmeth.3690 PMID: 26657559",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      394.86,
+      571.25,
+      421.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "pcbi.1011733.ref037",
+   "block": "b1",
+   "label": "37",
+   "fields": {
+    "first_author": "Barbaric",
+    "title": "Time-Lapse Analysis of Human Embryonic Stem Cells Reveals Multiple Bottlenecks Restricting Colony Formation and Their Relief upon Culture Adaptation.",
+    "year": "2014"
+   },
+   "text": "37. Barbaric I, Biga V, Gokhale PJ, Jones M, Stavish D, Glen A, et al. Time-Lapse Analysis of Human Embryonic Stem Cells Reveals Multiple Bottlenecks Restricting Colony Formation and Their Relief upon Culture Adaptation. Stem Cell Reports. 2014 Jun 12; 3(1):142–55. https://doi.org/10.1016/j. stemcr.2014.05.006 PMID: 25068128",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      426.9,
+      558.07,
+      462.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "pcbi.1011733.ref038",
+   "block": "b1",
+   "label": "38",
+   "fields": {
+    "first_author": "Mitchell",
+    "title": "Nongenetic origins of cell-to-cell variability in B lymphocyte proliferation",
+    "year": "2018"
+   },
+   "text": "38. Mitchell S, Roy K, Zangle TA, Hoffmann A. Nongenetic origins of cell-to-cell variability in B lymphocyte proliferation. Proceedings of the National Academy of Sciences. 2018 Mar 20; 115(12):E2888–97.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      468.39,
+      569.86,
+      485.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "pcbi.1011733.ref039",
+   "block": "b1",
+   "label": "39",
+   "fields": {
+    "first_author": "Moore",
+    "title": "Systematic quantification of developmental phenotypes at single-cell resolution during embryogenesis",
+    "year": "2013"
+   },
+   "text": "39. Moore JL, Du Z, Bao Z. Systematic quantification of developmental phenotypes at single-cell resolution during embryogenesis. Development. 2013 Aug 1; 140(15):3266–74. https://doi.org/10.1242/dev. 096040 PMID: 23861063",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      490.9,
+      573.89,
+      517.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "pcbi.1011733.ref040",
+   "block": "b1",
+   "label": "40",
+   "fields": {
+    "first_author": "Robinson",
+    "title": "Comparison of phylogenetic trees"
+   },
+   "text": "40. Robinson DF, Foulds LR. Comparison of phylogenetic trees. Mathematical Biosciences; 53: 131–147.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      522.88,
+      571.8,
+      530.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "pcbi.1011733.ref041",
+   "block": "b1",
+   "label": "41",
+   "fields": {
+    "first_author": "Kamath",
+    "title": "Effectiveness of specific RNA-mediated interference through ingested double-stranded RNA in Caenorhabditis elegans",
+    "year": "2000"
+   },
+   "text": "41. Kamath RS, Martinez-Campos M, Zipperlen P, Fraser AG, Ahringer J. Effectiveness of specific RNA\u0002mediated interference through ingested double-stranded RNA in Caenorhabditis elegans. Genome Biol. 2000 Dec 20; 2(1):research0002.1. https://doi.org/10.1186/gb-2000-2-1-research0002 PMID: 11178279",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      535.86,
+      567.01,
+      571.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "pcbi.1011733.ref042",
+   "block": "b1",
+   "label": "42",
+   "fields": {
+    "first_author": "Kubitschek",
+    "title": "Growth during the bacterial cell cycle: analysis of cell size distribution",
+    "year": "1969"
+   },
+   "text": "42. Kubitschek HE. Growth during the bacterial cell cycle: analysis of cell size distribution. Biophysical jour\u0002nal. 1969 Jun 1; 9(6):792–809. https://doi.org/10.1016/S0006-3495(69)86418-0 PMID: 4978435",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      577.36,
+      573.49,
+      594.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "pcbi.1011733.ref043",
+   "block": "b1",
+   "label": "43",
+   "fields": {
+    "first_author": "Arata",
+    "title": "Power law relationship between cell cycle duration and cell volume in the early embryonic development of Caenorhabditis elegans",
+    "year": "2015"
+   },
+   "text": "43. Arata Y, Takagi H, Sako Y, Sawa H. Power law relationship between cell cycle duration and cell volume in the early embryonic development of Caenorhabditis elegans. Frontiers in Physiology [Internet]. 2015 [cited 2022 Sep 26];5. Available from: https://www.frontiersin.org/articles/10.3389/fphys.2014.00529 PMID: 25674063",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      599.87,
+      574.3,
+      635.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "pcbi.1011733.ref044",
+   "block": "b1",
+   "label": "44",
+   "fields": {
+    "first_author": "Jones A",
+    "title": "Cell-size dependent progression of the cell cycle creates homeostasis and flexibility of plant cell size",
+    "year": "2017"
+   },
+   "text": "44. Jones A R., Forero-Vargas M, Withers SP, Smith RS, Traas J, Dewitte W, et al. Cell-size dependent progression of the cell cycle creates homeostasis and flexibility of plant cell size. Nat Commun. 2017 Apr 27; 8(1):15060.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      641.36,
+      564.06,
+      667.89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "pcbi.1011733.ref045",
+   "block": "b1",
+   "label": "45",
+   "fields": {
+    "first_author": "Guan",
+    "title": "Volume segregation programming in a nematode’s early embryogenesis",
+    "year": "2021"
+   },
+   "text": "45. Guan G, Wong M-K, Zhao Z, et al. Volume segregation programming in a nematode’s early embryogen\u0002esis. Physical Review E 2021; 104. Epub ahead of print 2021. https://doi.org/10.1103/physreve.104. 054409 PMID: 34942757",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      673.4,
+      576.01,
+      699.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "pcbi.1011733.ref046",
+   "block": "b1",
+   "label": "46",
+   "fields": {},
+   "text": "46. Fickentscher R, Krauss SW, Weiss M. Anti-correlation of cell volumes and cell-cycle times during the embryogenesis of a simple model organism. New Journal of Physics; 20: 113001.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      77.39,
+      565.74,
+      94.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "pcbi.1011733.ref047",
+   "block": "b1",
+   "label": "47",
+   "fields": {
+    "first_author": "Clucas",
+    "title": "Oncogenic potential of a C.elegans cdc25 gene is demonstrated by a gain-of-function allele",
+    "year": "2002"
+   },
+   "text": "47. Clucas C, Cabello J, Bu¨ssing I, Schnabel R, Johnstone IL. Oncogenic potential of a C.elegans cdc25 gene is demonstrated by a gain-of-function allele. The EMBO Journal. 2002 Feb 15; 21(4):665–74. https://doi.org/10.1093/emboj/21.4.665 PMID: 11847114",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      99.89,
+      565.17,
+      126.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "pcbi.1011733.ref048",
+   "block": "b1",
+   "label": "48",
+   "fields": {
+    "first_author": "Roy",
+    "title": "Control of Cdc14 activity coordinates cell cycle and development in Caenorhabditis elegans",
+    "year": "2011"
+   },
+   "text": "48. Roy SH, Clayton JE, Holmen J, Beltz E, Saito RM. Control of Cdc14 activity coordinates cell cycle and development in Caenorhabditis elegans. Mechanisms of Development. 2011 Sep 1; 128(7):317–26. https://doi.org/10.1016/j.mod.2011.06.001 PMID: 21723944",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      131.87,
+      569.27,
+      158.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "pcbi.1011733.ref049",
+   "block": "b1",
+   "label": "49",
+   "fields": {
+    "first_author": "Budirahardja",
+    "title": "Coupling the cell cycle to development",
+    "year": "2009"
+   },
+   "text": "49. Budirahardja Y, Go¨nczy P. Coupling the cell cycle to development. Development. 2009 Sep 1; 136 (17):2861–72. https://doi.org/10.1242/dev.021931 PMID: 19666818",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      163.86,
+      557.25,
+      181.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "pcbi.1011733.ref050",
+   "block": "b1",
+   "label": "50",
+   "fields": {
+    "first_author": "Fay",
+    "title": "The cell cycle and development: Lessons from C.",
+    "year": "2005"
+   },
+   "text": "50. Fay DS. The cell cycle and development: Lessons from C. elegans. Seminars in Cell & Developmental Biology. 2005 Jun 1; 16(3):397–406.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      186.41,
+      570.91,
+      203.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "pcbi.1011733.ref051",
+   "block": "b1",
+   "label": "51",
+   "fields": {
+    "first_author": "Cepko",
+    "title": "Intrinsically different retinal progenitor cells produce specific types of progeny.",
+    "year": "2014"
+   },
+   "text": "51. Cepko C. Intrinsically different retinal progenitor cells produce specific types of progeny. Nat Rev Neu\u0002rosci. 2014 Sep; 15(9):615–27. https://doi.org/10.1038/nrn3767 PMID: 25096185",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      208.86,
+      570.16,
+      226.02
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       326.71,
+       376.78,
+       331.5,
+       385.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      323.32,
+      376.78,
+      334.89,
+      385.78
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       243.09,
+       415.78,
+       247.88,
+       424.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      239.7,
+      415.78,
+      247.88,
+      424.78
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       250.09,
+       415.78,
+       254.88,
+       424.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      250.09,
+      415.78,
+      254.88,
+      424.78
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       234.7,
+       441.81,
+       239.49,
+       450.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      231.31,
+      441.81,
+      242.88,
+      450.81
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       444.34,
+       441.81,
+       449.13,
+       450.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      440.95,
+      441.81,
+      449.13,
+      450.81
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       451.34,
+       441.81,
+       456.13,
+       450.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      451.34,
+      441.81,
+      456.13,
+      450.81
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       561.07,
+       441.81,
+       565.86,
+       450.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      557.68,
+      441.81,
+      569.25,
+      450.81
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       277.95,
+       454.79,
+       282.74,
+       463.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      274.56,
+      454.79,
+      286.13,
+      463.79
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[9–12]",
+   "core": {
+    "text": "9–12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       450.58,
+       454.79,
+       470.03,
+       463.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      447.19,
+      454.79,
+      473.42,
+      463.79
+     ]
+    }
+   ],
+   "targets": [
+    "r9",
+    "r10",
+    "r11",
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       298.3,
+       506.78,
+       307.84,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      294.91,
+      506.78,
+      307.84,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       310.05,
+       506.78,
+       319.59,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      310.05,
+      506.78,
+      319.59,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       292.69,
+       558.82,
+       297.48,
+       567.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      289.3,
+      558.82,
+      300.87,
+      567.82
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       533.07,
+       623.79,
+       542.61,
+       632.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      529.68,
+      623.79,
+      542.61,
+      632.79
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       544.82,
+       623.79,
+       554.36,
+       632.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      544.82,
+      623.79,
+      554.36,
+      632.79
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       288.04,
+       662.79,
+       297.58,
+       671.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      284.65,
+      662.79,
+      297.58,
+      671.79
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       299.79,
+       662.79,
+       309.33,
+       671.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      299.79,
+      662.79,
+      309.33,
+      671.79
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       311.54,
+       662.79,
+       321.08,
+       671.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      311.54,
+      662.79,
+      321.08,
+      671.79
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       323.29,
+       662.79,
+       332.83,
+       671.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      323.29,
+      662.79,
+      332.83,
+      671.79
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       546.9,
+       701.8,
+       556.44,
+       710.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      543.51,
+      701.8,
+      559.83,
+      710.8
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       273.13,
+       103.41,
+       282.67,
+       112.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      269.74,
+      103.41,
+      286.06,
+      112.41
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       237.81,
+       116.39,
+       247.35,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      234.42,
+      116.39,
+      250.74,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       377.22,
+       116.39,
+       386.76,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      373.83,
+      116.39,
+      390.15,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "targets_unplaced": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       203.4,
+       168.38,
+       212.94,
+       177.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      168.38,
+      216.33,
+      177.38
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       272.51,
+       259.42,
+       282.05,
+       268.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      269.12,
+      259.42,
+      285.44,
+      268.42
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       538.85,
+       272.41,
+       548.39,
+       281.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      535.46,
+      272.41,
+      548.39,
+      281.41
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       550.6,
+       272.41,
+       560.14,
+       281.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      550.6,
+      272.41,
+      560.14,
+      281.41
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       280.11,
+       324.39,
+       289.65,
+       333.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      276.72,
+      324.39,
+      293.04,
+      333.39
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       283.4,
+       506.78,
+       288.19,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      280.01,
+      506.78,
+      291.58,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       203.4,
+       584.79,
+       208.19,
+       593.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      584.79,
+      211.58,
+      593.79
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       269.39,
+       675.78,
+       278.93,
+       684.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      266.0,
+      675.78,
+      282.32,
+      684.78
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       332.55,
+       686.38,
+       342.09,
+       695.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      329.16,
+      686.38,
+      345.48,
+      695.38
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       368.26,
+       350.81,
+       377.8,
+       359.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      364.87,
+      350.81,
+      377.8,
+      359.81
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       380.01,
+       350.81,
+       389.55,
+       359.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      380.01,
+      350.81,
+      389.55,
+      359.81
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       391.76,
+       350.81,
+       401.3,
+       359.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      391.76,
+      350.81,
+      401.3,
+      359.81
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       408.63,
+       480.81,
+       418.17,
+       489.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      405.24,
+      480.81,
+      418.17,
+      489.81
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       420.38,
+       480.81,
+       429.92,
+       489.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      420.38,
+      480.81,
+      429.92,
+      489.81
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       380.74,
+       506.78,
+       390.28,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      377.35,
+      506.78,
+      393.67,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       519.81,
+       558.82,
+       529.35,
+       567.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      516.42,
+      558.82,
+      532.74,
+      567.82
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       489.64,
+       90.42,
+       499.18,
+       99.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      486.25,
+      90.42,
+      502.57,
+      99.42
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       203.4,
+       415.39,
+       212.94,
+       424.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      200.01,
+      415.39,
+      216.33,
+      424.39
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       387.99,
+       519.82,
+       397.53,
+       528.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      384.6,
+      519.82,
+      400.92,
+      528.82
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       487.38,
+       358.07,
+       496.91,
+       367.07
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      483.98,
+      358.07,
+      500.3,
+      367.07
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       343.43,
+       683.09,
+       352.97,
+       692.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      340.04,
+      683.09,
+      356.36,
+      692.09
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       379.94,
+       344.58,
+       389.48,
+       353.58
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      376.55,
+      344.58,
+      392.87,
+      353.58
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       313.78,
+       357.62,
+       323.32,
+       366.62
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      310.39,
+      357.62,
+      326.71,
+      366.62
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "[27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       274.95,
+       675.78,
+       284.49,
+       684.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      271.56,
+      675.78,
+      284.49,
+      684.78
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       286.7,
+       675.78,
+       296.24,
+       684.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      286.7,
+      675.78,
+      296.24,
+      684.78
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       515.32,
+       688.82,
+       524.86,
+       697.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      511.93,
+      688.82,
+      528.25,
+      697.82
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       446.78,
+       156.81,
+       456.32,
+       165.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      443.39,
+      156.81,
+      459.71,
+      165.81
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       323.14,
+       338.8,
+       332.68,
+       347.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      319.75,
+      338.8,
+      336.07,
+      347.8
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       511.01,
+       506.78,
+       520.55,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      507.62,
+      506.78,
+      523.94,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       378.52,
+       649.81,
+       388.06,
+       658.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      375.13,
+      649.81,
+      391.45,
+      658.81
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       373.59,
+       701.8,
+       383.13,
+       710.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      370.2,
+      701.8,
+      386.52,
+      710.8
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       203.4,
+       311.41,
+       212.94,
+       320.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.01,
+      311.41,
+      216.33,
+      320.41
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       385.1,
+       389.42,
+       394.64,
+       398.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      381.71,
+      389.42,
+      398.03,
+      398.42
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       485.28,
+       506.38,
+       494.82,
+       515.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      481.89,
+      506.38,
+      498.21,
+      515.38
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       238.89,
+       571.4,
+       248.43,
+       580.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      235.5,
+      571.4,
+      251.82,
+      580.4
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       304.2,
+       381.32,
+       313.74,
+       390.32
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      300.81,
+      381.32,
+      317.13,
+      390.32
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       360.67,
+       449.57,
+       370.21,
+       458.57
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      357.28,
+      449.57,
+      373.6,
+      458.57
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       337.93,
+       540.57,
+       347.47,
+       549.57
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      334.54,
+      540.57,
+      350.86,
+      549.57
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       509.99,
+       579.57,
+       519.53,
+       588.57
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      506.6,
+      579.57,
+      522.92,
+      588.57
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       385.44,
+       376.38,
+       390.23,
+       385.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      382.05,
+      376.38,
+      393.62,
+      385.38
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       376.26,
+       337.38,
+       385.8,
+       346.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      372.87,
+      337.38,
+      389.19,
+      346.38
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       480.23,
+       532.8,
+       489.77,
+       541.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      476.84,
+      532.8,
+      493.16,
+      541.8
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       272.74,
+       240.09,
+       282.28,
+       249.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      269.35,
+      240.09,
+      285.67,
+      249.09
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       439.19,
+       298.83,
+       448.73,
+       307.83
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      435.8,
+      298.83,
+      452.12,
+      307.83
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "[14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       253.01,
+       285.79,
+       262.55,
+       294.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      249.62,
+      285.79,
+      262.55,
+      294.79
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       264.76,
+       285.79,
+       274.3,
+       294.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      264.76,
+      285.79,
+      274.3,
+      294.79
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "[31]",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       546.56,
+       285.79,
+       556.1,
+       294.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      543.17,
+      285.79,
+      559.49,
+      294.79
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       358.4,
+       337.77,
+       367.94,
+       346.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      355.01,
+      337.77,
+      371.33,
+      346.77
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "[32]",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       203.4,
+       376.78,
+       212.94,
+       385.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      200.01,
+      376.78,
+      216.33,
+      385.78
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       253.91,
+       389.82,
+       263.39,
+       398.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      250.58,
+      389.82,
+      263.39,
+      398.82
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       265.48,
+       389.82,
+       274.96,
+       398.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      265.48,
+      389.82,
+      274.96,
+      398.82
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       277.05,
+       389.82,
+       286.53,
+       398.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      277.05,
+      389.82,
+      286.53,
+      398.82
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "[34]",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       340.14,
+       389.82,
+       349.62,
+       398.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      336.81,
+      389.82,
+      352.95,
+      398.82
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "[35]",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       398.19,
+       389.82,
+       407.67,
+       398.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      394.86,
+      389.82,
+      411.0,
+      398.82
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "[36]",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       464.07,
+       389.82,
+       473.55,
+       398.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      460.74,
+      389.82,
+      476.88,
+      398.82
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "[37]",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       390.77,
+       402.8,
+       400.25,
+       411.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      387.44,
+      402.8,
+      403.58,
+      411.8
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "[38]",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       477.45,
+       402.8,
+       486.93,
+       411.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      474.12,
+      402.8,
+      490.26,
+      411.8
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "[18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       492.98,
+       415.78,
+       502.46,
+       424.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      489.65,
+      415.78,
+      502.46,
+      424.78
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       504.55,
+       415.78,
+       514.03,
+       424.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      504.55,
+      415.78,
+      514.03,
+      424.78
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "[10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       388.73,
+       454.79,
+       398.21,
+       463.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      385.4,
+      454.79,
+      398.21,
+      463.79
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       400.3,
+       454.79,
+       409.78,
+       463.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      400.3,
+      454.79,
+      409.78,
+      463.79
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "39",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       411.87,
+       454.79,
+       421.35,
+       463.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      411.87,
+      454.79,
+      421.35,
+      463.79
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       504.55,
+       493.79,
+       514.03,
+       502.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      501.22,
+      493.79,
+      517.36,
+      502.79
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "[40]",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       341.33,
+       545.78,
+       350.81,
+       554.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      338.0,
+      545.78,
+      354.14,
+      554.78
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "[11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       510.79,
+       584.79,
+       520.27,
+       593.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      507.45,
+      584.79,
+      520.27,
+      593.79
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       522.36,
+       584.79,
+       531.84,
+       593.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      522.36,
+      584.79,
+      531.84,
+      593.79
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       203.4,
+       701.8,
+       212.94,
+       710.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      200.01,
+      701.8,
+      216.33,
+      710.8
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "[41]",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       336.57,
+       103.41,
+       346.11,
+       112.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      333.18,
+      103.41,
+      349.5,
+      112.41
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       453.02,
+       116.39,
+       462.56,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      449.63,
+      116.39,
+      465.95,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "[11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       298.59,
+       207.38,
+       308.13,
+       216.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      295.2,
+      207.38,
+      308.13,
+      216.38
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       310.34,
+       207.38,
+       319.88,
+       216.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      310.34,
+      207.38,
+      319.88,
+      216.38
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c94",
+   "text": "[42–46]",
+   "core": {
+    "text": "42–46",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       486.81,
+       389.42,
+       511.01,
+       398.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      483.42,
+      389.42,
+      514.4,
+      398.42
+     ]
+    }
+   ],
+   "targets": [
+    "r42",
+    "r43",
+    "r44",
+    "r45",
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c95",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       239.17,
+       415.39,
+       243.96,
+       424.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      235.78,
+      415.39,
+      243.96,
+      424.39
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c96",
+   "text": "10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       246.17,
+       415.39,
+       255.71,
+       424.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      246.17,
+      415.39,
+      255.71,
+      424.39
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c97",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       391.79,
+       441.41,
+       396.58,
+       450.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      388.4,
+      441.41,
+      396.58,
+      450.41
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c98",
+   "text": "10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       398.79,
+       441.41,
+       408.33,
+       450.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      398.79,
+      441.41,
+      408.33,
+      450.41
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c99",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       519.35,
+       493.4,
+       528.89,
+       502.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      515.96,
+      493.4,
+      532.28,
+      502.4
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c100",
+   "text": "[47–50]",
+   "core": {
+    "text": "47–50",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       289.29,
+       233.4,
+       313.49,
+       242.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      285.9,
+      233.4,
+      316.88,
+      242.4
+     ]
+    }
+   ],
+   "targets": [
+    "r47",
+    "r48",
+    "r49",
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c101",
+   "text": "[51]",
+   "core": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       314.86,
+       259.42,
+       324.4,
+       268.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      311.47,
+      259.42,
+      327.79,
+      268.42
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 319.33,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      319.33,
+      269.76,
+      330.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 2,
+   "y": 431.35,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      431.35,
+      243.0,
+      442.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Defining metrics on spaces of cell lineages",
+   "level": 2,
+   "page": 2,
+   "y": 449.38,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      449.38,
+      409.11,
+      460.93
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The branch distance reveals unexpected batch effects in WT embryos",
+   "level": 2,
+   "page": 4,
+   "y": 280.38,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      200.01,
+      280.38,
+      542.99,
+      291.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The branch distance reveals heterogeneity between RNAi replicates",
+   "level": 2,
+   "page": 6,
+   "y": 488.39,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      200.01,
+      488.39,
+      534.28,
+      499.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Application of the branch distance to sublineages in WT and RNAi embryos",
+   "level": 2,
+   "page": 9,
+   "y": 260.14,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      200.01,
+      260.14,
+      533.0,
+      285.7
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Notch signaling modulates cell cycle duration in a lineage-specific manner",
+   "level": 2,
+   "page": 9,
+   "y": 644.35,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      200.01,
+      644.35,
+      569.16,
+      655.9
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Preservation of cell cycle timing structure through lineage transformations",
+   "level": 2,
+   "page": 11,
+   "y": 462.37,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      462.37,
+      572.88,
+      473.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Generalizing the branch distance to unlabeled binary trees reveals robustness in WT lineages",
+   "level": 2,
+   "page": 14,
+   "y": 283.84,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.01,
+      283.84,
+      527.57,
+      309.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methods",
+   "level": 1,
+   "page": 14,
+   "y": 670.37,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.01,
+      670.37,
+      249.12,
+      681.17
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Graph based distance metrics applied to C. elegans lineages",
+   "level": 2,
+   "page": 15,
+   "y": 644.35,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.01,
+      644.35,
+      495.22,
+      655.89
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Calculating correlation of timing events between embryos",
+   "level": 2,
+   "page": 17,
+   "y": 501.37,
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      200.01,
+      501.37,
+      487.88,
+      512.93
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Computing the time between WT embryos",
+   "level": 2,
+   "page": 18,
+   "y": 208.66,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      200.01,
+      208.66,
+      412.65,
+      220.22
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Clustering wild type and mutant embryos",
+   "level": 2,
+   "page": 18,
+   "y": 592.36,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      200.01,
+      592.36,
+      407.72,
+      603.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Nonparametric permutation significance testing for distributions of distances",
+   "level": 2,
+   "page": 19,
+   "y": 77.31,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.01,
+      77.31,
+      540.3,
+      102.05
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Detecting fate transformations for mutant embryos",
+   "level": 2,
+   "page": 19,
+   "y": 280.38,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.01,
+      280.38,
+      457.15,
+      291.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 20,
+   "y": 254.3,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      200.01,
+      254.3,
+      263.62,
+      265.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Supporting information",
+   "level": 1,
+   "page": 22,
+   "y": 379.16,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      200.01,
+      379.16,
+      332.13,
+      390.59
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 24,
+   "y": 654.75,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.01,
+      654.75,
+      264.0,
+      665.64
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

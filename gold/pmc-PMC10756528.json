@@ -1,0 +1,1458 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10756528",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "d69bc85203a396f0a77f61e2e3fe980c40f6995526ac40e9d86eb58f96fb29c0",
+   "pdf": "7163fc740d5f6ca6c3c7eace289fd7674123fc52caf79c05c4bc5ba92f1672db"
+  }
+ },
+ "metadata": {
+  "title": "Simulation and analysis of hydraulic transition process based on mechanical hydraulics",
+  "authors": [
+   "Chaoyu Chen",
+   "Qingbiao Zhan"
+  ],
+  "doi": "10.1371/journal.pone.0295044",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "PLOS ONE"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.52,
+      93.54,
+      575.5,
+      612.87
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "pone.0295044.ref001",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Gugliotta",
+    "title": "Matching trends in channel width, sinuosity, and depth along the fluvial to marine transition zone of tide-dominated river deltas: the need for a revision of depositional and hydraulic models",
+    "year": "2019"
+   },
+   "text": "1. Gugliotta M, Saito Y. Matching trends in channel width, sinuosity, and depth along the fluvial to marine transition zone of tide-dominated river deltas: the need for a revision of depositional and hydraulic mod\u0002els. Earth-Science Reviews. 2019 April; 191(8):93–113. https://doi.org/10.1016/j.earscirev.2019.02.002",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      204.95,
+      93.54,
+      574.29,
+      120.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "pone.0295044.ref002",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Li",
+    "title": "Investigation methods for analysis of transient phenomena concerning design and operation of hydraulic-machine systems—A review",
+    "year": "2019"
+   },
+   "text": "2. Li D, Fu X, Zuo Z, Wang H, Li Z, Liu S, et al. Investigation methods for analysis of transient phenomena concerning design and operation of hydraulic-machine systems—A review. Renewable and Sustain\u0002able Energy Reviews. 2019 March; 101(13):26–46. https://doi.org/10.1016/j.rser.2018.10.023",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      204.89,
+      125.52,
+      572.49,
+      152.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "pone.0295044.ref003",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Chang",
+    "title": "Internal hydraulic transition and turbulent mixing observed in the Kuroshio over the I-Lan Ridge off northeastern Taiwan",
+    "year": "2022"
+   },
+   "text": "3. Chang M H, Cheng Y H, Yeh Y Y, Yang Y J, Jan S, Liu C L, et al. Internal hydraulic transition and turbu\u0002lent mixing observed in the Kuroshio over the I-Lan Ridge off northeastern Taiwan. Journal of Physical Oceanography. 2022 December. 52(12):3179–3198. https://doi.org/10.1175/JPO-D-21-0245.1",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      204.89,
+      157.55,
+      573.26,
+      184.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "pone.0295044.ref004",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Tanrattana",
+    "year": "2019",
+    "title": "A new approach for modelling water transport in fossil plants. IAWA journal / International Association of Wood Anatomists"
+   },
+   "text": "4. Tanrattana Me´lanie, Jean-Francois B, Decombeix A L, Meyer-Berthaud B, Wilson J P. A new approach for modelling water transport in fossil plants. IAWA journal / International Association of Wood Anato\u0002mists. 2019 July; 40(3):466–487. https://doi.org/10.1163/22941932-40190243",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      204.89,
+      189.32,
+      573.84,
+      216.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "pone.0295044.ref005",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Kajikawa",
+    "title": "Evaluation and correction for long-term drift of hydraulic pressure gauges monitoring stable and constant pressures",
+    "year": "2019"
+   },
+   "text": "5. Kajikawa H, Kobata T. Evaluation and correction for long-term drift of hydraulic pressure gauges moni\u0002toring stable and constant pressures. Measurement. 2019 February; 134(8):33–39. https://doi.org/10. 1016/j.measurement.2018.10.051",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      204.89,
+      221.57,
+      571.19,
+      248.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "pone.0295044.ref006",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Ma",
+    "title": "2D Numerical Simulation of Hydraulic Fracturing in Hydrate-Bearing Sediments Based on the Cohesive Element",
+    "year": "2021"
+   },
+   "text": "6. Ma X, Cheng J, Sun Y, Li S. 2D Numerical Simulation of Hydraulic Fracturing in Hydrate-Bearing Sedi\u0002ments Based on the Cohesive Element. Energy & Fuels. 2021 February. 35(5):3825–3840. https://doi. org/10.1021/acs.energyfuels.0c03895",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      204.89,
+      253.53,
+      572.88,
+      280.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "pone.0295044.ref007",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Fang",
+    "title": "Deep Generative Inpainting with Comparative Sample Augmentation",
+    "year": "2022"
+   },
+   "text": "7. Fang B, Jiang M, Shen J, Stenger B. Deep Generative Inpainting with Comparative Sample Augmenta\u0002tion. Journal of Computational and Cognitive Engineering. 2022 September; 1(4):174–180. https://doi. org/10.47852/bonviewJCCE2202319",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      204.89,
+      285.5,
+      573.68,
+      312.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "pone.0295044.ref008",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Liu",
+    "title": "Study of hydraulic fracture growth behavior in heterogeneous tight sandstone formations using CT scanning and acoustic emission monitoring",
+    "year": "2018"
+   },
+   "text": "8. Liu N Z, Zou Y S, Ma X F, Li N, Wu S. Study of hydraulic fracture growth behavior in heterogeneous tight sandstone formations using CT scanning and acoustic emission monitoring. Petroleum Science. 2018 November; 16(2):396–408. https://doi.org/10.1007/s12182-018-0290-6",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      204.89,
+      317.54,
+      567.34,
+      344.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "pone.0295044.ref009",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Siegfarth",
+    "title": "Multi-material 3D printed hydraulic actuator for medical robots",
+    "year": "2019"
+   },
+   "text": "9. Siegfarth M, Pusch T P, Pfeil A, Renaud P, Stallkamp J. Multi-material 3D printed hydraulic actuator for medical robots. Rapid Prototyping Journal, 2019; 26(6):1019–1026. https://doi.org/10.1108/RPJ-07- 2019-0205",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      204.89,
+      349.51,
+      572.77,
+      375.84
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "pone.0295044.ref010",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Hong",
+    "title": "Numerical and analytical assessment of hydraulic pressure on the inner wall of the deep-water caisson under sudden flooding risk",
+    "year": "2021"
+   },
+   "text": "10. Hong J, Wei K, Qin S. Numerical and analytical assessment of hydraulic pressure on the inner wall of the deep-water caisson under sudden flooding risk. Measurement and Control. 2021 April; 54(5– 6):1043–1054. https://doi.org/10.1177/00202940211010840",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.52,
+      381.54,
+      566.01,
+      408.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "pone.0295044.ref011",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Chen",
+    "title": "Effect of compensation chamber structure on the hydraulic performance of pressure compensating drip emitters",
+    "year": "2022"
+   },
+   "text": "11. Chen X, Wei Z, Wei C, He K. Effect of compensation chamber structure on the hydraulic performance of pressure compensating drip emitters. Biosystems Engineering. 2022 February; 214(15):107–121. https://doi.org/10.1016/j.biosystemseng.2021.12.007",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.52,
+      413.52,
+      567.77,
+      440.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "pone.0295044.ref012",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Jose J",
+    "title": "Dynamic improvement of Hydraulic excavator using pressure feedback and gain scheduled Model predictive control",
+    "year": "2021"
+   },
+   "text": "12. Jose J T, Das J, Mishra S K. Dynamic improvement of Hydraulic excavator using pressure feedback and gain scheduled Model predictive control. IEEE Sensors Journal. 2021 May; 21(17):18526–18534, https://doi.org/10.1109/JSEN.2021.3083677",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.52,
+      445.55,
+      571.64,
+      472.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "pone.0295044.ref013",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Chen",
+    "title": "Multi-objective heuristic guide vane closure scheme optimisation of hydroturbine generating unit",
+    "year": "2020"
+   },
+   "text": "13. Chen Q, Zhang H, Zheng Y, Jiang W, Shihao Y. Multi-objective heuristic guide vane closure scheme optimisation of hydroturbine generating unit. IET Renewable Power Generation. 2020 April; 14 (6):1087–1094. https://doi.org/10.1049/iet-rpg.2019.1186",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.52,
+      477.52,
+      564.02,
+      504.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "pone.0295044.ref014",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Dejam",
+    "title": "Tracer dispersion in a hydraulic fracture with porous walls",
+    "year": "2019"
+   },
+   "text": "14. Dejam M. Tracer dispersion in a hydraulic fracture with porous walls. Chemical Engineering Research and Design. 2019 October; 150(16):169–178. https://doi.org/10.1016/j.cherd.2019.07.027",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.52,
+      509.5,
+      568.86,
+      526.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "pone.0295044.ref015",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Iben",
+    "title": "Coupling of three- and one-dimensional hydraulic flow simulations",
+    "year": "2019"
+   },
+   "text": "15. Iben U, Munz C D, and Martina D. Coupling of three- and one-dimensional hydraulic flow simulations. Computers & Fluids. 2019 August; 190(12):128–138. https://doi.org/10.1016/j.compfluid.2019.06.006",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.52,
+      532.0,
+      570.87,
+      549.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "pone.0295044.ref016",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Zhou",
+    "title": "Modeling and analysis of flow regimes in hydraulic conveying of coarse particles",
+    "year": "2020"
+   },
+   "text": "16. Zhou M, Kuang S, Luo K, Zou R, Wang S, Yu A. Modeling and analysis of flow regimes in hydraulic con\u0002veying of coarse particles. Powder Technology. 2020 August; 373(9):543–554. https://doi.org/10.1016/ j.powtec.2020.06.085",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.52,
+      554.51,
+      575.5,
+      581.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "pone.0295044.ref017",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "Xu",
+    "title": "Phenomenon of the sediment deposition in a hydraulic jump region of open channels",
+    "year": "2022"
+   },
+   "text": "17. Xu W, Wang G, Fu S, Wei W R. Phenomenon of the sediment deposition in a hydraulic jump region of open channels. Journal of Mountain Science. 2022 July; 19(7):1874–1885. https://doi.org/10.1007/ s11629-021-7067-x",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.52,
+      586.54,
+      568.17,
+      612.87
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       255.79,
+       636.77,
+       260.58,
+       645.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      252.39,
+      636.77,
+      263.96,
+      645.77
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       231.75,
+       662.8,
+       236.54,
+       671.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      228.36,
+      662.8,
+      239.93,
+      671.8
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       290.6,
+       688.82,
+       295.39,
+       697.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      287.21,
+      688.82,
+      298.78,
+      697.82
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       247.45,
+       77.39,
+       252.24,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      244.06,
+      77.39,
+      252.24,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       256.7,
+       77.39,
+       261.49,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      256.7,
+      77.39,
+      261.49,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       267.69,
+       90.42,
+       272.48,
+       99.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      264.3,
+      90.42,
+      272.48,
+      99.42
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       276.89,
+       90.42,
+       281.68,
+       99.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      276.89,
+      90.42,
+      281.68,
+      99.42
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[8",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       367.3,
+       116.39,
+       372.09,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      363.91,
+      116.39,
+      372.09,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       376.49,
+       116.39,
+       381.28,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      376.49,
+      116.39,
+      381.28,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       494.8,
+       494.7,
+       504.34,
+       503.7
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      491.41,
+      494.7,
+      507.73,
+      503.7
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       240.65,
+       598.68,
+       250.19,
+       607.68
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      237.26,
+      598.68,
+      253.58,
+      607.68
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[12]",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       252.21,
+       142.41,
+       261.75,
+       151.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      248.82,
+      142.41,
+      265.14,
+      151.41
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       228.57,
+       233.4,
+       238.11,
+       242.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      225.18,
+      233.4,
+      241.5,
+      242.4
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       478.64,
+       324.39,
+       488.18,
+       333.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      475.25,
+      324.39,
+      491.57,
+      333.39
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       237.93,
+       415.39,
+       247.47,
+       424.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      234.54,
+      415.39,
+      250.86,
+      424.39
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       315.43,
+       506.38,
+       324.97,
+       515.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      312.04,
+      506.38,
+      328.36,
+      515.38
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       300.35,
+       584.39,
+       309.89,
+       593.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      296.96,
+      584.39,
+      313.28,
+      593.39
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "1. Introduction",
+   "level": 1,
+   "page": 0,
+   "y": 592.3,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      200.01,
+      592.3,
+      282.29,
+      603.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2. Literature review",
+   "level": 1,
+   "page": 1,
+   "y": 398.19,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      398.19,
+      307.01,
+      409.04
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3. Construction of calculation method for water hammer when water supply pump station stops pumping",
+   "level": 1,
+   "page": 3,
+   "y": 77.1,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      200.01,
+      77.1,
+      545.61,
+      102.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.1. Construction of water hammer calculation method for water supply pumping station",
+   "level": 2,
+   "page": 3,
+   "y": 249.26,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      200.01,
+      249.26,
+      558.66,
+      274.8
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.2 Water hammer calculation algorithm based on method of characteristics",
+   "level": 2,
+   "page": 5,
+   "y": 617.36,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      200.01,
+      617.36,
+      505.72,
+      642.17
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4. Water hammer protection measures based on MH pressure",
+   "level": 1,
+   "page": 7,
+   "y": 457.77,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      200.01,
+      457.77,
+      541.72,
+      468.93
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4.1 UPRT based on MH pressure",
+   "level": 2,
+   "page": 7,
+   "y": 605.34,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      200.01,
+      605.34,
+      363.04,
+      616.72
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4.2 Research on water hammer protection mechanism of UPRT",
+   "level": 2,
+   "page": 8,
+   "y": 618.38,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      200.01,
+      618.38,
+      515.47,
+      629.76
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4.3 Mathematical model construction of UPRT",
+   "level": 2,
+   "page": 11,
+   "y": 77.31,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      77.31,
+      433.89,
+      88.11
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "5. Numerical simulation of the HTP of the pumping station in the Yumenkou East Expansion Project",
+   "level": 1,
+   "page": 11,
+   "y": 617.28,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      617.28,
+      556.43,
+      642.55
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "5.1 Construction of simulation system and verification of water hammer calculation method",
+   "level": 2,
+   "page": 12,
+   "y": 310.37,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.01,
+      310.37,
+      560.45,
+      335.17
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "5.2 Analysis of the layout conditions of the UPRT position",
+   "level": 2,
+   "page": 13,
+   "y": 644.35,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.01,
+      644.35,
+      490.07,
+      655.9
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "5.3 Optimization analysis of parameters for UPRT",
+   "level": 2,
+   "page": 14,
+   "y": 338.66,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.01,
+      338.66,
+      451.53,
+      350.22
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "5.4 Analysis of protective effects under different protective measures",
+   "level": 2,
+   "page": 14,
+   "y": 631.37,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.01,
+      631.37,
+      541.66,
+      642.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "6. Conclusion",
+   "level": 1,
+   "page": 17,
+   "y": 374.85,
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      200.01,
+      374.85,
+      277.63,
+      385.86
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 19,
+   "y": 77.22,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.01,
+      77.22,
+      264.0,
+      88.11
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

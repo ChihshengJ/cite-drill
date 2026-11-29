@@ -99,7 +99,7 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
     for u in jp.units:
         for k, x in enumerate(u.xrefs):
             numeric_votes.append(_is_numeric_marker(x, jp))
-            rec = {"unit": u.index, "xml_text": x.xml_text, "rids": x.rids, "context": u.context}
+            rec = {"unit": u.index, "xml_text": x.xml_text, "rids": x.rids, "context": u.context, "k": k}
             found = None
             if u.index in unit_align:
                 un, u2x, al = unit_align[u.index]
@@ -139,7 +139,8 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
                               "rids": rids, "targets_source": targets_source,
                               "numeric": is_num, "unit": u, "full_xml": u.text[fs:fe],
                               "group_xml": u.text[cites.group_start(u.text, fs):fs],
-                              "pos": x.start, "source": "xml"})
+                              "pos": x.start, "source": "xml", "k": k})
+    _merge_printed_ranges(jp, pdf, citations, cit_report)
     numeric = bool(numeric_votes) and sum(numeric_votes) / len(numeric_votes) >= 0.8
 
     # name+year mentions nobody tagged: added as "inferred" citations
@@ -250,6 +251,67 @@ def _place_xref(pdf, n2p, un, u2x, al, start: int, end: int, raw: str, th: Thres
     if sim < th.marker_similarity:
         return None
     return chars, text, round(sim, 1)
+
+
+def _merge_printed_ranges(jp, pdf, citations: list[dict], cit_report: list[dict]) -> None:
+    """MDPI's XML lists "[12,13,14,15,16,17]" where the PDF prints "[12–17]": the inner numbers
+    can't be found. When the xrefs between two placed numbers are missing, consecutive and
+    comma-separated in the XML, and the PDF has a dash between the two, they become one range
+    citation with every target."""
+    recs = {(r["unit"], r["k"]): r for r in cit_report}
+    cits = {(c["unit"].index, c["k"]): c for c in citations if c["source"] == "xml"}
+    drop = set()
+
+    def num(x):
+        m = re.fullmatch(r"\W*(\d+)\W*", x.xml_text)
+        return int(m.group(1)) if m and _is_numeric_marker(x, jp) else None
+
+    for u in jp.units:
+        xs = u.xrefs
+        a = 0
+        while a < len(xs):
+            ca = cits.get((u.index, a))
+            if ca is None or num(xs[a]) is None:
+                a += 1
+                continue
+            # the PDF right after the placed number: "–17"
+            e = ca["chars"][-1] + 1
+            m = re.match(r"\s*[–—‒−-]\s*(\d+)", pdf.text(e, e + 12))
+            if not m:
+                a += 1
+                continue
+            last = int(m.group(1))
+            j = a + 1
+            while (j < len(xs) and num(xs[j]) is not None and num(xs[j]) == num(xs[j - 1]) + 1
+                   and num(xs[j]) <= last and re.fullmatch(r"\s*,\s*", u.text[xs[j - 1].end:xs[j].start])
+                   and (recs.get((u.index, j), {}).get("status") == "not-found" or num(xs[j]) == last)):
+                j += 1
+            j -= 1
+            if j <= a or num(xs[j]) != last:
+                a += 1
+                continue
+            end_chars = list(range(e, e + m.end()))
+            end_chars = [c for c in end_chars if not pdf.chars[c].isspace()]
+            cb = cits.get((u.index, j))
+            if cb is not None:
+                drop.add(id(cb))
+            ca["chars"] = sorted(set(ca["chars"]) | set(end_chars))
+            ca["text"] = _chars_text(pdf, ca["chars"])
+            full = set(ca["full_chars"]) | set(end_chars) | set(cb["full_chars"] if cb else ())
+            t = _chars_text(pdf, sorted(full))
+            if t.count("[") > t.count("]") or t.count("(") > t.count(")"):
+                n = max(full) + 1
+                while n < len(pdf) and pdf.chars[n].isspace():
+                    n += 1
+                if n < len(pdf) and pdf.chars[n] in ")]":
+                    full.add(n)
+            ca["full_chars"] = sorted(full)
+            ca["full_text"] = _chars_text(pdf, ca["full_chars"])
+            ca["rids"] = [r for k in range(a, j + 1) for r in xs[k].rids]
+            for k in range(a, j + 1):
+                recs[(u.index, k)].update(status="ok", range_merged=True)
+            a = j + 1
+    citations[:] = [c for c in citations if id(c) not in drop]
 
 
 def _place_full(pdf, n2p, un, u2x, al, text: str, fs: int, fe: int, core: list[int], th: Thresholds):

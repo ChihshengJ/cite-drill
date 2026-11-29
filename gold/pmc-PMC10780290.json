@@ -1,0 +1,2841 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10780290",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "98e6399ad19dd21745c7137baadcb0550919f1a05a6d236270d615d76f8da2e8",
+   "pdf": "4c3ebac3a87a52b9eb611cbe24bdd42fda066fc04b5e9f3610752b0494d56f34"
+  }
+ },
+ "metadata": {
+  "title": "Liquid Chromatography–High-Resolution Mass Spectrometry (LC-HRMS) Fingerprinting and Chemometrics for Coffee Classification and Authentication",
+  "authors": [
+   "Nerea Núñez",
+   "Javier Saurina",
+   "Oscar Núñez"
+  ],
+  "doi": "10.3390/molecules29010232",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Molecules"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      327.13,
+      560.85,
+      773.44
+     ]
+    },
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      90.32,
+      560.85,
+      479.11
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "B1-molecules-29-00232",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Creydt",
+    "title": "Food Metabolomics: Latest Hardware—Developments for Nontargeted Food Authenticity and Food Safety Testing",
+    "year": "2022"
+   },
+   "text": "1. Creydt, M.; Fischer, M. Food Metabolomics: Latest Hardware—Developments for Nontargeted Food Authenticity and Food Safety Testing. Electrophoresis 2022, 43, 2334–2350. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      327.13,
+      559.28,
+      347.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "B2-molecules-29-00232",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Antignac",
+    "title": "Mass Spectrometry-Based Metabolomics Applied to the Chemical Safety of Food",
+    "year": "2011"
+   },
+   "text": "2. Antignac, J.P.; Courant, F.; Pinel, G.; Bichon, E.; Monteau, F.; Elliott, C.; Le Bizec, B. Mass Spectrometry-Based Metabolomics Applied to the Chemical Safety of Food. TrAC-Trends Anal. Chem. 2011, 30, 292–301. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      350.16,
+      559.28,
+      370.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "B3-molecules-29-00232",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Tengstrand",
+    "title": "A Concept Study on Non-Targeted Screening for Chemical Contaminants in Food Using Liquid Chromatography-Mass Spectrometry in Combination with a Metabolomics Approach",
+    "year": "2013"
+   },
+   "text": "3. Tengstrand, E.; Rosén, J.; Hellenäs, K.E.; Åberg, K.M. A Concept Study on Non-Targeted Screening for Chemical Contaminants in Food Using Liquid Chromatography-Mass Spectrometry in Combination with a Metabolomics Approach. Anal. Bioanal. Chem. 2013, 405, 1237–1243. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      371.23,
+      560.39,
+      405.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "B4-molecules-29-00232",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Castro-Puyana",
+    "title": "Reprint of: Application of Mass Spectrometry-Based Metabolomics Approaches for Food Safety, Quality and Traceability",
+    "year": "2017"
+   },
+   "text": "4. Castro-Puyana, M.; Pérez-Míguez, R.; Montero, L.; Herrero, M. Reprint of: Application of Mass Spectrometry-Based Metabolomics Approaches for Food Safety, Quality and Traceability. TrAC-Trends Anal. Chem. 2017, 96, 62–78. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      407.58,
+      559.27,
+      428.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "B5-molecules-29-00232",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Ogura",
+    "title": "Development of a Practical Metabolite Identification Technique for Non-Targeted Metabolomics",
+    "year": "2013"
+   },
+   "text": "5. Ogura, T.; Bamba, T.; Fukusaki, E. Development of a Practical Metabolite Identification Technique for Non-Targeted Metabolomics. J. Chromatogr. A 2013, 1301, 73–79. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      430.69,
+      560.85,
+      451.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "B6-molecules-29-00232",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Lacalle-Bergeron",
+    "title": "Chromatography Hyphenated to High Resolution Mass Spectrometry in Untargeted Metabolomics for Investigation of Food (Bio)Markers",
+    "year": "2021"
+   },
+   "text": "6. Lacalle-Bergeron, L.; Izquierdo-Sandoval, D.; Sancho, J.V.; López, F.J.; Hernández, F.; Portolés, T. Chromatography Hyphenated to High Resolution Mass Spectrometry in Untargeted Metabolomics for Investigation of Food (Bio)Markers. TrAC-Trends Anal. Chem. 2021, 135, 116161. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      453.6,
+      560.39,
+      485.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "B7-molecules-29-00232",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Wu",
+    "title": "Emerging Applications of Metabolomics in Food Science and Future Trends",
+    "year": "2022"
+   },
+   "text": "7. Wu, W.; Zhang, L.; Zheng, X.; Huang, Q.; Farag, M.A.; Zhu, R.; Zhao, C. Emerging Applications of Metabolomics in Food Science and Future Trends. Food Chem. X 2022, 16, 100500. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      488.22,
+      559.28,
+      508.79
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "B8-molecules-29-00232",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Núñez",
+    "title": "High-Performance Liquid Chromatography with Fluorescence Detection Fingerprints as Chemical Descriptors to Authenticate the Origin, Variety and Roasting Degree of Coffee by Multivariate Chemometric Methods",
+    "year": "2021"
+   },
+   "text": "8. Núñez, N.; Martínez, C.; Saurina, J.; Núñez, O. High-Performance Liquid Chromatography with Fluorescence Detection Fingerprints as Chemical Descriptors to Authenticate the Origin, Variety and Roasting Degree of Coffee by Multivariate Chemometric Methods. J. Sci. Food Agric. 2021, 101, 65–73. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      511.14,
+      559.28,
+      543.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "B9-molecules-29-00232",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Barbosa",
+    "title": "Determination of Phenolic Compounds in Paprika by Ultrahigh Performance Liquid Chromatography-Tandem Mass Spectrometry: Application to Product Designation of Origin Authentication by Chemometrics",
+    "year": "2020"
+   },
+   "text": "9. Barbosa, S.; Campmajó, G.; Saurina, J.; Puignou, L.; Núñez, O. Determination of Phenolic Compounds in Paprika by Ultrahigh Performance Liquid Chromatography-Tandem Mass Spectrometry: Application to Product Designation of Origin Authentication by Chemometrics. J. Agric. Food Chem. 2020, 68, 591–602. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      545.66,
+      559.28,
+      577.83
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "B10-molecules-29-00232",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Cassago",
+    "title": "Metabolomics as a Marketing Tool for Geographical Indication Products: A Literature Review",
+    "year": "2021"
+   },
+   "text": "10. Cassago, A.L.L.; Artêncio, M.M.; de Moura Engracia Giraldi, J.; Da Costa, F.B. Metabolomics as a Marketing Tool for Geographical Indication Products: A Literature Review. Eur. Food Res. Technol. 2021, 247, 2143–2159. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      580.18,
+      559.28,
+      600.84
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "B11-molecules-29-00232",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Núñez",
+    "title": "Authenticity Assessment and Fraud Quantitation of Coffee Adulterated with Chicory, Barley, and Flours by Untargeted Hplc-Uv-Fld Fingerprinting and Chemometrics",
+    "year": "2021"
+   },
+   "text": "11. Núñez, N.; Saurina, J.; Núñez, O. Authenticity Assessment and Fraud Quantitation of Coffee Adulterated with Chicory, Barley, and Flours by Untargeted Hplc-Uv-Fld Fingerprinting and Chemometrics. Foods 2021, 10, 840. [CrossRef] [PubMed]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      603.19,
+      560.4,
+      623.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "B12-molecules-29-00232",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Gil Solsona",
+    "title": "The Classification of Almonds (Prunus Dulcis) by Country and Variety Using UHPLC-HRMS-Based Untargeted Metabolomics",
+    "year": "2018"
+   },
+   "text": "12. Gil Solsona, R.; Boix, C.; Ibáñez, M.; Sancho, J.V. The Classification of Almonds (Prunus Dulcis) by Country and Variety Using UHPLC-HRMS-Based Untargeted Metabolomics. Food Addit. Contam. Part A Chem. Anal. Control Expo. Risk Assess. 2018, 35, 395–403. [CrossRef] [PubMed]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      626.21,
+      560.4,
+      658.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "B13-molecules-29-00232",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Consonni",
+    "title": "The Potentiality of NMR-Based Metabolomics in Food Science and Food Authentication Assessment",
+    "year": "2019"
+   },
+   "text": "13. Consonni, R.; Cagliani, L.R. The Potentiality of NMR-Based Metabolomics in Food Science and Food Authentication Assessment. Magn. Reson. Chem. 2019, 57, 558–578. [CrossRef] [PubMed]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      660.83,
+      560.84,
+      681.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "B14-molecules-29-00232",
+   "block": "b1",
+   "label": "14.",
+   "fields": {
+    "first_author": "Ciampa",
+    "title": "NMR-Based Metabolomics for a More Holistic and Sustainable Research in Food Quality Assessment: A Narrative Review",
+    "year": "2023"
+   },
+   "text": "14. Ciampa, A.; Danesi, F.; Picone, G. NMR-Based Metabolomics for a More Holistic and Sustainable Research in Food Quality Assessment: A Narrative Review. Appl. Sci. 2023, 13, 372. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      683.84,
+      559.63,
+      704.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "B15-molecules-29-00232",
+   "block": "b1",
+   "label": "15.",
+   "fields": {
+    "first_author": "Núñez",
+    "title": "Non-Targeted High-Performance Liquid Chromatography with Ultraviolet and Fluorescence Detection Fingerprinting for the Classification, Authentication, and Fraud Quantitation of Instant Coffee and Chicory by Multivariate Chemometric Methods",
+    "year": "2021"
+   },
+   "text": "15. Núñez, N.; Pons, J.; Saurina, J.; Núñez, O. Non-Targeted High-Performance Liquid Chromatography with Ultraviolet and Fluorescence Detection Fingerprinting for the Classification, Authentication, and Fraud Quantitation of Instant Coffee and Chicory by Multivariate Chemometric Methods. LWT 2021, 147, 111646. [CrossRef]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      706.76,
+      559.28,
+      738.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "B16-molecules-29-00232",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Zhong",
+    "title": "Untargeted Metabolomics by Liquid Chromatography-Mass Spectrometry for Food Authentication: A Review",
+    "year": "2022"
+   },
+   "text": "16. Zhong, P.; Wei, X.; Li, X.; Wei, X.; Wu, S.; Huang, W.; Koidis, A.; Xu, Z.; Lei, H. Untargeted Metabolomics by Liquid Chromatography-Mass Spectrometry for Food Authentication: A Review. Compr. Rev. Food Sci. Food Saf. 2022, 21, 2455–2488. [CrossRef] [PubMed]",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      741.39,
+      560.84,
+      773.44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "B17-molecules-29-00232",
+   "block": "b1",
+   "label": "17.",
+   "fields": {
+    "first_author": "Starowicz",
+    "title": "Analysis of Volatiles in Food Products",
+    "year": "2021"
+   },
+   "text": "17. Starowicz, M. Analysis of Volatiles in Food Products. Separations 2021, 8, 157. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      90.32,
+      405.2,
+      99.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "B18-molecules-29-00232",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Ramautar",
+    "title": "CE–MS for Metabolomics: Developments and Applications in the Period 2014–2016",
+    "year": "2017"
+   },
+   "text": "18. Ramautar, R.; Somsen, G.W.; de Jong, G.J. CE–MS for Metabolomics: Developments and Applications in the Period 2014–2016. Electrophoresis 2017, 38, 190–202. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      101.83,
+      560.85,
+      122.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "B19-molecules-29-00232",
+   "block": "b1",
+   "label": "19.",
+   "fields": {
+    "first_author": "Kamiloglu",
+    "title": "Authenticity and Traceability in Beverages",
+    "year": "2019"
+   },
+   "text": "19. Kamiloglu, S. Authenticity and Traceability in Beverages. Food Chem. 2019, 277, 12–24. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      124.8,
+      441.28,
+      133.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "B20-molecules-29-00232",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Nair",
+    "year": "2020",
+    "title": "Tree Crops: Harvesting Cash from the World’s Important Cash Crops"
+   },
+   "text": "20. Nair, K.P. Tree Crops: Harvesting Cash from the World’s Important Cash Crops; Springer: Berlin/Heidelberg, Germany, 2020; ISBN 9783030621407.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      136.31,
+      560.4,
+      156.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "B21-molecules-29-00232",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Tresserra i Rimbau",
+    "title": "Benefits of Polyphenol Intake on the Cardiovascular Risk Parameter",
+    "year": "2016"
+   },
+   "text": "21. Tresserra i Rimbau, A.; Lamuela Raventós, R.M. Benefits of Polyphenol Intake on the Cardiovascular Risk Parameter. In Recent Advances in Pharmaceutical Sciences VI; Research Signpost: Thiruananthapuram, India, 2016; Chapter 2; pp. 17–36. ISBN 978-81-308-0566-5.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      159.27,
+      560.85,
+      191.44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "B22-molecules-29-00232",
+   "block": "b1",
+   "label": "22.",
+   "fields": {
+    "first_author": "Rodrigues",
+    "title": "Coffee",
+    "year": "2013"
+   },
+   "text": "22. Rodrigues, C.; Maia, R.; Ribeirinho, M.; Hildebrandt, P.; Gautz, L.; Prohaska, T.; Máguas, C. Coffee. Compr. Anal. Chem. 2013, 60, 573–598. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      193.79,
+      560.4,
+      214.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "B23-molecules-29-00232",
+   "block": "b1",
+   "label": "23.",
+   "fields": {
+    "first_author": "Toci",
+    "title": "Fingerprint and Authenticity Roasted Coffees by 1H-NMR: The Brazilian Coffee Case",
+    "year": "2018"
+   },
+   "text": "23. Toci, A.T.; de Moura Ribeiro, M.V.; de Toledo, P.R.A.B.; Boralle, N.; Pezza, H.R.; Pezza, L. Fingerprint and Authenticity Roasted Coffees by 1H-NMR: The Brazilian Coffee Case. Food Sci. Biotechnol. 2018, 27, 19–26. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      216.92,
+      559.28,
+      237.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "B24-molecules-29-00232",
+   "block": "b1",
+   "label": "24.",
+   "fields": {
+    "first_author": "Adnan",
+    "title": "Rapid Prediction of Moisture Content in Intact Green Coffee Beans Using near Infrared Spectroscopy",
+    "year": "2017"
+   },
+   "text": "24. Adnan, A.; von Hörsten, D.; Pawelzik, E.; Mörlein, D. Rapid Prediction of Moisture Content in Intact Green Coffee Beans Using near Infrared Spectroscopy. Foods 2017, 6, 38. [CrossRef] [PubMed]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      239.91,
+      559.27,
+      260.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "B25-molecules-29-00232",
+   "block": "b1",
+   "label": "25.",
+   "fields": {
+    "first_author": "Gamboa-Becerra",
+    "title": "Rapid Classification of Coffee Products by Data Mining Models from Direct Electrospray and Plasma-Based Mass Spectrometry Analyses",
+    "year": "2017"
+   },
+   "text": "25. Gamboa-Becerra, R.; Montero-Vargas, J.M.; Martínez-Jarquín, S.; Gálvez-Ponce, E.; Moreno-Pedraza, A.; Winkler, R. Rapid Classification of Coffee Products by Data Mining Models from Direct Electrospray and Plasma-Based Mass Spectrometry Analyses. Food Anal. Methods 2017, 10, 1359–1368. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      262.83,
+      559.62,
+      295.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "B26-molecules-29-00232",
+   "block": "b1",
+   "label": "26.",
+   "fields": {
+    "first_author": "Putri",
+    "title": "GC/MS Based Metabolite Profiling of Indonesian Specialty Coffee from Different Species and Geographical Origin",
+    "year": "2019"
+   },
+   "text": "26. Putri, S.P.; Irifune, T.; Yusianto; Fukusaki, E. GC/MS Based Metabolite Profiling of Indonesian Specialty Coffee from Different Species and Geographical Origin. Metabolomics 2019, 15, 26. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      297.45,
+      559.28,
+      318.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "B27-molecules-29-00232",
+   "block": "b1",
+   "label": "27.",
+   "fields": {
+    "first_author": "Ongo",
+    "title": "Metabolomics Fingerprint of Philippine Coffee by SPME-GC-MS for Geographical and Varietal Classification",
+    "year": "2020"
+   },
+   "text": "27. Ongo, E.A.; Montevecchi, G.; Antonelli, A.; Sberveglieri, V.; Sevilla, F., III. Metabolomics Fingerprint of Philippine Coffee by SPME-GC-MS for Geographical and Varietal Classification. Food Res. Int. 2020, 134, 109227. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      320.46,
+      559.62,
+      341.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "B28-molecules-29-00232",
+   "block": "b1",
+   "label": "28.",
+   "fields": {
+    "first_author": "Pérez-míguez",
+    "title": "A Non-Targeted Metabolomic Approach Based on Reversed-Phase Liquid Chromatography—Mass Spectrometry to Evaluate Coffee Roasting Process",
+    "year": "2018"
+   },
+   "text": "28. Pérez-míguez, R.; Sánchez-lópez, E.; Plaza, M.; Castro-puyana, M.; Marina, M.L. A Non-Targeted Metabolomic Approach Based on Reversed-Phase Liquid Chromatography—Mass Spectrometry to Evaluate Coffee Roasting Process. Anal. Bioanal. Chem. 2018, 410, 7859–7870. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      343.38,
+      560.4,
+      375.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "B29-molecules-29-00232",
+   "block": "b1",
+   "label": "29.",
+   "fields": {
+    "first_author": "Hoyos Ossa",
+    "title": "Assessment of Protected Designation of Origin for Colombian Coffees Based on HRMS-Based Metabolomics",
+    "year": "2018"
+   },
+   "text": "29. Hoyos Ossa, D.E.; Gil-Solsona, R.; Peñuela, G.A.; Sancho, J.V.; Hernández, F.J. Assessment of Protected Designation of Origin for Colombian Coffees Based on HRMS-Based Metabolomics. Food Chem. 2018, 250, 89–97. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      377.9,
+      559.46,
+      398.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "B30-molecules-29-00232",
+   "block": "b1",
+   "label": "30.",
+   "fields": {
+    "first_author": "Núñez",
+    "title": "Authentication of the Origin, Variety and Roasting Degree of Coffee Samples by Non-Targeted HPLC-UV Fingerprinting and Chemometrics. Application to the Detection and Quantitation of Adulterated Coffee Samples",
+    "year": "2020"
+   },
+   "text": "30. Núñez, N.; Collado, X.; Martínez, C.; Saurina, J.; Núñez, O. Authentication of the Origin, Variety and Roasting Degree of Coffee Samples by Non-Targeted HPLC-UV Fingerprinting and Chemometrics. Application to the Detection and Quantitation of Adulterated Coffee Samples. Foods 2020, 9, 378. [CrossRef]",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      400.91,
+      559.35,
+      433.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "B31-molecules-29-00232",
+   "block": "b1",
+   "label": "31.",
+   "fields": {
+    "first_author": "Eigenvector Research Incorporated",
+    "title": "Powerful Resources for Intelligent Data Analysis"
+   },
+   "text": "31. Eigenvector Research Incorporated. Powerful Resources for Intelligent Data Analysis. Available online: http://www.eigenvector. com/software/solo.htm (accessed on 15 January 2019).",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      435.53,
+      560.84,
+      456.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "B32-molecules-29-00232",
+   "block": "b1",
+   "label": "32.",
+   "fields": {
+    "first_author": "Massart",
+    "year": "1997",
+    "title": "Handbook of Chemometrics and Qualimetrics"
+   },
+   "text": "32. Massart, D.L.; Vandeginste, B.G.M.; Buydens, L.M.C.; de Jong, S.; Lewi, P.J.; Smeyers-Verbeke, J. Handbook of Chemometrics and Qualimetrics; Elsevier: Amsterdam, The Netherlands, 1997.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      35.72,
+      458.5,
+      559.28,
+      479.11
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       341.46,
+       760.9,
+       346.44,
+       770.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      338.17,
+      760.8,
+      346.44,
+      770.84
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       348.91,
+       760.9,
+       353.89,
+       770.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      348.91,
+      760.9,
+      353.89,
+      770.84
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       200.06,
+       114.82,
+       205.04,
+       124.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      196.68,
+      114.73,
+      208.42,
+      124.77
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       292.9,
+       165.04,
+       297.88,
+       174.98
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      289.61,
+      164.94,
+      297.88,
+      174.98
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       300.35,
+       165.04,
+       305.33,
+       174.98
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      300.35,
+      165.04,
+      305.33,
+      174.98
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       532.75,
+       252.91,
+       537.73,
+       262.85
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      529.43,
+      252.81,
+      537.73,
+      262.85
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "4–7",
+   "core": {
+    "text": "4–7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       540.22,
+       252.91,
+       555.16,
+       262.85
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      540.22,
+      252.91,
+      555.16,
+      262.85
+     ]
+    }
+   ],
+   "targets": [
+    "r4",
+    "r5",
+    "r6",
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       549.61,
+       265.46,
+       554.6,
+       275.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      546.23,
+      265.36,
+      557.98,
+      275.4
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       478.1,
+       278.01,
+       483.08,
+       287.96
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      474.72,
+      277.91,
+      486.47,
+      287.96
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       220.17,
+       315.67,
+       225.15,
+       325.61
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      216.85,
+      315.57,
+      228.47,
+      325.61
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       198.85,
+       353.33,
+       203.83,
+       363.27
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      195.56,
+      353.23,
+      203.83,
+      363.27
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       206.29,
+       353.33,
+       216.26,
+       363.27
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      206.29,
+      353.33,
+      216.26,
+      363.27
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       218.72,
+       353.33,
+       228.69,
+       363.27
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      218.72,
+      353.33,
+      228.69,
+      363.27
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       361.59,
+       365.88,
+       366.57,
+       375.83
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      358.3,
+      365.78,
+      366.57,
+      375.83
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       369.03,
+       365.88,
+       378.99,
+       375.83
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      369.03,
+      365.88,
+      378.99,
+      375.83
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       477.61,
+       378.44,
+       482.59,
+       388.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      474.3,
+      378.34,
+      482.59,
+      388.38
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "5–7",
+   "core": {
+    "text": "5–7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       485.09,
+       378.44,
+       500.03,
+       388.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      485.09,
+      378.44,
+      500.03,
+      388.38
+     ]
+    }
+   ],
+   "targets": [
+    "r5",
+    "r6",
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "12–14",
+   "core": {
+    "text": "12–14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       502.52,
+       378.44,
+       527.43,
+       388.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      502.52,
+      378.44,
+      527.43,
+      388.38
+     ]
+    }
+   ],
+   "targets": [
+    "r12",
+    "r13",
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       545.36,
+       403.54,
+       555.33,
+       413.49
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      542.11,
+      403.44,
+      558.58,
+      413.49
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[16–18]",
+   "core": {
+    "text": "16–18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       486.85,
+       441.2,
+       511.7,
+       451.14
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      483.56,
+      441.1,
+      514.98,
+      451.14
+     ]
+    }
+   ],
+   "targets": [
+    "r16",
+    "r17",
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       361.91,
+       503.97,
+       366.89,
+       513.91
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      358.59,
+      503.87,
+      366.89,
+      513.91
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       369.38,
+       503.97,
+       374.36,
+       513.91
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      369.38,
+      503.97,
+      374.36,
+      513.91
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       376.85,
+       503.97,
+       381.84,
+       513.91
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      376.85,
+      503.97,
+      381.84,
+      513.91
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       545.28,
+       541.63,
+       555.25,
+       551.57
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      541.99,
+      541.53,
+      558.54,
+      551.57
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       271.08,
+       579.28,
+       281.04,
+       589.23
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      267.79,
+      579.19,
+      284.32,
+      589.23
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       354.51,
+       604.39,
+       364.47,
+       614.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      351.18,
+      604.29,
+      367.8,
+      614.33
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       349.92,
+       704.81,
+       359.88,
+       714.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      346.67,
+      704.71,
+      363.13,
+      714.76
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       266.19,
+       755.03,
+       276.16,
+       764.97
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      262.85,
+      754.93,
+      276.16,
+      764.97
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       278.67,
+       755.03,
+       288.63,
+       764.97
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      278.67,
+      755.03,
+      288.63,
+      764.97
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       249.78,
+       114.82,
+       259.74,
+       124.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      246.46,
+      114.73,
+      263.06,
+      124.77
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       197.86,
+       152.48,
+       207.82,
+       162.43
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      194.47,
+      152.38,
+      211.2,
+      162.43
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       297.97,
+       152.48,
+       307.93,
+       162.43
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      294.58,
+      152.38,
+      311.32,
+      162.43
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "[11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       501.32,
+       165.04,
+       511.28,
+       174.98
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      497.94,
+      164.94,
+      511.28,
+      174.98
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       513.83,
+       165.04,
+       523.79,
+       174.98
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      513.83,
+      165.04,
+      523.79,
+      174.98
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       503.89,
+       177.59,
+       513.85,
+       187.53
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      500.51,
+      177.49,
+      517.24,
+      187.53
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[26",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       415.71,
+       190.14,
+       425.68,
+       200.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      412.46,
+      190.04,
+      425.68,
+      200.09
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       428.12,
+       190.14,
+       438.08,
+       200.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      428.12,
+      190.14,
+      438.08,
+      200.09
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       545.98,
+       215.25,
+       555.95,
+       225.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      542.66,
+      215.15,
+      559.28,
+      225.19
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       344.78,
+       227.8,
+       354.75,
+       237.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      341.47,
+      227.7,
+      358.06,
+      237.74
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       404.94,
+       328.22,
+       414.9,
+       338.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      401.57,
+      328.13,
+      414.9,
+      338.17
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       417.43,
+       328.22,
+       427.39,
+       338.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      417.43,
+      328.22,
+      427.39,
+      338.17
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       220.16,
+       577.8,
+       230.12,
+       587.75
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      216.78,
+      577.71,
+      233.51,
+      587.75
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       316.46,
+       577.8,
+       321.44,
+       587.75
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      313.07,
+      577.71,
+      324.83,
+      587.75
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "[31]",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       293.14,
+       494.4,
+       303.1,
+       504.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      289.76,
+      494.3,
+      306.48,
+      504.35
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "[32]",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       347.6,
+       506.96,
+       357.57,
+       516.9
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      344.29,
+      506.86,
+      360.88,
+      516.9
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "1. Introduction",
+   "level": 1,
+   "page": 0,
+   "y": 657.45,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      166.39,
+      657.45,
+      234.51,
+      667.27
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2. Results",
+   "level": 1,
+   "page": 2,
+   "y": 513.79,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      166.39,
+      513.79,
+      210.7,
+      523.61
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.1. Non-Targeted LC-HRMS Fingerprints",
+   "level": 2,
+   "page": 2,
+   "y": 527.11,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      166.39,
+      527.11,
+      340.35,
+      537.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.2. Sample Exploration and Classification According to the Coffee Variety",
+   "level": 2,
+   "page": 4,
+   "y": 89.55,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      166.39,
+      89.55,
+      466.22,
+      99.59
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.3. Sample Exploration and Classification According to the Coffee Geographical Production Region",
+   "level": 2,
+   "page": 8,
+   "y": 331.47,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      166.39,
+      331.47,
+      559.27,
+      341.51
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.4. Sample Exploration and Classification According to the Coffee Roasting Degree",
+   "level": 2,
+   "page": 12,
+   "y": 523.04,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      166.39,
+      523.04,
+      503.04,
+      533.08
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2.5. Detection and Quantitation of Blended Coffee Adulterations by PLS",
+   "level": 2,
+   "page": 15,
+   "y": 637.71,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      166.39,
+      637.71,
+      457.67,
+      647.75
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3. Materials and Methods",
+   "level": 1,
+   "page": 17,
+   "y": 262.94,
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      166.39,
+      262.94,
+      282.65,
+      272.76
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.1. Chemicals and Solutions",
+   "level": 2,
+   "page": 17,
+   "y": 276.26,
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      166.39,
+      276.26,
+      283.69,
+      286.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.2. LC-HRMS Instrumentation",
+   "level": 2,
+   "page": 17,
+   "y": 377.08,
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      166.39,
+      377.08,
+      298.18,
+      386.88
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.3. Samples and Sample Treatment",
+   "level": 2,
+   "page": 18,
+   "y": 89.55,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      166.39,
+      89.55,
+      310.17,
+      99.59
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.4. Data Analysis",
+   "level": 2,
+   "page": 19,
+   "y": 89.55,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      166.39,
+      89.55,
+      242.26,
+      99.59
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4. Conclusions",
+   "level": 1,
+   "page": 20,
+   "y": 89.68,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      166.39,
+      89.68,
+      233.39,
+      99.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Institutional Review Board Statement",
+   "level": 1,
+   "page": 21,
+   "y": 184.36,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      166.39,
+      184.36,
+      321.04,
+      193.21
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Informed Consent Statement",
+   "level": 1,
+   "page": 21,
+   "y": 202.06,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      166.39,
+      202.06,
+      284.94,
+      210.9
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 21,
+   "y": 311.99,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      35.72,
+      311.99,
+      85.52,
+      321.81
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

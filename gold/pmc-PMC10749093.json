@@ -1,0 +1,3371 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10749093",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "38019001934ad4ab8f63c807579ca30f74199d336e0175bbc8696582face0596",
+   "pdf": "ca7c28ca3ff478e52d57fd12e488e2b2156ddc34e49b1e55aeca35d95198692a"
+  }
+ },
+ "metadata": {
+  "title": "Initial decomposition of floating leaf blades of Nymphoides peltata (S.G. Gmel.) O. Kuntze (Menyanthaceae): causes, impact and succession",
+  "authors": [
+   "Peter F. Klok",
+   "Gerard van der Velde"
+  ],
+  "doi": "10.7717/peerj.16689",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "PeerJ"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      489.2,
+      578.1,
+      701.11
+     ]
+    },
+    {
+     "page": 23,
+     "box": [
+      186.85,
+      87.53,
+      579.06,
+      711.89
+     ]
+    },
+    {
+     "page": 24,
+     "box": [
+      186.86,
+      87.53,
+      578.08,
+      408.97
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "ref-1",
+   "block": "b1",
+   "label": "Barnabas (1992)",
+   "fields": {
+    "first_author": "Barnabas",
+    "title": "Bacteria on and within leaf blade epidermal cells of the seagrass Thalassodendron ciliatum (Forskk.) Den Hartog",
+    "year": "1992"
+   },
+   "text": "Barnabas AD. 1992. Bacteria on and within leaf blade epidermal cells of the seagrass Thalassodendron ciliatum (Forskk.) Den Hartog. Aquatic Botany 43:257–266 DOI 10.1016/0304-3770(92)90071-P.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      489.2,
+      531.55,
+      524.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "ref-2",
+   "block": "b1",
+   "label": "Brock (1985)",
+   "fields": {
+    "first_author": "Brock",
+    "title": "Ecological studies on nymphaeid water plants",
+    "year": "1985"
+   },
+   "text": "Brock TCM. 1985. Ecological studies on nymphaeid water plants. Ph.D. Thesis. Catholic University Nijmegen, 205.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      530.07,
+      546.44,
+      552.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "ref-3",
+   "block": "b1",
+   "label": "Brock et al. (1983)",
+   "fields": {
+    "first_author": "Brock",
+    "title": "Nitrogen and phosphorus accumulation and cycling by Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae)",
+    "year": "1983"
+   },
+   "text": "Brock TCM, Bongaerts MCM, Heijnen GJMA, Heijthuijsen JHFG. 1983. Nitrogen and phosphorus accumulation and cycling by Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae). Aquatic Botany 17:189–214 DOI 10.1016/0304-3770(83)90057-8.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      557.96,
+      548.12,
+      593.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "ref-4",
+   "block": "b1",
+   "label": "Brock et al. (1982)",
+   "fields": {
+    "first_author": "Brock",
+    "title": "In situ studies on the breakdown of Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae); some methodological aspects of the litter bag technique",
+    "year": "1982"
+   },
+   "text": "Brock TCM, Huijbregts CAM, Van de Steeg-Huberts MJHA, Vlassak MA. 1982. In situ studies on the breakdown of Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae); some methodological aspects of the litter bag technique. Hydrobiological Bulletin 16(1):35–49.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      598.78,
+      578.1,
+      634.33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "ref-5",
+   "block": "b1",
+   "label": "Brock, Van der Velde & Van de Steeg (1987)",
+   "fields": {
+    "first_author": "Brock",
+    "title": "The effects of extreme water level fluctuations on the wetland vegetation of a nymphaeid-dominated oxbow lake in the Netherlands",
+    "year": "1987"
+   },
+   "text": "Brock TCM, Van der Velde G, Van de Steeg HM. 1987. The effects of extreme water level fluctuations on the wetland vegetation of a nymphaeid-dominated oxbow lake in the Netherlands. In: Pokorny J, Lhotský O, Denny P, eds. Waterplants and Wetland Processes. Archiv für Hydrobiologie Beihefte, Ergebnisse der Limnologie/Advances in Limnology. Vol. 27. Stuttgart: E. Schweizerbart’sche Verlagsbuchhandlung (Nägele u. Obermiller), 57–73.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      639.66,
+      572.12,
+      701.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "ref-6",
+   "block": "b1",
+   "label": "Den Hartog & Van der Velde (1988)",
+   "fields": {
+    "first_author": "Den Hartog",
+    "title": "Structural aspects of aquatic plant communities",
+    "year": "1988"
+   },
+   "text": "Den Hartog C, Van der Velde G. 1988. Structural aspects of aquatic plant communities. In: Symoens JJ, ed. Vegetation of Inland Waters. Handbook of Vegetation Science. Vol. 15. Dordrecht: Kluwer Academic Publishers, 113–153.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      87.53,
+      560.5,
+      123.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "ref-8",
+   "block": "b1",
+   "label": "Gaevskaya (1969)",
+   "fields": {
+    "first_author": "Gaevskaya",
+    "year": "1969",
+    "title": "The role of higher aquatic plants in the nutrition of the animals of fresh-water basins"
+   },
+   "text": "Gaevskaya NS. 1969. The role of higher aquatic plants in the nutrition of the animals of fresh-water basins. Vol. I–III. Boston Spa, Yorkshire, England: Published by National Lending Library for Science and Technology, 629 pp.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      128.4,
+      578.41,
+      163.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "ref-9",
+   "block": "b1",
+   "label": "Howard-Williams, Davies & Cross (1978)",
+   "fields": {
+    "first_author": "Howard-Williams",
+    "title": "The influence of periphyton on the surface structure of a Potamogeon pectinatus L. leaf (an hypothesis)",
+    "year": "1978"
+   },
+   "text": "Howard-Williams C, Davies BR, Cross RHM. 1978. The influence of periphyton on the surface structure of a Potamogeon pectinatus L. leaf (an hypothesis). Aquatic Botany 5:87–91 DOI 10.1016/0304-3770(78)90049-9.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      169.22,
+      578.09,
+      204.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "ref-10",
+   "block": "b1",
+   "label": "Jeppesen, Søndergaard & Christoffersen (1998)",
+   "fields": {
+    "first_author": "Jeppesen",
+    "title": "The structuring role of submerged macrophytes in lakes",
+    "year": "1998"
+   },
+   "text": "Jeppesen E, Søndergaard M, Christoffersen K. 1998. The structuring role of submerged macrophytes in lakes. In: Ecological Studies. Vol. 131. New York, Berlin, Heidelberg: Springer\u0002Verlag, 1–423.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      210.09,
+      578.07,
+      245.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "ref-11",
+   "block": "b1",
+   "label": "Klok & Van der Velde (2017)",
+   "fields": {
+    "first_author": "Klok",
+    "title": "Plant traits and environment: floating leaf blade production and turnover of waterlilies",
+    "year": "2017"
+   },
+   "text": "Klok PF, Van der Velde G. 2017. Plant traits and environment: floating leaf blade production and turnover of waterlilies. PeerJ 5(4473):e3212 DOI 10.7717/peerj.3212.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      250.91,
+      578.05,
+      273.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "ref-12",
+   "block": "b1",
+   "label": "Klok & Van der Velde (2019)",
+   "fields": {
+    "first_author": "Klok",
+    "title": "Initial decomposition of floating leaf blades of waterlilies: causes, damage types and impacts",
+    "year": "2019"
+   },
+   "text": "Klok PF, Van der Velde G. 2019. Initial decomposition of floating leaf blades of waterlilies: causes, damage types and impacts. PeerJ 7(19):e7158 DOI 10.7717/peerj.7158.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      278.81,
+      578.11,
+      301.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "ref-13",
+   "block": "b1",
+   "label": "Klok & Van der Velde (2022)",
+   "fields": {
+    "first_author": "Klok",
+    "title": "Plant traits and environment: floating leaf blade production and turnover of Nymphoides peltata (S.G. Gmel.) O. Kuntze (Menyanthaceae)",
+    "year": "2022"
+   },
+   "text": "Klok PF, Van der Velde G. 2022. Plant traits and environment: floating leaf blade production and turnover of Nymphoides peltata (S.G. Gmel.) O. Kuntze (Menyanthaceae). PeerJ 10:c13976 DOI 10.7717/peerj.13976.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      306.7,
+      578.05,
+      342.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "ref-14",
+   "block": "b1",
+   "label": "Kok (1993)",
+   "fields": {
+    "first_author": "Kok",
+    "title": "Decomposition of floating leaves of Nymphaea alba L. under alkaline and acid conditions",
+    "year": "1993"
+   },
+   "text": "Kok CJ. 1993. Decomposition of floating leaves of Nymphaea alba L. under alkaline and acid conditions. Ph.D. Thesis, University of Nijmegen, 121.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      347.57,
+      564.68,
+      370.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "ref-15",
+   "block": "b1",
+   "label": "Lammens & Van der Velde (1978)",
+   "fields": {
+    "first_author": "Lammens",
+    "title": "Observations on the decomposition of Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae) with special regard to the leaves",
+    "year": "1978"
+   },
+   "text": "Lammens EHRR, Van der Velde G. 1978. Observations on the decomposition of Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae) with special regard to the leaves. Aquatic Botany 4:331–346 DOI 10.1016/0304-3770(78)90030-X.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      375.46,
+      574.74,
+      410.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "ref-16",
+   "block": "b1",
+   "label": "Luther (1983)",
+   "fields": {
+    "first_author": "Luther",
+    "title": "On life forms, and above-ground and underground biomass of aquatic macrophytes",
+    "year": "1983"
+   },
+   "text": "Luther H. 1983. On life forms, and above-ground and underground biomass of aquatic macrophytes. Acta Botanica Fennici 123:1–23.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      416.28,
+      541.01,
+      438.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "ref-17",
+   "block": "b1",
+   "label": "Robb et al. (1979)",
+   "fields": {
+    "first_author": "Robb",
+    "title": "Cellulolytic bacteria as primary colonizers of Potamogeton pectinatus L. (Sago pond weed) from a brackish south-temperate coastal lake",
+    "year": "1979"
+   },
+   "text": "Robb F, Davies BR, Cross R, Kenyon C, Howard-Williams C. 1979. Cellulolytic bacteria as primary colonizers of Potamogeton pectinatus L. (Sago pond weed) from a brackish south-temperate coastal lake. Microbial Ecology 5:167–177 DOI 10.1007/BF02013524.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      444.17,
+      563.51,
+      479.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "ref-18",
+   "block": "b1",
+   "label": "Rogers & Breen (1981)",
+   "fields": {
+    "first_author": "Rogers",
+    "title": "Effects of epiphyton on Potamogeton crispus L. leaves",
+    "year": "1981"
+   },
+   "text": "Rogers KH, Breen CM. 1981. Effects of epiphyton on Potamogeton crispus L. leaves. Microbial Ecology 7:351–361 DOI 10.1007/BF02341430.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      485.06,
+      571.64,
+      507.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "ref-19",
+   "block": "b1",
+   "label": "Smits et al. (1988)",
+   "fields": {
+    "first_author": "Smits",
+    "title": "Distribution of three nymphaeid macrophytes (Nymphaea alba L., Nuphar lutea (L.) Sm. and Nymphoides peltata (Gmel.) O. Kuntze) in relation to alkalinity and uptake of inorganic carbon",
+    "year": "1988"
+   },
+   "text": "Smits AJM, De Lyon MJH, Van der Velde G, Steentjes PLM, Roelofs JGM. 1988. Distribution of three nymphaeid macrophytes (Nymphaea alba L., Nuphar lutea (L.) Sm. and Nymphoides peltata (Gmel.) O. Kuntze) in relation to alkalinity and uptake of inorganic carbon. Aquatic Botany 32:45–62 DOI 10.1016/0304-3770(88)90087-3.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      512.95,
+      579.06,
+      561.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "ref-20",
+   "block": "b1",
+   "label": "Smits, Schmitz & Van der Velde (1992)",
+   "fields": {
+    "first_author": "Smits",
+    "title": "Calcium-dependent lamina production of Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae) –Implications for distribution",
+    "year": "1992"
+   },
+   "text": "Smits AJM, Schmitz GHW, Van der Velde G. 1992. Calcium-dependent lamina production of Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae) –Implications for distribution. Journal of Experimental Botany 43(254):1273–1281 DOI 10.1093/jxb/43.9.1273.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.86,
+      566.75,
+      578.3,
+      602.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "ref-21",
+   "block": "b1",
+   "label": "Smolders et al. (2000)",
+   "fields": {
+    "first_author": "Smolders",
+    "title": "Phenolic contents of submerged, emergent and floating leaves of (semi-) aquatic macrophyte species. Why do they differ?",
+    "year": "2000"
+   },
+   "text": "Smolders AJP, Vergeer LHT, Van der Velde G, Roelofs JGM. 2000. Phenolic contents of submerged, emergent and floating leaves of (semi-) aquatic macrophyte species. Why do they differ? Oikos 91:307–310 DOI 10.1034/j.1600-0706.2000.910211.x.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.85,
+      607.57,
+      576.19,
+      643.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "ref-22",
+   "block": "b1",
+   "label": "Tippery et al. (2023)",
+   "fields": {
+    "first_author": "Tippery",
+    "title": "Assessing the genetic diversity of Nymphoides peltata in the native and adventive range using microsatellite markers",
+    "year": "2023"
+   },
+   "text": "Tippery NP, Harms NE, Purcell MF, Hong SH, Häfliger, Killoy K, Wolfe AL, Thum RA. 2023. Assessing the genetic diversity of Nymphoides peltata in the native and adventive range using microsatellite markers. Biological Invasions 25:3949–3963 DOI 10.1007/s10530-023-03151-y.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.85,
+      648.53,
+      578.05,
+      683.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "ref-7",
+   "block": "b1",
+   "label": "Van der Aa (1978)",
+   "fields": {
+    "first_author": "Van der Aa",
+    "title": "A leaf spot disease of Nymphaea alba in the Netherlands",
+    "year": "1978"
+   },
+   "text": "Van der Aa HA. 1978. A leaf spot disease of Nymphaea alba in the Netherlands. Netherlands Journal of Plant Pathology 84:109–115.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      186.85,
+      689.26,
+      565.73,
+      711.89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "ref-23",
+   "block": "b1",
+   "label": "Van der Velde (1979)",
+   "fields": {
+    "first_author": "Van der Velde",
+    "title": "Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae), as a food plant for Cataclysta lemnata (L.) (Lepidoptera, Pyralidae)",
+    "year": "1979"
+   },
+   "text": "Van der Velde G. 1979. Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae), as a food plant for Cataclysta lemnata (L.) (Lepidoptera, Pyralidae). Aquatic Botany 7:301–304 DOI 10.1016/0304-3770(79)90030-5.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      186.86,
+      87.53,
+      578.05,
+      123.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "ref-24",
+   "block": "b1",
+   "label": "Van der Velde (1980)",
+   "fields": {
+    "first_author": "Van der Velde",
+    "title": "Studies in nymphaeid-dominated systems with special emphasis on those dominated by Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae)",
+    "year": "1980"
+   },
+   "text": "Van der Velde G. 1980. Studies in nymphaeid-dominated systems with special emphasis on those dominated by Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae). Doctoral Thesis, Catholic University Nijmegen, 163.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      186.86,
+      128.4,
+      578.05,
+      163.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "ref-25",
+   "block": "b1",
+   "label": "Van der Velde (1981)",
+   "fields": {
+    "first_author": "Van der Velde",
+    "title": "A project on nymphaeid-dominated systems",
+    "year": "1981"
+   },
+   "text": "Van der Velde G. 1981. A project on nymphaeid-dominated systems. Hydrobiological Bulletin 15(3):185–189.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      186.86,
+      169.22,
+      568.79,
+      191.79
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "ref-26",
+   "block": "b1",
+   "label": "Van der Velde, Custers & De Lyon (1986)",
+   "fields": {
+    "first_author": "Van der Velde",
+    "title": "The distribution of four nymphaeid species in the Netherlands in relation to selected abiotic factors",
+    "year": "1986"
+   },
+   "text": "Van der Velde G, Custers CPC, De Lyon MH. 1986. The distribution of four nymphaeid species in the Netherlands in relation to selected abiotic factors. In: Proceedings of the European Weed Research Society/Association of Applied Biologists, 7th Symposium on Aquatic Weeds, Loughborough, UK, 363–368.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      186.86,
+      197.11,
+      578.08,
+      245.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "ref-27",
+   "block": "b1",
+   "label": "Van der Velde & Van der Heijden (1985)",
+   "fields": {
+    "first_author": "Van der Velde",
+    "title": "Initial decomposition of floating leaves of Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae) in relation to their age, with special attention to the role of herbivores",
+    "year": "1985"
+   },
+   "text": "Van der Velde G, Van der Heijden LA. 1985. Initial decomposition of floating leaves of Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae) in relation to their age, with special attention to the role of herbivores. Verhandlungen der Internationalen Vereinigung für theoretische und angewandte Limnologie 22:2937–2941.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      186.86,
+      250.91,
+      575.63,
+      299.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "ref-28",
+   "block": "b1",
+   "label": "Van der Velde et al. (1982)",
+   "fields": {
+    "first_author": "Van der Velde",
+    "title": "Initial decomposition of Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae), as studied by the leaf-marking method",
+    "year": "1982"
+   },
+   "text": "Van der Velde G, Van der Heijden LA LA, Van Grunsven PAJ, Bexkens PMM. 1982. Initial decomposition of Nymphoides peltata (Gmel.) O. Kuntze (Menyanthaceae), as studied by the leaf-marking method. Hydrobiological Bulletin 16(1):51–60.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      186.86,
+      304.71,
+      573.64,
+      340.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "ref-29",
+   "block": "b1",
+   "label": "Vergeer & Van der Velde (1997)",
+   "fields": {
+    "first_author": "Vergeer",
+    "title": "The phenolic content of daylight-exposed and shaded floating leaves of water lilies (Nymphaeaceae) in relation to infection by fungi",
+    "year": "1997"
+   },
+   "text": "Vergeer LHT, Van der Velde G. 1997. The phenolic content of daylight-exposed and shaded floating leaves of water lilies (Nymphaeaceae) in relation to infection by fungi. Oecologia 112:481–484 DOI 10.1007/s004420050335.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      186.86,
+      345.59,
+      565.56,
+      381.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "ref-30",
+   "block": "b1",
+   "label": "Wieder & Lang (1982)",
+   "fields": {
+    "first_author": "Wieder",
+    "title": "A critique of the analytical methods used in examining decomposition data obtained from litter bags",
+    "year": "1982"
+   },
+   "text": "Wieder RK, Lang GE. 1982. A critique of the analytical methods used in examining decomposition data obtained from litter bags. Ecology 63(6):1636–1642.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      186.86,
+      386.41,
+      578.07,
+      408.97
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(Den Hartog & Van der Velde, 1988",
+   "core": {
+    "text": "Den Hartog & Van der Velde, 1988",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       334.15,
+       679.94,
+       489.76,
+       690.55
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      330.41,
+      679.94,
+      489.76,
+      690.55
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "Jeppesen, Søndergaard & Christoffersen, 1998",
+   "core": {
+    "text": "Jeppesen, Søndergaard & Christoffersen, 1998",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       495.15,
+       679.94,
+       534.32,
+       690.51
+      ]
+     },
+     {
+      "page": 0,
+      "box": [
+       186.86,
+       694.85,
+       342.08,
+       705.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      495.15,
+      679.94,
+      534.32,
+      690.51
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      186.86,
+      694.85,
+      342.08,
+      705.46
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(Van der Velde, 1980)",
+   "core": {
+    "text": "Van der Velde, 1980",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       190.66,
+       392.96,
+       278.93,
+       403.5
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      186.86,
+      392.96,
+      282.63,
+      403.5
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(Luther, 1983",
+   "core": {
+    "text": "Luther, 1983",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       259.6,
+       422.84,
+       314.75,
+       433.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      255.8,
+      422.84,
+      314.75,
+      433.38
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "Van der Velde, 1981",
+   "core": {
+    "text": "Van der Velde, 1981",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       320.43,
+       422.84,
+       409.66,
+       433.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      320.43,
+      422.84,
+      409.66,
+      433.38
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "Brock, Van der Velde & Van de Steeg, 1987",
+   "core": {
+    "text": "Brock, Van der Velde & Van de Steeg, 1987",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       186.86,
+       452.71,
+       372.75,
+       463.32
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      186.86,
+      452.71,
+      372.75,
+      463.32
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "Klok & Van der Velde (2022)",
+   "core": {
+    "text": "Klok & Van der Velde (2022)",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       244.52,
+       482.65,
+       373.24,
+       493.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      244.52,
+      482.65,
+      373.24,
+      493.19
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "(Van der Velde et al., 1982",
+   "core": {
+    "text": "Van der Velde et al., 1982",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       315.44,
+       556.35,
+       429.33,
+       566.89
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      311.64,
+      556.35,
+      429.33,
+      566.89
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "Kok, 1993",
+   "core": {
+    "text": "Kok, 1993",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       435.0,
+       556.35,
+       478.65,
+       566.89
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      435.0,
+      556.35,
+      478.65,
+      566.89
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(Klok & Van der Velde, 2019)",
+   "core": {
+    "text": "Klok & Van der Velde, 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       508.76,
+       646.03,
+       578.44,
+       656.58
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       186.86,
+       660.94,
+       236.17,
+       671.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      505.08,
+      646.03,
+      578.44,
+      656.58
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      186.86,
+      660.94,
+      239.77,
+      671.49
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "(Kok, 1993)",
+   "core": {
+    "text": "Kok, 1993",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       546.07,
+       675.91,
+       565.75,
+       686.45
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       186.86,
+       690.82,
+       207.24,
+       701.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      542.38,
+      675.91,
+      565.75,
+      686.45
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      186.86,
+      690.82,
+      210.97,
+      701.36
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "(Lammens & Van der Velde, 1978",
+   "core": {
+    "text": "Lammens & Van der Velde, 1978",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       330.41,
+       422.89,
+       472.08,
+       433.44
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      326.67,
+      422.89,
+      472.08,
+      433.44
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "Kok, 1993",
+   "core": {
+    "text": "Kok, 1993",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       476.96,
+       422.89,
+       519.56,
+       433.44
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      476.96,
+      422.89,
+      519.56,
+      433.44
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "(Kok, 1993)",
+   "core": {
+    "text": "Kok, 1993",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       372.76,
+       452.77,
+       416.01,
+       463.31
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      369.02,
+      452.77,
+      419.66,
+      463.31
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "(Kok, 1993)",
+   "core": {
+    "text": "Kok, 1993",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       464.88,
+       497.61,
+       508.25,
+       508.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      461.2,
+      497.61,
+      511.9,
+      508.15
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "(Kok, 1993)",
+   "core": {
+    "text": "Kok, 1993",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       448.33,
+       527.49,
+       491.64,
+       538.03
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      444.59,
+      527.49,
+      495.29,
+      538.03
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "(Klok & Van der Velde, 2019)",
+   "core": {
+    "text": "Klok & Van der Velde, 2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       406.55,
+       557.37,
+       529.73,
+       567.91
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      402.81,
+      557.37,
+      533.33,
+      567.91
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "(Brock et al., 1982",
+   "core": {
+    "text": "Brock et al., 1982",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       503.72,
+       572.33,
+       575.83,
+       582.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      500.03,
+      572.33,
+      575.83,
+      582.87
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "Brock, 1985",
+   "core": {
+    "text": "Brock, 1985",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       186.86,
+       587.24,
+       237.45,
+       597.78
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      186.86,
+      587.24,
+      237.45,
+      597.78
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "Wieder & Lang, 1982",
+   "core": {
+    "text": "Wieder & Lang, 1982",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       242.99,
+       587.24,
+       336.47,
+       597.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      242.99,
+      587.24,
+      336.47,
+      597.85
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "(Van der Velde, Custers & De Lyon, 1986",
+   "core": {
+    "text": "Van der Velde, Custers & De Lyon, 1986",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       536.82,
+       587.24,
+       572.43,
+       597.78
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       186.86,
+       602.21,
+       325.57,
+       612.82
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      533.09,
+      587.24,
+      572.43,
+      597.78
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      186.86,
+      602.21,
+      325.57,
+      612.82
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "Smits et al., 1988",
+   "core": {
+    "text": "Smits et al., 1988",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       330.75,
+       602.21,
+       404.56,
+       612.75
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      330.75,
+      602.21,
+      404.56,
+      612.75
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "(Smits, Schmitz & Van der Velde, 1992)",
+   "core": {
+    "text": "Smits, Schmitz & Van der Velde, 1992",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       190.6,
+       632.08,
+       356.65,
+       642.63
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      186.86,
+      632.08,
+      360.36,
+      642.63
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "(Van der Velde & Van der Heijden, 1985)",
+   "core": {
+    "text": "Van der Velde & Van der Heijden, 1985",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       483.31,
+       409.4,
+       578.15,
+       419.94
+      ]
+     },
+     {
+      "page": 3,
+      "box": [
+       186.86,
+       424.37,
+       264.15,
+       434.98
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      479.57,
+      409.4,
+      578.15,
+      419.94
+     ]
+    },
+    {
+     "page": 3,
+     "box": [
+      186.86,
+      424.37,
+      267.89,
+      434.98
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "(Klok & Van der Velde, 2022)",
+   "core": {
+    "text": "Klok & Van der Velde, 2022",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       255.74,
+       439.28,
+       379.04,
+       449.82
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      252.0,
+      439.28,
+      382.81,
+      449.82
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "(Klok & Van der Velde, 2022)",
+   "core": {
+    "text": "Klok & Van der Velde, 2022",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       346.22,
+       576.81,
+       470.26,
+       587.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      342.43,
+      576.81,
+      474.03,
+      587.36
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "(Van der Velde et al., 1982)",
+   "core": {
+    "text": "Van der Velde et al., 1982",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       517.38,
+       335.08,
+       578.11,
+       345.62
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       186.86,
+       350.04,
+       234.59,
+       360.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      513.64,
+      335.08,
+      578.11,
+      345.62
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      186.86,
+      350.04,
+      238.35,
+      360.58
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "Klok & Van der Velde (2022)",
+   "core": {
+    "text": "Klok & Van der Velde (2022)",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       476.22,
+       512.69,
+       573.98,
+       523.24
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       186.86,
+       527.66,
+       214.55,
+       538.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      476.22,
+      512.69,
+      573.98,
+      523.24
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      186.86,
+      527.66,
+      214.55,
+      538.2
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "(Lammens & Van der Velde, 1978",
+   "core": {
+    "text": "Lammens & Van der Velde, 1978",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       518.0,
+       557.54,
+       571.69,
+       568.08
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       186.86,
+       572.5,
+       276.09,
+       583.05
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      514.21,
+      557.54,
+      571.69,
+      568.08
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      186.86,
+      572.5,
+      276.09,
+      583.05
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "Van der Velde, 1979",
+   "core": {
+    "text": "Van der Velde, 1979",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       281.76,
+       572.5,
+       371.1,
+       583.05
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      281.76,
+      572.5,
+      371.1,
+      583.05
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "(Gaevskaya, 1969",
+   "core": {
+    "text": "Gaevskaya, 1969",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       190.66,
+       298.39,
+       263.21,
+       309.0
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      186.86,
+      298.39,
+      263.21,
+      309.0
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "Lammens & Van der Velde, 1978",
+   "core": {
+    "text": "Lammens & Van der Velde, 1978",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       268.84,
+       298.39,
+       414.98,
+       308.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      268.84,
+      298.39,
+      414.98,
+      308.93
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "(Van der Velde, 1979)",
+   "core": {
+    "text": "Van der Velde, 1979",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       222.86,
+       343.23,
+       312.14,
+       353.78
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      219.12,
+      343.23,
+      315.79,
+      353.78
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "(Lammens & Van der Velde, 1978)",
+   "core": {
+    "text": "Lammens & Van der Velde, 1978",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       244.23,
+       447.83,
+       390.38,
+       458.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      240.43,
+      447.83,
+      394.14,
+      458.37
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "Klok & Van der Velde (2022)",
+   "core": {
+    "text": "Klok & Van der Velde (2022)",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       303.31,
+       706.19,
+       432.03,
+       716.73
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      303.31,
+      706.19,
+      432.03,
+      716.73
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "(Klok & Van der Velde, 2022)",
+   "core": {
+    "text": "Klok & Van der Velde, 2022",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       448.21,
+       638.38,
+       571.97,
+       648.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      444.47,
+      638.38,
+      575.73,
+      648.93
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "(Klok & Van der Velde (2022) and literature therein)",
+   "core": {
+    "text": "Klok & Van der Velde (2022)",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       306.03,
+       683.23,
+       434.75,
+       693.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      302.29,
+      683.23,
+      535.6,
+      693.77
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "(Howard-Williams, Davies & Cross, 1978",
+   "core": {
+    "text": "Howard-Williams, Davies & Cross, 1978",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       422.7,
+       632.88,
+       575.98,
+       643.43
+      ]
+     },
+     {
+      "page": 18,
+      "box": [
+       186.86,
+       647.79,
+       207.38,
+       658.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      418.96,
+      632.88,
+      575.98,
+      643.43
+     ]
+    },
+    {
+     "page": 18,
+     "box": [
+      186.86,
+      647.79,
+      207.38,
+      658.34
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "Robb et al., 1979",
+   "core": {
+    "text": "Robb et al., 1979",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       213.11,
+       647.79,
+       286.35,
+       658.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      213.11,
+      647.79,
+      286.35,
+      658.34
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "Rogers & Breen, 1981",
+   "core": {
+    "text": "Rogers & Breen, 1981",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       291.91,
+       647.79,
+       386.02,
+       658.4
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      291.91,
+      647.79,
+      386.02,
+      658.4
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "Barnabas, 1992",
+   "core": {
+    "text": "Barnabas, 1992",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       391.69,
+       647.79,
+       459.04,
+       658.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      391.69,
+      647.79,
+      459.04,
+      658.34
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "Van der Velde & Van der Heijden (1985)",
+   "core": {
+    "text": "Van der Velde & Van der Heijden (1985)",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       198.82,
+       87.5,
+       380.32,
+       98.11
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      198.82,
+      87.5,
+      380.32,
+      98.11
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "Brock et al. (1983)",
+   "core": {
+    "text": "Brock et al. (1983)",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       219.97,
+       296.75,
+       298.06,
+       307.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      219.97,
+      296.75,
+      298.06,
+      307.29
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "(Klok & Van der Velde, 2022)",
+   "core": {
+    "text": "Klok & Van der Velde, 2022",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       283.97,
+       505.94,
+       408.01,
+       516.48
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      280.18,
+      505.94,
+      411.78,
+      516.48
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "(Van der Aa, 1978)",
+   "core": {
+    "text": "Van der Aa, 1978",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       262.66,
+       148.95,
+       340.38,
+       159.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      258.92,
+      148.95,
+      344.14,
+      159.49
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "(Smolders et al., 2000)",
+   "core": {
+    "text": "Smolders et al., 2000",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       237.15,
+       163.92,
+       324.23,
+       174.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      233.35,
+      163.92,
+      327.93,
+      174.46
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "(Vergeer & Van der Velde, 1997)",
+   "core": {
+    "text": "Vergeer & Van der Velde, 1997",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       485.06,
+       178.89,
+       568.63,
+       189.49
+      ]
+     },
+     {
+      "page": 21,
+      "box": [
+       186.86,
+       193.8,
+       237.59,
+       204.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      481.27,
+      178.89,
+      568.63,
+      189.49
+     ]
+    },
+    {
+     "page": 21,
+     "box": [
+      186.86,
+      193.8,
+      240.74,
+      204.34
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "(Klok & Van der Velde, 2017",
+   "core": {
+    "text": "Klok & Van der Velde, 2017",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       558.2,
+       297.43,
+       578.14,
+       307.97
+      ]
+     },
+     {
+      "page": 21,
+      "box": [
+       186.86,
+       312.34,
+       287.48,
+       322.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      554.4,
+      297.43,
+      578.14,
+      307.97
+     ]
+    },
+    {
+     "page": 21,
+     "box": [
+      186.86,
+      312.34,
+      287.48,
+      322.88
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       292.31,
+       312.34,
+       312.93,
+       322.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      292.31,
+      312.34,
+      312.93,
+      322.88
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "(Tippery et al., 2023)",
+   "core": {
+    "text": "Tippery et al., 2023",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       240.78,
+       372.15,
+       324.84,
+       382.76
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      237.03,
+      372.15,
+      328.61,
+      382.76
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 0,
+   "y": 646.51,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      186.86,
+      646.51,
+      292.81,
+      659.87
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Decomposition of floating leaf blades",
+   "level": 2,
+   "page": 1,
+   "y": 509.63,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      186.86,
+      509.63,
+      398.21,
+      520.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Research questions",
+   "level": 2,
+   "page": 2,
+   "y": 659.07,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      186.86,
+      659.07,
+      299.71,
+      670.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Materials and Methods",
+   "level": 1,
+   "page": 3,
+   "y": 524.45,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      186.86,
+      524.45,
+      374.02,
+      537.81
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Sites",
+   "level": 2,
+   "page": 3,
+   "y": 544.86,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      186.86,
+      544.86,
+      215.1,
+      556.31
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Potential, actual and photosynthetic leaf area",
+   "level": 2,
+   "page": 3,
+   "y": 603.8,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      186.86,
+      603.8,
+      442.17,
+      615.12
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Regression equation for calculating leaf area",
+   "level": 2,
+   "page": 4,
+   "y": 303.27,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      186.86,
+      303.27,
+      440.53,
+      314.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Field data",
+   "level": 2,
+   "page": 4,
+   "y": 480.94,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      186.86,
+      480.94,
+      242.33,
+      492.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 4,
+   "y": 597.87,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      186.86,
+      597.87,
+      250.32,
+      611.23
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Floating leaf data",
+   "level": 2,
+   "page": 4,
+   "y": 618.42,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      186.86,
+      618.42,
+      284.49,
+      629.73
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Causes and patterns of initial decomposition",
+   "level": 2,
+   "page": 6,
+   "y": 87.12,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      186.86,
+      87.12,
+      440.49,
+      98.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Impact of causes",
+   "level": 2,
+   "page": 7,
+   "y": 584.75,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      186.86,
+      584.75,
+      283.37,
+      596.06
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Succession of causes",
+   "level": 2,
+   "page": 11,
+   "y": 580.46,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      186.86,
+      580.46,
+      311.27,
+      591.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 12,
+   "y": 546.22,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      186.86,
+      546.22,
+      273.06,
+      559.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Differences between plots",
+   "level": 2,
+   "page": 12,
+   "y": 606.63,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      186.86,
+      606.63,
+      334.09,
+      617.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Senescence",
+   "level": 2,
+   "page": 18,
+   "y": 586.02,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      186.86,
+      586.02,
+      255.54,
+      597.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Succession of causes",
+   "level": 2,
+   "page": 20,
+   "y": 532.79,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      186.86,
+      532.79,
+      311.27,
+      544.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Influences on susceptibility",
+   "level": 2,
+   "page": 21,
+   "y": 87.27,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      186.86,
+      87.27,
+      342.24,
+      98.59
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Comparison with other nymphaeids",
+   "level": 2,
+   "page": 21,
+   "y": 220.63,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      186.86,
+      220.63,
+      388.95,
+      232.1
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusions",
+   "level": 1,
+   "page": 21,
+   "y": 442.36,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      186.86,
+      442.36,
+      288.95,
+      455.72
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Supplemental Information",
+   "level": 1,
+   "page": 22,
+   "y": 409.76,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      409.76,
+      332.83,
+      421.21
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "Additional Information and Declarations",
+   "level": 1,
+   "page": 22,
+   "y": 130.83,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      191.57,
+      130.83,
+      524.46,
+      144.19
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing Interests",
+   "level": 1,
+   "page": 22,
+   "y": 200.51,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      200.51,
+      301.43,
+      211.96
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author Contributions",
+   "level": 1,
+   "page": 22,
+   "y": 240.36,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      240.36,
+      306.49,
+      251.82
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data Availability",
+   "level": 1,
+   "page": 22,
+   "y": 355.08,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      355.08,
+      277.86,
+      366.4
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 22,
+   "y": 472.01,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      186.86,
+      472.01,
+      281.79,
+      485.37
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

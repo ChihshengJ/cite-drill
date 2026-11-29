@@ -1,0 +1,3104 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10781351",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "partial",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 0.9348,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "b674ecb29a6a73e6299e32f6342f7929470c5102efb759997eba48cd5acdd613",
+   "pdf": "b53ed4934f8289ff25467316058e09f6b4e85ec50d46fca746d133c1a977ce4e"
+  }
+ },
+ "metadata": {
+  "title": "Research on Convolutional Neural Network Inference Acceleration and Performance Optimization for Edge Intelligence",
+  "authors": [
+   "Yong Liang",
+   "Junwen Tan",
+   "Zhisong Xie",
+   "Zetao Chen",
+   "Daoqian Lin",
+   "Zhenhao Yang"
+  ],
+  "doi": "10.3390/s24010240",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Sensors (Basel, Switzerland)"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      480.51,
+      560.85,
+      765.73
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      90.32,
+      560.85,
+      766.78
+     ]
+    },
+    {
+     "page": 15,
+     "box": [
+      35.72,
+      90.32,
+      560.4,
+      306.5
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "B1-sensors-24-00240",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Rajabi",
+    "title": "A Modified adaptive hysteresis smoothing approach for image denoising based on spatial domain redundancy",
+    "year": "2021"
+   },
+   "text": "1. Rajabi, M.; Hasanzadeh, R.P. A Modified adaptive hysteresis smoothing approach for image denoising based on spatial domain redundancy. Sens. Imaging 2021, 22, 42. [CrossRef]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      480.51,
+      559.28,
+      501.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "B2-sensors-24-00240",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Rajabi",
+    "title": "Non-local adaptive hysteresis despeckling approach for medical ultrasound images",
+    "year": "2023"
+   },
+   "text": "2. Rajabi, M.; Golshan, H.; Hasanzadeh, R.P. Non-local adaptive hysteresis despeckling approach for medical ultrasound images. Biomed. Signal Process. Control 2023, 85, 105042. [CrossRef]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      503.53,
+      560.85,
+      524.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "B3-sensors-24-00240",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Ghaderzadeh",
+    "title": "Automated detection model in classification of B-lymphoblast cells from normal B-lymphoid precursors in blood smear microscopic images based on the majority voting technique",
+    "year": "2022"
+   },
+   "text": "3. Ghaderzadeh, M.; Hosseini, A.; Asadi, F.; Abolghasemi, H.; Bashash, D.; Roshanpoor, A. Automated detection model in classification of B-lymphoblast cells from normal B-lymphoid precursors in blood smear microscopic images based on the majority voting technique. Sci. Program. 2022, 2022, 4801671. [CrossRef]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      526.56,
+      559.28,
+      558.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "B4-sensors-24-00240",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Yu",
+    "title": "SFHG-YOLO: A Simple Real-Time Small-Object-Detection Method for Estimating Pineapple Yield from Unmanned Aerial Vehicles",
+    "year": "2023"
+   },
+   "text": "4. Yu, G.; Wang, T.; Guo, G.; Liu, H. SFHG-YOLO: A Simple Real-Time Small-Object-Detection Method for Estimating Pineapple Yield from Unmanned Aerial Vehicles. Sensors 2023, 23, 9242. [CrossRef] [PubMed]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      561.06,
+      559.28,
+      581.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "B5-sensors-24-00240",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Slam",
+    "title": "Frontier Research on Low-Resource Speech Recognition Technology",
+    "year": "2023"
+   },
+   "text": "5. Slam, W.; Li, Y.; Urouvas, N. Frontier Research on Low-Resource Speech Recognition Technology. Sensors 2023, 23, 9096. [CrossRef] [PubMed]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      584.07,
+      559.28,
+      604.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "B6-sensors-24-00240",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Wang",
+    "title": "In-edge ai: Intelligentizing mobile edge computing, caching and communication by federated learning",
+    "year": "2019"
+   },
+   "text": "6. Wang, X.; Han, Y.; Wang, C.; Zhao, Q.; Chen, X.; Chen, M. In-edge ai: Intelligentizing mobile edge computing, caching and communication by federated learning. IEEE Netw. 2019, 33, 156–165. [CrossRef]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      607.11,
+      559.28,
+      627.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "B7-sensors-24-00240",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Li",
+    "title": "Edge intelligence: On-demand deep learning model co-inference with device-edge synergy"
+   },
+   "text": "7. Li, E.; Zhou, Z.; Chen, X. Edge intelligence: On-demand deep learning model co-inference with device-edge synergy. In Proceedings of the 2018 Workshop on Mobile Edge Communications, Budapest, Hungary, 20 August 2018; pp. 31–36.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      630.1,
+      559.28,
+      650.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "B8-sensors-24-00240",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Convergence of edge computing and deep learning: A comprehensive survey",
+    "year": "2020"
+   },
+   "text": "8. Wang, X.; Han, Y.; Leung, V.C.; Niyato, D.; Yan, X.; Chen, X. Convergence of edge computing and deep learning: A comprehensive survey. IEEE Commun. Surv. Tutor. 2020, 22, 869–904. [CrossRef]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      653.12,
+      559.27,
+      673.68
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "B9-sensors-24-00240",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Benardos",
+    "title": "Optimizing feedforward artificial neural network architecture",
+    "year": "2007"
+   },
+   "text": "9. Benardos, P.; Vosniakos, G.-C. Optimizing feedforward artificial neural network architecture. Eng. Appl. Artif. Intell. 2007, 20, 365–382. [CrossRef]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      676.08,
+      560.4,
+      696.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "B10-sensors-24-00240",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Bi",
+    "title": "What is Machine Learning? A Primer for the Epidemiologist",
+    "year": "2019"
+   },
+   "text": "10. Bi, Q.; Goodman, K.E.; Kaminsky, J.; Lessler, J. What is Machine Learning? A Primer for the Epidemiologist. Am. J. Epidemiol. 2019, 188, 2222–2239. [CrossRef]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      699.1,
+      560.39,
+      719.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "B11-sensors-24-00240",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Tang",
+    "title": "Recent progress of deep reinforcement learning: From AlphaGo to AlphaGo Zero",
+    "year": "2017"
+   },
+   "text": "11. Tang, Z.; Shao, K.; Zhao, D.; Zhu, Y. Recent progress of deep reinforcement learning: From AlphaGo to AlphaGo Zero. Control Theory Appl. 2017, 34, 1529–1546. [CrossRef]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      722.11,
+      559.27,
+      742.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "B12-sensors-24-00240",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Zeng",
+    "title": "Coedge: Cooperative dnn inference with adaptive workload partitioning over heterogeneous edge devices",
+    "year": "2020"
+   },
+   "text": "12. Zeng, L.; Chen, X.; Zhou, Z.; Yang, L.; Zhang, J. Coedge: Cooperative dnn inference with adaptive workload partitioning over heterogeneous edge devices. IEEE/ACM Trans. Netw. 2020, 29, 595–608. [CrossRef]",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      745.17,
+      559.45,
+      765.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "B13-sensors-24-00240",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Deep reinforcement learning based resource management for DNN inference in industrial IoT",
+    "year": "2021"
+   },
+   "text": "13. Zhang, W.; Yang, D.; Peng, H.; Wu, W.; Quan, W.; Zhang, H.; Shen, X. Deep reinforcement learning based resource management for DNN inference in industrial IoT. IEEE Trans. Veh. Technol. 2021, 70, 7605–7618. [CrossRef]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      90.32,
+      559.28,
+      110.89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "B14-sensors-24-00240",
+   "block": "b1",
+   "label": "14.",
+   "fields": {
+    "first_author": "Guo",
+    "title": "Pruning feature maps for efficient convolutional neural networks",
+    "year": "2023"
+   },
+   "text": "14. Guo, X.-t.; Xie, X.-s.; Lang, X. Pruning feature maps for efficient convolutional neural networks. Optik 2023, 281, 170809. [CrossRef]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      113.29,
+      559.27,
+      122.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "B15-sensors-24-00240",
+   "block": "b1",
+   "label": "15.",
+   "fields": {
+    "first_author": "Liu",
+    "title": "Learning efficient convolutional networks through network slimming"
+   },
+   "text": "15. Liu, Z.; Li, J.; Shen, Z.; Huang, G.; Yan, S.; Zhang, C. Learning efficient convolutional networks through network slimming. In Proceedings of the IEEE International Conference on Computer Vision, Venice, Italy, 22–29 October 2017; pp. 2736–2744.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      124.85,
+      559.27,
+      145.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "B16-sensors-24-00240",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Qin",
+    "title": "Forward and backward information retention for accurate binary neural networks"
+   },
+   "text": "16. Qin, H.; Gong, R.; Liu, X.; Shen, M.; Wei, Z.; Yu, F.; Song, J. Forward and backward information retention for accurate binary neural networks. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, Seattle, WA, USA, 13–19 June 2020; pp. 2250–2259.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      147.86,
+      560.4,
+      179.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "B17-sensors-24-00240",
+   "block": "b1",
+   "label": "17.",
+   "fields": {
+    "first_author": "Chen",
+    "title": "Once for all: A two-flow convolutional neural network for visual tracking",
+    "year": "2017"
+   },
+   "text": "17. Chen, K.; Tao, W. Once for all: A two-flow convolutional neural network for visual tracking. IEEE Trans. Circuits Syst. Video Technol. 2017, 28, 3377–3386. [CrossRef]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      182.33,
+      559.27,
+      202.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "B18-sensors-24-00240",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Hinton",
+    "title": "Reducing the dimensionality of data with neural networks",
+    "year": "2006"
+   },
+   "text": "18. Hinton, G.E.; Salakhutdinov, R.R. Reducing the dimensionality of data with neural networks. Science 2006, 313, 504–507. [CrossRef] [PubMed]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      205.39,
+      560.85,
+      225.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "B19-sensors-24-00240",
+   "block": "b1",
+   "label": "19.",
+   "fields": {
+    "first_author": "Jiang",
+    "title": "A CPU-FPGA Heterogeneous Acceleration System for Scene Text Detection Network",
+    "year": "2022"
+   },
+   "text": "19. Jiang, J.; Jiang, M.; Zhang, J.; Dong, F. A CPU-FPGA Heterogeneous Acceleration System for Scene Text Detection Network. IEEE Trans. Circuits Syst. II Express Briefs 2022, 69, 2947–2951. [CrossRef]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      228.41,
+      559.28,
+      248.97
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "B20-sensors-24-00240",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Zhai",
+    "title": "FPGA-based vehicle detection and tracking accelerator",
+    "year": "2023"
+   },
+   "text": "20. Zhai, J.; Li, B.; Lv, S.; Zhou, Q. FPGA-based vehicle detection and tracking accelerator. Sensors 2023, 23, 2208. [CrossRef]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      251.42,
+      529.32,
+      260.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "B21-sensors-24-00240",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "SNAP: A 1.67—21.55 TOPS/W sparse neural acceleration processor for unstructured sparse deep neural network inference in 16nm CMOS"
+   },
+   "text": "21. Zhang, J.-F.; Lee, C.-E.; Liu, C.; Shao, Y.S.; Keckler, S.W.; Zhang, Z. SNAP: A 1.67—21.55 TOPS/W sparse neural acceleration processor for unstructured sparse deep neural network inference in 16nm CMOS. In Proceedings of the 2019 Symposium on VLSI Circuits, Kyoto, Japan, 9–14 June 2019; pp. C306–C307.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      262.95,
+      559.28,
+      295.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "B22-sensors-24-00240",
+   "block": "b1",
+   "label": "22.",
+   "fields": {
+    "first_author": "Venkat",
+    "title": "Harnessing ISA diversity: Design of a heterogeneous-ISA chip multiprocessor",
+    "year": "2014"
+   },
+   "text": "22. Venkat, A.; Tullsen, D.M. Harnessing ISA diversity: Design of a heterogeneous-ISA chip multiprocessor. ACM SIGARCH Comput. Archit. News 2014, 42, 121–132. [CrossRef]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      297.45,
+      560.4,
+      318.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "B23-sensors-24-00240",
+   "block": "b1",
+   "label": "23.",
+   "fields": {
+    "first_author": "Nannipieri",
+    "title": "ICU4SAT: A General-Purpose Reconfigurable Instrument Control Unit Based on Open Source Components"
+   },
+   "text": "23. Nannipieri, P.; Giuffrida, G.; Diana, L.; Panicacci, S.; Zulberti, L.; Fanucci, L.; Hernandez, H.G.M.; Hubner, M. ICU4SAT: A General-Purpose Reconfigurable Instrument Control Unit Based on Open Source Components. In Proceedings of the 2022 IEEE Aerospace Conference (AERO), Big Sky, MT, USA, 5–12 March 2022; pp. 1–9.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      320.46,
+      559.63,
+      352.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "B24-sensors-24-00240",
+   "block": "b1",
+   "label": "24.",
+   "fields": {
+    "first_author": "Zulberti",
+    "title": "Highly-Parameterised CGRA Architecture for Design Space Exploration of Machine Learning Applications Onboard Satellites",
+    "year": "2023"
+   },
+   "text": "24. Zulberti, L.; Monopoli, M.; Nannipieri, P.; Fanucci, L. Highly-Parameterised CGRA Architecture for Design Space Exploration of Machine Learning Applications Onboard Satellites. Authorea Prepr. 2023. [CrossRef]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      354.98,
+      559.35,
+      375.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "B25-sensors-24-00240",
+   "block": "b1",
+   "label": "25.",
+   "fields": {
+    "first_author": "Huang",
+    "title": "Efficient FPGA Implementation of a Dual-Frequency GNSS Receiver with Robust Inter-Frequency Aiding",
+    "year": "2021"
+   },
+   "text": "25. Huang, K.-Y.; Juang, J.-C.; Tsai, Y.-F.; Lin, C.-T. Efficient FPGA Implementation of a Dual-Frequency GNSS Receiver with Robust Inter-Frequency Aiding. Sensors 2021, 21, 4634. [CrossRef]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      378.0,
+      559.27,
+      398.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "B26-sensors-24-00240",
+   "block": "b1",
+   "label": "26.",
+   "fields": {
+    "first_author": "Li",
+    "title": "An 8-bit fixed-point CNN hardware inference engine"
+   },
+   "text": "26. Li, Z.; Wang, L.; Guo, S.; Deng, Y.; Dou, Q.; Zhou, H.; Lu, W.L. An 8-bit fixed-point CNN hardware inference engine. In Proceedings of the 2017 IEEE International Symposium on Parallel and Distributed Processing with Applications and 2017 IEEE International Conference on Ubiquitous Computing and Communications (ISPA/IUCC), Guangzhou, China, 12–15 December 2017; pp. 12–15.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      401.01,
+      559.45,
+      444.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "B27-sensors-24-00240",
+   "block": "b1",
+   "label": "27.",
+   "fields": {
+    "first_author": "Wei",
+    "title": "An implementation methodology for Neural Network on a Low-end FPGA Board"
+   },
+   "text": "27. Wei, K.; Honda, K.; Amano, H. An implementation methodology for Neural Network on a Low-end FPGA Board. In Proceedings of the 2020 Eighth International Symposium on Computing and Networking (CANDAR), Okinawa, Japan, 24–27 November 2020; pp. 228–234.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      447.04,
+      560.4,
+      479.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "B28-sensors-24-00240",
+   "block": "b1",
+   "label": "28.",
+   "fields": {
+    "first_author": "Huang",
+    "title": "Codenet: Efficient deployment of input-adaptive object detection on embedded fpgas"
+   },
+   "text": "28. Huang, Q.; Wang, D.; Dong, Z.; Gao, Y.; Cai, Y.; Li, T.; Wu, B.; Keutzer, K.; Wawrzynek, J. Codenet: Efficient deployment of input-adaptive object detection on embedded fpgas. In Proceedings of the 2021 ACM/SIGDA International Symposium on Field-Programmable Gate Arrays, Virtual Event, 28 February–2 March 2021; pp. 206–216.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      481.56,
+      559.35,
+      513.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "B29-sensors-24-00240",
+   "block": "b1",
+   "label": "29.",
+   "fields": {
+    "first_author": "Ma",
+    "title": "Shufflenet v2: Practical guidelines for efficient cnn architecture design"
+   },
+   "text": "29. Ma, N.; Zhang, X.; Zheng, H.-T.; Sun, J. Shufflenet v2: Practical guidelines for efficient cnn architecture design. In Proceedings of the European Conference on Computer Vision (ECCV), Munich, Germany, 8–14 September 2018; pp. 116–131.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      516.08,
+      559.34,
+      536.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "B30-sensors-24-00240",
+   "block": "b1",
+   "label": "30.",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "AccDNN: An IP-based DNN generator for FPGAs"
+   },
+   "text": "30. Zhang, X.; Wang, J.; Zhu, C.; Lin, Y.; Xiong, J.; Hwu, W.-m.; Chen, D. AccDNN: An IP-based DNN generator for FPGAs. In Proceedings of the 2018 IEEE 26th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM), Boulder, CO, USA, 29 April–1 May 2018; p. 210.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      539.09,
+      559.28,
+      571.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "B31-sensors-24-00240",
+   "block": "b1",
+   "label": "31.",
+   "fields": {
+    "first_author": "Guan",
+    "title": "FP-DNN: An automated framework for mapping deep neural networks onto FPGAs with RTL-HLS hybrid templates"
+   },
+   "text": "31. Guan, Y.; Liang, H.; Xu, N.; Wang, W.; Shi, S.; Chen, X.; Sun, G.; Zhang, W.; Cong, J. FP-DNN: An automated framework for mapping deep neural networks onto FPGAs with RTL-HLS hybrid templates. In Proceedings of the 2017 IEEE 25th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM), Napa, CA, USA, 30 April–2 June 2017; pp. 152–159.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      573.61,
+      560.4,
+      617.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "B32-sensors-24-00240",
+   "block": "b1",
+   "label": "32.",
+   "fields": {
+    "first_author": "Ahmad",
+    "title": "Towards design space exploration and optimization of fast algorithms for convolutional neural networks (CNNs) on FPGAs"
+   },
+   "text": "32. Ahmad, A.; Pasha, M.A. Towards design space exploration and optimization of fast algorithms for convolutional neural networks (CNNs) on FPGAs. In Proceedings of the 2019 Design, Automation & Test in Europe Conference & Exhibition (DATE), Florence, Italy, 25–29 March 2019; pp. 1106–1111.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      619.64,
+      560.4,
+      651.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "B33-sensors-24-00240",
+   "block": "b1",
+   "label": "33.",
+   "fields": {
+    "first_author": "Liang",
+    "title": "Evaluating fast algorithms for convolutional neural networks on FPGAs",
+    "year": "2019"
+   },
+   "text": "33. Liang, Y.; Lu, L.; Xiao, Q.; Yan, S. Evaluating fast algorithms for convolutional neural networks on FPGAs. IEEE Trans. Comput. -Aided Des. Integr. Circuits Syst. 2019, 39, 857–870. [CrossRef]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      654.16,
+      560.39,
+      674.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "B34-sensors-24-00240",
+   "block": "b1",
+   "label": "34.",
+   "fields": {
+    "first_author": "Bao",
+    "title": "A power-efficient optimizing framework fpga accelerator based on winograd for yolo",
+    "year": "2020"
+   },
+   "text": "34. Bao, C.; Xie, T.; Feng, W.; Chang, L.; Yu, C. A power-efficient optimizing framework fpga accelerator based on winograd for yolo. IEEE Access 2020, 8, 94307–94317. [CrossRef]",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      677.18,
+      560.84,
+      697.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "B35-sensors-24-00240",
+   "block": "b1",
+   "label": "35.",
+   "fields": {
+    "first_author": "Podili",
+    "title": "Fast and efficient implementation of convolutional neural networks on FPGA"
+   },
+   "text": "35. Podili, A.; Zhang, C.; Prasanna, V. Fast and efficient implementation of convolutional neural networks on FPGA. In Proceedings of the 2017 IEEE 28Th International Conference on Application-Specific Systems, Architectures and Processors (ASAP), Seattle, WA, USA, 10–12 July 2017; pp. 11–18.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      700.19,
+      560.4,
+      732.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "B36-sensors-24-00240",
+   "block": "b1",
+   "label": "36.",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Energy-efficient CNN implementation on a deeply pipelined FPGA cluster"
+   },
+   "text": "36. Zhang, C.; Wu, D.; Sun, J.; Sun, G.; Luo, G.; Cong, J. Energy-efficient CNN implementation on a deeply pipelined FPGA cluster. In Proceedings of the 2016 International Symposium on Low Power Electronics and Design, San Francisco, CA, USA, 8–10 August 2016; pp. 326–331.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      35.72,
+      734.71,
+      559.28,
+      766.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "B37-sensors-24-00240",
+   "block": "b1",
+   "label": "37.",
+   "fields": {
+    "first_author": "Qiu",
+    "title": "Going deeper with embedded FPGA platform for convolutional neural network"
+   },
+   "text": "37. Qiu, J.; Wang, J.; Yao, S.; Guo, K.; Li, B.; Zhou, E.; Yu, J.; Tang, T.; Xu, N.; Song, S. Going deeper with embedded FPGA platform for convolutional neural network. In Proceedings of the 2016 ACM/SIGDA International Symposium on Field-Programmable Gate Arrays, Monterey, CA, USA, 21–23 February 2016; pp. 26–35.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      35.72,
+      90.32,
+      559.28,
+      122.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "B38-sensors-24-00240",
+   "block": "b1",
+   "label": "38.",
+   "fields": {
+    "first_author": "Ajili",
+    "title": "Multimodal Neural Network Acceleration on a Hybrid CPU-FPGA Architecture: A Case Study",
+    "year": "2022"
+   },
+   "text": "38. Ajili, M.T.; Hara-Azumi, Y. Multimodal Neural Network Acceleration on a Hybrid CPU-FPGA Architecture: A Case Study. IEEE Access 2022, 10, 9603–9617. [CrossRef]",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      35.72,
+      124.86,
+      559.28,
+      145.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "B39-sensors-24-00240",
+   "block": "b1",
+   "label": "39.",
+   "fields": {
+    "first_author": "Herkle",
+    "title": "Comparison of measurement and readout strategies for RO-PUFs on Xilinx Zynq-7000 SoC FPGAs",
+    "year": "2020"
+   },
+   "text": "39. Herkle, A.; Rossak, P.; Mandry, H.; Becker, J.; Ortmanns, M. Comparison of measurement and readout strategies for RO-PUFs on Xilinx Zynq-7000 SoC FPGAs. In Proceedings of the 2020 IEEE International Symposium on Circuits and Systems (ISCAS), Sevilla, Spain, 12–14 October 2020; IEEE: Piscataway, NJ, USA, 2020; pp. 1–5.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      35.72,
+      147.86,
+      560.4,
+      179.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "B40-sensors-24-00240",
+   "block": "b1",
+   "label": "40.",
+   "fields": {
+    "first_author": "Lammie",
+    "title": "Low-Power and High-Speed Deep FPGA Inference Engines for Weed Classification at the Edge",
+    "year": "2019"
+   },
+   "text": "40. Lammie, C.; Olsen, A.; Carrick, T.; Azghadi, M.R. Low-Power and High-Speed Deep FPGA Inference Engines for Weed Classification at the Edge. IEEE Access 2019, 7, 51171–51184. [CrossRef]",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      35.72,
+      182.38,
+      559.28,
+      202.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "B41-sensors-24-00240",
+   "block": "b1",
+   "label": "41.",
+   "fields": {
+    "first_author": "Medus",
+    "title": "A Novel Systolic Parallel Hardware Architecture for the FPGA Acceleration of Feedforward Neural Networks",
+    "year": "2019"
+   },
+   "text": "41. Medus, L.D.; Iakymchuk, T.; Frances-Villora, J.V.; Bataller-Mompeán, M.; Rosado-Muñoz, A. A Novel Systolic Parallel Hardware Architecture for the FPGA Acceleration of Feedforward Neural Networks. IEEE Access 2019, 7, 76084–76103. [CrossRef]",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      35.72,
+      205.29,
+      559.27,
+      225.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "B42-sensors-24-00240",
+   "block": "b1",
+   "label": "42.",
+   "fields": {
+    "first_author": "Chetlur",
+    "title": "cudnn: Efficient primitives for deep learning",
+    "year": "2014"
+   },
+   "text": "42. Chetlur, S.; Woolley, C.; Vandermersch, P.; Cohen, J.; Tran, J.; Catanzaro, B.; Shelhamer, E. cudnn: Efficient primitives for deep learning. arXiv 2014, arXiv:1410.0759. [CrossRef]",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      35.72,
+      228.41,
+      559.54,
+      248.97
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "B43-sensors-24-00240",
+   "block": "b1",
+   "label": "43.",
+   "fields": {
+    "first_author": "Hu",
+    "title": "Accelerated Design of Convolutional Neural Network based on FPGA",
+    "year": "2021"
+   },
+   "text": "43. Hu, X.; Zhang, P. Accelerated Design of Convolutional Neural Network based on FPGA. Int. Core J. Eng. 2021, 7, 195–201.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      35.72,
+      251.42,
+      536.73,
+      260.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "B44-sensors-24-00240",
+   "block": "b1",
+   "label": "44.",
+   "fields": {
+    "first_author": "Park",
+    "title": "Implementation of a CNN accelerator on an Embedded SoC Platform using SDSoC"
+   },
+   "text": "44. Park, S.-S.; Park, K.-B.; Chung, K.-S. Implementation of a CNN accelerator on an Embedded SoC Platform using SDSoC. In Proceedings of the 2nd International Conference on Digital Signal Processing, Tokyo, Japan, 25–27 February 2018; pp. 161–165.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      35.72,
+      262.93,
+      559.28,
+      283.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "B45-sensors-24-00240",
+   "block": "b1",
+   "label": "45.",
+   "fields": {
+    "first_author": "Bjerge",
+    "title": "A scalable and efficient convolutional neural network accelerator using HLS for a system-on-chip design",
+    "year": "2021"
+   },
+   "text": "45. Bjerge, K.; Schougaard, J.H.; Larsen, D.E. A scalable and efficient convolutional neural network accelerator using HLS for a system-on-chip design. Microprocess. Microsyst. 2021, 87, 104363. [CrossRef]",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      35.72,
+      285.94,
+      559.28,
+      306.5
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       549.61,
+       624.63,
+       554.6,
+       634.57
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      546.23,
+      624.53,
+      557.98,
+      634.57
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       304.47,
+       637.18,
+       309.45,
+       647.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      301.08,
+      637.08,
+      312.83,
+      647.12
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       434.0,
+       637.18,
+       438.98,
+       647.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      430.61,
+      637.08,
+      442.36,
+      647.12
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       468.36,
+       649.73,
+       473.34,
+       659.67
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      464.97,
+      649.63,
+      476.72,
+      659.67
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       200.09,
+       662.28,
+       205.08,
+       672.23
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      196.71,
+      662.18,
+      208.46,
+      672.23
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       274.45,
+       712.5,
+       279.44,
+       722.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      271.2,
+      712.4,
+      279.44,
+      722.44
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       281.88,
+       712.5,
+       286.86,
+       722.44
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      281.88,
+      712.5,
+      286.86,
+      722.44
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       207.08,
+       737.6,
+       212.06,
+       747.54
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      203.76,
+      737.5,
+      215.38,
+      747.54
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       370.35,
+       750.15,
+       375.33,
+       760.1
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      366.99,
+      750.06,
+      378.68,
+      760.1
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       355.67,
+       89.72,
+       365.63,
+       99.66
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      352.42,
+      89.62,
+      368.88,
+      99.66
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       467.07,
+       102.27,
+       477.03,
+       112.21
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      463.69,
+      102.17,
+      480.41,
+      112.21
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[12]",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       426.94,
+       114.82,
+       436.9,
+       124.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      423.61,
+      114.73,
+      440.23,
+      124.77
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       236.8,
+       127.38,
+       246.77,
+       137.32
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      233.54,
+      127.28,
+      250.03,
+      137.32
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       396.1,
+       152.48,
+       406.07,
+       162.43
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      392.85,
+      152.38,
+      409.32,
+      162.43
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       496.71,
+       152.48,
+       506.67,
+       162.43
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      493.45,
+      152.38,
+      509.93,
+      162.43
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       226.43,
+       165.04,
+       236.39,
+       174.98
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      223.17,
+      164.94,
+      239.64,
+      174.98
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       323.25,
+       165.04,
+       333.21,
+       174.98
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      320.0,
+      164.94,
+      336.47,
+      174.98
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       456.65,
+       227.8,
+       466.61,
+       237.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      453.26,
+      227.7,
+      469.99,
+      237.74
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       510.17,
+       227.8,
+       520.14,
+       237.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      506.79,
+      227.7,
+      520.14,
+      237.74
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       522.68,
+       227.8,
+       532.64,
+       237.74
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      522.68,
+      227.8,
+      532.64,
+      237.74
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       195.3,
+       240.35,
+       205.26,
+       250.3
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      191.98,
+      240.26,
+      208.59,
+      250.3
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       304.66,
+       290.57,
+       314.63,
+       300.51
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      301.39,
+      290.47,
+      317.89,
+      300.51
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       390.12,
+       303.12,
+       400.08,
+       313.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      386.86,
+      303.02,
+      403.35,
+      313.06
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       546.06,
+       328.22,
+       556.02,
+       338.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      542.81,
+      328.13,
+      559.28,
+      338.17
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       352.14,
+       215.55,
+       362.1,
+       225.49
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      348.84,
+      215.45,
+      365.39,
+      225.49
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       360.02,
+       315.97,
+       369.99,
+       325.91
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      356.64,
+      315.87,
+      373.37,
+      325.91
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       340.06,
+       366.18,
+       350.02,
+       376.13
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      336.68,
+      366.08,
+      353.4,
+      376.13
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       322.89,
+       416.39,
+       332.85,
+       426.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      319.63,
+      416.3,
+      336.1,
+      426.34
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       545.99,
+       428.95,
+       555.95,
+       438.89
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      542.67,
+      428.85,
+      559.28,
+      438.89
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[30]",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       430.11,
+       466.61,
+       440.07,
+       476.55
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      426.74,
+      466.51,
+      443.45,
+      476.55
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[31]",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       496.27,
+       466.61,
+       506.23,
+       476.55
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      492.89,
+      466.51,
+      509.6,
+      476.55
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[32]",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       300.88,
+       491.71,
+       310.84,
+       501.66
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      297.62,
+      491.61,
+      314.09,
+      501.66
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "[33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       324.9,
+       529.37,
+       334.86,
+       539.31
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      321.57,
+      529.27,
+      334.86,
+      539.31
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "34",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       337.36,
+       529.37,
+       347.32,
+       539.31
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      337.36,
+      529.37,
+      347.32,
+      539.31
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[35]",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       260.4,
+       541.92,
+       270.36,
+       551.87
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      257.11,
+      541.83,
+      273.64,
+      551.87
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[36]",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       402.08,
+       592.14,
+       412.05,
+       602.08
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      398.7,
+      592.04,
+      415.43,
+      602.08
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "[37]",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       241.49,
+       328.46,
+       251.45,
+       338.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      238.11,
+      328.36,
+      254.83,
+      338.4
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[38]",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       437.15,
+       391.52,
+       447.11,
+       401.47
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      433.77,
+      391.42,
+      450.49,
+      401.47
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[39]",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       234.45,
+       551.31,
+       244.41,
+       561.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      231.19,
+      551.21,
+      247.67,
+      561.25
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[40",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       532.63,
+       177.59,
+       542.59,
+       187.53
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      529.24,
+      177.49,
+      542.59,
+      187.53
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "41",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       545.13,
+       177.59,
+       555.09,
+       187.53
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      545.13,
+      177.59,
+      555.09,
+      187.53
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[42]",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       268.66,
+       452.62,
+       278.63,
+       462.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      265.41,
+      452.52,
+      281.88,
+      462.56
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "[42]",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       267.94,
+       618.32,
+       276.9,
+       627.27
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      264.95,
+      618.23,
+      279.89,
+      627.27
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  }
+ ],
+ "outline": [
+  {
+   "title": "1. Introduction",
+   "level": 1,
+   "page": 0,
+   "y": 583.94,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      166.39,
+      583.94,
+      234.51,
+      593.76
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2. Related Work",
+   "level": 1,
+   "page": 2,
+   "y": 174.86,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      166.39,
+      174.86,
+      239.03,
+      184.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3. Methodology",
+   "level": 1,
+   "page": 3,
+   "y": 25.6,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      169.32,
+      25.6,
+      239.53,
+      35.6
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.1. Optimization of the LeNet-5 Model",
+   "level": 2,
+   "page": 3,
+   "y": 41.19,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      169.32,
+      41.19,
+      325.79,
+      51.13
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.2. Convolution Calculation",
+   "level": 2,
+   "page": 4,
+   "y": 219.37,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      166.39,
+      219.37,
+      283.96,
+      229.27
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.3. Image Enhancement Algorithms",
+   "level": 2,
+   "page": 4,
+   "y": 462.08,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      166.39,
+      462.08,
+      314.68,
+      472.13
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.4. CNN Accelerator Strategy",
+   "level": 2,
+   "page": 5,
+   "y": 300.2,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      166.39,
+      300.2,
+      291.6,
+      310.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.4.1. Loop Unrolling",
+   "level": 3,
+   "page": 5,
+   "y": 375.88,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      166.39,
+      375.88,
+      260.12,
+      385.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.4.2. Pipeline Design",
+   "level": 3,
+   "page": 6,
+   "y": -1.02,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      183.52,
+      -1.02,
+      268.75,
+      8.13
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3.4.3. Adder Tree",
+   "level": 3,
+   "page": 6,
+   "y": 401.8,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      183.52,
+      401.8,
+      251.48,
+      410.97
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4. Accelerator Implementation",
+   "level": 1,
+   "page": 7,
+   "y": 89.68,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      166.39,
+      89.68,
+      304.52,
+      99.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4.1. Hardware Accelerator Architecture",
+   "level": 2,
+   "page": 7,
+   "y": 103.0,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      166.39,
+      103.0,
+      325.74,
+      112.9
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4.2. UNROLL Accelerator",
+   "level": 2,
+   "page": 7,
+   "y": 547.34,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      166.39,
+      547.34,
+      273.63,
+      557.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4.3. PIPELINE Accelerator",
+   "level": 2,
+   "page": 8,
+   "y": 694.62,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      156.19,
+      694.62,
+      266.17,
+      704.76
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4.4. Fixed-Point Parameters",
+   "level": 2,
+   "page": 9,
+   "y": 497.94,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      166.39,
+      497.94,
+      279.9,
+      507.85
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "5. Experimental Evaluation",
+   "level": 1,
+   "page": 11,
+   "y": 101.71,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      172.05,
+      101.71,
+      294.69,
+      111.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "6. Conclusions",
+   "level": 1,
+   "page": 12,
+   "y": 645.79,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      166.39,
+      645.79,
+      233.39,
+      655.61
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Institutional Review Board Statement",
+   "level": 1,
+   "page": 13,
+   "y": 390.59,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      166.39,
+      390.59,
+      321.04,
+      399.43
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Informed Consent Statement",
+   "level": 1,
+   "page": 13,
+   "y": 408.29,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      166.39,
+      408.29,
+      284.94,
+      417.13
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 13,
+   "y": 465.37,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.72,
+      465.37,
+      85.52,
+      475.19
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

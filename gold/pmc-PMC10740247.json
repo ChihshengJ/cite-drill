@@ -1,0 +1,3398 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10740247",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "104b9fad4aaeb87a27eb7f894327236ad4cb8c146b4d9178a528538ada51fb94",
+   "pdf": "f896271be384b0e132390f47034b6d7cd7cea5b4a638113bc45e494f2580e8b1"
+  }
+ },
+ "metadata": {
+  "title": "PWSC: a novel clustering method based on polynomial weight-adjusted sparse clustering for sparse biomedical data and its application in cancer subtyping",
+  "authors": [
+   "Xiaomeng Zhang",
+   "Hongtao Zhang",
+   "Zhihao Wang",
+   "Xiaofei Ma",
+   "Jiancheng Luo",
+   "Yingying Zhu"
+  ],
+  "doi": "10.1186/s12859-023-05595-4",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "BMC Bioinformatics"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      144.74,
+      477.57,
+      720.23
+     ]
+    },
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      87.59,
+      477.48,
+      240.08
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Xu",
+    "title": "Clustering algorithms in biomedical research: a review",
+    "year": "2010"
+   },
+   "text": "1. Xu R, Wunsch DC. Clustering algorithms in biomedical research: a review. IEEE Rev Biomed Eng. 2010;3:120–54.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      144.74,
+      460.44,
+      153.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {},
+   "text": "2. Segal E, Koller D. Probabilistic hierarchical clustering for biological data. In: Proceedings of the sixth annual inter\u0002national conference on Computational biology. Washington: Association for Computing Machinery; 2002, pp. 273–280.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      153.74,
+      464.62,
+      180.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Hanage",
+    "title": "Sequences, sequence clusters and bacterial species",
+    "year": "2006"
+   },
+   "text": "3. Hanage WP, Fraser C, Spratt BG. Sequences, sequence clusters and bacterial species. Philos Trans R Soc Lond B Biol Sci. 2006;361(1475):1917–27.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      180.74,
+      469.77,
+      198.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Nascimento",
+    "title": "Investigation of a new GRASP-based clustering algorithm applied to biological data",
+    "year": "2010"
+   },
+   "text": "4. Nascimento MCV, Toledo FMB, de Carvalho ACPLF. Investigation of a new GRASP-based clustering algorithm applied to biological data. Comput Oper Res. 2010;37(8):1381–8.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      198.74,
+      477.52,
+      216.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Wei",
+    "title": "A novel hierarchical clustering algorithm for gene sequences",
+    "year": "2012"
+   },
+   "text": "5. Wei D, et al. A novel hierarchical clustering algorithm for gene sequences. BMC Bioinform. 2012;13(1):174.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      216.74,
+      444.45,
+      225.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Huang",
+    "title": "Enhanced clustering of biomedical documents using ensemble non-negative matrix factorization",
+    "year": "2011"
+   },
+   "text": "6. Huang X, et al. Enhanced clustering of biomedical documents using ensemble non-negative matrix factorization. Inf Sci. 2011;181(11):2293–302.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      225.74,
+      468.84,
+      243.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Yin",
+    "title": "Nutritional features-based clustering analysis as a feasible approach for early identification of malnutrition in patients with cancer",
+    "year": "2021"
+   },
+   "text": "7. Yin L, et al. Nutritional features-based clustering analysis as a feasible approach for early identification of malnutri\u0002tion in patients with cancer. Eur J Clin Nutr. 2021;75(8):1291–301.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      243.74,
+      469.37,
+      261.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Xu",
+    "title": "A comprehensive survey of clustering algorithms",
+    "year": "2015"
+   },
+   "text": "8. Xu D, Tian Y. A comprehensive survey of clustering algorithms. Ann Data Sci. 2015;2(2):165–93.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      261.74,
+      411.45,
+      270.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Xu",
+    "title": "Survey of clustering algorithms",
+    "year": "2005"
+   },
+   "text": "9. Xu R, Wunsch D. Survey of clustering algorithms. IEEE Trans Neural Networks. 2005;16(3):645–78.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      270.74,
+      416.69,
+      279.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Hartigan",
+    "title": "Algorithm AS 136: a K-means clustering algorithm",
+    "year": "1979"
+   },
+   "text": "10. Hartigan JA, Wong MA. Algorithm AS 136: a K-means clustering algorithm. J R Stat Soc Ser C Appl Stat. 1979;28(1):100–8.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      279.74,
+      435.1,
+      297.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Likas",
+    "title": "The global k-means clustering algorithm",
+    "year": "2003"
+   },
+   "text": "11. Likas A, Vlassis N, Verbeek JJ. The global k-means clustering algorithm. Pattern Recognit. 2003;36(2):451–61.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      297.74,
+      449.2,
+      306.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Murtagh",
+    "title": "Algorithms for hierarchical clustering: an overview",
+    "year": "2012"
+   },
+   "text": "12. Murtagh F, Contreras P. Algorithms for hierarchical clustering: an overview. Wiley Interdiscipl Rev Data Min Knowl Discov. 2012;2(1):86–97.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      306.74,
+      466.36,
+      324.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Rani",
+    "title": "A study of hierarchical clustering algorithm",
+    "year": "2013"
+   },
+   "text": "13. Rani Y, Rohil H. A study of hierarchical clustering algorithm. Int J Inf Comput Technol. 2013;2:113.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      324.74,
+      417.38,
+      333.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "label": "14.",
+   "fields": {
+    "first_author": "Nicholls",
+    "title": "Comparison of sparse biclustering algorithms for gene expression datasets",
+    "year": "2021"
+   },
+   "text": "14. Nicholls K, Wallace C. Comparison of sparse biclustering algorithms for gene expression datasets. Brief Bioinform. 2021;22(6):bbab140.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      333.74,
+      466.85,
+      351.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "label": "15.",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Multi-cancer samples clustering via graph regularized low-rank representation method under sparse and symmetric constraints",
+    "year": "2019"
+   },
+   "text": "15. Wang J, et al. Multi-cancer samples clustering via graph regularized low-rank representation method under sparse and symmetric constraints. BMC Bioinform. 2019;20(Suppl 22):718.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      351.74,
+      471.13,
+      369.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Zitnik",
+    "title": "Machine learning for integrating data in biology and medicine: Principles, practice, and opportunities",
+    "year": "2019"
+   },
+   "text": "16. Zitnik M, et al. Machine learning for integrating data in biology and medicine: Principles, practice, and opportunities. Inf Fusion. 2019;50:71–91.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      369.74,
+      477.47,
+      387.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "label": "17.",
+   "fields": {
+    "first_author": "Abdulrauf Sharifai",
+    "title": "Feature selection for high-dimensional and imbalanced biomedical data based on robust correlation based redundancy and binary grasshopper optimization algorithm",
+    "year": "2020"
+   },
+   "text": "17. Abdulrauf Sharifai G, Zainol Z. Feature selection for high-dimensional and imbalanced biomedical data based on robust correlation based redundancy and binary grasshopper optimization algorithm. Genes (Basel). 2020;11(7):717.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      387.74,
+      476.8,
+      405.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Pes",
+    "title": "Learning from high-dimensional biomedical datasets: the issue of class imbalance",
+    "year": "2020"
+   },
+   "text": "18. Pes B. Learning from high-dimensional biomedical datasets: the issue of class imbalance. IEEE Access. 2020;8:13527–40.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      405.74,
+      432.53,
+      423.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "label": "19.",
+   "fields": {
+    "first_author": "Kuss",
+    "title": "Global goodness-of-fit tests in logistic regression with sparse data",
+    "year": "2002"
+   },
+   "text": "19. Kuss O. Global goodness-of-fit tests in logistic regression with sparse data. Stat Med. 2002;21(24):3789–801.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      423.74,
+      449.77,
+      432.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Monti",
+    "title": "Consensus clustering: a resampling-based method for class discovery and visualization of gene expression microarray data",
+    "year": "2003"
+   },
+   "text": "20. Monti S, et al. Consensus clustering: a resampling-based method for class discovery and visualization of gene expression microarray data. Mach Learn. 2003;52:91–118.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      432.74,
+      456.46,
+      450.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Senbabaoglu",
+    "title": "Critical limitations of consensus clustering in class discovery",
+    "year": "2014"
+   },
+   "text": "21. Senbabaoglu Y, Michailidis G, Li JZ. Critical limitations of consensus clustering in class discovery. Sci Rep. 2014;4:6207.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      450.74,
+      440.33,
+      468.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "label": "22.",
+   "fields": {
+    "first_author": "Cheng",
+    "title": "Genomic and transcriptomic profiling indicates the prognosis significance of mutational signature for TMB-high subtype in Chinese patients with gastric cancer",
+    "year": "2022"
+   },
+   "text": "22. Cheng Y, et al. Genomic and transcriptomic profiling indicates the prognosis significance of mutational signature for TMB-high subtype in Chinese patients with gastric cancer. J Adv Res. 2022;51:121–34.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      468.74,
+      477.13,
+      486.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "label": "23.",
+   "fields": {},
+   "text": "23. Jenssen R, et al. Clustering using Renyi’s entropy. In: Proceedings of the international joint conference on neural networks, 2003. 2003.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      486.74,
+      463.09,
+      504.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "label": "24.",
+   "fields": {
+    "first_author": "Larson",
+    "title": "Introduction to information retrieval",
+    "year": "2010"
+   },
+   "text": "24. Larson RR. Introduction to information retrieval. J Am Soc Inf Sci Technol. 2010;61(4):852–3.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      504.74,
+      401.62,
+      513.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "label": "25.",
+   "fields": {},
+   "text": "25. Li T, Ma S, Ogihara M, Entropy-based criterion in categorical clustering. In: Proceedings of the twenty-first interna\u0002tional conference on Machine learning. Banff: Association for Computing Machinery; 2004, p. 68.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      513.74,
+      468.32,
+      531.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "label": "26.",
+   "fields": {
+    "first_author": "Wehrl",
+    "title": "General properties of entropy",
+    "year": "1978"
+   },
+   "text": "26. Wehrl A. General properties of entropy. Rev Mod Phys. 1978;50(2):221–60.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      531.74,
+      350.45,
+      540.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "label": "27.",
+   "fields": {},
+   "text": "27. Nigam K, Lafferty J, McCallum A. Using maximum entropy for text classification. In: IJCAI-99 workshop on machine learning for information filtering. Stockholom, Sweden; 1999.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      540.74,
+      471.16,
+      558.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "label": "28.",
+   "fields": {},
+   "text": "28. Osborne, M. Using maximum entropy for sentence extraction. In: Proceedings of the ACL-02 workshop on auto\u0002matic summarization. 2002.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      558.74,
+      464.38,
+      576.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "label": "29.",
+   "fields": {},
+   "text": "29. Cuzzolin, F. Generalised max entropy classifiers. In: Belief functions: theory and applications: 5th international confer\u0002ence, BELIEF 2018, Compiègne, France, September 17–21, 2018, proceedings 5. Springer; 2018.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      576.74,
+      477.57,
+      594.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "label": "30.",
+   "fields": {
+    "first_author": "Ali",
+    "title": "A comprehensive 3-phase framework for determining the customer’s product usage in a food supply chain",
+    "year": "2023"
+   },
+   "text": "30. Ali MFBM, et al. A comprehensive 3-phase framework for determining the customer’s product usage in a food sup\u0002ply chain. Mathematics. 2023;11(5):1085.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      594.74,
+      473.16,
+      612.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "CR31",
+   "block": "b1",
+   "label": "31.",
+   "fields": {},
+   "text": "31. Łukasik S, et al. Clustering using flower pollination algorithm and Calinski–Harabasz index. In: 2016 IEEE congress on evolutionary computation (CEC). 2016.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      612.74,
+      475.93,
+      630.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "CR32",
+   "block": "b1",
+   "label": "32.",
+   "fields": {
+    "first_author": "Maulik",
+    "title": "Performance evaluation of some clustering algorithms and validity indices",
+    "year": "2002"
+   },
+   "text": "32. Maulik U, Bandyopadhyay S. Performance evaluation of some clustering algorithms and validity indices. IEEE Trans Pattern Anal Mach Intell. 2002;24(12):1650–4.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      630.74,
+      470.19,
+      648.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "CR33",
+   "block": "b1",
+   "label": "33.",
+   "fields": {
+    "first_author": "Wang",
+    "title": "An improved index for clustering validation based on Silhouette index and Calinski–Harabasz index",
+    "year": "2019"
+   },
+   "text": "33. Wang X, Xu Y. An improved index for clustering validation based on Silhouette index and Calinski–Harabasz index. IOP Conf Ser Mater Sci Eng. 2019;569(5):052024.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      648.74,
+      470.57,
+      666.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "CR34",
+   "block": "b1",
+   "label": "34.",
+   "fields": {
+    "first_author": "Caliński",
+    "title": "A dendrite method for cluster analysis",
+    "year": "1974"
+   },
+   "text": "34. Caliński T, Harabasz J. A dendrite method for cluster analysis. Commun Stat Theory Methods. 1974;3(1):1–27.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      666.74,
+      452.42,
+      675.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "CR35",
+   "block": "b1",
+   "label": "35.",
+   "fields": {},
+   "text": "35. McKnight, P.E. and J. Najab, Mann‐Whitney U test. In: The Corsini encyclopedia of psychology. 2010, p. 1.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      663.11,
+      439.93,
+      686.29
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "CR36",
+   "block": "b1",
+   "label": "36.",
+   "fields": {
+    "first_author": "Nachar",
+    "title": "The Mann–Whitney U: a test for assessing whether two independent samples come from the same distribution",
+    "year": "2008"
+   },
+   "text": "36. Nachar N. The Mann–Whitney U: a test for assessing whether two independent samples come from the same distribution. Tutor Quant Methods Psychol. 2008;4(1):13–20.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      684.74,
+      457.45,
+      702.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "CR37",
+   "block": "b1",
+   "label": "37.",
+   "fields": {
+    "first_author": "Ünlü",
+    "title": "Estimating the number of clusters in a dataset via consensus clustering",
+    "year": "2019"
+   },
+   "text": "37. Ünlü R, Xanthopoulos P. Estimating the number of clusters in a dataset via consensus clustering. Expert Syst Appl. 2019;125:33–9.",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      118.64,
+      702.74,
+      468.74,
+      720.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "CR38",
+   "block": "b1",
+   "label": "38.",
+   "fields": {
+    "first_author": "Yu",
+    "title": "Overexpression of ErbB2 in cancer and ErbB2-targeting strategies",
+    "year": "2000"
+   },
+   "text": "38. Yu D, Hung M-C. Overexpression of ErbB2 in cancer and ErbB2-targeting strategies. Oncogene. 2000;19(53):6115–21.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      87.59,
+      477.48,
+      96.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "CR39",
+   "block": "b1",
+   "label": "39.",
+   "fields": {
+    "first_author": "Walker",
+    "title": "Virtually 100% of melanoma cell lines harbor alterations at the DNA level within CDKN2A, CDKN2B, or one of their downstream targets",
+    "year": "1998"
+   },
+   "text": "39. Walker GJ, et al. Virtually 100% of melanoma cell lines harbor alterations at the DNA level within CDKN2A, CDKN2B, or one of their downstream targets. Genes Chromosomes Cancer. 1998;22(2):157–63.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      96.59,
+      472.12,
+      114.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "CR40",
+   "block": "b1",
+   "label": "40.",
+   "fields": {
+    "first_author": "Liu",
+    "title": "Targeting the untargetable KRAS in cancer therapy",
+    "year": "2019"
+   },
+   "text": "40. Liu P, Wang Y, Li X. Targeting the untargetable KRAS in cancer therapy. Acta Pharm Sin B. 2019;9(5):871–9.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      114.59,
+      442.03,
+      123.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "CR41",
+   "block": "b1",
+   "label": "41.",
+   "fields": {
+    "first_author": "Tahara",
+    "title": "Genetic pathways of two types of gastric cancer",
+    "year": "2004"
+   },
+   "text": "41. Tahara E. Genetic pathways of two types of gastric cancer. IARC Sci Publ. 2004;157:327–49.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      123.59,
+      399.5,
+      132.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "CR42",
+   "block": "b1",
+   "label": "42.",
+   "fields": {
+    "first_author": "Qu",
+    "title": "Gene methylation in gastric cancer",
+    "year": "2013"
+   },
+   "text": "42. Qu Y, Dang S, Hou P. Gene methylation in gastric cancer. Clin Chim Acta. 2013;424:53–65.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      132.59,
+      395.31,
+      141.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "CR43",
+   "block": "b1",
+   "label": "43.",
+   "fields": {
+    "first_author": "Petrovchich",
+    "title": "Genetic predisposition to gastric cancer",
+    "year": "2016"
+   },
+   "text": "43. Petrovchich I, Ford JM. Genetic predisposition to gastric cancer. Semin Oncol. 2016;43(5):554–9.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      141.59,
+      414.92,
+      150.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "CR44",
+   "block": "b1",
+   "label": "44.",
+   "fields": {
+    "first_author": "McLean",
+    "title": "Genetics of gastric cancer",
+    "year": "2014"
+   },
+   "text": "44. McLean MH, El-Omar EM. Genetics of gastric cancer. Nat Rev Gastroenterol Hepatol. 2014;11(11):664–74.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      150.59,
+      441.56,
+      159.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "CR45",
+   "block": "b1",
+   "label": "45.",
+   "fields": {
+    "first_author": "Lynch",
+    "title": "Gastric cancer: new genetic developments",
+    "year": "2005"
+   },
+   "text": "45. Lynch HT, et al. Gastric cancer: new genetic developments. J Surg Oncol. 2005;90(3):114–33.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      159.59,
+      404.75,
+      168.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "CR46",
+   "block": "b1",
+   "label": "46.",
+   "fields": {
+    "first_author": "Steinbach",
+    "title": "The challenges of clustering high dimensional data",
+    "year": "2004"
+   },
+   "text": "46. Steinbach M, Ertöz L, Kumar V. The challenges of clustering high dimensional data. In: Wille LT, editor. New directions in statistical physics: econophysics, bioinformatics, and pattern recognition. Berlin: Springer; 2004. p. 273–309.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      168.59,
+      477.07,
+      186.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "CR47",
+   "block": "b1",
+   "label": "47.",
+   "fields": {
+    "first_author": "Song",
+    "title": "Robustness learning via inference-softmax cross entropy in misaligned distribution of image",
+    "year": "2022"
+   },
+   "text": "47. Song B, et al. Robustness learning via inference-softmax cross entropy in misaligned distribution of image. Math\u0002ematics. 2022;10(19):3716.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      186.59,
+      466.97,
+      204.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "CR48",
+   "block": "b1",
+   "label": "48.",
+   "fields": {
+    "first_author": "Duan",
+    "title": "Multi-category classification by soft-max combination of binary classifiers",
+    "year": "2003"
+   },
+   "text": "48. Duan K, et al. Multi-category classification by soft-max combination of binary classifiers. Multiple Classif Syst. 2003;2709:125–34.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      204.59,
+      453.32,
+      222.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "CR49",
+   "block": "b1",
+   "label": "49.",
+   "fields": {
+    "first_author": "Lyman",
+    "title": "Impact of a 21-gene RT-PCR assay on treatment decisions in early-stage breast cancer",
+    "year": "2007"
+   },
+   "text": "49. Lyman GH, et al. Impact of a 21-gene RT-PCR assay on treatment decisions in early-stage breast cancer. Cancer. 2007;109(6):1011–8.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      118.64,
+      222.59,
+      461.04,
+      240.08
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       391.81,
+       200.92,
+       396.72,
+       215.46
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      388.56,
+      200.92,
+      399.96,
+      215.46
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2–5]",
+   "core": {
+    "text": "2–5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       120.88,
+       243.37,
+       136.75,
+       257.91
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      117.64,
+      243.37,
+      139.99,
+      257.91
+     ]
+    }
+   ],
+   "targets": [
+    "r2",
+    "r3",
+    "r4",
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       139.87,
+       271.67,
+       144.79,
+       286.21
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      136.63,
+      271.67,
+      148.04,
+      286.21
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       174.89,
+       299.97,
+       179.81,
+       314.51
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      171.64,
+      299.97,
+      183.05,
+      314.51
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[8",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       226.64,
+       328.27,
+       231.56,
+       342.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      223.1,
+      328.27,
+      231.56,
+      342.81
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       239.07,
+       328.27,
+       243.99,
+       342.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      239.07,
+      328.27,
+      243.99,
+      342.81
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       165.99,
+       356.58,
+       176.17,
+       371.11
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      162.45,
+      356.58,
+      176.17,
+      371.11
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       184.02,
+       356.58,
+       194.21,
+       371.11
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      184.02,
+      356.58,
+      194.21,
+      371.11
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       382.88,
+       370.73,
+       393.06,
+       385.26
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      379.34,
+      370.73,
+      393.06,
+      385.26
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       400.27,
+       370.73,
+       410.45,
+       385.26
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      400.27,
+      370.73,
+      410.45,
+      385.26
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       281.08,
+       427.32,
+       291.26,
+       441.86
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      277.54,
+      427.32,
+      294.8,
+      441.86
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       231.37,
+       469.77,
+       241.55,
+       484.31
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      227.83,
+      469.77,
+      245.09,
+      484.31
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       182.95,
+       512.22,
+       192.78,
+       526.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      179.75,
+      512.22,
+      195.98,
+      526.76
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       229.51,
+       554.68,
+       239.35,
+       569.21
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      226.32,
+      554.68,
+      239.35,
+      569.21
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       243.82,
+       554.68,
+       253.66,
+       569.21
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      243.82,
+      554.68,
+      253.66,
+      569.21
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       139.18,
+       568.82,
+       149.02,
+       583.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      135.98,
+      568.82,
+      152.21,
+      583.36
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       155.02,
+       212.03,
+       164.86,
+       226.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      151.83,
+      212.03,
+      164.86,
+      226.56
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       169.4,
+       212.03,
+       179.24,
+       226.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      169.4,
+      212.03,
+      179.24,
+      226.56
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       342.54,
+       565.16,
+       352.51,
+       579.7
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      339.21,
+      565.16,
+      352.51,
+      579.7
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       358.4,
+       565.16,
+       368.38,
+       579.7
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      358.4,
+      565.16,
+      368.38,
+      579.7
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       150.76,
+       412.75,
+       160.6,
+       427.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      147.57,
+      412.75,
+      163.79,
+      427.29
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       120.83,
+       652.0,
+       130.67,
+       666.54
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      117.64,
+      652.0,
+      133.87,
+      666.54
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[23–26]",
+   "core": {
+    "text": "23–26",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       253.55,
+       288.92,
+       279.73,
+       303.46
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      250.22,
+      288.92,
+      283.06,
+      303.46
+     ]
+    }
+   ],
+   "targets": [
+    "r23",
+    "r24",
+    "r25",
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       199.0,
+       317.23,
+       208.98,
+       331.76
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      195.67,
+      317.23,
+      212.31,
+      331.76
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       198.24,
+       359.68,
+       208.22,
+       374.21
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      194.91,
+      359.68,
+      208.22,
+      374.21
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       214.46,
+       359.68,
+       224.44,
+       374.21
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      214.46,
+      359.68,
+      224.44,
+      374.21
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       206.43,
+       444.58,
+       216.41,
+       459.11
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      203.1,
+      444.58,
+      219.74,
+      459.11
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       120.97,
+       472.87,
+       130.94,
+       487.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      117.64,
+      472.87,
+      134.28,
+      487.41
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[30–33]",
+   "core": {
+    "text": "30–33",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       436.33,
+       591.4,
+       462.51,
+       605.93
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      432.99,
+      591.4,
+      465.84,
+      605.93
+     ]
+    }
+   ],
+   "targets": [
+    "r30",
+    "r31",
+    "r32",
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[34]",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       120.97,
+       100.63,
+       130.95,
+       115.16
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      100.63,
+      134.28,
+      115.16
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[34]",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       365.57,
+       143.08,
+       375.41,
+       157.61
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      362.38,
+      143.08,
+      378.61,
+      157.61
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       347.29,
+       652.18,
+       357.13,
+       666.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      344.09,
+      652.18,
+      357.13,
+      666.72
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "36",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       361.66,
+       652.18,
+       371.5,
+       666.72
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      361.66,
+      652.18,
+      371.5,
+      666.72
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "[35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       304.51,
+       114.78,
+       314.35,
+       129.31
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      301.32,
+      114.78,
+      314.35,
+      129.31
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "36",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       318.89,
+       114.78,
+       328.73,
+       129.31
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      318.89,
+      114.78,
+      328.73,
+      129.31
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[37]",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       432.13,
+       209.62,
+       441.97,
+       224.15
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      428.93,
+      209.62,
+      445.16,
+      224.15
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       398.14,
+       294.52,
+       407.98,
+       309.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      394.95,
+      294.52,
+      411.18,
+      309.05
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[38–40]",
+   "core": {
+    "text": "38–40",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       221.0,
+       520.92,
+       246.6,
+       535.46
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      217.8,
+      520.92,
+      249.8,
+      535.46
+     ]
+    }
+   ],
+   "targets": [
+    "r38",
+    "r39",
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[41– 45]",
+   "core": {
+    "text": "41– 45",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       461.86,
+       591.66,
+       477.63,
+       606.2
+      ]
+     },
+     {
+      "page": 9,
+      "box": [
+       117.64,
+       605.81,
+       127.48,
+       620.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      458.66,
+      591.66,
+      477.63,
+      606.2
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      117.64,
+      605.81,
+      130.67,
+      620.35
+     ]
+    }
+   ],
+   "targets": [
+    "r41",
+    "r42",
+    "r43",
+    "r44",
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[46]",
+   "core": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       441.5,
+       318.25,
+       451.34,
+       332.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      438.3,
+      318.25,
+      454.53,
+      332.78
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "[47",
+   "core": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       429.72,
+       530.5,
+       439.56,
+       545.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      426.52,
+      530.5,
+      439.56,
+      545.04
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "48",
+   "core": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       445.51,
+       530.5,
+       455.35,
+       545.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      445.51,
+      530.5,
+      455.35,
+      545.04
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "[49]",
+   "core": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       324.59,
+       185.53,
+       334.43,
+       200.07
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      321.4,
+      185.53,
+      337.62,
+      200.07
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 171.75,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      117.64,
+      171.75,
+      175.7,
+      184.51
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methods",
+   "level": 1,
+   "page": 2,
+   "y": 168.7,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      117.64,
+      168.7,
+      158.22,
+      181.46
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Polynomial weight-adjusted sparse clustering",
+   "level": 2,
+   "page": 2,
+   "y": 184.09,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      117.64,
+      184.09,
+      298.77,
+      195.34
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Consensus clustering",
+   "level": 2,
+   "page": 3,
+   "y": 537.23,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      117.64,
+      537.23,
+      201.66,
+      548.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Determination of optimal classification",
+   "level": 2,
+   "page": 4,
+   "y": 356.52,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      117.64,
+      356.52,
+      271.89,
+      367.76
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acquisition of two testing datasets",
+   "level": 2,
+   "page": 4,
+   "y": 567.12,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      117.64,
+      567.12,
+      254.97,
+      578.36
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Gene mutation data for gastric cancer",
+   "level": 3,
+   "page": 4,
+   "y": 581.62,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      117.64,
+      581.62,
+      262.58,
+      592.86
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Gut microbial data for colon cancer",
+   "level": 3,
+   "page": 5,
+   "y": 86.54,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      117.64,
+      86.54,
+      252.46,
+      97.78
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Assessing coefficients",
+   "level": 2,
+   "page": 5,
+   "y": 246.49,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      117.64,
+      246.49,
+      203.76,
+      257.73
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Entropy",
+   "level": 3,
+   "page": 5,
+   "y": 260.99,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      117.64,
+      260.99,
+      148.03,
+      272.23
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Calinski–Harabasz index",
+   "level": 3,
+   "page": 5,
+   "y": 563.47,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      117.64,
+      563.47,
+      212.34,
+      574.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Implementation",
+   "level": 2,
+   "page": 6,
+   "y": 369.62,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      369.62,
+      182.07,
+      380.86
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Result",
+   "level": 1,
+   "page": 6,
+   "y": 557.92,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      557.92,
+      146.27,
+      570.68
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Framework of PWSC",
+   "level": 2,
+   "page": 6,
+   "y": 573.32,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      117.64,
+      573.32,
+      197.61,
+      584.56
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Subtyping application on tumor mutational data",
+   "level": 2,
+   "page": 7,
+   "y": 548.95,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      117.64,
+      548.95,
+      310.66,
+      560.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Clustering results and assessing coefficients",
+   "level": 3,
+   "page": 7,
+   "y": 563.45,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      117.64,
+      563.45,
+      283.5,
+      574.69
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Best clustering results",
+   "level": 3,
+   "page": 9,
+   "y": 153.38,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      117.64,
+      153.38,
+      200.35,
+      164.62
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Subtyping application on tumor microbial data",
+   "level": 2,
+   "page": 9,
+   "y": 672.37,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      117.64,
+      672.37,
+      304.15,
+      683.61
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Online web service",
+   "level": 2,
+   "page": 12,
+   "y": 228.34,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      117.64,
+      228.34,
+      192.73,
+      239.59
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 13,
+   "y": 190.02,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      117.64,
+      190.02,
+      166.53,
+      202.78
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusions",
+   "level": 1,
+   "page": 14,
+   "y": 366.8,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      117.64,
+      366.8,
+      172.77,
+      379.56
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 14,
+   "y": 497.9,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      117.64,
+      497.9,
+      182.23,
+      507.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 14,
+   "y": 530.9,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      117.64,
+      530.9,
+      185.81,
+      540.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Funding",
+   "level": 1,
+   "page": 14,
+   "y": 572.9,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      117.64,
+      572.9,
+      144.65,
+      582.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Availability of data and materials",
+   "level": 1,
+   "page": 14,
+   "y": 596.9,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      117.64,
+      596.9,
+      223.92,
+      606.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Declarations",
+   "level": 1,
+   "page": 14,
+   "y": 641.54,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      117.64,
+      641.54,
+      167.52,
+      652.79
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Ethics approval and consent to participate",
+   "level": 1,
+   "page": 14,
+   "y": 658.2,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      117.64,
+      658.2,
+      253.89,
+      667.36
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Consent for publication",
+   "level": 1,
+   "page": 14,
+   "y": 682.2,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      117.64,
+      682.2,
+      193.74,
+      691.36
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing interests",
+   "level": 1,
+   "page": 14,
+   "y": 706.2,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      117.64,
+      706.2,
+      183.46,
+      715.36
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 15,
+   "y": 135.07,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      117.64,
+      135.07,
+      153.04,
+      144.23
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

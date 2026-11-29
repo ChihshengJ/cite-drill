@@ -1,0 +1,4446 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10754495",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "a01396080fe6c9aa1a8c3d36083086a71d251f5e1da745a7722b9e69e22d9293",
+   "pdf": "484ebce3f03fd35e9e786b7cbff8a2eed60ccaf2ce9f98a3d3452e7b63eda2a8"
+  }
+ },
+ "metadata": {
+  "title": "Non-invasive real-time genomic monitoring of the critically endangered kākāpō",
+  "authors": [
+   "Lara Urban",
+   "Allison K Miller",
+   "Daryl Eason",
+   "Deidre Vercoe",
+   "Megan Shaffer",
+   "Shaun P Wilkinson",
+   "Gert-Jan Jeunen",
+   "Neil J Gemmell",
+   "Andrew Digby"
+  ],
+  "doi": "10.7554/eLife.84553",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "eLife"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.49,
+      69.0,
+      575.0,
+      721.18
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      168.5,
+      35.24,
+      575.0,
+      721.28
+     ]
+    },
+    {
+     "page": 15,
+     "box": [
+      168.52,
+      52.42,
+      574.82,
+      522.05
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "bib1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Andres",
+    "year": "2021",
+    "title": "Nuclear eDNA estimates population allele frequencies and abundance in experimental mesocosms and field samples"
+   },
+   "text": "Andres KJ, Sethi SA, Lodge DM, Andrés J. 2021. Nuclear eDNA estimates population allele frequencies and abundance in experimental mesocosms and field samples. Molecular Ecology 30:685–697. DOI: https://doi. org/10.1111/mec.15765, PMID: 33433059",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      69.0,
+      561.33,
+      98.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "bib2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Barnes",
+    "year": "2016",
+    "title": "The ecology of environmental DNA and implications for conservation genetics"
+   },
+   "text": "Barnes MA, Turner CR. 2016. The ecology of environmental DNA and implications for conservation genetics. Conservation Genetics 17:1–17. DOI: https://doi.org/10.1007/s10592-015-0775-4",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      99.12,
+      559.55,
+      119.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "bib3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Benson",
+    "year": "2009",
+    "title": "GenBank"
+   },
+   "text": "Benson DA, Karsch-Mizrachi I, Lipman DJ, Ostell J, Sayers EW. 2009. GenBank. Nucleic Acids Research 37:D26– D31. DOI: https://doi.org/10.1093/nar/gkn723, PMID: 18940867",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      119.2,
+      571.32,
+      138.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "bib4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Callahan",
+    "year": "2016",
+    "title": "DADA2: High-resolution sample inference from Illumina amplicon data"
+   },
+   "text": "Callahan BJ, McMurdie PJ, Rosen MJ, Han AW, Johnson AJA, Holmes SP. 2016. DADA2: High-resolution sample inference from Illumina amplicon data. Nature Methods 13:581–583. DOI: https://doi.org/10.1038/nmeth.3869, PMID: 27214047",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      139.28,
+      575.0,
+      168.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "bib5",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ceballos",
+    "year": "2017",
+    "title": "Biological annihilation via the ongoing sixth mass extinction signaled by vertebrate population losses and declines"
+   },
+   "text": "Ceballos G, Ehrlich PR, Dirzo R. 2017. Biological annihilation via the ongoing sixth mass extinction signaled by vertebrate population losses and declines. PNAS 114:E6089–E6096. DOI: https://doi.org/10.1073/pnas. 1704949114, PMID: 28696295",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      169.4,
+      563.77,
+      199.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "bib6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Charlesworth",
+    "year": "1987",
+    "title": "Inbreeding depression and its evolutionary consequences"
+   },
+   "text": "Charlesworth D, Charlesworth B. 1987. Inbreeding depression and its evolutionary consequences. Annual Review of Ecology and Systematics 18:237–268. DOI: https://doi.org/10.1146/annurev.es.18.110187. 001321",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      199.52,
+      561.49,
+      229.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "bib7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Clare",
+    "year": "2021",
+    "title": "Measuring Biodiversity from DNA in the Air"
+   },
+   "text": "Clare EL, Economou CK, Bennett FJ, Dyer CE, Adams K, McRobie B, Drinkwater R, Littlefair JE. 2021. Measuring Biodiversity from DNA in the Air. bioRxiv. DOI: https://doi.org/10.1101/2021.07.15.452392",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      229.64,
+      573.47,
+      249.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "bib8",
+   "block": "b1",
+   "fields": {
+    "first_author": "De Coster",
+    "year": "2018",
+    "title": "NanoPack: visualizing and processing long-read sequencing data"
+   },
+   "text": "De Coster W, D’Hert S, Schultz DT, Cruts M, Van Broeckhoven C. 2018. NanoPack: visualizing and processing long-read sequencing data. Bioinformatics 34:2666–2669. DOI: https://doi.org/10.1093/bioinformatics/bty149, PMID: 29547981",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      249.72,
+      573.2,
+      279.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "bib9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Delmont",
+    "year": "2011",
+    "title": "Accessing the soil metagenome for studies of microbial diversity"
+   },
+   "text": "Delmont TO, Robe P, Cecillon S, Clark IM, Constancias F, Simonet P, Hirsch PR, Vogel TM. 2011. Accessing the soil metagenome for studies of microbial diversity. Applied and Environmental Microbiology 77:1315–1324. DOI: https://doi.org/10.1128/AEM.01526-10, PMID: 21183646",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      279.84,
+      564.56,
+      309.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "bib10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dussex",
+    "year": "2021",
+    "title": "Population genomics of the critically endangered kākāpō"
+   },
+   "text": "Dussex N, van der Valk T, Morales HE, Wheat CW, Díez-Del-Molino D, von Seth J, Foster Y, Kutschera VE, Guschanski K, Rhie A, Phillippy AM, Korlach J, Howe K, Chow W, Pelan S, Mendes Damas JD, Lewin HA, Hastie AR, Formenti G, Fedrigo O, et al. 2021. Population genomics of the critically endangered kākāpō. Cell Genomics 1:100002. DOI: https://doi.org/10.1016/j.xgen.2021.100002, PMID: 36777713",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      309.96,
+      566.27,
+      349.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "bib11",
+   "block": "b1",
+   "fields": {
+    "first_author": "Edgar",
+    "year": "2016",
+    "title": "SINTAX: A Simple Non-Bayesian Taxonomy Classifier for 16S and ITS Sequences"
+   },
+   "text": "Edgar RC. 2016. SINTAX: A Simple Non-Bayesian Taxonomy Classifier for 16S and ITS Sequences. bioRxiv. DOI: https://doi.org/10.1101/074161",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      350.12,
+      569.63,
+      369.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "bib12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Edwards",
+    "year": "2010",
+    "title": "Phylogenetic similarity and structure of Agaricomycotina communities across a forested landscape"
+   },
+   "text": "Edwards IP, Zak DR. 2010. Phylogenetic similarity and structure of Agaricomycotina communities across a forested landscape. Molecular Ecology 19:1469–1482. DOI: https://doi.org/10.1111/j.1365-294X.2010.04566. x, PMID: 20456232",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      370.2,
+      569.09,
+      399.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "bib13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Edwards",
+    "year": "2018",
+    "title": "Metabarcoding of modern soil DNA gives a highly local vegetation signal in Svalbard tundra"
+   },
+   "text": "Edwards ME, Alsos IG, Yoccoz N, Coissac E, Goslar T, Gielly L, Haile J, Langdon CT, Tribsch A, Binney HA, von Stedingk H, Taberlet P. 2018. Metabarcoding of modern soil DNA gives a highly local vegetation signal in Svalbard tundra. The Holocene 28:2006–2016. DOI: https://doi.org/10.1177/0959683618798095",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      400.32,
+      567.75,
+      430.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "bib14",
+   "block": "b1",
+   "fields": {
+    "first_author": "Epp",
+    "year": "2012",
+    "title": "New environmental metabarcodes for analysing soil DNA: potential for studying past and present ecosystems"
+   },
+   "text": "Epp LS, Boessenkool S, Bellemain EP, Haile J, Esposito A, Riaz T, Erséus C, Gusarov VI, Edwards ME, Johnsen A, Stenøien HK, Hassel K, Kauserud H, Yoccoz NG, Bråthen KA, Willerslev E, Taberlet P, Coissac E, Brochmann C. 2012. New environmental metabarcodes for analysing soil DNA: potential for studying past and present ecosystems. Molecular Ecology 21:1821–1833. DOI: https://doi.org/10.1111/j.1365-294X.2012.05537.x, PMID: 22486821",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      430.44,
+      572.65,
+      480.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "bib15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Farrell",
+    "year": "2022",
+    "title": "Detection and population genomics of sea turtle species via noninvasive environmental DNA analysis of nesting beach sand tracks and oceanic water"
+   },
+   "text": "Farrell JA, Whitmore L, Mashkour N, Rollinson Ramia DR, Thomas RS, Eastman CB, Burkhalter B, Yetsko K, Mott C, Wood L, Zirkelbach B, Meers L, Kleinsasser P, Stock S, Libert E, Herren R, Eastman S, Crowder W, Bovery C, Anderson D, et al. 2022. Detection and population genomics of sea turtle species via noninvasive environmental DNA analysis of nesting beach sand tracks and oceanic water. Molecular Ecology Resources 22:2471–2493. DOI: https://doi.org/10.1111/1755-0998.13617, PMID: 35377560",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      480.64,
+      561.25,
+      530.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "bib16",
+   "block": "b1",
+   "fields": {
+    "first_author": "Foucher",
+    "year": "2020",
+    "title": "Persistence of environmental DNA in cultivated soils: implication of this memory effect for reconstructing the dynamics of land use and cover changes"
+   },
+   "text": "Foucher A, Evrard O, Ficetola GF, Gielly L, Poulain J, Giguet-Covex C, Laceby JP, Salvador-Blanes S, Cerdan O, Poulenard J. 2020. Persistence of environmental DNA in cultivated soils: implication of this memory effect for reconstructing the dynamics of land use and cover changes. Scientific Reports 10:10502. DOI: https://doi.org/ 10.1038/s41598-020-67452-1, PMID: 32601368",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      530.84,
+      569.82,
+      570.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "bib17",
+   "block": "b1",
+   "fields": {
+    "first_author": "Frankham",
+    "year": "2005",
+    "title": "Genetics and extinction"
+   },
+   "text": "Frankham R. 2005. Genetics and extinction. Biological Conservation 126:131–140. DOI: https://doi.org/10.1016/ j.biocon.2005.05.002",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      571.0,
+      574.49,
+      590.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "bib18",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gelabert",
+    "year": "2021",
+    "title": "Genome-scale sequencing and analysis of human, wolf, and bison DNA from 25,000-year-old sediment"
+   },
+   "text": "Gelabert P, Sawyer S, Bergström A, Margaryan A, Collin TC, Meshveliani T, Belfer-Cohen A, Lordkipanidze D, Jakeli N, Matskevich Z, Bar-Oz G, Fernandes DM, Cheronet O, Özdoğan KT, Oberreiter V, Feeney RNM, Stahlschmidt MC, Skoglund P, Pinhasi R. 2021. Genome-scale sequencing and analysis of human, wolf, and bison DNA from 25,000-year-old sediment. Current Biology 31:3564–3574. DOI: https://doi.org/10.1016/j.cub. 2021.06.023, PMID: 34256019",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      591.08,
+      572.93,
+      640.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "bib19",
+   "block": "b1",
+   "fields": {
+    "first_author": "Guhlin",
+    "year": "2022",
+    "title": "Species-Wide Genomics of KāKāpō Provides Transformational Tools to Accelerate Recovery"
+   },
+   "text": "Guhlin J, Lec MFL, Wold J, Koot E, Winter D, Biggs P, Galla SJ, Urban L, Foster Y, Cox MP, Digby A, Uddstrom L, Eason D, Vercoe D, Davis T, Howard JT, Jarvis E, Robertson FE, Robertson BC, Gemmell N, et al. 2022. Species-Wide Genomics of KāKāpō Provides Transformational Tools to Accelerate Recovery. bioRxiv. DOI: https://doi.org/10.1101/2022.10.22.513130",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      641.28,
+      571.85,
+      681.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "bib20",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hellström",
+    "year": "2019",
+    "title": "Footsteps in the snow - Pilot study for future monitoring of individual lynx (Lynx lynx) from eDNA in snow tracks"
+   },
+   "text": "Hellström M, Wijkmark N, Edbom-Blomstrand C, Hellström P, Näslund J. 2019. Footsteps in the snow - Pilot study for future monitoring of individual lynx (Lynx lynx) from eDNA in snow tracks. AquaBiota Repor.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      681.44,
+      557.02,
+      701.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "bib21",
+   "block": "b1",
+   "fields": {
+    "first_author": "Jeunen",
+    "year": "2020",
+    "title": "Marine environmental DNA (eDNA) for biodiversity assessments: a one-to-one comparison between eDNA and baited remote underwater video (BRUV) surveys."
+   },
+   "text": "Jeunen GJ, Urban L, Lewis R, Knapp M, Lamare M, Rayment W, Dawson S, Gemmell N. 2020. Marine environmental DNA (eDNA) for biodiversity assessments: a one-to-one comparison between eDNA and baited Ecology | Genetics and Genomics remote underwater video (BRUV) surveys.. [Authorea]. DOI: https://doi.org/10.22541/au.160278512.26241559/ v1",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.49,
+      701.52,
+      572.2,
+      721.18
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      175.53,
+      35.24,
+      574.99,
+      72.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "bib22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Juul",
+    "year": "2015",
+    "title": "What’s in My Pot? Real-Time Species Identification on the MinION"
+   },
+   "text": "Juul S, Izquierdo F, Hurst A, Dai X, Wright A, Kulesha E, Pettett R, Turner DJ. 2015. What’s in My Pot? Real-Time Species Identification on the MinION. bioRxiv. DOI: https://doi.org/10.1101/030742",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.5,
+      72.71,
+      570.57,
+      92.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "bib23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Khan",
+    "year": "2020",
+    "title": "Are shed hair genomes the most effective noninvasive resource for estimating relationships in the wild?"
+   },
+   "text": "Khan A, Patel K, Bhattacharjee S, Sharma S, Chugani AN, Sivaraman K, Hosawad V, Sahu YK, Reddy GV, Ramakrishnan U. 2020. Are shed hair genomes the most effective noninvasive resource for estimating relationships in the wild? Ecology and Evolution 10:4583–4594. DOI: https://doi.org/10.1002/ece3.6157, PMID: 32551045",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      92.99,
+      575.0,
+      133.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "bib24",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kovaka",
+    "year": "2021",
+    "title": "Targeted nanopore sequencing by real-time mapping of raw electrical signal with UNCALLED"
+   },
+   "text": "Kovaka S, Fan Y, Ni B, Timp W, Schatz MC. 2021. Targeted nanopore sequencing by real-time mapping of raw electrical signal with UNCALLED. Nature Biotechnology 39:431–441. DOI: https://doi.org/10.1038/s41587- 020-0731-9, PMID: 33257863",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      133.56,
+      564.48,
+      163.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "bib25",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kucherenko",
+    "year": "2018",
+    "title": "Terrestrial Snake Environmental DNA Accumulation and Degradation Dynamics and its Environmental Application"
+   },
+   "text": "Kucherenko A, Herman JE, Iii EME, Urakawa H. 2018. Terrestrial Snake Environmental DNA Accumulation and Degradation Dynamics and its Environmental Application. Herpetologica 74:38–49. DOI: https://doi.org/10. 1655/Herpetologica-D-16-00088",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      163.98,
+      564.4,
+      193.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "bib26",
+   "block": "b1",
+   "fields": {
+    "first_author": "Leempoel",
+    "year": "2020",
+    "title": "A comparison of eDNA to camera trapping for assessment of terrestrial mammal diversity"
+   },
+   "text": "Leempoel K, Hebert T, Hadly EA. 2020. A comparison of eDNA to camera trapping for assessment of terrestrial mammal diversity. Proceedings. Biological Sciences 287:20192353. DOI: https://doi.org/10.1098/rspb.2019. 2353, PMID: 31937227",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      194.42,
+      569.76,
+      224.32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "bib27",
+   "block": "b1",
+   "fields": {
+    "first_author": "Li",
+    "year": "2009",
+    "title": "The Sequence Alignment/Map format and SAMtools"
+   },
+   "text": "Li H, Handsaker B, Wysoker A, Fennell T, Ruan J, Homer N, Marth G, Abecasis G, Durbin R, 1000 Genome Project Data Processing Subgroup. 2009. The Sequence Alignment/Map format and SAMtools. Bioinformatics 25:2078–2079. DOI: https://doi.org/10.1093/bioinformatics/btp352, PMID: 19505943",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      224.84,
+      569.73,
+      254.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "bib28",
+   "block": "b1",
+   "fields": {
+    "first_author": "Li",
+    "year": "2018",
+    "title": "Minimap2: pairwise alignment for nucleotide sequences"
+   },
+   "text": "Li H. 2018. Minimap2: pairwise alignment for nucleotide sequences. Bioinformatics 34:3094–3100. DOI: https:// doi.org/10.1093/bioinformatics/bty191, PMID: 29750242",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      255.26,
+      569.58,
+      275.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "bib29",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lloyd",
+    "year": "1994",
+    "title": "The decline of kakapo Strigops habroptilus and attempts at conservation by translocation"
+   },
+   "text": "Lloyd BD, Powlesland RG. 1994. The decline of kakapo Strigops habroptilus and attempts at conservation by translocation. Biological Conservation 69:75–85. DOI: https://doi.org/10.1016/0006-3207(94)90330-1",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      275.55,
+      560.13,
+      295.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "bib30",
+   "block": "b1",
+   "fields": {
+    "first_author": "Martin",
+    "year": "2016",
+    "title": "WhatsHap: Fast and Accurate Read-Based Phasing"
+   },
+   "text": "Martin M, Patterson M, Garg S, O Fischer S, Pisanti N, Klau GW, Schöenhuth A, Marschall T. 2016. WhatsHap: Fast and Accurate Read-Based Phasing. bioRxiv. DOI: https://doi.org/10.1101/085050",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      295.83,
+      563.52,
+      315.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "bib31",
+   "block": "b1",
+   "fields": {
+    "first_author": "Moran",
+    "year": "2019",
+    "title": "Bayesian inference from the conditional genetic stock identification model"
+   },
+   "text": "Moran BM, Anderson EC. 2019. Bayesian inference from the conditional genetic stock identification model. Canadian Journal of Fisheries and Aquatic Sciences 76:551–560. DOI: https://doi.org/10.1139/cjfas-2018-0016",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      316.12,
+      572.02,
+      336.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "bib32",
+   "block": "b1",
+   "fields": {
+    "first_author": "Murakami",
+    "year": "2019",
+    "title": "Dispersion and degradation of environmental DNA from caged fish in a marine environment"
+   },
+   "text": "Murakami H, Yoon S, Kasai A, Minamoto T, Yamamoto S, Sakata MK, Horiuchi T, Sawada H, Kondoh M, Yamashita Y, Masuda R. 2019. Dispersion and degradation of environmental DNA from caged fish in a marine environment. Fisheries Science 85:327–337. DOI: https://doi.org/10.1007/s12562-018-1282-6",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      336.41,
+      566.34,
+      366.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "bib33",
+   "block": "b1",
+   "fields": {
+    "first_author": "nanoporetech",
+    "year": "2019",
+    "title": "medaka"
+   },
+   "text": "nanoporetech. 2019. medaka. 159ada1. GitHub. https://github.com/nanoporetech/medaka",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      366.84,
+      498.43,
+      376.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "bib34",
+   "block": "b1",
+   "fields": {
+    "first_author": "Payne",
+    "year": "2021",
+    "title": "Readfish enables targeted nanopore sequencing of gigabase-sized genomes"
+   },
+   "text": "Payne A, Holmes N, Clarke T, Munro R, Debebe BJ, Loose M. 2021. Readfish enables targeted nanopore sequencing of gigabase-sized genomes. Nature Biotechnology 39:442–450. DOI: https://doi.org/10.1038/ s41587-020-00746-x, PMID: 33257864",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      376.98,
+      556.46,
+      406.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "bib35",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pedersen",
+    "year": "2021",
+    "title": "Environmental genomics of Late Pleistocene black bears and giant short-faced bears"
+   },
+   "text": "Pedersen MW, De Sanctis B, Saremi NF, Sikora M, Puckett EE, Gu Z, Moon KL, Kapp JD, Vinner L, Vardanyan Z, Ardelean CF, Arroyo-Cabrales J, Cahill JA, Heintzman PD, Zazula G, MacPhee RDE, Shapiro B, Durbin R, Willerslev E. 2021. Environmental genomics of Late Pleistocene black bears and giant short-faced bears. Current Biology 31:2728–2736. DOI: https://doi.org/10.1016/j.cub.2021.04.027, PMID: 33878301",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      407.42,
+      569.69,
+      447.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "bib36",
+   "block": "b1",
+   "fields": {
+    "first_author": "Poplin",
+    "year": "2018",
+    "title": "A universal SNP and small-indel variant caller using deep neural networks"
+   },
+   "text": "Poplin R, Chang PC, Alexander D, Schwartz S, Colthurst T, Ku A, Newburger D, Dijamco J, Nguyen N, Afshar PT, Gross SS, Dorfman L, McLean CY, DePristo MA. 2018. A universal SNP and small-indel variant caller using deep neural networks. Nature Biotechnology 36:983–987. DOI: https://doi.org/10.1038/nbt.4235, PMID: 30247488",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      447.98,
+      573.85,
+      488.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "bib37",
+   "block": "b1",
+   "fields": {
+    "first_author": "pysam-developers",
+    "year": "2022",
+    "title": "pysam"
+   },
+   "text": "pysam-developers. 2022. pysam. cdc0ed1. GitHub. https://github.com/pysam-developers/pysam",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      488.54,
+      519.9,
+      498.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "bib38",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ramón-Laca",
+    "year": "2018",
+    "title": "Extraction of DNA from captive-sourced feces and molted feathers provides a novel method for conservation management of New Zealand kiwi (Apteryx spp.)"
+   },
+   "text": "Ramón-Laca A, White DJ, Weir JT, Robertson HA. 2018. Extraction of DNA from captive-sourced feces and molted feathers provides a novel method for conservation management of New Zealand kiwi (Apteryx spp.). Ecology and Evolution 8:3119–3130. DOI: https://doi.org/10.1002/ece3.3795, PMID: 29607011",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      498.69,
+      563.9,
+      528.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "bib39",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ratnasingham",
+    "year": "2007",
+    "title": "bold: The Barcode of Life Data System"
+   },
+   "text": "Ratnasingham S, Hebert PDN. 2007. bold: The Barcode of Life Data System. Molecular Ecology Notes 7:355– 364. DOI: https://doi.org/10.1111/j.1471-8286.2007.01678.x, PMID: 18784790",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      529.1,
+      563.54,
+      548.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "bib40",
+   "block": "b1",
+   "fields": {
+    "first_author": "R Development Core Team",
+    "year": "2021",
+    "title": "R: A language and environment for statistical computing"
+   },
+   "text": "R Development Core Team. 2021. R: A language and environment for statistical computing. Vienna, Austria. R Foundation for Statistical Computing. https://www.r-project.org",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      549.38,
+      566.27,
+      569.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "bib41",
+   "block": "b1",
+   "fields": {
+    "first_author": "Riaz",
+    "year": "2011",
+    "title": "ecoPrimers: inference of new DNA barcode markers from whole genome sequence analysis"
+   },
+   "text": "Riaz T, Shehzad W, Viari A, Pompanon F, Taberlet P, Coissac E. 2011. ecoPrimers: inference of new DNA barcode markers from whole genome sequence analysis. Nucleic Acids Research 39:e145. DOI: https://doi.org/10.1093/ nar/gkr732, PMID: 21930509",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      569.67,
+      575.0,
+      599.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "bib42",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rota",
+    "year": "2020",
+    "title": "Evaluation of Soil Biodiversity in Alpine Habitats through eDNA Metabarcoding and Relationships with Environmental Features"
+   },
+   "text": "Rota N, Canedoli C, Ferrè C, Ficetola GF, Guerrieri A, Padoa-Schioppa E. 2020. Evaluation of Soil Biodiversity in Alpine Habitats through eDNA Metabarcoding and Relationships with Environmental Features. Forests 11:738. DOI: https://doi.org/10.3390/f11070738",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      600.1,
+      572.75,
+      630.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "bib43",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ruppert",
+    "year": "2019",
+    "title": "Past, present, and future perspectives of environmental DNA (eDNA) metabarcoding: A systematic review in methods, monitoring, and applications of global eDNA"
+   },
+   "text": "Ruppert KM, Kline RJ, Rahman MS. 2019. Past, present, and future perspectives of environmental DNA (eDNA) metabarcoding: A systematic review in methods, monitoring, and applications of global eDNA. Global Ecology and Conservation 17:e00547. DOI: https://doi.org/10.1016/j.gecco.2019.e00547",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      630.52,
+      573.66,
+      660.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "bib44",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sassoubre",
+    "year": "2016",
+    "title": "Quantification of Environmental DNA (eDNA) Shedding and Decay Rates for Three Marine Fish"
+   },
+   "text": "Sassoubre LM, Yamahara KM, Gardner LD, Block BA, Boehm AB. 2016. Quantification of Environmental DNA (eDNA) Shedding and Decay Rates for Three Marine Fish. Environmental Science & Technology 50:10456– 10464. DOI: https://doi.org/10.1021/acs.est.6b03114, PMID: 27580258",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      660.95,
+      561.49,
+      690.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "bib45",
+   "block": "b1",
+   "fields": {
+    "first_author": "Savage",
+    "year": "2020",
+    "title": "Low Hatching Success in the Critically Endangered KāKāpō (Strigops Habroptilus) Is Driven by Early Embryo Mortality Not Infertility"
+   },
+   "text": "Savage JL, Crane JMS, Team KR, Hemmings N. 2020. Low Hatching Success in the Critically Endangered KāKāpō (Strigops Habroptilus) Is Driven by Early Embryo Mortality Not Infertility. bioRxiv. DOI: https://doi.org/10.1101/ 2020.09.14.295949",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      691.38,
+      574.31,
+      721.28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "bib46",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sigsgaard",
+    "year": "2020",
+    "title": "Population-level inferences from environmental DNA-Current status and future perspectives"
+   },
+   "text": "Sigsgaard EE, Jensen MR, Winkelmann IE, Møller PR, Hansen MM, Thomsen PF. 2020. Population-level inferences from environmental DNA-Current status and future perspectives. Evolutionary Applications 13:245–262. DOI: https://doi.org/10.1111/eva.12882, PMID: 31993074",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      52.42,
+      540.23,
+      82.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "bib47",
+   "block": "b1",
+   "fields": {
+    "first_author": "Smith",
+    "year": "2014",
+    "title": "When can noninvasive samples provide sufficient information in conservation genetics studies?"
+   },
+   "text": "Smith O, Wang J. 2014. When can noninvasive samples provide sufficient information in conservation genetics studies? Molecular Ecology Resources 14:1011–1023. DOI: https://doi.org/10.1111/1755-0998.12250, PMID: 24620908",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      82.42,
+      565.97,
+      112.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "bib48",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stepien",
+    "year": "2019",
+    "title": "Invasion genetics of the silver carp Hypophthalmichthys molitrix across North America: Differentiation of fronts, introgression, and eDNA metabarcode detection"
+   },
+   "text": "Stepien CA, Snyder MR, Elz AE. 2019. Invasion genetics of the silver carp Hypophthalmichthys molitrix across North America: Differentiation of fronts, introgression, and eDNA metabarcode detection. PLOS ONE 14:e0203012. DOI: https://doi.org/10.1371/journal.pone.0203012, PMID: 30917127",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      112.42,
+      561.59,
+      142.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "bib49",
+   "block": "b1",
+   "fields": {
+    "first_author": "Thomsen",
+    "year": "2015",
+    "title": "Environmental DNA – An emerging tool in conservation for monitoring past and present biodiversity"
+   },
+   "text": "Thomsen PF, Willerslev E. 2015. Environmental DNA – An emerging tool in conservation for monitoring past and present biodiversity. Biological Conservation 183:4–18. DOI: https://doi.org/10.1016/j.biocon.2014.11.019",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      142.42,
+      574.05,
+      162.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "bib50",
+   "block": "b1",
+   "fields": {
+    "first_author": "Triggs",
+    "year": "1989",
+    "title": "Genetic Variation and Conservation of Kakapo ( Strigops habroptilus: Psittaciformes)"
+   },
+   "text": "Triggs SJ, Powlesland RG, Daugherty CH. 1989. Genetic Variation and Conservation of Kakapo ( Strigops habroptilus: Psittaciformes). Conservation Biology 3:92–96. DOI: https://doi.org/10.1111/j.1523-1739.1989. tb00232.x",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      162.42,
+      560.78,
+      192.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "bib51",
+   "block": "b1",
+   "fields": {
+    "first_author": "Truelove",
+    "year": "2019",
+    "title": "A rapid environmental DNA method for detecting white sharks in the open ocean"
+   },
+   "text": "Truelove NK, Andruszkiewicz EA, Block BA, Gilbert MTP. 2019. A rapid environmental DNA method for detecting white sharks in the open ocean. Methods in Ecology and Evolution 10:1128–1135. DOI: https://doi. org/10.1111/2041-210X.13201",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      192.42,
+      568.49,
+      222.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "bib52",
+   "block": "b1",
+   "fields": {
+    "first_author": "Urban",
+    "year": "2021",
+    "title": "Freshwater monitoring by nanopore sequencing"
+   },
+   "text": "Urban L, Holzer A, Baronas JJ, Hall MB, Braeuninger-Weimer P, Scherm MJ, Kunz DJ, Perera SN, Martin-Herranz DE, Tipper ET, Salter SJ, Stammnitz MR. 2021. Freshwater monitoring by nanopore sequencing. eLife 10:e61504. DOI: https://doi.org/10.7554/eLife.61504, PMID: 33461660",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      222.42,
+      574.82,
+      252.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "bib53",
+   "block": "b1",
+   "fields": {
+    "first_author": "Urban",
+    "year": "2022",
+    "title": "Kakapo_Edna"
+   },
+   "text": "Urban L. 2022. Kakapo_Edna. swh:1:rev:07fbd733fd82046b606705f537f99a7695a97864. Software Heritage. https://archive.softwareheritage.org/swh:1:dir:009b2ae75758f867cbf00062d1df512ab7708229;origin=https:// github.com/larahurban/Kakapo_eDNA;visit=swh:1:snp:55b26413d449555cae93320d36edaa1fe0d3dc1b; anchor=swh:1:rev:07fbd733fd82046b606705f537f99a7695a97864",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      252.42,
+      570.25,
+      292.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "bib54",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ushio",
+    "year": "2018",
+    "title": "Demonstration of the potential of environmental DNA as a tool for the detection of avian species"
+   },
+   "text": "Ushio M, Murata K, Sado T, Nishiumi I, Takeshita M, Iwasaki W, Miya M. 2018. Demonstration of the potential of environmental DNA as a tool for the detection of avian species. Scientific Reports 8:4493. DOI: https://doi.org/ 10.1038/s41598-018-22817-5, PMID: 29540790",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      292.42,
+      573.84,
+      322.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "bib55",
+   "block": "b1",
+   "fields": {
+    "first_author": "Uthicke",
+    "year": "2018",
+    "title": "eDNA detection of corallivorous seastar (Acanthaster cf. solaris) outbreaks on the Great Barrier Reef using digital droplet PCR"
+   },
+   "text": "Uthicke S, Lamare M, Doyle JR. 2018. eDNA detection of corallivorous seastar (Acanthaster cf. solaris) outbreaks on the Great Barrier Reef using digital droplet PCR. Coral Reefs 37:1229–1239. DOI: https://doi.org/10.1007/ s00338-018-1734-6",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      322.42,
+      573.53,
+      352.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "bib56",
+   "block": "b1",
+   "fields": {
+    "first_author": "Walker",
+    "year": "2017",
+    "title": "Methodological considerations for detection of terrestrial small-body salamander eDNA and implications for biodiversity conservation"
+   },
+   "text": "Walker DM, Leys JE, Dunham KE, Oliver JC, Schiller EE, Stephenson KS, Kimrey JT, Wooten J, Rogers MW. 2017. Methodological considerations for detection of terrestrial small-body salamander eDNA and implications for biodiversity conservation. Molecular Ecology Resources 17:1223–1230. DOI: https://doi.org/10.1111/1755- 0998.12667, PMID: 28296353",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.52,
+      352.42,
+      573.79,
+      392.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "bib57",
+   "block": "b1",
+   "fields": {
+    "first_author": "White",
+    "year": "2015",
+    "title": "Evidence of inbreeding depression in the critically endangered parrot, the kakapo"
+   },
+   "text": "White KL, Eason DK, Jamieson IG, Robertson BC. 2015. Evidence of inbreeding depression in the critically endangered parrot, the kakapo. Animal Conservation 18:341–347. DOI: https://doi.org/10.1111/acv.12177",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.52,
+      392.42,
+      558.28,
+      412.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "bib58",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wick",
+    "year": "2019",
+    "title": "Performance of neural network basecalling tools for Oxford Nanopore sequencing"
+   },
+   "text": "Wick RR, Judd LM, Holt KE. 2019. Performance of neural network basecalling tools for Oxford Nanopore sequencing. Genome Biology 20:129. DOI: https://doi.org/10.1186/s13059-019-1727-y, PMID: 31234903",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.52,
+      412.42,
+      552.48,
+      432.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "bib59",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wilcox",
+    "year": "2013",
+    "title": "Robust detection of rare species using environmental DNA: the importance of primer specificity"
+   },
+   "text": "Wilcox TM, McKelvey KS, Young MK, Jane SF, Lowe WH, Whiteley AR, Schwartz MK. 2013. Robust detection of rare species using environmental DNA: the importance of primer specificity. PLOS ONE 8:e59520. DOI: https:// doi.org/10.1371/journal.pone.0059520, PMID: 23555689",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.52,
+      432.42,
+      574.69,
+      462.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "bib60",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wilkinson",
+    "year": "2018",
+    "title": "Taxonomic Identification of Environmental DNA with Informatic Sequence Classification Trees"
+   },
+   "text": "Wilkinson SP, Davy SK, Bunce M, Stat M. 2018. Taxonomic Identification of Environmental DNA with Informatic Sequence Classification Trees. PeerJ Preprints. DOI: https://doi.org/10.7287/peerj.preprints.26812v1",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.52,
+      462.42,
+      568.32,
+      482.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "bib61",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zavala",
+    "year": "2021",
+    "title": "Pleistocene sediment DNA reveals hominin and faunal turnovers at Denisova Cave"
+   },
+   "text": "Zavala EI, Jacobs Z, Vernot B, Shunkov MV, Kozlikin MB, Derevianko AP, Essel E, de Fillipo C, Nagel S, Richter J, Romagné F, Schmidt A, Li B, O’Gorman K, Slon V, Kelso J, Pääbo S, Roberts RG, Meyer M. 2021. Pleistocene sediment DNA reveals hominin and faunal turnovers at Denisova Cave. Nature 595:399–403. DOI: https://doi. org/10.1038/s41586-021-03675-0, PMID: 34163072",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      168.53,
+      482.42,
+      570.99,
+      522.05
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(Ceballos et al., 2017)",
+   "core": {
+    "text": "Ceballos et al., 2017",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       460.2,
+       626.91,
+       551.66,
+       637.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      457.61,
+      626.91,
+      553.69,
+      637.96
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "(Charlesworth and Charlesworth, 1987)",
+   "core": {
+    "text": "Charlesworth and Charlesworth, 1987",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       282.02,
+       650.9,
+       452.43,
+       661.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      279.43,
+      650.9,
+      454.45,
+      661.96
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(Frankham, 2005)",
+   "core": {
+    "text": "Frankham, 2005",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       322.87,
+       662.9,
+       393.94,
+       673.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      320.28,
+      662.9,
+      396.3,
+      673.95
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(Khan et al., 2020",
+   "core": {
+    "text": "Khan et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       171.12,
+       64.65,
+       244.93,
+       75.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      64.65,
+      244.93,
+      75.7
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "Ramón-Laca et al., 2018",
+   "core": {
+    "text": "Ramón-Laca et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       249.76,
+       64.65,
+       353.04,
+       75.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      249.76,
+      64.65,
+      353.04,
+      75.7
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(Clare et al., 2021)",
+   "core": {
+    "text": "Clare et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       263.77,
+       164.01,
+       343.05,
+       175.06
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      261.14,
+      164.01,
+      345.69,
+      175.06
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(Ruppert et al., 2019)",
+   "core": {
+    "text": "Ruppert et al., 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       482.33,
+       176.43,
+       570.23,
+       187.48
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      479.69,
+      176.43,
+      572.34,
+      187.48
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "(Thomsen and Willerslev, 2015)",
+   "core": {
+    "text": "Thomsen and Willerslev, 2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       264.31,
+       201.27,
+       394.91,
+       212.32
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      261.68,
+      201.27,
+      397.32,
+      212.32
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "(Jeunen et al., 2020",
+   "core": {
+    "text": "Jeunen et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       300.76,
+       213.69,
+       387.81,
+       224.74
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      298.12,
+      213.69,
+      387.81,
+      224.74
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "Murakami et al., 2019",
+   "core": {
+    "text": "Murakami et al., 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       393.88,
+       213.69,
+       493.19,
+       224.74
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      393.88,
+      213.69,
+      493.19,
+      224.74
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "(Sassoubre et al., 2016",
+   "core": {
+    "text": "Sassoubre et al., 2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       171.16,
+       226.11,
+       268.03,
+       237.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      226.11,
+      268.03,
+      237.16
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "Uthicke et al., 2018",
+   "core": {
+    "text": "Uthicke et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       273.27,
+       226.11,
+       359.03,
+       237.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      273.27,
+      226.11,
+      359.03,
+      237.16
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(Truelove et al., 2019",
+   "core": {
+    "text": "Truelove et al., 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       171.16,
+       238.53,
+       262.51,
+       249.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      238.53,
+      262.51,
+      249.58
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "Urban et al., 2021",
+   "core": {
+    "text": "Urban et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       267.76,
+       238.53,
+       347.85,
+       249.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      267.76,
+      238.53,
+      347.85,
+      249.58
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "(Ushio et al., 2018)",
+   "core": {
+    "text": "Ushio et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       448.4,
+       250.95,
+       525.4,
+       262.0
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      445.76,
+      250.95,
+      527.74,
+      262.0
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "(Delmont et al., 2011",
+   "core": {
+    "text": "Delmont et al., 2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       171.16,
+       275.79,
+       262.73,
+       286.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      275.79,
+      262.73,
+      286.84
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "Edwards and Zak, 2010",
+   "core": {
+    "text": "Edwards and Zak, 2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       268.72,
+       275.79,
+       373.83,
+       286.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      268.72,
+      275.79,
+      373.83,
+      286.84
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "(Edwards et al., 2018",
+   "core": {
+    "text": "Edwards et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       277.17,
+       288.21,
+       371.22,
+       299.26
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      274.53,
+      288.21,
+      371.22,
+      299.26
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "Epp et al., 2012",
+   "core": {
+    "text": "Epp et al., 2012",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       377.44,
+       288.21,
+       450.98,
+       299.26
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      377.44,
+      288.21,
+      450.98,
+      299.26
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "Foucher et al., 2020",
+   "core": {
+    "text": "Foucher et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       457.18,
+       288.21,
+       548.62,
+       299.26
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      457.18,
+      288.21,
+      548.62,
+      299.26
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "Rota et al., 2020",
+   "core": {
+    "text": "Rota et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       554.78,
+       288.21,
+       575.15,
+       299.26
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       168.53,
+       300.63,
+       219.26,
+       311.68
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      554.78,
+      288.21,
+      575.15,
+      299.26
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      300.63,
+      219.26,
+      311.68
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "(Walker et al., 2017",
+   "core": {
+    "text": "Walker et al., 2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       376.73,
+       300.63,
+       461.41,
+       311.68
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      374.09,
+      300.63,
+      461.41,
+      311.68
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "Kucherenko et al., 2018",
+   "core": {
+    "text": "Kucherenko et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       466.71,
+       300.63,
+       572.66,
+       311.68
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      466.71,
+      300.63,
+      572.66,
+      311.68
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "Leempoel et al., 2020",
+   "core": {
+    "text": "Leempoel et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       168.53,
+       313.05,
+       263.88,
+       324.1
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      313.05,
+      263.88,
+      324.1
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "(Barnes and Turner, 2016",
+   "core": {
+    "text": "Barnes and Turner, 2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       464.57,
+       350.31,
+       572.65,
+       361.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      462.07,
+      350.31,
+      572.65,
+      361.36
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "Sigsgaard et al., 2020",
+   "core": {
+    "text": "Sigsgaard et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       168.53,
+       362.73,
+       266.66,
+       373.78
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      362.73,
+      266.66,
+      373.78
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "(Hellström et al., 2019)",
+   "core": {
+    "text": "Hellström et al., 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       327.17,
+       375.15,
+       421.06,
+       386.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      324.67,
+      375.15,
+      423.04,
+      386.2
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "(Stepien et al., 2019)",
+   "core": {
+    "text": "Stepien et al., 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       190.98,
+       387.57,
+       273.76,
+       398.62
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      188.48,
+      387.57,
+      275.74,
+      398.62
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "(Andres et al., 2021)",
+   "core": {
+    "text": "Andres et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       236.33,
+       399.99,
+       317.4,
+       411.04
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      233.83,
+      399.99,
+      319.9,
+      411.04
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "(Gelabert et al., 2021",
+   "core": {
+    "text": "Gelabert et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       417.94,
+       424.83,
+       504.78,
+       435.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      415.44,
+      424.83,
+      504.78,
+      435.88
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "Pedersen et al., 2021",
+   "core": {
+    "text": "Pedersen et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       509.37,
+       424.83,
+       575.0,
+       435.88
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       168.53,
+       437.25,
+       189.84,
+       448.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      509.37,
+      424.83,
+      575.0,
+      435.88
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      437.25,
+      189.84,
+      448.3
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "Zavala et al., 2021",
+   "core": {
+    "text": "Zavala et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       195.45,
+       437.25,
+       275.57,
+       448.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      195.45,
+      437.25,
+      275.57,
+      448.3
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "Farrell et al., 2022",
+   "core": {
+    "text": "Farrell et al., 2022",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       345.29,
+       437.25,
+       425.4,
+       448.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      345.29,
+      437.25,
+      425.4,
+      448.3
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "(Farrell et al., 2022)",
+   "core": {
+    "text": "Farrell et al., 2022",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       464.35,
+       462.09,
+       542.49,
+       473.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      461.85,
+      462.09,
+      544.67,
+      473.14
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "(Dussex et al., 2021",
+   "core": {
+    "text": "Dussex et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       234.53,
+       536.61,
+       313.75,
+       547.66
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      232.03,
+      536.61,
+      313.75,
+      547.66
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "Lloyd and Powlesland, 1994",
+   "core": {
+    "text": "Lloyd and Powlesland, 1994",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       318.16,
+       536.61,
+       435.68,
+       547.66
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.16,
+      536.61,
+      435.68,
+      547.66
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "Savage et al., 2020",
+   "core": {
+    "text": "Savage et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       439.97,
+       536.61,
+       519.72,
+       547.66
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      439.97,
+      536.61,
+      519.72,
+      547.66
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "Triggs et al., 1989",
+   "core": {
+    "text": "Triggs et al., 1989",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       523.77,
+       536.61,
+       574.99,
+       547.66
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       168.53,
+       549.03,
+       190.36,
+       560.08
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      523.77,
+      536.61,
+      574.99,
+      547.66
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      549.03,
+      190.36,
+      560.08
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "White et al., 2015",
+   "core": {
+    "text": "White et al., 2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       195.07,
+       549.03,
+       271.98,
+       560.08
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      195.07,
+      549.03,
+      271.98,
+      560.08
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "Kovaka et al., 2021",
+   "core": {
+    "text": "Kovaka et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       543.34,
+       635.97,
+       575.15,
+       647.02
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       168.53,
+       648.39,
+       215.87,
+       659.44
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      543.34,
+      635.97,
+      575.15,
+      647.02
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      648.39,
+      215.87,
+      659.44
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "Payne et al., 2021",
+   "core": {
+    "text": "Payne et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       220.57,
+       648.39,
+       296.1,
+       659.44
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      220.57,
+      648.39,
+      296.1,
+      659.44
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "(Dussex et al., 2021",
+   "core": {
+    "text": "Dussex et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       492.29,
+       648.39,
+       572.48,
+       659.44
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      489.79,
+      648.39,
+      572.48,
+      659.44
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "Guhlin et al., 2022",
+   "core": {
+    "text": "Guhlin et al., 2022",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       168.52,
+       660.81,
+       245.71,
+       671.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.52,
+      660.81,
+      245.71,
+      671.86
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "(Sigsgaard et al., 2020)",
+   "core": {
+    "text": "Sigsgaard et al., 2020",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       171.02,
+       530.9,
+       266.8,
+       541.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      168.52,
+      530.9,
+      268.94,
+      541.96
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "(Barnes and Turner, 2016)",
+   "core": {
+    "text": "Barnes and Turner, 2016",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       527.67,
+       590.89,
+       575.34,
+       601.94
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       168.52,
+       602.89,
+       221.64,
+       613.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      525.17,
+      590.89,
+      575.34,
+      601.94
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      168.52,
+      602.89,
+      223.99,
+      613.94
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "(Smith and Wang, 2014)",
+   "core": {
+    "text": "Smith and Wang, 2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       257.48,
+       626.88,
+       356.85,
+       637.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      254.98,
+      626.88,
+      359.23,
+      637.93
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "(Wilcox et al., 2013)",
+   "core": {
+    "text": "Wilcox et al., 2013",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       546.45,
+       626.88,
+       575.38,
+       637.93
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       168.52,
+       638.88,
+       217.3,
+       649.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      543.94,
+      626.88,
+      575.38,
+      637.93
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      168.52,
+      638.88,
+      219.53,
+      649.93
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "Riaz et al., 2011",
+   "core": {
+    "text": "Riaz et al., 2011",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       189.74,
+       249.55,
+       257.39,
+       260.6
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      189.74,
+      249.55,
+      257.39,
+      260.6
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "(R Development Core Team, 2021)",
+   "core": {
+    "text": "R Development Core Team, 2021",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       527.44,
+       482.91,
+       575.15,
+       493.96
+      ]
+     },
+     {
+      "page": 9,
+      "box": [
+       168.53,
+       494.9,
+       263.56,
+       505.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      524.93,
+      482.91,
+      575.15,
+      493.96
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      494.9,
+      266.06,
+      505.96
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "(Wilkinson et al., 2018)",
+   "core": {
+    "text": "Wilkinson et al., 2018",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       400.74,
+       494.9,
+       491.61,
+       505.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      398.24,
+      494.9,
+      493.81,
+      505.96
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "(Callahan et al., 2016)",
+   "core": {
+    "text": "Callahan et al., 2016",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       431.6,
+       506.9,
+       522.19,
+       517.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      429.09,
+      506.9,
+      524.54,
+      517.95
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "(Benson et al., 2009)",
+   "core": {
+    "text": "Benson et al., 2009",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       516.51,
+       554.89,
+       575.03,
+       565.94
+      ]
+     },
+     {
+      "page": 9,
+      "box": [
+       168.52,
+       566.89,
+       190.35,
+       577.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      514.01,
+      554.89,
+      575.03,
+      565.94
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      168.52,
+      566.89,
+      192.33,
+      577.94
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "(Ratnasingham and Hebert, 2007)",
+   "core": {
+    "text": "Ratnasingham and Hebert, 2007",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       245.33,
+       566.89,
+       386.89,
+       577.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      242.82,
+      566.89,
+      388.82,
+      577.94
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "(Edgar, 2016)",
+   "core": {
+    "text": "Edgar, 2016",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       212.68,
+       638.87,
+       264.49,
+       649.92
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      210.18,
+      638.87,
+      266.84,
+      649.92
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "(Wick et al., 2019)",
+   "core": {
+    "text": "Wick et al., 2019",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       259.65,
+       434.92,
+       332.95,
+       445.97
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      257.15,
+      434.92,
+      334.93,
+      445.97
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "(De Coster et al., 2018)",
+   "core": {
+    "text": "De Coster et al., 2018",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       358.87,
+       470.91,
+       456.41,
+       481.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      356.36,
+      470.91,
+      458.62,
+      481.96
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "(Li, 2018)",
+   "core": {
+    "text": "Li, 2018",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       536.13,
+       482.91,
+       570.33,
+       493.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      533.63,
+      482.91,
+      572.53,
+      493.96
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "(Li et al., 2009)",
+   "core": {
+    "text": "Li et al., 2009",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       294.44,
+       518.9,
+       352.07,
+       529.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      291.93,
+      518.9,
+      354.05,
+      529.95
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "(nanoporetech, 2019)",
+   "core": {
+    "text": "nanoporetech, 2019",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       281.33,
+       542.89,
+       367.0,
+       553.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      278.83,
+      542.89,
+      368.98,
+      553.95
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "(Martin et al., 2016)",
+   "core": {
+    "text": "Martin et al., 2016",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       422.97,
+       554.89,
+       505.46,
+       565.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      420.47,
+      554.89,
+      507.81,
+      565.94
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "(pysam-developers, 2022)",
+   "core": {
+    "text": "pysam-developers, 2022",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       340.93,
+       602.88,
+       445.44,
+       613.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      338.43,
+      602.88,
+      447.61,
+      613.93
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "(Poplin et al., 2018)",
+   "core": {
+    "text": "Poplin et al., 2018",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       520.61,
+       614.88,
+       574.97,
+       625.93
+      ]
+     },
+     {
+      "page": 10,
+      "box": [
+       168.53,
+       626.87,
+       190.14,
+       637.92
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      518.11,
+      614.88,
+      574.97,
+      625.93
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      168.53,
+      626.87,
+      192.34,
+      637.92
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "Guhlin et al., 2022",
+   "core": {
+    "text": "Guhlin et al., 2022",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       471.16,
+       650.87,
+       549.3,
+       661.92
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      471.16,
+      650.87,
+      549.3,
+      661.92
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "Urban et al., 2021",
+   "core": {
+    "text": "Urban et al., 2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       494.02,
+       674.86,
+       570.11,
+       685.91
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      494.02,
+      674.86,
+      570.11,
+      685.91
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "(Moran and Anderson, 2019)",
+   "core": {
+    "text": "Moran and Anderson, 2019",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       446.48,
+       76.22,
+       562.25,
+       87.27
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      444.03,
+      76.22,
+      564.18,
+      87.27
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "(Juul et al., 2015)",
+   "core": {
+    "text": "Juul et al., 2015",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       312.94,
+       232.18,
+       380.97,
+       243.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      310.44,
+      232.18,
+      383.25,
+      243.23
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "Urban, 2022",
+   "core": {
+    "text": "Urban, 2022",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       286.68,
+       381.81,
+       339.91,
+       392.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      286.68,
+      381.81,
+      339.91,
+      392.86
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "back"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 0,
+   "y": 609.15,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      168.53,
+      609.15,
+      249.91,
+      625.99
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 2,
+   "y": 51.24,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      168.53,
+      51.24,
+      215.97,
+      68.08
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Metabarcoding and species variety",
+   "level": 2,
+   "page": 2,
+   "y": 68.15,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      168.53,
+      68.15,
+      367.44,
+      82.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Nanopore sequencing and genomic analyses",
+   "level": 2,
+   "page": 2,
+   "y": 371.05,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      168.53,
+      371.05,
+      420.08,
+      385.48
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 4,
+   "y": 453.15,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      168.53,
+      453.15,
+      237.24,
+      470.0
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Materials and methods",
+   "level": 1,
+   "page": 8,
+   "y": 425.14,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      425.14,
+      320.43,
+      441.98
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Sample acquisition",
+   "level": 2,
+   "page": 8,
+   "y": 442.05,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      442.05,
+      274.1,
+      456.48
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "DNA extraction",
+   "level": 2,
+   "page": 8,
+   "y": 647.05,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      647.05,
+      257.63,
+      661.48
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Metabarcoding and amplicon sequencing",
+   "level": 2,
+   "page": 9,
+   "y": 161.71,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      161.71,
+      401.22,
+      176.14
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Amplicon sequence variant generation and taxonomic assignment",
+   "level": 2,
+   "page": 9,
+   "y": 467.05,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      467.05,
+      541.39,
+      481.48
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Nanopore sequencing",
+   "level": 2,
+   "page": 10,
+   "y": 226.06,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      168.53,
+      226.06,
+      292.96,
+      240.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Nanopore sequencing data processing",
+   "level": 2,
+   "page": 10,
+   "y": 419.06,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      168.53,
+      419.06,
+      386.3,
+      433.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 11,
+   "y": 267.96,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      168.53,
+      267.96,
+      299.45,
+      284.8
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Additional information",
+   "level": 1,
+   "page": 11,
+   "y": 420.96,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      168.53,
+      420.96,
+      318.1,
+      437.8
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing interests",
+   "level": 1,
+   "page": 11,
+   "y": 454.35,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      168.53,
+      454.35,
+      254.36,
+      465.05
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 11,
+   "y": 626.79,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      168.53,
+      626.79,
+      256.18,
+      637.5
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Additional files",
+   "level": 1,
+   "page": 12,
+   "y": 171.06,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      168.53,
+      171.06,
+      268.37,
+      187.9
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data availability",
+   "level": 1,
+   "page": 12,
+   "y": 345.95,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      168.53,
+      345.95,
+      235.9,
+      356.65
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 13,
+   "y": 51.24,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      51.24,
+      241.63,
+      68.08
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

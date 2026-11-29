@@ -1,0 +1,8184 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10752588",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "partial",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 0.9933,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "8c548293d4b5704b15ce951b5acad7b90f6acc65b0e2f46695722aa2e5dace60",
+   "pdf": "d189604763d625bcb541b57e76327e5714d1c48d49ef67c5bfb98546d2ea7b26"
+  }
+ },
+ "metadata": {
+  "title": "Identification of key yeast species and microbe–microbe interactions impacting larval growth of Drosophila in the wild",
+  "authors": [
+   "Ayumi Mure",
+   "Yuki Sugiura",
+   "Rae Maeda",
+   "Kohei Honda",
+   "Nozomu Sakurai",
+   "Yuuki Takahashi",
+   "Masayoshi Watada",
+   "Toshihiko Katoh",
+   "Aina Gotoh",
+   "Yasuhiro Gotoh",
+   "Itsuki Taniguchi",
+   "Keiji Nakamura",
+   "Tetsuya Hayashi",
+   "Takane Katayama",
+   "Tadashi Uemura",
+   "Yukako Hattori"
+  ],
+  "doi": "10.7554/eLife.90148",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "eLife"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      262.95,
+      575.01,
+      721.34
+     ]
+    },
+    {
+     "page": 26,
+     "box": [
+      168.5,
+      52.42,
+      574.68,
+      722.26
+     ]
+    },
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      52.42,
+      575.0,
+      721.4
+     ]
+    },
+    {
+     "page": 28,
+     "box": [
+      168.52,
+      52.42,
+      575.04,
+      502.05
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "bib1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Anagnostou",
+    "year": "2010",
+    "title": "Influence of dietary yeasts on Drosophila melanogaster life‐history traits"
+   },
+   "text": "Anagnostou C, Dorsch M, Rohlfs M. 2010. Influence of dietary yeasts on Drosophila melanogaster life‐history traits. Entomologia Experimentalis et Applicata 136:1–11. DOI: https://doi.org/10.1111/j.1570-7458.2010. 00997.x",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      262.95,
+      561.25,
+      294.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "bib2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Asha",
+    "year": "2003",
+    "title": "Analysis of Ras-induced overproliferation in Drosophila hemocytes"
+   },
+   "text": "Asha H, Nagy I, Kovacs G, Stetson D, Ando I, Dearolf CR. 2003. Analysis of Ras-induced overproliferation in Drosophila hemocytes. Genetics 163:203–215. DOI: https://doi.org/10.1093/genetics/163.1.203, PMID: 12586708",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      294.61,
+      554.98,
+      324.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "bib3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Baumberger",
+    "year": "1917",
+    "title": "The Food of Drosophila melanogaster Meigen"
+   },
+   "text": "Baumberger JP. 1917. The Food of Drosophila melanogaster Meigen. PNAS 3:122–126. DOI: https://doi.org/10. 1073/pnas.3.2.122, PMID: 16586694",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      325.11,
+      575.0,
+      344.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "bib4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Broderick",
+    "year": "2012",
+    "title": "Gut-associated microbes of Drosophila melanogaster"
+   },
+   "text": "Broderick NA, Lemaitre B. 2012. Gut-associated microbes of Drosophila melanogaster. Gut Microbes 3:307– 321. DOI: https://doi.org/10.4161/gmic.19896, PMID: 22572876",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      345.45,
+      560.13,
+      365.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "bib5",
+   "block": "b1",
+   "fields": {
+    "first_author": "Caporaso",
+    "year": "2010",
+    "title": "QIIME allows analysis of high-throughput community sequencing data"
+   },
+   "text": "Caporaso JG, Kuczynski J, Stombaugh J, Bittinger K, Bushman FD, Costello EK, Fierer N, Peña AG, Goodrich JK, Gordon JI, Huttley GA, Kelley ST, Knights D, Koenig JE, Ley RE, Lozupone CA, McDonald D, Muegge BD, Pirrung M, Reeder J, et al. 2010. QIIME allows analysis of high-throughput community sequencing data. Nature Methods 7:335–336. DOI: https://doi.org/10.1038/nmeth.f.303, PMID: 20383131",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      365.78,
+      574.46,
+      406.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "bib6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chandler",
+    "year": "2011",
+    "title": "Bacterial communities of diverse Drosophila species: ecological context of a host-microbe model system"
+   },
+   "text": "Chandler JA, Lang JM, Bhatnagar S, Eisen JA, Kopp A. 2011. Bacterial communities of diverse Drosophila species: ecological context of a host-microbe model system. PLOS Genetics 7:e1002272. DOI: https://doi.org/ 10.1371/journal.pgen.1002272, PMID: 21966276",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      406.46,
+      571.76,
+      436.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "bib7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chandler",
+    "year": "2012",
+    "title": "Yeast communities of diverse Drosophila species: comparison of two symbiont groups in the same hosts"
+   },
+   "text": "Chandler JA, Eisen JA, Kopp A. 2012. Yeast communities of diverse Drosophila species: comparison of two symbiont groups in the same hosts. Applied and Environmental Microbiology 78:7327–7336. DOI: https://doi. org/10.1128/AEM.01741-12, PMID: 22885750",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      436.96,
+      569.79,
+      466.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "bib8",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cole",
+    "year": "2014",
+    "title": "Ribosomal database project: data and tools for high throughput rRNA analysis"
+   },
+   "text": "Cole JR, Wang Q, Fish JA, Chai B, McGarrell DM, Sun Y, Brown CT, Porras-Alfaro A, Kuske CR, Tiedje JM. 2014. Ribosomal database project: data and tools for high throughput rRNA analysis. Nucleic Acids Research 42:D633–D642. DOI: https://doi.org/10.1093/nar/gkt1244",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      467.46,
+      569.53,
+      497.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "bib9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Coluccio",
+    "year": "2008",
+    "title": "The yeast spore wall enables spores to survive passage through the digestive tract of Drosophila"
+   },
+   "text": "Coluccio AE, Rodriguez RK, Kernan MJ, Neiman AM. 2008. The yeast spore wall enables spores to survive passage through the digestive tract of Drosophila. PLOS ONE 3:e2873. DOI: https://doi.org/10.1371/journal. pone.0002873, PMID: 18682732",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      497.97,
+      566.86,
+      527.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "bib10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Consuegra",
+    "year": "2020a",
+    "title": "Metabolic cooperation among commensal bacteria supports Drosophila juvenile growth under nutritional stress"
+   },
+   "text": "Consuegra J, Grenier T, Akherraz H, Rahioui I, Gervais H, da Silva P, Leulier F. 2020a. Metabolic cooperation among commensal bacteria supports Drosophila juvenile growth under nutritional stress. iScience 23:101232. DOI: https://doi.org/10.1016/j.isci.2020.101232, PMID: 32563155",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      528.47,
+      567.72,
+      558.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "bib11",
+   "block": "b1",
+   "fields": {
+    "first_author": "Consuegra",
+    "year": "2020b",
+    "title": "Drosophila -associated bacteria differentially shape the nutritional requirements of their host during juvenile growth"
+   },
+   "text": "Consuegra J, Grenier T, Baa-Puyoulet P, Rahioui I, Akherraz H, Gervais H, Parisot N, da Silva P, Charles H, Calevro F, Leulier F. 2020b. Drosophila-associated bacteria differentially shape the nutritional requirements of their host during juvenile growth. PLOS Biology 18:e3000681. DOI: https://doi.org/10.1371/journal.pbio. 3000681, PMID: 32196485",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      558.98,
+      566.45,
+      599.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "bib12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Corby-Harris",
+    "year": "2007",
+    "title": "Geographical distribution and diversity of bacteria associated with natural populations of Drosophila melanogaster"
+   },
+   "text": "Corby-Harris V, Pontaroli AC, Shimkets LJ, Bennetzen JL, Habel KE, Promislow DEL. 2007. Geographical distribution and diversity of bacteria associated with natural populations of Drosophila melanogaster. Applied and Environmental Microbiology 73:3470–3479. DOI: https://doi.org/10.1128/AEM.02120-06, PMID: 17400769",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      599.65,
+      575.01,
+      629.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "bib13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cox",
+    "year": "2007",
+    "title": "Native microbial colonization of Drosophila melanogaster and its use as a model of Enterococcus faecalis pathogenesis"
+   },
+   "text": "Cox CR, Gilmore MS. 2007. Native microbial colonization of Drosophila melanogaster and its use as a model of Enterococcus faecalis pathogenesis. Infection and Immunity 75:1565–1576. DOI: https://doi.org/10.1128/IAI. 01496-06, PMID: 17220307",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      630.15,
+      567.59,
+      660.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "bib14",
+   "block": "b1",
+   "fields": {
+    "first_author": "De Coster",
+    "year": "2018",
+    "title": "NanoPack: visualizing and processing long-read sequencing data"
+   },
+   "text": "De Coster W, D’Hert S, Schultz DT, Cruts M, Broeckhoven C. 2018. NanoPack: visualizing and processing long-read sequencing data. Bioinformatics 34:2666–2669. DOI: https://doi.org/10.1093/bioinformatics/bty149",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      660.66,
+      570.97,
+      680.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "bib15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dodge",
+    "year": "2023",
+    "title": "A symbiotic physical niche in Drosophila melanogaster regulates stable association of A multi-species gut microbiota"
+   },
+   "text": "Dodge R, Jones EW, Zhu H, Obadia B, Martinez DJ, Wang C, Aranda-Díaz A, Aumiller K, Liu Z, Voltolini M, Brodie EL, Huang KC, Carlson JM, Sivak DA, Spradling AC, Ludington WB. 2023. A symbiotic physical niche in Drosophila melanogaster regulates stable association of A multi-species gut microbiota. Nature Communications 14:36942. DOI: https://doi.org/10.1038/s41467-023-36942-x",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      680.99,
+      570.5,
+      721.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "bib16",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fox",
+    "year": "1998",
+    "title": "Amino acid effects on translational repressor 4E-BP1 are mediated primarily by L-leucine in isolated adipocytes"
+   },
+   "text": "Fox HL, Pham PT, Kimball SR, Jefferson LS, Lynch CJ. 1998. Amino acid effects on translational repressor 4E-BP1 are mediated primarily by L-leucine in isolated adipocytes. The American Journal of Physiology 275:C1232– C1238. DOI: https://doi.org/10.1152/ajpcell.1998.275.5.C1232, PMID: 9814971",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      52.42,
+      572.75,
+      82.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "bib17",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fu",
+    "year": "2012",
+    "title": "CD-HIT: accelerated for clustering the next-generation sequencing data"
+   },
+   "text": "Fu L, Niu B, Zhu Z, Wu S, Li W. 2012. CD-HIT: accelerated for clustering the next-generation sequencing data. Bioinformatics 28:3150–3152. DOI: https://doi.org/10.1093/bioinformatics/bts565",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      82.42,
+      562.19,
+      102.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "bib18",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gallo",
+    "year": "2022",
+    "title": "Beneficial commensal bacteria promote Drosophila growth by downregulating the expression of peptidoglycan recognition proteins"
+   },
+   "text": "Gallo M, Vento JM, Joncour P, Quagliariello A, Maritan E, Silva-Soares NF, Battistolli M, Beisel CL, Martino ME. 2022. Beneficial commensal bacteria promote Drosophila growth by downregulating the expression of peptidoglycan recognition proteins. iScience 25:104357. DOI: https://doi.org/10.1016/j.isci.2022.104357, PMID: 35601912",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      102.42,
+      565.7,
+      142.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "bib19",
+   "block": "b1",
+   "fields": {
+    "first_author": "Grenier",
+    "year": "2020",
+    "title": "How commensal microbes shape the physiology of Drosophila melanogaster"
+   },
+   "text": "Grenier T, Leulier F. 2020. How commensal microbes shape the physiology of Drosophila melanogaster. Current Opinion in Insect Science 41:92–99. DOI: https://doi.org/10.1016/j.cois.2020.08.002, PMID: 32836177",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      142.42,
+      571.11,
+      162.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "bib20",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gu",
+    "year": "2022",
+    "title": "Author Correction: Sestrin mediates detection of and adaptation to low-leucine diets in Drosophila"
+   },
+   "text": "Gu X, Jouandin P, Lalgudi PV, Binari R, Valenstein ML, Reid MA, Allen AE, Kamitaki N, Locasale JW, Perrimon N, Sabatini DM. 2022. Author Correction: Sestrin mediates detection of and adaptation to low-leucine diets in Drosophila. Nature 609:E11. DOI: https://doi.org/10.1038/s41586-022-05286-9, PMID: 36100671",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      162.42,
+      569.15,
+      192.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "bib21",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hallen-Adams",
+    "year": "2017",
+    "title": "Fungi in the healthy human gastrointestinal tract"
+   },
+   "text": "Hallen-Adams HE, Suhr MJ. 2017. Fungi in the healthy human gastrointestinal tract. Virulence 8:352–358. DOI: https://doi.org/10.1080/21505594.2016.1247140, PMID: 27736307",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      192.42,
+      566.93,
+      212.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "bib22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Henriques",
+    "year": "2020",
+    "title": "Metabolic cross-feeding in imbalanced diets allows gut microbes to improve reproduction and alter host behaviour"
+   },
+   "text": "Henriques SF, Dhakan DB, Serra L, Francisco AP, Carvalho-Santos Z, Baltazar C, Elias AP, Anjos M, Zhang T, Maddocks ODK, Ribeiro C. 2020. Metabolic cross-feeding in imbalanced diets allows gut microbes to improve reproduction and alter host behaviour. Nature Communications 11:4236. DOI: https://doi.org/10.1038/ s41467-020-18049-9, PMID: 32843654",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      212.42,
+      570.66,
+      252.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "bib23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hoang",
+    "year": "2015",
+    "title": "Interactions between Drosophila and its natural yeast symbionts-Is Saccharomyces cerevisiae a good model for studying the fly-yeast relationship?"
+   },
+   "text": "Hoang D, Kopp A, Chandler JA. 2015. Interactions between Drosophila and its natural yeast symbionts-Is Saccharomyces cerevisiae a good model for studying the fly-yeast relationship? PeerJ 3:e1116. DOI: https:// doi.org/10.7717/peerj.1116, PMID: 26336636",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      252.42,
+      563.32,
+      282.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "bib24",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hoshino",
+    "year": "2021",
+    "title": "Evolution of bacterial steroid biosynthesis and its impact on eukaryogenesis"
+   },
+   "text": "Hoshino Y, Gaucher EA. 2021. Evolution of bacterial steroid biosynthesis and its impact on eukaryogenesis. PNAS 118:e2101276118. DOI: https://doi.org/10.1073/pnas.2101276118",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      282.42,
+      554.49,
+      302.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "bib25",
+   "block": "b1",
+   "fields": {
+    "first_author": "Huang",
+    "year": "2009",
+    "title": "Systematic and integrative analysis of large gene lists using DAVID bioinformatics resources"
+   },
+   "text": "Huang DW, Sherman BT, Lempicki RA. 2009. Systematic and integrative analysis of large gene lists using DAVID bioinformatics resources. Nature Protocols 4:44–57. DOI: https://doi.org/10.1038/nprot.2008.211",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      302.42,
+      570.36,
+      322.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "bib26",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hugerth",
+    "year": "2014",
+    "title": "DegePrime, a program for degenerate primer design for broad-taxonomic-range PCR in microbial ecology studies"
+   },
+   "text": "Hugerth LW, Wefer HA, Lundin S, Jakobsson HE, Lindberg M, Rodin S, Engstrand L, Andersson AF. 2014. DegePrime, a program for degenerate primer design for broad-taxonomic-range PCR in microbial ecology studies. Applied and Environmental Microbiology 80:5116–5123. DOI: https://doi.org/10.1128/AEM.01403-14, PMID: 24928874",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      322.42,
+      573.33,
+      362.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "bib27",
+   "block": "b1",
+   "fields": {
+    "first_author": "Iida",
+    "year": "2019",
+    "title": "RNA polymerase i activators count and adjust ribosomal RNA gene copy number"
+   },
+   "text": "Iida T, Kobayashi T. 2019. RNA polymerase i activators count and adjust ribosomal RNA gene copy number. Molecular Cell 73:645–654.. DOI: https://doi.org/10.1016/j.molcel.2018.11.029, PMID: 30612878",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      362.42,
+      554.67,
+      382.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "bib28",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ikeda-Ohtsubo",
+    "year": "2018",
+    "title": "How can we define “optimal microbiota?”: a comparative review of structure and functions of microbiota of animals, fish, and plants in agriculture"
+   },
+   "text": "Ikeda-Ohtsubo W, Brugman S, Warden CH, Rebel JMJ, Folkerts G, Pieterse CMJ. 2018. How can we define “optimal microbiota?”: a comparative review of structure and functions of microbiota of animals, fish, and plants in agriculture. Frontiers in Nutrition 5:90. DOI: https://doi.org/10.3389/fnut.2018.00090",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      382.42,
+      555.93,
+      412.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "bib29",
+   "block": "b1",
+   "fields": {
+    "first_author": "Johnson",
+    "year": "2008",
+    "title": "NCBI BLAST: A better web interface"
+   },
+   "text": "Johnson M, Zaretskaya I, Raytselis Y, Merezhuk Y, McGinnis S, Madden TL. 2008. NCBI BLAST: A better web interface. Nucleic Acids Research 36:W5–W9. DOI: https://doi.org/10.1093/nar/gkn201, PMID: 18440982",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.5,
+      412.42,
+      556.08,
+      432.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "bib30",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kajitani",
+    "year": "2019",
+    "title": "Platanus-allee is a de novo haplotype assembler enabling a comprehensive access to divergent heterozygous regions"
+   },
+   "text": "Kajitani R, Yoshimura D, Okuno M, Minakuchi Y, Kagoshima H, Fujiyama A, Kubokawa K, Kohara Y, Toyoda A, Itoh T. 2019. Platanus-allee is a de novo haplotype assembler enabling a comprehensive access to divergent heterozygous regions. Nature Communications 10:1702. DOI: https://doi.org/10.1038/s41467-019-09575-2, PMID: 30979905",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      432.42,
+      563.02,
+      472.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "bib31",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kanaoka",
+    "year": "2023",
+    "title": "Inter-organ Wingless/Ror/Akt signaling regulates nutrient-dependent hyperarborization of somatosensory neurons"
+   },
+   "text": "Kanaoka Y, Onodera K, Watanabe K, Hayashi Y, Usui T, Uemura T, Hattori Y. 2023. Inter-organ Wingless/Ror/Akt signaling regulates nutrient-dependent hyperarborization of somatosensory neurons. eLife 12:e79461. DOI: https://doi.org/10.7554/eLife.79461, PMID: 36647607",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      472.42,
+      570.21,
+      502.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "bib32",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kim",
+    "year": "2015",
+    "title": "HISAT: a fast spliced aligner with low memory requirements"
+   },
+   "text": "Kim D, Langmead B, Salzberg SL. 2015. HISAT: a fast spliced aligner with low memory requirements. Nature Methods 12:357–360. DOI: https://doi.org/10.1038/nmeth.3317, PMID: 25751142",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      502.42,
+      555.87,
+      522.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "bib33",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kim",
+    "year": "2019",
+    "title": "mTOR as a central hub of nutrient signalling and cell growth"
+   },
+   "text": "Kim J, Guan KL. 2019. mTOR as a central hub of nutrient signalling and cell growth. Nature Cell Biology 21:63–71. DOI: https://doi.org/10.1038/s41556-018-0205-1",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      522.42,
+      542.17,
+      542.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "bib34",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kim",
+    "year": "2021",
+    "title": "Response of the microbiome-gut-brain axis in Drosophila to amino acid deficit"
+   },
+   "text": "Kim B, Kanai MI, Oh Y, Kyung M, Kim EK, Jang IH, Lee JH, Kim SG, Suh GSB, Lee WJ. 2021. Response of the microbiome-gut-brain axis in Drosophila to amino acid deficit. Nature 593:570–574. DOI: https://doi.org/10. 1038/s41586-021-03522-2, PMID: 33953396",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      542.42,
+      563.85,
+      572.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "bib35",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kwong",
+    "year": "2013",
+    "title": "Cultivation and characterization of the gut symbionts of honey bees and bumble bees: description of snodgrassella alvi gen"
+   },
+   "text": "Kwong WK, Moran NA. 2013. Cultivation and characterization of the gut symbionts of honey bees and bumble bees: description of snodgrassella alvi gen. International Journal of Systematic and Evolutionary Microbiology 63:2008–2018. DOI: https://doi.org/10.1099/ijs.0.044875-0, PMID: 23041637",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      572.42,
+      568.79,
+      602.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "bib36",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lee",
+    "year": "2013",
+    "title": "How microbiomes influence metazoan development: insights from history and Drosophila modeling of gut-microbe interactions"
+   },
+   "text": "Lee WJ, Brey PT. 2013. How microbiomes influence metazoan development: insights from history and Drosophila modeling of gut-microbe interactions. Annual Review of Cell and Developmental Biology 29:571–592. DOI: https://doi.org/10.1146/annurev-cellbio-101512-122333, PMID: 23808845",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      602.42,
+      574.68,
+      632.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "bib37",
+   "block": "b1",
+   "fields": {
+    "first_author": "Li",
+    "year": "2006",
+    "title": "Cd-hit: A fast program for clustering and comparing large sets of protein or nucleotide sequences"
+   },
+   "text": "Li W, Godzik A. 2006. Cd-hit: A fast program for clustering and comparing large sets of protein or nucleotide sequences. Bioinformatics 22:1658–1659. DOI: https://doi.org/10.1093/bioinformatics/btl158",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      632.42,
+      560.58,
+      652.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "bib38",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lofgren",
+    "year": "2019",
+    "title": "Genome-based estimates of fungal rDNA copy number variation across phylogenetic scales and ecological lifestyles"
+   },
+   "text": "Lofgren LA, Uehling JK, Branco S, Bruns TD, Martin F, Kennedy PG. 2019. Genome-based estimates of fungal rDNA copy number variation across phylogenetic scales and ecological lifestyles. Molecular Ecology 28:721– 730. DOI: https://doi.org/10.1111/mec.14995, PMID: 30582650",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      652.42,
+      565.21,
+      682.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "bib39",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ludington",
+    "year": "2020",
+    "title": "Drosophila as a model for the gut microbiome"
+   },
+   "text": "Ludington WB, Ja WW. 2020. Drosophila as a model for the gut microbiome. PLOS Pathogens 16:e1008398. DOI: https://doi.org/10.1371/journal.ppat.1008398, PMID: 32324814",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      682.42,
+      560.74,
+      702.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "bib40",
+   "block": "b1",
+   "fields": {
+    "first_author": "Magoč",
+    "year": "2011",
+    "title": "FLASH: fast length adjustment of short reads to improve genome assemblies"
+   },
+   "text": "Magoč T, Salzberg SL. 2011. FLASH: fast length adjustment of short reads to improve genome assemblies. Bioinformatics 27:2957–2963. DOI: https://doi.org/10.1093/bioinformatics/btr507, PMID: 21903629",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      700.41,
+      551.52,
+      722.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "bib41",
+   "block": "b1",
+   "fields": {
+    "first_author": "Martino",
+    "year": "2018",
+    "title": "Bacterial adaptation to the host’s diet is a key evolutionary force shaping Drosophila -lactobacillus symbiosis"
+   },
+   "text": "Martino ME, Joncour P, Leenay R, Gervais H, Shah M, Hughes S, Gillet B, Beisel C, Leulier F. 2018. Bacterial adaptation to the host’s diet is a key evolutionary force shaping Drosophila-lactobacillus symbiosis. Cell Host & Microbe 24:109–119.. DOI: https://doi.org/10.1016/j.chom.2018.06.001",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      52.42,
+      572.73,
+      82.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "bib42",
+   "block": "b1",
+   "fields": {
+    "first_author": "Min",
+    "year": "2017",
+    "title": "FunGAP: fungal genome annotation pipeline using evidence-based gene model evaluation"
+   },
+   "text": "Min B, Grigoriev IV, Choi IG. 2017. FunGAP: fungal genome annotation pipeline using evidence-based gene model evaluation. Bioinformatics 33:2936–2937. DOI: https://doi.org/10.1093/bioinformatics/btx353, PMID: 28582481",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      83.33,
+      563.27,
+      113.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "bib43",
+   "block": "b1",
+   "fields": {
+    "first_author": "Moya",
+    "year": "2016",
+    "title": "Functional redundancy-induced stability of gut microbiota subjected to disturbance"
+   },
+   "text": "Moya A, Ferrer M. 2016. Functional redundancy-induced stability of gut microbiota subjected to disturbance. Trends in Microbiology 24:402–413. DOI: https://doi.org/10.1016/j.tim.2016.02.002, PMID: 26996765",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      114.23,
+      561.59,
+      134.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "bib44",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nilsson",
+    "year": "2019",
+    "title": "The UNITE database for molecular identification of fungi: handling dark taxa and parallel taxonomic classifications"
+   },
+   "text": "Nilsson RH, Larsson KH, Taylor AFS, Bengtsson-Palme J, Jeppesen TS, Schigel D, Kennedy P, Picard K, Glöckner FO, Tedersoo L, Saar I, Kõljalg U, Abarenkov K. 2019. The UNITE database for molecular identification of fungi: handling dark taxa and parallel taxonomic classifications. Nucleic Acids Research 47:D259–D264. DOI: https://doi.org/10.1093/nar/gky1022, PMID: 30371820",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      134.84,
+      545.15,
+      175.37
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "bib45",
+   "block": "b1",
+   "fields": {
+    "first_author": "Niwa",
+    "year": "2010",
+    "title": "Non-molting glossy/shroud encodes a short-chain dehydrogenase/reductase that functions in the “Black Box” of the ecdysteroid biosynthesis pathway"
+   },
+   "text": "Niwa R, Namiki T, Ito K, Shimada-Niwa Y, Kiuchi M, Kawaoka S, Kayukawa T, Banno Y, Fujimoto Y, Shigenobu S, Kobayashi S, Shimada T, Katsuma S, Shinoda T. 2010. Non-molting glossy/shroud encodes a short-chain dehydrogenase/reductase that functions in the “Black Box” of the ecdysteroid biosynthesis pathway. Development 137:1991–1999. DOI: https://doi.org/10.1242/dev.045641, PMID: 20501590",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      176.05,
+      566.76,
+      216.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "bib46",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ohtsubo",
+    "year": "2008",
+    "title": "GenomeMatcher: a graphical user interface for DNA sequence comparison"
+   },
+   "text": "Ohtsubo Y, Ikeda-Ohtsubo W, Nagata Y, Tsuda M. 2008. GenomeMatcher: a graphical user interface for DNA sequence comparison. BMC Bioinformatics 9:376. DOI: https://doi.org/10.1186/1471-2105-9-376, PMID: 18793444",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      217.26,
+      562.26,
+      247.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "bib47",
+   "block": "b1",
+   "fields": {
+    "first_author": "Oka",
+    "year": "2017",
+    "title": "Arl8b is required for lysosomal degradation of maternal proteins in the visceral yolk sac endoderm of mouse embryos"
+   },
+   "text": "Oka M, Hashimoto K, Yamaguchi Y, Saitoh S-I, Sugiura Y, Motoi Y, Honda K, Kikko Y, Ohata S, Suematsu M, Miura M, Miyake K, Katada T, Kontani K. 2017. Arl8b is required for lysosomal degradation of maternal proteins in the visceral yolk sac endoderm of mouse embryos. Journal of Cell Science 130:3568–3577. DOI: https://doi. org/10.1242/jcs.200519, PMID: 28827407",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      248.17,
+      575.0,
+      288.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "bib48",
+   "block": "b1",
+   "fields": {
+    "first_author": "O’Leary",
+    "year": "2016",
+    "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation"
+   },
+   "text": "O’Leary NA, Wright MW, Brister JR, Ciufo S, Haddad D, McVeigh R, Rajput B, Robbertse B, Smith-White B, Ako-Adjei D, Astashyn A, Badretdin A, Bao Y, Blinkova O, Brover V, Chetvernin V, Choi J, Cox E, Ermolaeva O, Farrell CM, et al. 2016. Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation. Nucleic Acids Research 44:D733–D745. DOI: https://doi.org/10.1093/nar/gkv1189, PMID: 26553804",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      289.38,
+      569.66,
+      340.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "bib49",
+   "block": "b1",
+   "fields": {
+    "first_author": "Oyewole",
+    "year": "2012",
+    "title": "Microorganisms associated with deterioration of stored banana fruits"
+   },
+   "text": "Oyewole O. 2012. Microorganisms associated with deterioration of stored banana fruits. Frontiers in Science 2:86–91. DOI: https://doi.org/10.5923/j.fs.20120205.01",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      340.89,
+      559.45,
+      360.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "bib50",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pais",
+    "year": "2018",
+    "title": "Drosophila melanogaster establishes a species-specific mutualistic interaction with stable gut-colonizing bacteria"
+   },
+   "text": "Pais IS, Valente RS, Sporniak M, Teixeira L. 2018. Drosophila melanogaster establishes a species-specific mutualistic interaction with stable gut-colonizing bacteria. PLOS Biology 16:e2005710. DOI: https://doi.org/10. 1371/journal.pbio.2005710, PMID: 29975680",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      361.5,
+      574.06,
+      391.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "bib51",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pang",
+    "year": "2020",
+    "title": "MetaboAnalystR 3.0: toward an optimized workflow for global metabolomics"
+   },
+   "text": "Pang Z, Chong J, Li S, Xia J. 2020. MetaboAnalystR 3.0: toward an optimized workflow for global metabolomics. Metabolites 10:186. DOI: https://doi.org/10.3390/metabo10050186, PMID: 32392884",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      392.4,
+      573.19,
+      412.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "bib52",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pérez",
+    "year": "2021",
+    "title": "Fungi of the human gut microbiota: roles and significance"
+   },
+   "text": "Pérez JC. 2021. Fungi of the human gut microbiota: roles and significance. International Journal of Medical Microbiology 311:151490. DOI: https://doi.org/10.1016/j.ijmm.2021.151490, PMID: 33676239",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      413.01,
+      553.53,
+      433.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "bib53",
+   "block": "b1",
+   "fields": {
+    "first_author": "Piper",
+    "year": "2014",
+    "title": "A holidic medium for Drosophila melanogaster"
+   },
+   "text": "Piper MDW, Blanc E, Leitão-Gonçalves R, Yang M, He X, Linford NJ, Hoddinott MP, Hopfen C, Soultoukis GA, Niemeyer C, Kerr F, Pletcher SD, Ribeiro C, Partridge L. 2014. A holidic medium for Drosophila melanogaster. Nature Methods 11:100–105. DOI: https://doi.org/10.1038/nmeth.2731, PMID: 24240321",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      433.61,
+      568.53,
+      464.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "bib54",
+   "block": "b1",
+   "fields": {
+    "first_author": "Piper",
+    "year": "2017",
+    "title": "Matching dietary amino acid balance to the in silico-translated exome optimizes growth and reproduction without cost to lifespan"
+   },
+   "text": "Piper MDW, Soultoukis GA, Blanc E, Mesaros A, Herbert SL, Juricic P, He X, Atanassov I, Salmonowicz H, Yang M, Simpson SJ, Ribeiro C, Partridge L. 2017. Matching dietary amino acid balance to the in silico\u0002translated exome optimizes growth and reproduction without cost to lifespan. Cell Metabolism 25:1206. DOI: https://doi.org/10.1016/j.cmet.2017.04.020, PMID: 28467937",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      464.52,
+      569.21,
+      505.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "bib55",
+   "block": "b1",
+   "fields": {
+    "first_author": "Qiu",
+    "year": "2021",
+    "title": "Comparative evaluation of microbiota dynamics and metabolites correlation between spontaneous and inoculated fermentations of nanfeng tangerine wine"
+   },
+   "text": "Qiu X, Yu L, Wang W, Yan R, Zhang Z, Yang H, Zhu D, Zhu B. 2021. Comparative evaluation of microbiota dynamics and metabolites correlation between spontaneous and inoculated fermentations of nanfeng tangerine wine. Frontiers in Microbiology 12:649978. DOI: https://doi.org/10.3389/fmicb.2021.649978, PMID: 34046021",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      505.73,
+      570.54,
+      546.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "bib56",
+   "block": "b1",
+   "fields": {
+    "first_author": "Quan",
+    "year": "2018",
+    "title": "The ecology of the Drosophila -yeast mutualism in wineries"
+   },
+   "text": "Quan AS, Eisen MB. 2018. The ecology of the Drosophila-yeast mutualism in wineries. PLOS ONE 13:e0196440. DOI: https://doi.org/10.1371/journal.pone.0196440, PMID: 29768432",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      546.94,
+      571.38,
+      566.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "bib57",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rakowska",
+    "year": "2017",
+    "title": "Spent yeast as natural source of functional food additives"
+   },
+   "text": "Rakowska R, Sadowska A, Dybkowska E, Świderski F. 2017. Spent yeast as natural source of functional food additives. Roczniki Panstwowego Zakladu Higieny 68:115–121 PMID: 28646828.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      567.54,
+      554.9,
+      587.68
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "bib58",
+   "block": "b1",
+   "fields": {
+    "first_author": "R Development Core Team",
+    "year": "2020",
+    "title": "R: A language and environment for statistical computing"
+   },
+   "text": "R Development Core Team. 2020. R: A language and environment for statistical computing. Vienna, Austria. R Foundation for Statistical Computing. https://www.R-project.org/",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      588.14,
+      566.27,
+      608.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "bib59",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sherman",
+    "year": "2022",
+    "title": "DAVID: A web server for functional enrichment analysis and functional annotation of gene lists (2021 update)"
+   },
+   "text": "Sherman BT, Hao M, Qiu J, Jiao X, Baseler MW, Lane HC, Imamichi T, Chang W. 2022. DAVID: A web server for functional enrichment analysis and functional annotation of gene lists (2021 update). Nucleic Acids Research 50:W216–W221. DOI: https://doi.org/10.1093/nar/gkac194, PMID: 35325185",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      608.75,
+      568.93,
+      638.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "bib60",
+   "block": "b1",
+   "fields": {
+    "first_author": "Shigenobu",
+    "year": "2011",
+    "title": "Genomic revelations of a mutualism: the pea aphid and its obligate bacterial symbiont"
+   },
+   "text": "Shigenobu S, Wilson ACC. 2011. Genomic revelations of a mutualism: the pea aphid and its obligate bacterial symbiont. Cellular and Molecular Life Sciences 68:1297–1309. DOI: https://doi.org/10.1007/s00018-011-0645- 2, PMID: 21390549",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      639.66,
+      571.11,
+      669.89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "bib61",
+   "block": "b1",
+   "fields": {
+    "first_author": "Shihata",
+    "year": "1952",
+    "title": "Intestinal yeast floras of successive populations of Drosophila"
+   },
+   "text": "Shihata AM, Mrak EM. 1952. Intestinal yeast floras of successive populations of Drosophila. Evolution 6:325. DOI: https://doi.org/10.2307/2405417",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      670.57,
+      557.48,
+      690.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "bib62",
+   "block": "b1",
+   "fields": {
+    "first_author": "Shin",
+    "year": "2011",
+    "title": "Drosophila microbiome modulates host developmental and metabolic homeostasis via insulin signaling"
+   },
+   "text": "Shin SC, Kim SH, You H, Kim B, Kim AC, Lee KA, Yoon JH, Ryu JH, Lee WJ. 2011. Drosophila microbiome modulates host developmental and metabolic homeostasis via insulin signaling. Science 334:670–674. DOI: https://doi.org/10.1126/science.1212782, PMID: 22053049",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      691.17,
+      560.58,
+      721.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "bib63",
+   "block": "b1",
+   "fields": {
+    "first_author": "Simão",
+    "year": "2015",
+    "title": "BUSCO: assessing genome assembly and annotation completeness with single-copy orthologs"
+   },
+   "text": "Simão FA, Waterhouse RM, Ioannidis P, Kriventseva EV, Zdobnov EM. 2015. BUSCO: assessing genome assembly and annotation completeness with single-copy orthologs. Bioinformatics 31:3210–3212. DOI: https://doi.org/ 10.1093/bioinformatics/btv351, PMID: 26059717",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      52.42,
+      574.41,
+      82.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r64",
+   "xml_id": "bib64",
+   "block": "b1",
+   "fields": {
+    "first_author": "Solomon",
+    "year": "2019",
+    "title": "The microbiota of Drosophila suzukii influences the larval development of Drosophila melanogaster"
+   },
+   "text": "Solomon GM, Dodangoda H, McCarthy-Walker TT, Ntim-Gyakari RR, Newell PD. 2019. The microbiota of Drosophila suzukii influences the larval development of Drosophila melanogaster. PeerJ 7:e8097. DOI: https:// doi.org/10.7717/peerj.8097",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      82.42,
+      571.29,
+      112.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r65",
+   "xml_id": "bib65",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stamps",
+    "year": "2012",
+    "title": "Drosophila regulate yeast density and increase yeast community similarity in a natural substrate"
+   },
+   "text": "Stamps JA, Yang LH, Morales VM, Boundy-Mills KL. 2012. Drosophila regulate yeast density and increase yeast community similarity in a natural substrate. PLOS ONE 7:e42238. DOI: https://doi.org/10.1371/journal.pone. 0042238, PMID: 22860093",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      112.42,
+      567.07,
+      142.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r66",
+   "xml_id": "bib66",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stoddard",
+    "year": "2015",
+    "title": "rrnDB: improved tools for interpreting rRNA gene abundance in bacteria and archaea and a new foundation for future development"
+   },
+   "text": "Stoddard SF, Smith BJ, Hein R, Roller BRK, Schmidt TM. 2015. rrnDB: improved tools for interpreting rRNA gene abundance in bacteria and archaea and a new foundation for future development. Nucleic Acids Research 43:D593–D598. DOI: https://doi.org/10.1093/nar/gku1201, PMID: 25414355",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      142.42,
+      574.97,
+      172.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r67",
+   "xml_id": "bib67",
+   "block": "b1",
+   "fields": {
+    "first_author": "Storelli",
+    "year": "2011",
+    "title": "Lactobacillus plantarum promotes Drosophila systemic growth by modulating hormonal signals through TOR-dependent nutrient sensing"
+   },
+   "text": "Storelli G, Defaye A, Erkosar B, Hols P, Royet J, Leulier F. 2011. Lactobacillus plantarum promotes Drosophila systemic growth by modulating hormonal signals through TOR-dependent nutrient sensing. Cell Metabolism 14:403–414. DOI: https://doi.org/10.1016/j.cmet.2011.07.012, PMID: 21907145",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      172.42,
+      564.72,
+      202.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r68",
+   "xml_id": "bib68",
+   "block": "b1",
+   "fields": {
+    "first_author": "Su",
+    "year": "2022",
+    "title": "Rational engineering of a synthetic insect-bacterial mutualism"
+   },
+   "text": "Su Y, Lin HC, Teh LS, Chevance F, James I, Mayfield C, Golic KG, Gagnon JA, Rog O, Dale C. 2022. Rational engineering of a synthetic insect-bacterial mutualism. Current Biology 32:3925–3938.. DOI: https://doi.org/10. 1016/j.cub.2022.07.036, PMID: 35963240",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      202.42,
+      571.56,
+      232.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r69",
+   "xml_id": "bib69",
+   "block": "b1",
+   "fields": {
+    "first_author": "Vurture",
+    "year": "2017",
+    "title": "GenomeScope: fast reference-free genome profiling from short reads"
+   },
+   "text": "Vurture GW, Sedlazeck FJ, Nattestad M, Underwood CJ, Fang H, Gurtowski J, Schatz MC. 2017. GenomeScope: fast reference-free genome profiling from short reads. Bioinformatics 33:2202–2204. DOI: https://doi.org/10. 1093/bioinformatics/btx153, PMID: 28369201",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      232.42,
+      575.04,
+      262.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r70",
+   "xml_id": "bib70",
+   "block": "b1",
+   "fields": {
+    "first_author": "Warnes",
+    "year": "2022",
+    "title": "Gplots: various R programming tools for plotting data"
+   },
+   "text": "Warnes GR, Bolker B, Bonebakker L, Gentleman R, Huber W, Liaw A, Lumley T, Maechler M, Magnusson A, Moeller S, Schwartz M, Venables B. 2022. Gplots: various R programming tools for plotting data. CRAN. https://CRAN.R-project.org/package=gplots",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.52,
+      262.42,
+      553.56,
+      292.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r71",
+   "xml_id": "bib71",
+   "block": "b1",
+   "fields": {
+    "first_author": "Watanabe",
+    "year": "2017",
+    "title": "Nutrient-dependent increased dendritic arborization of somatosensory neurons"
+   },
+   "text": "Watanabe K, Furumizo Y, Usui T, Hattori Y, Uemura T. 2017. Nutrient-dependent increased dendritic arborization of somatosensory neurons. Genes to Cells 22:105–114. DOI: https://doi.org/10.1111/gtc.12451, PMID: 27868313",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.52,
+      292.42,
+      572.99,
+      322.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r72",
+   "xml_id": "bib72",
+   "block": "b1",
+   "fields": {
+    "first_author": "Watanabe",
+    "year": "2019",
+    "title": "Interspecies comparative analyses reveal distinct carbohydrate-responsive systems among Drosophila species"
+   },
+   "text": "Watanabe K, Kanaoka Y, Mizutani S, Uchiyama H, Yajima S, Watada M, Uemura T, Hattori Y. 2019. Interspecies comparative analyses reveal distinct carbohydrate-responsive systems among Drosophila species. Cell Reports 28:2594–2607.. DOI: https://doi.org/10.1016/j.celrep.2019.08.030, PMID: 31484071",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.52,
+      322.42,
+      571.04,
+      352.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r73",
+   "xml_id": "bib73",
+   "block": "b1",
+   "fields": {
+    "first_author": "Werren",
+    "year": "1995",
+    "title": "Distribution of wolbachia among neotropical arthropods"
+   },
+   "text": "Werren JH, Windsor D, Guo L. 1995. Distribution of wolbachia among neotropical arthropods. Proceedings: Biological Sciences 262:197–204. DOI: https://doi.org/10.1098/rspb.1995.0196",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.52,
+      352.42,
+      556.89,
+      372.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r74",
+   "xml_id": "bib74",
+   "block": "b1",
+   "fields": {
+    "first_author": "White",
+    "year": "1990",
+    "title": "Amplification and direct sequencing of fungal ribosomal RNA genes for phylogenetics"
+   },
+   "text": "White TJ, Bruns T, Lee S, Taylor J. 1990. Amplification and direct sequencing of fungal ribosomal RNA genes for phylogenetics. PCR Protocols: A Guide to Methods and Applications 18:315–322.",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.52,
+      372.42,
+      571.24,
+      392.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r75",
+   "xml_id": "bib75",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wick",
+    "year": "2018",
+    "title": "Porechop"
+   },
+   "text": "Wick R. 2018. Porechop. 109e437. GitHub. https://github.com/rrwick/Porechop",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.52,
+      392.42,
+      455.65,
+      402.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r76",
+   "xml_id": "bib76",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2021",
+    "title": "Regulation of mTORC1 by amino acids in mammalian cells: a general picture of recent advances"
+   },
+   "text": "Zhang S, Lin X, Hou Q, Hu Z, Wang Y, Wang Z. 2021. Regulation of mTORC1 by amino acids in mammalian cells: a general picture of recent advances. Animal Nutrition 7:1009–1023. DOI: https://doi.org/10.1016/j.aninu. 2021.05.003, PMID: 34738031",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      402.42,
+      572.18,
+      432.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r77",
+   "xml_id": "bib77",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zheng",
+    "year": "2020",
+    "title": "Interaction between microbiota and immunity in health and disease"
+   },
+   "text": "Zheng D, Liwinski T, Elinav E. 2020. Interaction between microbiota and immunity in health and disease. Cell Research 30:492–506. DOI: https://doi.org/10.1038/s41422-020-0332-7, PMID: 32433595",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      432.42,
+      558.05,
+      452.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r78",
+   "xml_id": "bib78",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zimin",
+    "year": "2013",
+    "title": "The MaSuRCA genome assembler"
+   },
+   "text": "Zimin AV, Marçais G, Puiu D, Roberts M, Salzberg SL, Yorke JA. 2013. The MaSuRCA genome assembler. Bioinformatics 29:2669–2677. DOI: https://doi.org/10.1093/bioinformatics/btt476, PMID: 23990416",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      452.42,
+      546.15,
+      472.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r79",
+   "xml_id": "bib79",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zinke",
+    "year": "2002",
+    "title": "Nutrient control of gene expression in Drosophila : microarray analysis of starvation and sugar-dependent response"
+   },
+   "text": "Zinke I, Schütz CS, Katzenberger JD, Bauer M, Pankratz MJ. 2002. Nutrient control of gene expression in Drosophila: microarray analysis of starvation and sugar-dependent response. The EMBO Journal 21:6162– 6173. DOI: https://doi.org/10.1093/emboj/cdf600, PMID: 12426388",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      472.42,
+      555.46,
+      502.05
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(Ikeda-Ohtsubo et al., 2018",
+   "core": {
+    "text": "Ikeda-Ohtsubo et al., 2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       364.46,
+       638.9,
+       482.35,
+       649.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      361.95,
+      638.9,
+      482.35,
+      649.96
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "Zheng et al., 2020",
+   "core": {
+    "text": "Zheng et al., 2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       488.36,
+       638.9,
+       570.35,
+       649.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      488.36,
+      638.9,
+      570.35,
+      649.96
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(Shigenobu and Wilson, 2011",
+   "core": {
+    "text": "Shigenobu and Wilson, 2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       406.45,
+       674.9,
+       530.32,
+       685.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      403.95,
+      674.9,
+      530.32,
+      685.95
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "Su et al., 2022",
+   "core": {
+    "text": "Su et al., 2022",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       536.19,
+       674.9,
+       575.0,
+       685.95
+      ]
+     },
+     {
+      "page": 0,
+      "box": [
+       168.53,
+       686.89,
+       190.16,
+       697.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      536.19,
+      674.9,
+      575.0,
+      685.95
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      168.53,
+      686.89,
+      190.16,
+      697.94
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(Hallen-Adams and Suhr, 2017",
+   "core": {
+    "text": "Hallen-Adams and Suhr, 2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       346.16,
+       52.23,
+       471.28,
+       63.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      343.66,
+      52.23,
+      471.28,
+      63.28
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "Pérez, 2021",
+   "core": {
+    "text": "Pérez, 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       475.74,
+       52.23,
+       526.41,
+       63.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      475.74,
+      52.23,
+      526.41,
+      63.28
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(Moya and Ferrer, 2016",
+   "core": {
+    "text": "Moya and Ferrer, 2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       473.28,
+       64.41,
+       572.66,
+       75.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      470.78,
+      64.41,
+      572.66,
+      75.46
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "Qiu et al., 2021",
+   "core": {
+    "text": "Qiu et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       168.52,
+       76.6,
+       235.27,
+       87.65
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.52,
+      76.6,
+      235.27,
+      87.65
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "(Chandler et al., 2011",
+   "core": {
+    "text": "Chandler et al., 2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       347.51,
+       149.71,
+       439.31,
+       160.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      345.01,
+      149.71,
+      439.31,
+      160.77
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "Chandler et al., 2012",
+   "core": {
+    "text": "Chandler et al., 2012",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       445.25,
+       149.71,
+       537.37,
+       160.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      445.25,
+      149.71,
+      537.37,
+      160.77
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "Grenier and Leulier, 2020",
+   "core": {
+    "text": "Grenier and Leulier, 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       542.99,
+       149.71,
+       575.51,
+       160.77
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       168.52,
+       161.9,
+       244.04,
+       172.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      542.99,
+      149.71,
+      575.51,
+      160.77
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.52,
+      161.9,
+      244.04,
+      172.95
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "Lee and Brey, 2013",
+   "core": {
+    "text": "Lee and Brey, 2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       249.79,
+       161.9,
+       335.04,
+       172.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      249.79,
+      161.9,
+      335.04,
+      172.95
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(Ludington and Ja, 2020)",
+   "core": {
+    "text": "Ludington and Ja, 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       250.48,
+       174.09,
+       353.21,
+       185.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      247.98,
+      174.09,
+      355.36,
+      185.14
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "(Shin et al., 2011",
+   "core": {
+    "text": "Shin et al., 2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       204.11,
+       210.65,
+       274.94,
+       221.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      201.61,
+      210.65,
+      274.94,
+      221.7
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "Storelli et al., 2011",
+   "core": {
+    "text": "Storelli et al., 2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       280.68,
+       210.65,
+       363.68,
+       221.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      280.68,
+      210.65,
+      363.68,
+      221.7
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "(Hoang et al., 2015)",
+   "core": {
+    "text": "Hoang et al., 2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       492.03,
+       271.58,
+       570.2,
+       282.63
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      489.53,
+      271.58,
+      572.48,
+      282.63
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "(Gallo et al., 2022",
+   "core": {
+    "text": "Gallo et al., 2022",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       265.74,
+       295.95,
+       339.64,
+       307.0
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      263.24,
+      295.95,
+      339.64,
+      307.0
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "Martino et al., 2018",
+   "core": {
+    "text": "Martino et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       344.62,
+       295.95,
+       430.13,
+       307.0
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      344.62,
+      295.95,
+      430.13,
+      307.0
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "(Watanabe et al., 2019)",
+   "core": {
+    "text": "Watanabe et al., 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       278.07,
+       344.69,
+       371.01,
+       355.74
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      275.57,
+      344.69,
+      372.99,
+      355.74
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "(Anagnostou et al., 2010",
+   "core": {
+    "text": "Anagnostou et al., 2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       471.24,
+       356.88,
+       572.83,
+       367.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      468.74,
+      356.88,
+      572.83,
+      367.93
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "Pais et al., 2018",
+   "core": {
+    "text": "Pais et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       168.52,
+       369.06,
+       237.16,
+       380.12
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.52,
+      369.06,
+      237.16,
+      380.12
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "(Anagnostou et al., 2010",
+   "core": {
+    "text": "Anagnostou et al., 2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       202.08,
+       405.62,
+       304.12,
+       416.67
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      199.58,
+      405.62,
+      304.12,
+      416.67
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "Quan and Eisen, 2018",
+   "core": {
+    "text": "Quan and Eisen, 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       308.62,
+       405.62,
+       401.46,
+       416.67
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      308.62,
+      405.62,
+      401.46,
+      416.67
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "Solomon et al., 2019",
+   "core": {
+    "text": "Solomon et al., 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       406.03,
+       405.62,
+       493.72,
+       416.67
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      406.03,
+      405.62,
+      493.72,
+      416.67
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "(Chandler et al., 2012)",
+   "core": {
+    "text": "Chandler et al., 2012",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       209.52,
+       314.88,
+       299.57,
+       325.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      207.02,
+      314.88,
+      301.75,
+      325.93
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "(Stamps et al., 2012)",
+   "core": {
+    "text": "Stamps et al., 2012",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       216.86,
+       494.83,
+       299.01,
+       505.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      214.36,
+      494.83,
+      301.19,
+      505.88
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "(Kwong and Moran, 2013",
+   "core": {
+    "text": "Kwong and Moran, 2013",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       254.97,
+       261.92,
+       362.82,
+       272.97
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      252.47,
+      261.92,
+      362.82,
+      272.97
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "Werren et al., 1995",
+   "core": {
+    "text": "Werren et al., 1995",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       368.17,
+       261.92,
+       452.17,
+       272.97
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      368.17,
+      261.92,
+      452.17,
+      272.97
+     ]
+    }
+   ],
+   "targets": [
+    "r73"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "(Lofgren et al., 2019",
+   "core": {
+    "text": "Lofgren et al., 2019",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       488.96,
+       357.9,
+       573.03,
+       368.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      486.46,
+      357.9,
+      573.03,
+      368.95
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "Stoddard et al., 2015",
+   "core": {
+    "text": "Stoddard et al., 2015",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       168.53,
+       369.9,
+       261.37,
+       380.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      168.53,
+      369.9,
+      261.37,
+      380.95
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "(Anagnostou et al., 2010",
+   "core": {
+    "text": "Anagnostou et al., 2010",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       277.17,
+       482.91,
+       383.45,
+       493.97
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      274.67,
+      482.91,
+      383.45,
+      493.97
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "Consuegra et al., 2020b",
+   "core": {
+    "text": "Consuegra et al., 2020b",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       389.28,
+       482.91,
+       495.03,
+       493.97
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      389.28,
+      482.91,
+      495.03,
+      493.97
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "Pais et al., 2018",
+   "core": {
+    "text": "Pais et al., 2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       501.06,
+       482.91,
+       572.8,
+       493.97
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      501.06,
+      482.91,
+      572.8,
+      493.97
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "Quan and Eisen, 2018",
+   "core": {
+    "text": "Quan and Eisen, 2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       168.53,
+       494.91,
+       261.45,
+       505.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      168.53,
+      494.91,
+      261.45,
+      505.96
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "Solomon et al., 2019",
+   "core": {
+    "text": "Solomon et al., 2019",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       266.03,
+       494.91,
+       353.81,
+       505.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      266.03,
+      494.91,
+      353.81,
+      505.96
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "(Zinke et al., 2002",
+   "core": {
+    "text": "Zinke et al., 2002",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       247.57,
+       215.51,
+       321.88,
+       226.56
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      245.07,
+      215.51,
+      321.88,
+      226.56
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "(Zinke et al., 2002)",
+   "core": {
+    "text": "Zinke et al., 2002",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       197.33,
+       88.47,
+       263.38,
+       98.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      195.25,
+      88.47,
+      265.17,
+      98.3
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c38",
+   "text": "Zinke et al., 2002",
+   "core": {
+    "text": "Zinke et al., 2002",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       278.46,
+       99.47,
+       344.51,
+       109.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      278.46,
+      99.47,
+      344.51,
+      109.3
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c39",
+   "text": "Zinke et al., 2002",
+   "core": {
+    "text": "Zinke et al., 2002",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       216.6,
+       99.47,
+       282.65,
+       109.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      216.6,
+      99.47,
+      282.65,
+      109.3
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c40",
+   "text": "(Piper et al., 2014)",
+   "core": {
+    "text": "Piper et al., 2014",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       443.75,
+       687.93,
+       508.88,
+       697.75
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      441.67,
+      687.93,
+      510.85,
+      697.75
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c41",
+   "text": "(Piper et al., 2014",
+   "core": {
+    "text": "Piper et al., 2014",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       360.11,
+       362.89,
+       434.89,
+       373.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      357.61,
+      362.89,
+      434.89,
+      373.94
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "Piper et al., 2017",
+   "core": {
+    "text": "Piper et al., 2017",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       440.24,
+       362.89,
+       515.46,
+       373.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      440.24,
+      362.89,
+      515.46,
+      373.94
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "(Piper et al., 2014",
+   "core": {
+    "text": "Piper et al., 2014",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       450.5,
+       386.88,
+       522.37,
+       397.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      448.0,
+      386.88,
+      522.37,
+      397.93
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "Piper et al., 2017",
+   "core": {
+    "text": "Piper et al., 2017",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       526.79,
+       386.88,
+       575.02,
+       397.93
+      ]
+     },
+     {
+      "page": 11,
+      "box": [
+       168.54,
+       398.88,
+       190.41,
+       409.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      526.79,
+      386.88,
+      575.02,
+      397.93
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      168.54,
+      398.88,
+      190.41,
+      409.93
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "(Henriques et al., 2020",
+   "core": {
+    "text": "Henriques et al., 2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       353.09,
+       554.84,
+       448.26,
+       565.89
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      350.59,
+      554.84,
+      448.26,
+      565.89
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "Kim et al., 2021",
+   "core": {
+    "text": "Kim et al., 2021",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       453.2,
+       554.84,
+       521.34,
+       565.89
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      453.2,
+      554.84,
+      521.34,
+      565.89
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "(Chandler et al., 2011",
+   "core": {
+    "text": "Chandler et al., 2011",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       481.46,
+       542.88,
+       572.51,
+       553.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      478.96,
+      542.88,
+      572.51,
+      553.93
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "Chandler et al., 2012",
+   "core": {
+    "text": "Chandler et al., 2012",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       168.53,
+       554.88,
+       258.55,
+       565.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      554.88,
+      258.55,
+      565.93
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "Corby-Harris et al., 2007",
+   "core": {
+    "text": "Corby-Harris et al., 2007",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       263.51,
+       554.88,
+       369.76,
+       565.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      263.51,
+      554.88,
+      369.76,
+      565.93
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "Cox and Gilmore, 2007",
+   "core": {
+    "text": "Cox and Gilmore, 2007",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       374.48,
+       554.88,
+       473.9,
+       565.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      374.48,
+      554.88,
+      473.9,
+      565.93
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "Quan and Eisen, 2018",
+   "core": {
+    "text": "Quan and Eisen, 2018",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       478.63,
+       554.88,
+       572.8,
+       565.93
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      478.63,
+      554.88,
+      572.8,
+      565.93
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "Shihata and Mrak, 1952",
+   "core": {
+    "text": "Shihata and Mrak, 1952",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       168.53,
+       566.87,
+       273.3,
+       577.92
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      566.87,
+      273.3,
+      577.92
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "(Chandler et al., 2011",
+   "core": {
+    "text": "Chandler et al., 2011",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       509.89,
+       650.85,
+       574.98,
+       661.9
+      ]
+     },
+     {
+      "page": 13,
+      "box": [
+       168.53,
+       662.85,
+       189.85,
+       673.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      507.38,
+      650.85,
+      574.98,
+      661.9
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      662.85,
+      189.85,
+      673.9
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "Chandler et al., 2012",
+   "core": {
+    "text": "Chandler et al., 2012",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       195.47,
+       662.85,
+       286.57,
+       673.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      195.47,
+      662.85,
+      286.57,
+      673.9
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "Pais et al., 2018",
+   "core": {
+    "text": "Pais et al., 2018",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       291.86,
+       662.85,
+       361.77,
+       673.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      291.86,
+      662.85,
+      361.77,
+      673.9
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "Solomon et al., 2019",
+   "core": {
+    "text": "Solomon et al., 2019",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       367.09,
+       662.85,
+       457.19,
+       673.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      367.09,
+      662.85,
+      457.19,
+      673.9
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "(Stamps et al., 2012)",
+   "core": {
+    "text": "Stamps et al., 2012",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       207.62,
+       698.84,
+       292.22,
+       709.89
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      205.12,
+      698.84,
+      294.4,
+      709.89
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "(Dodge et al., 2023",
+   "core": {
+    "text": "Dodge et al., 2023",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       264.58,
+       278.9,
+       343.68,
+       289.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      262.08,
+      278.9,
+      343.68,
+      289.95
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "Pais et al., 2018",
+   "core": {
+    "text": "Pais et al., 2018",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       348.21,
+       278.9,
+       415.52,
+       289.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      348.21,
+      278.9,
+      415.52,
+      289.95
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "(Broderick and Lemaitre, 2012)",
+   "core": {
+    "text": "Broderick and Lemaitre, 2012",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       264.47,
+       314.89,
+       389.63,
+       325.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      261.96,
+      314.89,
+      391.81,
+      325.94
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "(Consuegra et al., 2020a",
+   "core": {
+    "text": "Consuegra et al., 2020a",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       365.38,
+       554.83,
+       468.51,
+       565.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      362.88,
+      554.83,
+      468.51,
+      565.88
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "Henriques et al., 2020",
+   "core": {
+    "text": "Henriques et al., 2020",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       473.98,
+       554.83,
+       570.33,
+       565.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      473.98,
+      554.83,
+      570.33,
+      565.88
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "(Baumberger, 1917",
+   "core": {
+    "text": "Baumberger, 1917",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       520.52,
+       650.8,
+       575.02,
+       661.85
+      ]
+     },
+     {
+      "page": 15,
+      "box": [
+       168.51,
+       662.8,
+       190.39,
+       673.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      518.02,
+      650.8,
+      575.02,
+      661.85
+     ]
+    },
+    {
+     "page": 15,
+     "box": [
+      168.51,
+      662.8,
+      190.39,
+      673.85
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "Broderick and Lemaitre, 2012",
+   "core": {
+    "text": "Broderick and Lemaitre, 2012",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       194.81,
+       662.8,
+       321.03,
+       673.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      194.81,
+      662.8,
+      321.03,
+      673.85
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "(Fox et al., 1998",
+   "core": {
+    "text": "Fox et al., 1998",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       530.46,
+       698.79,
+       574.96,
+       709.84
+      ]
+     },
+     {
+      "page": 15,
+      "box": [
+       168.51,
+       710.79,
+       190.12,
+       721.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      527.96,
+      698.79,
+      574.96,
+      709.84
+     ]
+    },
+    {
+     "page": 15,
+     "box": [
+      168.51,
+      710.79,
+      190.12,
+      721.84
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "Gu et al., 2022",
+   "core": {
+    "text": "Gu et al., 2022",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       195.44,
+       710.79,
+       260.52,
+       721.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      195.44,
+      710.79,
+      260.52,
+      721.84
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "Kim and Guan, 2019",
+   "core": {
+    "text": "Kim and Guan, 2019",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       265.82,
+       710.79,
+       354.77,
+       721.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      265.82,
+      710.79,
+      354.77,
+      721.84
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "Zhang et al., 2021",
+   "core": {
+    "text": "Zhang et al., 2021",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       359.86,
+       710.79,
+       438.95,
+       721.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      359.86,
+      710.79,
+      438.95,
+      721.84
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "(Hoshino and Gaucher, 2021)",
+   "core": {
+    "text": "Hoshino and Gaucher, 2021",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       450.32,
+       148.85,
+       569.97,
+       159.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      447.81,
+      148.85,
+      572.47,
+      159.9
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "(Piper et al., 2014)",
+   "core": {
+    "text": "Piper et al., 2014",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       320.86,
+       197.16,
+       393.36,
+       208.21
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      318.36,
+      197.16,
+      395.73,
+      208.21
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "(Rakowska et al., 2017)",
+   "core": {
+    "text": "Rakowska et al., 2017",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       258.44,
+       330.02,
+       350.92,
+       341.07
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      255.93,
+      330.02,
+      352.86,
+      341.07
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "(Coluccio et al., 2008)",
+   "core": {
+    "text": "Coluccio et al., 2008",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       304.13,
+       378.33,
+       391.35,
+       389.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      301.63,
+      378.33,
+      393.55,
+      389.38
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "(Solomon et al., 2019)",
+   "core": {
+    "text": "Solomon et al., 2019",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       510.62,
+       402.49,
+       575.05,
+       413.54
+      ]
+     },
+     {
+      "page": 16,
+      "box": [
+       168.54,
+       414.57,
+       190.37,
+       425.62
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      508.12,
+      402.49,
+      575.05,
+      413.54
+     ]
+    },
+    {
+     "page": 16,
+     "box": [
+      168.54,
+      414.57,
+      192.35,
+      425.62
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "Asha et al., 2003",
+   "core": {
+    "text": "Asha et al., 2003",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       230.82,
+       595.09,
+       302.49,
+       606.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      230.82,
+      595.09,
+      302.49,
+      606.15
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "(Watanabe et al., 2017)",
+   "core": {
+    "text": "Watanabe et al., 2017",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       213.53,
+       607.17,
+       307.57,
+       618.22
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      211.03,
+      607.17,
+      309.5,
+      618.22
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "Kanaoka et al., 2023",
+   "core": {
+    "text": "Kanaoka et al., 2023",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       366.35,
+       631.33,
+       455.09,
+       642.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      366.35,
+      631.33,
+      455.09,
+      642.38
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "(Watanabe et al., 2019)",
+   "core": {
+    "text": "Watanabe et al., 2019",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       381.83,
+       686.49,
+       478.13,
+       697.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      379.32,
+      686.49,
+      480.11,
+      697.54
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "(Anagnostou et al., 2010",
+   "core": {
+    "text": "Anagnostou et al., 2010",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       418.6,
+       155.63,
+       523.97,
+       166.68
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      416.1,
+      155.63,
+      523.97,
+      166.68
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "Consuegra et al., 2020b",
+   "core": {
+    "text": "Consuegra et al., 2020b",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       529.51,
+       155.63,
+       575.14,
+       166.68
+      ]
+     },
+     {
+      "page": 17,
+      "box": [
+       168.52,
+       167.7,
+       222.93,
+       178.75
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      529.51,
+      155.63,
+      575.14,
+      166.68
+     ]
+    },
+    {
+     "page": 17,
+     "box": [
+      168.52,
+      167.7,
+      222.93,
+      178.75
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "Stamps et al., 2012",
+   "core": {
+    "text": "Stamps et al., 2012",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       228.05,
+       167.7,
+       311.26,
+       178.75
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      228.05,
+      167.7,
+      311.26,
+      178.75
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "(Magoč and Salzberg, 2011)",
+   "core": {
+    "text": "Magoč and Salzberg, 2011",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       390.52,
+       209.47,
+       502.51,
+       224.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      388.02,
+      209.47,
+      505.01,
+      224.15
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "(Fu et al., 2012",
+   "core": {
+    "text": "Fu et al., 2012",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       353.62,
+       223.46,
+       414.9,
+       234.51
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      351.12,
+      223.46,
+      414.9,
+      234.51
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "Li and Godzik, 2006",
+   "core": {
+    "text": "Li and Godzik, 2006",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       419.52,
+       223.46,
+       504.3,
+       234.51
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      419.52,
+      223.46,
+      504.3,
+      234.51
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "(Caporaso et al., 2010)",
+   "core": {
+    "text": "Caporaso et al., 2010",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       385.81,
+       235.45,
+       478.84,
+       246.51
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      383.31,
+      235.45,
+      480.99,
+      246.51
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "(Nilsson et al., 2019)",
+   "core": {
+    "text": "Nilsson et al., 2019",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       192.59,
+       247.45,
+       274.97,
+       258.5
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      190.09,
+      247.45,
+      276.95,
+      258.5
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "(Cole et al., 2014)",
+   "core": {
+    "text": "Cole et al., 2014",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       555.8,
+       247.45,
+       575.13,
+       258.5
+      ]
+     },
+     {
+      "page": 18,
+      "box": [
+       168.52,
+       259.45,
+       218.61,
+       270.5
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      553.3,
+      247.45,
+      575.13,
+      258.5
+     ]
+    },
+    {
+     "page": 18,
+     "box": [
+      168.52,
+      259.45,
+      220.99,
+      270.5
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "(Cole et al., 2014",
+   "core": {
+    "text": "Cole et al., 2014",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       242.82,
+       307.43,
+       313.42,
+       318.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      240.32,
+      307.43,
+      313.42,
+      318.49
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "Johnson et al., 2008",
+   "core": {
+    "text": "Johnson et al., 2008",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       318.5,
+       307.43,
+       405.25,
+       318.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      318.5,
+      307.43,
+      405.25,
+      318.49
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "(White et al., 1990)",
+   "core": {
+    "text": "White et al., 1990",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       241.73,
+       455.18,
+       318.06,
+       466.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      239.23,
+      455.18,
+      320.2,
+      466.23
+     ]
+    }
+   ],
+   "targets": [
+    "r74"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "(Hugerth et al., 2014)",
+   "core": {
+    "text": "Hugerth et al., 2014",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       253.9,
+       503.17,
+       339.98,
+       514.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      251.4,
+      503.17,
+      342.36,
+      514.23
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "(Anagnostou et al., 2010)",
+   "core": {
+    "text": "Anagnostou et al., 2010",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       215.02,
+       698.89,
+       322.23,
+       709.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      212.52,
+      698.89,
+      324.37,
+      709.94
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "Kanaoka et al., 2023",
+   "core": {
+    "text": "Kanaoka et al., 2023",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       308.55,
+       52.23,
+       397.25,
+       63.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      308.55,
+      52.23,
+      397.25,
+      63.28
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "(Kim et al., 2021)",
+   "core": {
+    "text": "Kim et al., 2021",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       171.03,
+       149.59,
+       238.81,
+       160.64
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      168.53,
+      149.59,
+      241.31,
+      160.64
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c94",
+   "text": "(Chandler et al., 2011",
+   "core": {
+    "text": "Chandler et al., 2011",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       344.96,
+       314.43,
+       434.58,
+       325.48
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      342.46,
+      314.43,
+      434.58,
+      325.48
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c95",
+   "text": "Chandler et al., 2012",
+   "core": {
+    "text": "Chandler et al., 2012",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       439.85,
+       314.43,
+       529.79,
+       325.48
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      439.85,
+      314.43,
+      529.79,
+      325.48
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c96",
+   "text": "(Johnson et al., 2008)",
+   "core": {
+    "text": "Johnson et al., 2008",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       342.63,
+       399.61,
+       429.03,
+       410.66
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      340.13,
+      399.61,
+      431.24,
+      410.66
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c97",
+   "text": "Watanabe et al., 2019",
+   "core": {
+    "text": "Watanabe et al., 2019",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       281.58,
+       564.49,
+       378.9,
+       575.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      281.58,
+      564.49,
+      378.9,
+      575.54
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c98",
+   "text": "Kanaoka et al., 2023",
+   "core": {
+    "text": "Kanaoka et al., 2023",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       296.07,
+       233.26,
+       384.8,
+       244.31
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      296.07,
+      233.26,
+      384.8,
+      244.31
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c99",
+   "text": "(Vurture et al., 2017)",
+   "core": {
+    "text": "Vurture et al., 2017",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       491.13,
+       409.1,
+       573.04,
+       420.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      488.63,
+      409.1,
+      574.98,
+      420.15
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c100",
+   "text": "(De Coster et al., 2018)",
+   "core": {
+    "text": "De Coster et al., 2018",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       267.03,
+       457.37,
+       364.68,
+       468.43
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      264.53,
+      457.37,
+      366.89,
+      468.43
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c101",
+   "text": "Wick, 2018",
+   "core": {
+    "text": "Wick, 2018",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       168.53,
+       469.44,
+       217.57,
+       480.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      168.53,
+      469.44,
+      217.57,
+      480.49
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c102",
+   "text": "(Iida and Kobayashi, 2019)",
+   "core": {
+    "text": "Iida and Kobayashi, 2019",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       427.1,
+       541.86,
+       534.29,
+       552.91
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      424.6,
+      541.86,
+      536.27,
+      552.91
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c103",
+   "text": "(Zimin et al., 2013)",
+   "core": {
+    "text": "Zimin et al., 2013",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       417.98,
+       602.2,
+       497.64,
+       613.25
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      415.48,
+      602.2,
+      499.87,
+      613.25
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c104",
+   "text": "(Simão et al., 2015)",
+   "core": {
+    "text": "Simão et al., 2015",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       273.47,
+       650.48,
+       348.82,
+       661.53
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      270.96,
+      650.48,
+      351.1,
+      661.53
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c105",
+   "text": "(Kajitani et al., 2019)",
+   "core": {
+    "text": "Kajitani et al., 2019",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       542.98,
+       698.75,
+       575.48,
+       709.81
+      ]
+     },
+     {
+      "page": 20,
+      "box": [
+       168.52,
+       710.82,
+       218.32,
+       721.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      540.48,
+      698.75,
+      575.48,
+      709.81
+     ]
+    },
+    {
+     "page": 20,
+     "box": [
+      168.52,
+      710.82,
+      220.3,
+      721.87
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c106",
+   "text": "(Ohtsubo et al., 2008)",
+   "core": {
+    "text": "Ohtsubo et al., 2008",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       538.15,
+       710.82,
+       575.15,
+       721.87
+      ]
+     },
+     {
+      "page": 21,
+      "box": [
+       168.53,
+       52.23,
+       218.2,
+       63.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      535.65,
+      710.82,
+      575.15,
+      721.87
+     ]
+    },
+    {
+     "page": 21,
+     "box": [
+      168.53,
+      52.23,
+      220.4,
+      63.28
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c107",
+   "text": "(Min et al., 2017)",
+   "core": {
+    "text": "Min et al., 2017",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       393.26,
+       112.21,
+       462.11,
+       123.26
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      390.76,
+      112.21,
+      464.05,
+      123.26
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c108",
+   "text": "(Kim et al., 2015)",
+   "core": {
+    "text": "Kim et al., 2015",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       364.56,
+       136.21,
+       435.8,
+       147.26
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      362.06,
+      136.21,
+      438.08,
+      147.26
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c109",
+   "text": "(O’Leary et al., 2016)",
+   "core": {
+    "text": "O’Leary et al., 2016",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       481.14,
+       208.19,
+       570.17,
+       219.24
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      478.64,
+      208.19,
+      572.52,
+      219.24
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c110",
+   "text": "(Kanaoka et al., 2023)",
+   "core": {
+    "text": "Kanaoka et al., 2023",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       538.36,
+       455.33,
+       575.16,
+       466.39
+      ]
+     },
+     {
+      "page": 21,
+      "box": [
+       168.53,
+       467.33,
+       216.77,
+       478.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      535.86,
+      455.33,
+      575.16,
+      466.39
+     ]
+    },
+    {
+     "page": 21,
+     "box": [
+      168.53,
+      467.33,
+      219.0,
+      478.38
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c111",
+   "text": "Kanaoka et al., 2023",
+   "core": {
+    "text": "Kanaoka et al., 2023",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       538.32,
+       479.33,
+       575.12,
+       490.38
+      ]
+     },
+     {
+      "page": 21,
+      "box": [
+       168.53,
+       491.33,
+       217.4,
+       502.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      538.32,
+      479.33,
+      575.12,
+      490.38
+     ]
+    },
+    {
+     "page": 21,
+     "box": [
+      168.53,
+      491.33,
+      217.4,
+      502.38
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c112",
+   "text": "(Warnes et al., 2022)",
+   "core": {
+    "text": "Warnes et al., 2022",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       445.16,
+       527.32,
+       526.42,
+       538.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      442.66,
+      527.32,
+      528.6,
+      538.37
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c113",
+   "text": "(R Development Core Team, 2020)",
+   "core": {
+    "text": "R Development Core Team, 2020",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       178.61,
+       539.31,
+       317.44,
+       550.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      176.1,
+      539.31,
+      319.58,
+      550.37
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c114",
+   "text": "(Huang et al., 2009",
+   "core": {
+    "text": "Huang et al., 2009",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       362.72,
+       551.31,
+       441.31,
+       562.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      360.22,
+      551.31,
+      441.31,
+      562.36
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c115",
+   "text": "Sherman et al., 2022",
+   "core": {
+    "text": "Sherman et al., 2022",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       445.73,
+       551.31,
+       533.45,
+       562.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      445.73,
+      551.31,
+      533.45,
+      562.36
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c116",
+   "text": "Zinke et al., 2002",
+   "core": {
+    "text": "Zinke et al., 2002",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       298.02,
+       575.3,
+       372.48,
+       586.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      298.02,
+      575.3,
+      372.48,
+      586.36
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c117",
+   "text": "Zinke et al., 2002",
+   "core": {
+    "text": "Zinke et al., 2002",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       502.04,
+       611.33,
+       575.34,
+       622.39
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      502.04,
+      611.33,
+      575.34,
+      622.39
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c118",
+   "text": "(Oka et al., 2017)",
+   "core": {
+    "text": "Oka et al., 2017",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       360.28,
+       367.77,
+       429.27,
+       378.82
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      357.78,
+      367.77,
+      431.21,
+      378.82
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c119",
+   "text": "(Pang et al., 2020)",
+   "core": {
+    "text": "Pang et al., 2020",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       171.03,
+       439.75,
+       243.33,
+       450.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      168.53,
+      439.75,
+      245.48,
+      450.8
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c120",
+   "text": "(Piper et al., 2014)",
+   "core": {
+    "text": "Piper et al., 2014",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       378.27,
+       451.75,
+       451.54,
+       462.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      375.77,
+      451.75,
+      453.92,
+      462.8
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c121",
+   "text": "(Piper et al., 2017)",
+   "core": {
+    "text": "Piper et al., 2017",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       371.84,
+       515.33,
+       447.79,
+       526.39
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      369.33,
+      515.33,
+      449.73,
+      526.39
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c122",
+   "text": "(Niwa et al., 2010)",
+   "core": {
+    "text": "Niwa et al., 2010",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       213.53,
+       551.33,
+       286.49,
+       562.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      211.02,
+      551.33,
+      288.64,
+      562.38
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c123",
+   "text": "(Consuegra et al., 2020a",
+   "core": {
+    "text": "Consuegra et al., 2020a",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       401.96,
+       611.31,
+       501.6,
+       622.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      399.46,
+      611.31,
+      501.6,
+      622.36
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c124",
+   "text": "Henriques et al., 2020",
+   "core": {
+    "text": "Henriques et al., 2020",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       505.99,
+       611.31,
+       575.01,
+       622.36
+      ]
+     },
+     {
+      "page": 22,
+      "box": [
+       168.53,
+       623.31,
+       190.2,
+       634.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      505.99,
+      611.31,
+      575.01,
+      622.36
+     ]
+    },
+    {
+     "page": 22,
+     "box": [
+      168.53,
+      623.31,
+      190.2,
+      634.36
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c125",
+   "text": "(Piper et al., 2014)",
+   "core": {
+    "text": "Piper et al., 2014",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       202.22,
+       659.3,
+       275.49,
+       670.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      199.72,
+      659.3,
+      277.87,
+      670.35
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c126",
+   "text": "(R Development Core Team, 2020)",
+   "core": {
+    "text": "R Development Core Team, 2020",
+    "regions": [
+     {
+      "page": 23,
+      "box": [
+       178.67,
+       143.77,
+       317.76,
+       154.82
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      176.17,
+      143.77,
+      319.9,
+      154.82
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c127",
+   "text": "Asha et al., 2003",
+   "core": {
+    "text": "Asha et al., 2003",
+    "regions": [
+     {
+      "page": 29,
+      "box": [
+       196.5,
+       160.23,
+       260.26,
+       170.05
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      196.5,
+      160.23,
+      260.26,
+      170.05
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c128",
+   "text": "Kim et al., 2021",
+   "core": {
+    "text": "Kim et al., 2021",
+    "regions": [
+     {
+      "page": 29,
+      "box": [
+       196.5,
+       246.32,
+       256.32,
+       256.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      196.5,
+      246.32,
+      256.32,
+      256.15
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c129",
+   "text": "Hugerth et al., 2014",
+   "core": {
+    "text": "Hugerth et al., 2014",
+    "regions": [
+     {
+      "page": 29,
+      "box": [
+       196.5,
+       364.52,
+       273.02,
+       374.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      196.5,
+      364.52,
+      273.02,
+      374.34
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c130",
+   "text": "Chandler et al., 2012",
+   "core": {
+    "text": "Chandler et al., 2012",
+    "regions": [
+     {
+      "page": 29,
+      "box": [
+       196.5,
+       439.66,
+       275.72,
+       449.48
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      196.5,
+      439.66,
+      275.72,
+      449.48
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c131",
+   "text": "Chandler et al., 2011",
+   "core": {
+    "text": "Chandler et al., 2011",
+    "regions": [
+     {
+      "page": 29,
+      "box": [
+       196.5,
+       489.76,
+       275.43,
+       499.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      196.5,
+      489.76,
+      275.43,
+      499.58
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c132",
+   "text": "Magoč and Salzberg, 2011",
+   "core": {
+    "text": "Magoč and Salzberg, 2011",
+    "regions": [
+     {
+      "page": 30,
+      "box": [
+       196.5,
+       477.55,
+       297.36,
+       490.6
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      196.5,
+      477.55,
+      297.36,
+      490.6
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c133",
+   "text": "Fu et al., 2012",
+   "core": {
+    "text": "Fu et al., 2012",
+    "regions": [
+     {
+      "page": 30,
+      "box": [
+       196.5,
+       504.36,
+       251.13,
+       514.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      196.5,
+      504.36,
+      251.13,
+      514.19
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c134",
+   "text": "Li and Godzik, 2006",
+   "core": {
+    "text": "Li and Godzik, 2006",
+    "regions": [
+     {
+      "page": 30,
+      "box": [
+       279.66,
+       513.36,
+       333.74,
+       523.19
+      ]
+     },
+     {
+      "page": 30,
+      "box": [
+       196.5,
+       522.36,
+       215.58,
+       532.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      279.66,
+      513.36,
+      333.74,
+      523.19
+     ]
+    },
+    {
+     "page": 30,
+     "box": [
+      196.5,
+      522.36,
+      215.58,
+      532.19
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c135",
+   "text": "Caporaso et al., 2010",
+   "core": {
+    "text": "Caporaso et al., 2010",
+    "regions": [
+     {
+      "page": 30,
+      "box": [
+       196.5,
+       547.41,
+       277.66,
+       557.24
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      196.5,
+      547.41,
+      277.66,
+      557.24
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c136",
+   "text": "Johnson et al., 2008",
+   "core": {
+    "text": "Johnson et al., 2008",
+    "regions": [
+     {
+      "page": 30,
+      "box": [
+       196.5,
+       572.46,
+       273.01,
+       582.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      196.5,
+      572.46,
+      273.01,
+      582.28
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c137",
+   "text": "Cole et al., 2014",
+   "core": {
+    "text": "Cole et al., 2014",
+    "regions": [
+     {
+      "page": 30,
+      "box": [
+       196.5,
+       597.51,
+       258.65,
+       607.33
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      196.5,
+      597.51,
+      258.65,
+      607.33
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c138",
+   "text": "Vurture et al., 2017",
+   "core": {
+    "text": "Vurture et al., 2017",
+    "regions": [
+     {
+      "page": 30,
+      "box": [
+       196.5,
+       647.6,
+       270.74,
+       657.43
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      196.5,
+      647.6,
+      270.74,
+      657.43
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c139",
+   "text": "De Coster et al., 2018",
+   "core": {
+    "text": "De Coster et al., 2018",
+    "regions": [
+     {
+      "page": 31,
+      "box": [
+       196.5,
+       92.64,
+       279.97,
+       102.47
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      196.5,
+      92.64,
+      279.97,
+      102.47
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c140",
+   "text": "Zimin et al., 2013",
+   "core": {
+    "text": "Zimin et al., 2013",
+    "regions": [
+     {
+      "page": 31,
+      "box": [
+       196.5,
+       133.74,
+       262.5,
+       143.56
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      196.5,
+      133.74,
+      262.5,
+      143.56
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c141",
+   "text": "Simão et al., 2015",
+   "core": {
+    "text": "Simão et al., 2015",
+    "regions": [
+     {
+      "page": 31,
+      "box": [
+       196.5,
+       158.79,
+       264.51,
+       168.61
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      196.5,
+      158.79,
+      264.51,
+      168.61
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c142",
+   "text": "Ohtsubo et al., 2008",
+   "core": {
+    "text": "Ohtsubo et al., 2008",
+    "regions": [
+     {
+      "page": 31,
+      "box": [
+       196.5,
+       183.84,
+       274.49,
+       193.66
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      196.5,
+      183.84,
+      274.49,
+      193.66
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c143",
+   "text": "Min et al., 2017",
+   "core": {
+    "text": "Min et al., 2017",
+    "regions": [
+     {
+      "page": 31,
+      "box": [
+       196.5,
+       208.88,
+       256.23,
+       218.71
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      196.5,
+      208.88,
+      256.23,
+      218.71
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c144",
+   "text": "Kim et al., 2015",
+   "core": {
+    "text": "Kim et al., 2015",
+    "regions": [
+     {
+      "page": 31,
+      "box": [
+       196.5,
+       233.93,
+       256.52,
+       243.76
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      196.5,
+      233.93,
+      256.52,
+      243.76
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c145",
+   "text": "Warnes et al., 2022",
+   "core": {
+    "text": "Warnes et al., 2022",
+    "regions": [
+     {
+      "page": 31,
+      "box": [
+       196.5,
+       258.98,
+       270.08,
+       268.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      196.5,
+      258.98,
+      270.08,
+      268.8
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c146",
+   "text": "Huang et al., 2009",
+   "core": {
+    "text": "Huang et al., 2009",
+    "regions": [
+     {
+      "page": 31,
+      "box": [
+       196.5,
+       336.08,
+       266.56,
+       345.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      196.5,
+      336.08,
+      266.56,
+      345.9
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c147",
+   "text": "Sherman et al., 2022",
+   "core": {
+    "text": "Sherman et al., 2022",
+    "regions": [
+     {
+      "page": 31,
+      "box": [
+       255.29,
+       345.08,
+       333.46,
+       354.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      255.29,
+      345.08,
+      333.46,
+      354.9
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c148",
+   "text": "Pang et al., 2020",
+   "core": {
+    "text": "Pang et al., 2020",
+    "regions": [
+     {
+      "page": 31,
+      "box": [
+       196.5,
+       370.12,
+       260.79,
+       379.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      196.5,
+      370.12,
+      260.79,
+      379.95
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 0,
+   "y": 597.15,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      168.53,
+      597.15,
+      249.91,
+      613.99
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 2,
+   "y": 98.15,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      168.53,
+      98.15,
+      215.97,
+      114.99
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The composition of both yeast and bacteria in the food microbiota shifts as fermentation progresses, independently of the presence of larvae",
+   "level": 2,
+   "page": 2,
+   "y": 115.06,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      168.53,
+      115.06,
+      554.38,
+      157.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Prominent acceleration of larval development is observed with early-stage-dominant yeast alone, as well as in combination with late-stage-dominant AAB and other microbes",
+   "level": 2,
+   "page": 4,
+   "y": 403.06,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      168.53,
+      403.06,
+      565.14,
+      445.51
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "During the late stage, AAB play a crucial role in supporting larval development through interspecies interactions among the microbes",
+   "level": 2,
+   "page": 7,
+   "y": 51.64,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      168.53,
+      51.64,
+      553.36,
+      80.08
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The isolated yeast species promote varying degrees of larval development, but all support larval development upon heat killing",
+   "level": 2,
+   "page": 7,
+   "y": 522.58,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      168.53,
+      522.58,
+      545.42,
+      551.02
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Supportive yeasts facilitate larval growth by producing nutrients, including BCAAs, and releasing them from their cells",
+   "level": 2,
+   "page": 11,
+   "y": 201.06,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      168.53,
+      201.06,
+      539.19,
+      229.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 13,
+   "y": 429.14,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      168.53,
+      429.14,
+      237.24,
+      445.98
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Materials and methods",
+   "level": 1,
+   "page": 16,
+   "y": 538.01,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      168.53,
+      538.01,
+      320.43,
+      554.85
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "D. melanogaster strains and culture",
+   "level": 2,
+   "page": 16,
+   "y": 555.0,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      168.53,
+      555.0,
+      370.05,
+      569.73
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Generation of GF larvae",
+   "level": 2,
+   "page": 16,
+   "y": 670.55,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      168.53,
+      670.55,
+      305.39,
+      684.98
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Collection of fermented bananas and wild Drosophila",
+   "level": 2,
+   "page": 17,
+   "y": 91.43,
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      168.53,
+      91.43,
+      470.23,
+      106.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ITS or 16S rDNA sequencing analysis",
+   "level": 2,
+   "page": 18,
+   "y": 51.64,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      168.53,
+      51.64,
+      377.4,
+      66.07
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "qPCR of ITS or 16S rDNA",
+   "level": 2,
+   "page": 18,
+   "y": 367.34,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      168.53,
+      367.34,
+      312.47,
+      381.77
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Microbial culture",
+   "level": 2,
+   "page": 18,
+   "y": 647.04,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      168.53,
+      647.04,
+      263.66,
+      661.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Isolation and species identification of microbes",
+   "level": 2,
+   "page": 19,
+   "y": 201.06,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      168.53,
+      201.06,
+      434.29,
+      215.49
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Quantification of larval development",
+   "level": 2,
+   "page": 19,
+   "y": 499.79,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      168.53,
+      499.79,
+      377.18,
+      514.22
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Sequencing and annotation of yeast genomes",
+   "level": 2,
+   "page": 20,
+   "y": 284.55,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      168.53,
+      284.55,
+      427.35,
+      298.98
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Quantification of AAB",
+   "level": 2,
+   "page": 21,
+   "y": 303.92,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      168.53,
+      303.92,
+      293.4,
+      318.36
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "RNA sequencing for gene expression analyses",
+   "level": 2,
+   "page": 21,
+   "y": 415.48,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      168.53,
+      415.48,
+      430.3,
+      429.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Preparing samples for LC–MS analysis",
+   "level": 2,
+   "page": 21,
+   "y": 683.04,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      168.53,
+      683.04,
+      383.19,
+      697.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "LC–MS/MS measurement",
+   "level": 2,
+   "page": 22,
+   "y": 219.92,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      168.53,
+      219.92,
+      310.93,
+      234.36
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Developmental progression with BCAA supplementation",
+   "level": 2,
+   "page": 22,
+   "y": 475.48,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      168.53,
+      475.48,
+      490.05,
+      489.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Imaging of dead yeast cells",
+   "level": 2,
+   "page": 22,
+   "y": 683.04,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      168.53,
+      683.04,
+      323.42,
+      697.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Statistical analysis",
+   "level": 2,
+   "page": 23,
+   "y": 127.8,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      168.53,
+      127.8,
+      271.01,
+      142.23
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 23,
+   "y": 203.94,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      168.53,
+      203.94,
+      299.45,
+      220.78
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Additional information",
+   "level": 1,
+   "page": 23,
+   "y": 370.15,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      168.53,
+      370.15,
+      318.1,
+      386.99
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 23,
+   "y": 662.44,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      168.53,
+      662.44,
+      256.18,
+      673.15
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Additional files",
+   "level": 1,
+   "page": 24,
+   "y": 333.42,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      333.42,
+      268.37,
+      350.26
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data availability",
+   "level": 1,
+   "page": 24,
+   "y": 528.37,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      528.37,
+      235.9,
+      539.07
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 25,
+   "y": 246.22,
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      246.22,
+      241.63,
+      263.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  },
+  {
+   "title": "Appendix 1",
+   "level": 1,
+   "page": 29,
+   "y": 51.24,
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      51.24,
+      245.29,
+      68.08
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  }
+ ],
+ "crossrefs": []
+}

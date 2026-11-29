@@ -1,0 +1,4767 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10752532",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "956fc0fc5fe3abe43106bc6ba40557b8f3bd8eba2fba6e6fb769e095096c4776",
+   "pdf": "ac761a59397debf1114d357b3ffa7c059078e41d75c49b4d5cf8536e56f492f5"
+  }
+ },
+ "metadata": {
+  "title": "Active compensation for changes in TDH3 expression mediated by direct regulators of TDH3 in Saccharomyces cerevisiae",
+  "authors": [
+   "Pétra Vande Zande",
+   "Mohammad A. Siddiq",
+   "Andrea Hodgins-Davis",
+   "Lisa Kim",
+   "Patricia J. Wittkopp"
+  ],
+  "doi": "10.1371/journal.pgen.1011078",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "PLOS Genetics"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      93.28,
+      576.08,
+      684.15
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      77.39,
+      576.0,
+      706.04
+     ]
+    },
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      77.39,
+      575.96,
+      708.23
+     ]
+    },
+    {
+     "page": 16,
+     "box": [
+      200.52,
+      77.39,
+      568.05,
+      135.75
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "pgen.1011078.ref001",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Félix",
+    "title": "Pervasive robustness in biological systems.",
+    "year": "2015"
+   },
+   "text": "1. Fe´lix M-A, Barkoulas M. Pervasive robustness in biological systems. Nat Rev Genet. 2015; 16: 483– 496. https://doi.org/10.1038/nrg3949 PMID: 26184598",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      204.89,
+      93.28,
+      564.09,
+      110.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "pgen.1011078.ref002",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Gibson",
+    "title": "Canalization and Robustness in Human Genetics and Disease",
+    "year": "2020"
+   },
+   "text": "2. Gibson G, Lacek KA. Canalization and Robustness in Human Genetics and Disease. Annu Rev Genet. 2020; 54: 189–211. https://doi.org/10.1146/annurev-genet-022020-022327 PMID: 32867542",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      204.89,
+      116.05,
+      573.31,
+      133.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "pgen.1011078.ref003",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Ohya",
+    "title": "High-dimensional and large-scale phenotyping of yeast mutants",
+    "year": "2005"
+   },
+   "text": "3. Ohya Y, Sese J, Yukawa M, Sano F, Nakatani Y, Saito TL, et al. High-dimensional and large-scale phe\u0002notyping of yeast mutants. Proc Natl Acad Sci U S A. 2005; 102: 19015–19020. https://doi.org/10.1073/ pnas.0509436102 PMID: 16365294",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      204.89,
+      138.5,
+      574.68,
+      165.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "pgen.1011078.ref004",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "DeLuna",
+    "title": "Exposing the fitness contribution of duplicated genes",
+    "year": "2008"
+   },
+   "text": "4. DeLuna A, Vetsigian K, Shoresh N, Hegreness M, Colo´n-Gonza´lez M, Chao S, et al. Exposing the fit\u0002ness contribution of duplicated genes. Nat Genet. 2008; 40: 676–681. https://doi.org/10.1038/ng.123 PMID: 18408719",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      204.89,
+      170.27,
+      566.7,
+      196.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "pgen.1011078.ref005",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Gu",
+    "title": "Role of duplicate genes in genetic robustness against null mutations",
+    "year": "2003"
+   },
+   "text": "5. Gu Z, Steinmetz LM, Gu X, Scharfe C, Davis RW, Li W-H. Role of duplicate genes in genetic robustness against null mutations. Nature. 2003; 421: 63–66. https://doi.org/10.1038/nature01198 PMID: 12511954",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      204.89,
+      202.51,
+      576.02,
+      228.83
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "pgen.1011078.ref006",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Wagner",
+    "title": "Robustness against mutations in genetic networks of yeast",
+    "year": "2000"
+   },
+   "text": "6. Wagner A. Robustness against mutations in genetic networks of yeast. Nat Genet. 2000; 24: 355–361. https://doi.org/10.1038/74174 PMID: 10742097",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      204.89,
+      234.54,
+      572.03,
+      251.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "pgen.1011078.ref007",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Diss",
+    "title": "Molecular mechanisms of paralogous compensation and the robustness of cellular networks",
+    "year": "2014"
+   },
+   "text": "7. Diss G, Ascencio D, DeLuna A, Landry CR. Molecular mechanisms of paralogous compensation and the robustness of cellular networks. J Exp Zool B Mol Dev Evol. 2014; 322: 488–499. https://doi.org/10. 1002/jez.b.22555 PMID: 24376223",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      204.89,
+      257.04,
+      573.17,
+      283.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "pgen.1011078.ref008",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Dohn",
+    "title": "Absence of the Drosophila jump muscle actin Act79B is compensated by up-regulation of Act88F",
+    "year": "2018"
+   },
+   "text": "8. Dohn TE, Cripps RM. Absence of the Drosophila jump muscle actin Act79B is compensated by up-regu\u0002lation of Act88F. Dev Dyn. 2018; 247: 642–649. https://doi.org/10.1002/dvdy.24616 PMID: 29318731",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      204.89,
+      289.02,
+      576.08,
+      306.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "pgen.1011078.ref009",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "DeLuna",
+    "title": "Need-based up-regulation of protein levels in response to deletion of their duplicate genes",
+    "year": "2010"
+   },
+   "text": "9. DeLuna A, Springer M, Kirschner MW, Kishony R. Need-based up-regulation of protein levels in response to deletion of their duplicate genes. PLoS Biol. 2010; 8: e1000347. https://doi.org/10.1371/ journal.pbio.1000347 PMID: 20361019",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      204.89,
+      311.53,
+      564.28,
+      338.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "pgen.1011078.ref010",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Dong",
+    "title": "TNL-mediated immunity in Arabidopsis requires complex regulation of the redundant ADR1 gene family",
+    "year": "2016"
+   },
+   "text": "10. Dong OX, Tong M, Bonardi V, El Kasmi F, Woloshen V, Wu¨nsch LK, et al. TNL-mediated immunity in Arabidopsis requires complex regulation of the redundant ADR1 gene family. New Phytol. 2016; 210: 960–973. https://doi.org/10.1111/nph.13821 PMID: 27074399",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      343.5,
+      566.32,
+      370.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "pgen.1011078.ref011",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Rodriguez-Leal",
+    "title": "Evolution of buffering in a genetic circuit controlling plant stem cell proliferation",
+    "year": "2019"
+   },
+   "text": "11. Rodriguez-Leal D, Xu C, Kwon C-T, Soyars C, Demesa-Arevalo E, Man J, et al. Evolution of buffering in a genetic circuit controlling plant stem cell proliferation. Nat Genet. 2019; 51: 786–792. https://doi.org/ 10.1038/s41588-019-0389-8 PMID: 30988512",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      375.53,
+      575.43,
+      401.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "pgen.1011078.ref012",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Rudnicki",
+    "title": "Inactivation of MyoD in mice leads to up-regulation of the myogenic HLH gene Myf-5 and results in apparently normal muscle development",
+    "year": "1992"
+   },
+   "text": "12. Rudnicki MA, Braun T, Hinuma S, Jaenisch R. Inactivation of MyoD in mice leads to up-regulation of the myogenic HLH gene Myf-5 and results in apparently normal muscle development. Cell. 1992; 71: 383– 390. https://doi.org/10.1016/0092-8674(92)90508-a PMID: 1330322",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      407.51,
+      575.32,
+      434.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "pgen.1011078.ref013",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Denby",
+    "title": "Negative feedback confers mutational robustness in yeast transcription factor regulation",
+    "year": "2012"
+   },
+   "text": "13. Denby CM, Im JH, Yu RC, Pesce CG, Brem RB. Negative feedback confers mutational robustness in yeast transcription factor regulation. Proc Natl Acad Sci U S A. 2012; 109: 3874–3878. https://doi.org/ 10.1073/pnas.1116360109 PMID: 22355134",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      439.54,
+      567.96,
+      466.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "pgen.1011078.ref014",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Nimchuk",
+    "title": "Plant stem cell maintenance by transcriptional cross-regulation of related receptor kinases",
+    "year": "2015"
+   },
+   "text": "14. Nimchuk ZL, Zhou Y, Tarr PT, Peterson BA, Meyerowitz EM. Plant stem cell maintenance by transcrip\u0002tional cross-regulation of related receptor kinases. Development. 2015; 142: 1043–1049. https://doi. org/10.1242/dev.119677 PMID: 25758219",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      471.65,
+      573.16,
+      498.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "pgen.1011078.ref015",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Li",
+    "title": "The cellular robustness by genetic redundancy in budding yeast",
+    "year": "2010"
+   },
+   "text": "15. Li J, Yuan Z, Zhang Z. The cellular robustness by genetic redundancy in budding yeast. PLoS Genet. 2010; 6: e1001187. https://doi.org/10.1371/journal.pgen.1001187 PMID: 21079672",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      503.54,
+      566.23,
+      520.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "pgen.1011078.ref016",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Kuzmin",
+    "title": "Exploring whole-genome duplicate gene retention with complex genetic interaction analysis",
+    "year": "2020"
+   },
+   "text": "16. Kuzmin E, VanderSluis B, Nguyen Ba AN, Wang W, Koch EN, Usaj M, et al. Exploring whole-genome duplicate gene retention with complex genetic interaction analysis. Science. 2020;368. https://doi.org/ 10.1126/science.aaz5667 PMID: 32586993",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      525.99,
+      568.9,
+      552.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "pgen.1011078.ref017",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "Kafri",
+    "title": "Transcription control reprogramming in genetic backup circuits",
+    "year": "2005"
+   },
+   "text": "17. Kafri R, Bar-Even A, Pilpel Y. Transcription control reprogramming in genetic backup circuits. Nat Genet. 2005; 37: 295–299. https://doi.org/10.1038/ng1523 PMID: 15723064",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      558.1,
+      553.29,
+      575.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "pgen.1011078.ref018",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "Kafri",
+    "title": "The regulatory utilization of genetic redundancy through responsive backup circuits",
+    "year": "2006"
+   },
+   "text": "18. Kafri R, Levy M, Pilpel Y. The regulatory utilization of genetic redundancy through responsive backup circuits. Proc Natl Acad Sci U S A. 2006; 103: 11653–11658. https://doi.org/10.1073/pnas.0604883103 PMID: 16861297",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      580.6,
+      573.57,
+      606.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "pgen.1011078.ref019",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "McAlister",
+    "title": "Differential expression of the three yeast glyceraldehyde-3-phosphate dehydrogenase genes",
+    "year": "1985"
+   },
+   "text": "19. McAlister L, Holland MJ. Differential expression of the three yeast glyceraldehyde-3-phosphate dehy\u0002drogenase genes. J Biol Chem. 1985; 260: 15019–15027. PMID: 3905788",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      612.58,
+      567.63,
+      629.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "pgen.1011078.ref020",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Linck",
+    "title": "On the role of GAPDH isoenzymes during pentose fermentation in engineered Saccharomyces cerevisiae",
+    "year": "2014"
+   },
+   "text": "20. Linck A, Vu X-K, Essl C, Hiesl C, Boles E, Oreb M. On the role of GAPDH isoenzymes during pentose fermentation in engineered Saccharomyces cerevisiae. FEMS Yeast Res. 2014; 14: 389–398. https:// doi.org/10.1111/1567-1364.12137 PMID: 24456572",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      635.01,
+      569.06,
+      661.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "pgen.1011078.ref021",
+   "block": "b1",
+   "label": "21",
+   "fields": {
+    "first_author": "Holland",
+    "title": "Structural comparison of two nontandemly repeated yeast glyceraldehyde-3-phosphate dehydrogenase genes",
+    "year": "1980"
+   },
+   "text": "21. Holland JP, Holland MJ. Structural comparison of two nontandemly repeated yeast glyceraldehyde-3- phosphate dehydrogenase genes. J Biol Chem. 1980; 255: 2596–2605. PMID: 6244283",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      667.05,
+      568.57,
+      684.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "pgen.1011078.ref022",
+   "block": "b1",
+   "label": "22",
+   "fields": {
+    "first_author": "Engel",
+    "title": "The reference genome sequence of Saccharomyces cerevisiae: then and now",
+    "year": "2014"
+   },
+   "text": "22. Engel SR, Dietrich FS, Fisk DG, Binkley G, Balakrishnan R, Costanzo MC, et al. The reference genome sequence of Saccharomyces cerevisiae: then and now. G3. 2014; 4: 389–398. https://doi.org/10.1534/ g3.113.008995 PMID: 24374639",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      77.39,
+      575.23,
+      104.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "pgen.1011078.ref023",
+   "block": "b1",
+   "label": "23",
+   "fields": {
+    "first_author": "Holland",
+    "title": "Homologous nucleotide sequences at the 5’ termini of messenger RNAs synthesized from the yeast enolase and glyceraldehyde-3-phosphate dehydrogenase gene families. The primary structure of a third yeast glyceraldehyde-3-phosphate dehydrogenase gene",
+    "year": "1983"
+   },
+   "text": "23. Holland JP, Labieniec L, Swimmer C, Holland MJ. Homologous nucleotide sequences at the 5’ termini of messenger RNAs synthesized from the yeast enolase and glyceraldehyde-3-phosphate dehydroge\u0002nase gene families. The primary structure of a third yeast glyceraldehyde-3-phosphate dehydrogenase gene. J Biol Chem. 1983; 258: 5291–5299. PMID: 6833300",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      109.36,
+      572.82,
+      145.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "pgen.1011078.ref024",
+   "block": "b1",
+   "label": "24",
+   "fields": {
+    "first_author": "Delgado ML",
+    "title": "’Connor JE, Azorı N I, Renau-Piqueras J, Gil ML, Gozalbo D. The glyceraldehyde-3-phosphate dehydrogenase polypeptides encoded by the Saccharomyces cerevisiae TDH1, TDH2 and TDH3 genes are also cell wall proteins",
+    "year": "2001"
+   },
+   "text": "24. Delgado ML O’Connor JE, Azorı N I, Renau-Piqueras J, Gil ML, Gozalbo D. The glyceraldehyde-3- phosphate dehydrogenase polypeptides encoded by the Saccharomyces cerevisiae TDH1, TDH2 and TDH3 genes are also cell wall proteins. Microbiology. 2001; 147: 411–417.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      150.86,
+      571.31,
+      177.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "pgen.1011078.ref025",
+   "block": "b1",
+   "label": "25",
+   "fields": {
+    "first_author": "Bradley",
+    "year": "2019",
+    "title": "Minor Isozymes Tailor Yeast Metabolism to Carbon Availability. mSystems"
+   },
+   "text": "25. Bradley PH, Gibney PA, Botstein D, Troyanskaya OG, Rabinowitz JD. Minor Isozymes Tailor Yeast Metabolism to Carbon Availability. mSystems. 2019;4. https://doi.org/10.1128/mSystems.00170-18",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      182.89,
+      561.94,
+      200.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "pgen.1011078.ref026",
+   "block": "b1",
+   "label": "26",
+   "fields": {
+    "first_author": "Schubert",
+    "title": "Genome-wide base editor screen identifies regulators of protein abundance in yeast",
+    "year": "2022"
+   },
+   "text": "26. Schubert OT, Bloom JS, Sadhu MJ, Kruglyak L. Genome-wide base editor screen identifies regulators of protein abundance in yeast. Elife. 2022;11. https://doi.org/10.7554/eLife.79525 PMID: 36326816",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      205.4,
+      570.67,
+      222.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "pgen.1011078.ref027",
+   "block": "b1",
+   "label": "27",
+   "fields": {
+    "first_author": "Duveau",
+    "title": "Fitness Effects of Cis-Regulatory Variants in the Saccharomyces cerevisiae TDH3 Promoter",
+    "year": "2017"
+   },
+   "text": "27. Duveau F, Toubiana W, Wittkopp PJ. Fitness Effects of Cis-Regulatory Variants in the Saccharomyces cerevisiae TDH3 Promoter. Mol Biol Evol. 2017; 34: 2908–2912. https://doi.org/10.1093/molbev/ msx224 PMID: 28961929",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      227.9,
+      573.12,
+      254.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "pgen.1011078.ref028",
+   "block": "b1",
+   "label": "28",
+   "fields": {
+    "first_author": "Costanzo",
+    "title": "The Genetic Landscape of a Cell",
+    "year": "2010"
+   },
+   "text": "28. Costanzo M, Baryshnikova A, Bellay J, Kim Y, Spear ED, Sevier CS, et al. The Genetic Landscape of a Cell. Science. 2010;327. https://doi.org/10.1126/science.1180823 PMID: 20093466",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      259.88,
+      573.04,
+      277.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "pgen.1011078.ref029",
+   "block": "b1",
+   "label": "29",
+   "fields": {
+    "first_author": "Vande Zande",
+    "title": "Pleiotropic effects of trans-regulatory mutations on fitness and gene expression",
+    "year": "2022"
+   },
+   "text": "29. Vande Zande P, Hill MS, Wittkopp PJ. Pleiotropic effects of trans-regulatory mutations on fitness and gene expression. Science. 2022; 377: 105–109. https://doi.org/10.1126/science.abj7185 PMID: 35771906",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      282.39,
+      565.81,
+      308.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "pgen.1011078.ref030",
+   "block": "b1",
+   "label": "30",
+   "fields": {
+    "first_author": "Huie",
+    "title": "Characterization of the DNA-binding activity of GCR1: in vivo evidence for two GCR1-binding sites in the upstream activating sequence of TPI of Saccharomyces cerevisiae",
+    "year": "1992"
+   },
+   "text": "30. Huie MA, Scott EW, Drazinic CM, Lopez MC, Hornstra IK, Yang TP, et al. Characterization of the DNA\u0002binding activity of GCR1: in vivo evidence for two GCR1-binding sites in the upstream activating sequence of TPI of Saccharomyces cerevisiae. Mol Cell Biol. 1992; 12: 2690–2700. https://doi.org/10. 1128/mcb.12.6.2690-2700.1992 PMID: 1588965",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      314.36,
+      572.79,
+      350.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "pgen.1011078.ref031",
+   "block": "b1",
+   "label": "31",
+   "fields": {
+    "first_author": "Yagi",
+    "title": "The UAS of the yeast GAPDH promoter consists of multiple general functional elements including RAP1 and GRF2 binding sites",
+    "year": "1994"
+   },
+   "text": "31. Yagi S, Yagi K, Fukuoka J, Suzuki M. The UAS of the yeast GAPDH promoter consists of multiple gen\u0002eral functional elements including RAP1 and GRF2 binding sites. J Vet Med Sci. 1994; 56: 235–244. https://doi.org/10.1292/jvms.56.235 PMID: 8075210",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      355.86,
+      571.89,
+      382.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "pgen.1011078.ref032",
+   "block": "b1",
+   "label": "32",
+   "fields": {
+    "first_author": "MacIsaac",
+    "title": "An improved map of conserved regulatory sites for Saccharomyces cerevisiae",
+    "year": "2006"
+   },
+   "text": "32. MacIsaac KD, Wang T, Gordon DB, Gifford DK, Stormo GD, Fraenkel E. An improved map of con\u0002served regulatory sites for Saccharomyces cerevisiae. BMC Bioinformatics. 2006; 7: 113. https://doi. org/10.1186/1471-2105-7-113 PMID: 16522208",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      387.89,
+      565.4,
+      414.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "pgen.1011078.ref033",
+   "block": "b1",
+   "label": "33",
+   "fields": {
+    "first_author": "Hu",
+    "title": "Genetic reconstruction of a functional transcriptional regulatory network",
+    "year": "2007"
+   },
+   "text": "33. Hu Z, Killion PJ, Iyer VR. Genetic reconstruction of a functional transcriptional regulatory network. Nat Genet. 2007; 39: 683–687. https://doi.org/10.1038/ng2012 PMID: 17417638",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      419.87,
+      568.6,
+      437.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "pgen.1011078.ref034",
+   "block": "b1",
+   "label": "34",
+   "fields": {
+    "first_author": "Lickwar",
+    "title": "Genome-wide protein-DNA binding dynamics suggest a molecular clutch for transcription factor function",
+    "year": "2012"
+   },
+   "text": "34. Lickwar CR, Mueller F, Hanlon SE, McNally JG, Lieb JD. Genome-wide protein-DNA binding dynamics suggest a molecular clutch for transcription factor function. Nature. 2012; 484: 251–255. https://doi.org/ 10.1038/nature10985 PMID: 22498630",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      442.37,
+      573.99,
+      468.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "pgen.1011078.ref035",
+   "block": "b1",
+   "label": "35",
+   "fields": {
+    "first_author": "Venters",
+    "title": "A comprehensive genomic binding map of gene and chromatin regulatory proteins in Saccharomyces",
+    "year": "2011"
+   },
+   "text": "35. Venters BJ, Wachi S, Mavrich TN, Andersen BE, Jena P, Sinnamon AJ, et al. A comprehensive geno\u0002mic binding map of gene and chromatin regulatory proteins in Saccharomyces. Mol Cell. 2011; 41: 480– 492. https://doi.org/10.1016/j.molcel.2011.01.015 PMID: 21329885",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      474.4,
+      576.0,
+      501.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "pgen.1011078.ref036",
+   "block": "b1",
+   "label": "36",
+   "fields": {
+    "first_author": "Duveau",
+    "title": "Mutational sources of trans-regulatory variation affecting gene expression in Saccharomyces cerevisiae",
+    "year": "2021"
+   },
+   "text": "36. Duveau F, Vande Zande P, Metzger BP, Diaz CJ, Walker EA, Tryban S, et al. Mutational sources of trans-regulatory variation affecting gene expression in Saccharomyces cerevisiae. Elife. 2021;10. https://doi.org/10.7554/eLife.67806 PMID: 34463616",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      506.38,
+      561.36,
+      533.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "pgen.1011078.ref037",
+   "block": "b1",
+   "label": "37",
+   "fields": {
+    "first_author": "Giaever",
+    "title": "Functional profiling of the Saccharomyces cerevisiae genome",
+    "year": "2002"
+   },
+   "text": "37. Giaever G, Chu AM, Ni L, Connelly C, Riles L, Ve´ronneau S, et al. Functional profiling of the Saccharo\u0002myces cerevisiae genome. Nature. 2002; 418: 387–391. https://doi.org/10.1038/nature00935 PMID: 12140549",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      538.15,
+      571.8,
+      564.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "pgen.1011078.ref038",
+   "block": "b1",
+   "label": "38",
+   "fields": {
+    "first_author": "Piña",
+    "title": "faces of Rap1p",
+    "year": "2003"
+   },
+   "text": "38. Piña B, Ferna´ndez-Larrea J, Garcı´a-Reyero N, Idrissi F-Z. The different (sur)faces of Rap1p. Mol Genet Genomics. 2003; 268: 791–798.",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      570.18,
+      552.86,
+      587.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "pgen.1011078.ref039",
+   "block": "b1",
+   "label": "39",
+   "fields": {
+    "first_author": "Uemura",
+    "title": "The role of Gcr1p in the transcriptional activation of glycolytic genes in yeast Saccharomyces cerevisiae",
+    "year": "1997"
+   },
+   "text": "39. Uemura H, Koshio M, Inoue Y, Lopez MC, Baker HV. The role of Gcr1p in the transcriptional activation of glycolytic genes in yeast Saccharomyces cerevisiae. Genetics. 1997; 147: 521–532. https://doi.org/ 10.1093/genetics/147.2.521 PMID: 9335590",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      592.89,
+      570.68,
+      619.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "pgen.1011078.ref040",
+   "block": "b1",
+   "label": "40",
+   "fields": {
+    "first_author": "He",
+    "title": "Transcriptional reprogramming and backup between duplicate genes: is it a genomewide phenomenon?",
+    "year": "2006"
+   },
+   "text": "40. He X, Zhang J. Transcriptional reprogramming and backup between duplicate genes: is it a genome\u0002wide phenomenon? Genetics. 2006; 172: 1363–1367. https://doi.org/10.1534/genetics.105.049890 PMID: 16322517",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      625.0,
+      565.16,
+      651.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "pgen.1011078.ref041",
+   "block": "b1",
+   "label": "41",
+   "fields": {
+    "first_author": "VanderSluis",
+    "title": "Genetic interactions reveal the evolutionary trajectories of duplicate genes",
+    "year": "2010"
+   },
+   "text": "41. VanderSluis B, Bellay J, Musso G, Costanzo M, Papp B, Vizeacoumar FJ, et al. Genetic interactions reveal the evolutionary trajectories of duplicate genes. Mol Syst Biol. 2010; 6: 429. https://doi.org/10. 1038/msb.2010.82 PMID: 21081923",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      656.9,
+      564.61,
+      683.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "pgen.1011078.ref042",
+   "block": "b1",
+   "label": "42",
+   "fields": {
+    "first_author": "Kuzmin",
+    "title": "Retention of duplicated genes in evolution",
+    "year": "2022"
+   },
+   "text": "42. Kuzmin E, Taylor JS, Boone C. Retention of duplicated genes in evolution. Trends Genet. 2022; 38: 59–72. https://doi.org/10.1016/j.tig.2021.06.016 PMID: 34294428",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.52,
+      688.87,
+      561.37,
+      706.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "pgen.1011078.ref043",
+   "block": "b1",
+   "label": "43",
+   "fields": {
+    "first_author": "Hahn",
+    "title": "Transcriptional regulation in Saccharomyces cerevisiae: transcription factor regulation and function, mechanisms of initiation, and roles of activators and coactivators",
+    "year": "2011"
+   },
+   "text": "43. Hahn S, Young ET. Transcriptional regulation in Saccharomyces cerevisiae: transcription factor regula\u0002tion and function, mechanisms of initiation, and roles of activators and coactivators. Genetics. 2011; 189: 705–736. https://doi.org/10.1534/genetics.111.127019 PMID: 22084422",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      77.39,
+      574.7,
+      104.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "pgen.1011078.ref044",
+   "block": "b1",
+   "label": "44",
+   "fields": {
+    "first_author": "Hossain",
+    "title": "Posttranscriptional Regulation of Gcr1 Expression and Activity Is Crucial for Metabolic Adjustment in Response to Glucose Availability",
+    "year": "2016"
+   },
+   "text": "44. Hossain MA, Claggett JM, Edwards SR, Shi A, Pennebaker SL, Cheng MY, et al. Posttranscriptional Regulation of Gcr1 Expression and Activity Is Crucial for Metabolic Adjustment in Response to Glucose Availability. Mol Cell. 2016; 62: 346–358. https://doi.org/10.1016/j.molcel.2016.04.012 PMID: 27153533",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      109.36,
+      573.99,
+      145.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "pgen.1011078.ref045",
+   "block": "b1",
+   "label": "45",
+   "fields": {
+    "first_author": "Sussel",
+    "title": "Separation of transcriptional activation and silencing functions of the RAP1-encoded repressor/activator protein 1: isolation of viable mutants affecting both silencing and telomere length",
+    "year": "1991"
+   },
+   "text": "45. Sussel L, Shore D. Separation of transcriptional activation and silencing functions of the RAP1-encoded repressor/activator protein 1: isolation of viable mutants affecting both silencing and telomere length. Proc Natl Acad Sci U S A. 1991; 88: 7749–7753. https://doi.org/10.1073/pnas.88.17.7749 PMID: 1881914",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      150.86,
+      575.96,
+      186.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "pgen.1011078.ref046",
+   "block": "b1",
+   "label": "46",
+   "fields": {
+    "first_author": "Shore",
+    "title": "RAP1: A protean regulator in yeast",
+    "year": "1994"
+   },
+   "text": "46. Shore D. RAP1: A protean regulator in yeast. Trends Genet. 1994; 10: 408–412. https://doi.org/10. 1016/0168-9525(94)90058-2 PMID: 7809947",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      192.36,
+      558.43,
+      209.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "pgen.1011078.ref047",
+   "block": "b1",
+   "label": "47",
+   "fields": {
+    "first_author": "Kovács",
+    "title": "Suboptimal Global Transcriptional Response Increases the Harmful Effects of Loss-of-Function Mutations",
+    "year": "2021"
+   },
+   "text": "47. Kova´cs K, Farkas Z, Bajić D, Kalapis D, Daraba A, Alma´si K, et al. Suboptimal Global Transcriptional Response Increases the Harmful Effects of Loss-of-Function Mutations. Mol Biol Evol. 2021; 38: 1137– 1150. https://doi.org/10.1093/molbev/msaa280 PMID: 33306797",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      214.66,
+      573.74,
+      241.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "pgen.1011078.ref048",
+   "block": "b1",
+   "label": "48",
+   "fields": {
+    "first_author": "Ringel",
+    "title": "Yeast Tdh3 (Glyceraldehyde 3-Phosphate Dehydrogenase) Is a Sir2-Interacting Factor That Regulates Transcriptional Silencing and rDNA Recombination.",
+    "year": "2013"
+   },
+   "text": "48. Ringel AE, Ryznar R, Picariello H, Huang K-L, Lazarus AG, Holmes SG. Yeast Tdh3 (Glyceraldehyde 3-Phosphate Dehydrogenase) Is a Sir2-Interacting Factor That Regulates Transcriptional Silencing and rDNA Recombination. Pikaard CS, editor. PLoS Genet. 2013; 9: e1003871. https://doi.org/10.1371/ journal.pgen.1003871 PMID: 24146631",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      246.9,
+      575.5,
+      283.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "pgen.1011078.ref049",
+   "block": "b1",
+   "label": "49",
+   "fields": {
+    "first_author": "Shen",
+    "title": "Natural CMT2 variation is associated with genome-wide methylation changes and temperature seasonality.",
+    "year": "2014"
+   },
+   "text": "49. Shen X, De Jonge J, Forsberg SKG, Pettersson ME, Sheng Z, Hennig L, et al. Natural CMT2 variation is associated with genome-wide methylation changes and temperature seasonality. PLoS Genet. 2014; 10: e1004842. https://doi.org/10.1371/journal.pgen.1004842 PMID: 25503602",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      288.4,
+      574.77,
+      315.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "pgen.1011078.ref050",
+   "block": "b1",
+   "label": "50",
+   "fields": {
+    "first_author": "Branco",
+    "title": "Identification of novel GAPDH-derived antimicrobial peptides secreted by Saccharomyces cerevisiae and involved in wine microbial interactions",
+    "year": "2014"
+   },
+   "text": "50. Branco P, Francisco D, Chambon C, He´braud M, Arneborg N, Almeida MG, et al. Identification of novel GAPDH-derived antimicrobial peptides secreted by Saccharomyces cerevisiae and involved in wine microbial interactions. Appl Microbiol Biotechnol. 2014; 98: 843–853. https://doi.org/10.1007/s00253- 013-5411-y PMID: 24292082",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      320.17,
+      572.89,
+      356.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "pgen.1011078.ref051",
+   "block": "b1",
+   "label": "51",
+   "fields": {
+    "first_author": "Singh",
+    "title": "Moonlighting Proteins.",
+    "year": "2020"
+   },
+   "text": "51. Singh N, Bhalla N. Moonlighting Proteins. Annu Rev Genet. 2020; 54: 265–285. https://doi.org/10.1146/ annurev-genet-030620-102906 PMID: 32870732",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      361.87,
+      575.77,
+      379.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "pgen.1011078.ref052",
+   "block": "b1",
+   "label": "52",
+   "fields": {
+    "first_author": "Chauhan",
+    "title": "Moonlighting glycolytic protein glyceraldehyde-3-phosphate dehydrogenase (GAPDH): an evolutionarily conserved plasminogen receptor on mammalian cells.",
+    "year": "2017"
+   },
+   "text": "52. Chauhan AS, Kumar M, Chaudhary S, Patidar A, Dhiman A, Sheokand N, et al. Moonlighting glycolytic protein glyceraldehyde-3-phosphate dehydrogenase (GAPDH): an evolutionarily conserved plasmino\u0002gen receptor on mammalian cells. FASEB J. 2017; 31: 2638–2648. https://doi.org/10.1096/fj. 201600982R PMID: 28298336",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      384.38,
+      571.95,
+      420.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "pgen.1011078.ref053",
+   "block": "b1",
+   "label": "53",
+   "fields": {
+    "first_author": "Espinosa-Cantú",
+    "title": "Gene duplication and the evolution of moonlighting proteins",
+    "year": "2015"
+   },
+   "text": "53. Espinosa-Cantu´ A, Ascencio D, Barona-Go´mez F, DeLuna A. Gene duplication and the evolution of moonlighting proteins. Front Genet. 2015; 6: 227. https://doi.org/10.3389/fgene.2015.00227 PMID: 26217376",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      425.67,
+      561.82,
+      452.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "pgen.1011078.ref054",
+   "block": "b1",
+   "label": "54",
+   "fields": {
+    "first_author": "Kafri",
+    "title": "Preferential protection of protein interaction network hubs in yeast: evolved functionality of genetic redundancy",
+    "year": "2008"
+   },
+   "text": "54. Kafri R, Dahan O, Levy J, Pilpel Y. Preferential protection of protein interaction network hubs in yeast: evolved functionality of genetic redundancy. Proc Natl Acad Sci U S A. 2008; 105: 1243–1248. https:// doi.org/10.1073/pnas.0711043105 PMID: 18216251",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      457.91,
+      569.29,
+      484.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "pgen.1011078.ref055",
+   "block": "b1",
+   "label": "55",
+   "fields": {
+    "first_author": "Hanada",
+    "title": "Evolutionary persistence of functional compensation by duplicate genes in Arabidopsis.",
+    "year": "2009"
+   },
+   "text": "55. Hanada K, Kuromori T, Myouga F, Toyoda T, Li W-H, Shinozaki K. Evolutionary persistence of func\u0002tional compensation by duplicate genes in Arabidopsis. Genome Biol Evol. 2009; 1: 409–414. https:// doi.org/10.1093/gbe/evp043 PMID: 20333209",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      489.88,
+      566.06,
+      516.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "pgen.1011078.ref056",
+   "block": "b1",
+   "label": "56",
+   "fields": {
+    "first_author": "Ihmels",
+    "title": "Backup without redundancy: genetic interactions reveal the cost of duplicate gene loss",
+    "year": "2007"
+   },
+   "text": "56. Ihmels J, Collins SR, Schuldiner M, Krogan NJ, Weissman JS. Backup without redundancy: genetic interactions reveal the cost of duplicate gene loss. Mol Syst Biol. 2007; 3: 86. https://doi.org/10.1038/ msb4100127 PMID: 17389874",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      521.86,
+      565.73,
+      548.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "pgen.1011078.ref057",
+   "block": "b1",
+   "label": "57",
+   "fields": {
+    "first_author": "Dean",
+    "title": "Pervasive and persistent redundancy among duplicated genes in yeast",
+    "year": "2008"
+   },
+   "text": "57. Dean EJ, Davis JC, Davis RW, Petrov DA. Pervasive and persistent redundancy among duplicated genes in yeast. PLoS Genet. 2008; 4: e1000113. https://doi.org/10.1371/journal.pgen.1000113 PMID: 18604285",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      553.89,
+      570.52,
+      580.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "pgen.1011078.ref058",
+   "block": "b1",
+   "label": "58",
+   "fields": {
+    "first_author": "Tischler",
+    "title": "Combinatorial RNA interference in Caenorhabditis elegans reveals that redundancy between gene duplicates can be maintained for more than 80 million years of evolution",
+    "year": "2006"
+   },
+   "text": "58. Tischler J, Lehner B, Chen N, Fraser AG. Combinatorial RNA interference in Caenorhabditis elegans reveals that redundancy between gene duplicates can be maintained for more than 80 million years of evolution. Genome Biol. 2006; 7: R69. https://doi.org/10.1186/gb-2006-7-8-R69 PMID: 16884526",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      585.86,
+      568.85,
+      612.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "pgen.1011078.ref059",
+   "block": "b1",
+   "label": "59",
+   "fields": {
+    "first_author": "Hodgins-Davis",
+    "title": "Empirical measures of mutational effects define neutral models of regulatory evolution in Saccharomyces cerevisiae",
+    "year": "2019"
+   },
+   "text": "59. Hodgins-Davis A, Duveau F, Walker EA, Wittkopp PJ. Empirical measures of mutational effects define neutral models of regulatory evolution in Saccharomyces cerevisiae. Proc Natl Acad Sci U S A. 2019; 116: 21085–21093. https://doi.org/10.1073/pnas.1902823116 PMID: 31570626",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      617.97,
+      570.81,
+      644.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "pgen.1011078.ref060",
+   "block": "b1",
+   "label": "60",
+   "fields": {
+    "first_author": "Laughery",
+    "title": "New vectors for simple and streamlined CRISPR-Cas9 genome editing in Saccharomyces cerevisiae",
+    "year": "2015"
+   },
+   "text": "60. Laughery MF, Hunter T, Brown A, Hoopes J, Ostbye T, Shumaker T, et al. New vectors for simple and streamlined CRISPR-Cas9 genome editing in Saccharomyces cerevisiae. Yeast. 2015; 32: 711–720. https://doi.org/10.1002/yea.3098 PMID: 26305040",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      649.87,
+      569.32,
+      676.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "pgen.1011078.ref061",
+   "block": "b1",
+   "label": "61",
+   "fields": {
+    "first_author": "Hahne",
+    "title": "flowCore: a Bioconductor package for high throughput flow cytometry",
+    "year": "2009"
+   },
+   "text": "61. Hahne F, LeMeur N, Brinkman RR, Ellis B, Haaland P, Sarkar D, et al. flowCore: a Bioconductor pack\u0002age for high throughput flow cytometry. BMC Bioinformatics. 2009; 10: 106. https://doi.org/10.1186/ 1471-2105-10-106 PMID: 19358741",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      200.52,
+      681.9,
+      570.22,
+      708.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "pgen.1011078.ref062",
+   "block": "b1",
+   "label": "62",
+   "fields": {
+    "first_author": "Lo",
+    "title": "flowClust: a Bioconductor package for automated gating of flow cytometry data",
+    "year": "2009"
+   },
+   "text": "62. Lo K, Hahne F, Brinkman RR, Gottardo R. flowClust: a Bioconductor package for automated gating of flow cytometry data. BMC Bioinformatics. 2009; 10: 145. https://doi.org/10.1186/1471-2105-10-145 PMID: 19442304",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      200.52,
+      77.39,
+      568.05,
+      103.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "pgen.1011078.ref063",
+   "block": "b1",
+   "label": "63",
+   "fields": {
+    "first_author": "Love",
+    "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+    "year": "2014"
+   },
+   "text": "63. Love MI, Huber W, Anders S. Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biol. 2014; 15: 550. https://doi.org/10.1186/s13059-014-0550-8 PMID: 25516281",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      200.52,
+      109.36,
+      563.2,
+      135.75
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       519.18,
+       181.81,
+       523.97,
+       190.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      515.79,
+      181.81,
+      523.97,
+      190.81
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       526.18,
+       181.81,
+       530.97,
+       190.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      526.18,
+      181.81,
+      530.97,
+      190.81
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[2–4]",
+   "core": {
+    "text": "2–4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       263.5,
+       207.78,
+       278.2,
+       216.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      260.11,
+      207.78,
+      281.59,
+      216.78
+     ]
+    }
+   ],
+   "targets": [
+    "r2",
+    "r3",
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       297.11,
+       220.82,
+       301.9,
+       229.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      293.72,
+      220.82,
+      301.9,
+      229.82
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       304.11,
+       220.82,
+       308.9,
+       229.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      304.11,
+      220.82,
+      308.9,
+      229.82
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       423.82,
+       220.82,
+       428.61,
+       229.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      420.43,
+      220.82,
+      432.0,
+      229.82
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[8–13]",
+   "core": {
+    "text": "8–13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       203.4,
+       337.77,
+       222.85,
+       346.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      337.77,
+      226.24,
+      346.77
+     ]
+    }
+   ],
+   "targets": [
+    "r8",
+    "r9",
+    "r10",
+    "r11",
+    "r12",
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       446.39,
+       402.8,
+       455.93,
+       411.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      443.0,
+      402.8,
+      459.32,
+      411.8
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       284.02,
+       441.81,
+       293.56,
+       450.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      280.63,
+      441.81,
+      296.95,
+      450.81
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       467.93,
+       467.77,
+       477.47,
+       476.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      464.54,
+      467.77,
+      480.86,
+      476.77
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       261.0,
+       506.77,
+       270.54,
+       515.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      257.61,
+      506.77,
+      270.54,
+      515.77
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       272.75,
+       506.77,
+       282.29,
+       515.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      272.75,
+      506.77,
+      282.29,
+      515.77
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       314.01,
+       545.78,
+       323.55,
+       554.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      310.62,
+      545.78,
+      326.94,
+      554.78
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       306.69,
+       610.81,
+       316.23,
+       619.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      303.3,
+      610.81,
+      319.62,
+      619.81
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       337.37,
+       636.77,
+       346.91,
+       645.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      333.98,
+      636.77,
+      350.3,
+      645.77
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "[19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       312.71,
+       77.39,
+       322.1,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      309.49,
+      77.39,
+      322.1,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       323.98,
+       77.39,
+       333.36,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      323.98,
+      77.39,
+      333.36,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       272.29,
+       103.41,
+       281.67,
+       112.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      269.06,
+      103.41,
+      281.67,
+      112.41
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       283.56,
+       103.41,
+       292.94,
+       112.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      283.56,
+      103.41,
+      292.94,
+      112.41
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "[22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       234.99,
+       116.39,
+       244.37,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      231.76,
+      116.39,
+      244.37,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       246.26,
+       116.39,
+       255.64,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      246.26,
+      116.39,
+      255.64,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       203.24,
+       142.41,
+       212.62,
+       151.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      142.41,
+      212.62,
+      151.41
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "25",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       214.51,
+       142.41,
+       223.89,
+       151.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      214.51,
+      142.41,
+      223.89,
+      151.41
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       345.48,
+       155.39,
+       354.86,
+       164.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      342.25,
+      155.39,
+      358.09,
+      164.39
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       203.24,
+       181.42,
+       212.62,
+       190.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      181.42,
+      212.62,
+      190.42
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       214.51,
+       181.42,
+       223.89,
+       190.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      214.51,
+      181.42,
+      223.89,
+      190.42
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       474.97,
+       181.42,
+       484.35,
+       190.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      471.74,
+      181.42,
+      487.58,
+      190.42
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[28]",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       291.96,
+       220.42,
+       301.34,
+       229.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      288.73,
+      220.42,
+      304.57,
+      229.42
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[17]",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       297.96,
+       363.4,
+       307.5,
+       372.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      294.57,
+      363.4,
+      310.89,
+      372.4
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       438.34,
+       558.82,
+       447.88,
+       567.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      434.95,
+      558.82,
+      451.27,
+      567.82
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       401.15,
+       662.8,
+       410.69,
+       671.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      397.76,
+      662.8,
+      414.08,
+      671.8
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       494.52,
+       701.8,
+       504.06,
+       710.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      491.13,
+      701.8,
+      507.45,
+      710.8
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       503.02,
+       312.06,
+       510.64,
+       319.26
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      500.31,
+      312.06,
+      513.34,
+      319.26
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c34",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       291.16,
+       597.83,
+       300.7,
+       606.83
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      287.77,
+      597.83,
+      304.09,
+      606.83
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       351.14,
+       610.81,
+       360.68,
+       619.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      347.75,
+      610.81,
+      364.07,
+      619.81
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       456.53,
+       548.87,
+       464.15,
+       556.07
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      453.83,
+      548.87,
+      466.86,
+      556.07
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c37",
+   "text": "[30",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       505.23,
+       660.3,
+       514.77,
+       669.3
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      501.84,
+      660.3,
+      514.77,
+      669.3
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "31",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       516.98,
+       660.3,
+       526.52,
+       669.3
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      516.98,
+      660.3,
+      526.52,
+      669.3
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[32–35]",
+   "core": {
+    "text": "32–35",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       460.79,
+       673.28,
+       484.99,
+       682.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      457.4,
+      673.28,
+      488.38,
+      682.28
+     ]
+    }
+   ],
+   "targets": [
+    "r32",
+    "r33",
+    "r34",
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       276.93,
+       77.39,
+       286.47,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      273.54,
+      77.39,
+      286.47,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       288.68,
+       77.39,
+       298.22,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      288.68,
+      77.39,
+      298.22,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[36]",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       526.44,
+       428.82,
+       535.98,
+       437.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      523.05,
+      428.82,
+      539.37,
+      437.82
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       512.32,
+       441.81,
+       521.86,
+       450.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      508.93,
+      441.81,
+      525.25,
+      450.81
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "[37]",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       541.57,
+       506.78,
+       551.11,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      538.18,
+      506.78,
+      554.5,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       302.72,
+       429.19,
+       310.35,
+       436.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      300.02,
+      429.19,
+      313.05,
+      436.39
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c46",
+   "text": "[38",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       203.34,
+       166.22,
+       212.82,
+       175.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      200.01,
+      166.22,
+      212.82,
+      175.22
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "39",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       214.91,
+       166.22,
+       224.39,
+       175.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      214.91,
+      166.22,
+      224.39,
+      175.22
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "[33–35]",
+   "core": {
+    "text": "33–35",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       503.64,
+       218.21,
+       527.6,
+       227.21
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      500.31,
+      218.21,
+      530.93,
+      227.21
+     ]
+    }
+   ],
+   "targets": [
+    "r33",
+    "r34",
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       211.67,
+       697.34,
+       219.3,
+       704.54
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      208.97,
+      697.34,
+      222.0,
+      704.54
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c50",
+   "text": "[40–42]",
+   "core": {
+    "text": "40–42",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       492.09,
+       240.04,
+       515.65,
+       249.04
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      488.86,
+      240.04,
+      518.88,
+      249.04
+     ]
+    }
+   ],
+   "targets": [
+    "r40",
+    "r41",
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "[43]",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       431.48,
+       383.02,
+       441.02,
+       392.02
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      428.09,
+      383.02,
+      444.41,
+      392.02
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "[44]",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       526.15,
+       396.05,
+       535.69,
+       405.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      522.76,
+      396.05,
+      539.08,
+      405.05
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "[45",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       446.78,
+       116.39,
+       456.32,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      443.39,
+      116.39,
+      456.32,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "46",
+   "core": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       458.53,
+       116.39,
+       468.07,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      458.53,
+      116.39,
+      468.07,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "[38]",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       549.45,
+       142.41,
+       558.99,
+       151.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      546.06,
+      142.41,
+      562.38,
+      151.41
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       413.16,
+       246.39,
+       422.7,
+       255.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      409.77,
+      246.39,
+      426.09,
+      255.39
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       443.84,
+       259.42,
+       453.38,
+       268.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      440.45,
+      259.42,
+      456.77,
+      268.42
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "[47]",
+   "core": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       534.88,
+       363.4,
+       544.42,
+       372.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      531.49,
+      363.4,
+      547.81,
+      372.4
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "[48]",
+   "core": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       266.33,
+       428.37,
+       275.87,
+       437.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      262.94,
+      428.37,
+      279.26,
+      437.37
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "[49]",
+   "core": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       344.51,
+       428.37,
+       354.05,
+       437.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      341.12,
+      428.37,
+      357.44,
+      437.37
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "[50]",
+   "core": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       468.61,
+       428.37,
+       478.15,
+       437.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      465.22,
+      428.37,
+      481.54,
+      437.37
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "[51–53]",
+   "core": {
+    "text": "51–53",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       447.63,
+       454.39,
+       471.83,
+       463.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      444.24,
+      454.39,
+      475.22,
+      463.39
+     ]
+    }
+   ],
+   "targets": [
+    "r51",
+    "r52",
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "[4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       445.76,
+       519.42,
+       450.55,
+       528.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      442.37,
+      519.42,
+      450.55,
+      528.42
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       452.76,
+       519.42,
+       462.3,
+       528.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      452.76,
+      519.42,
+      462.3,
+      528.42
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       464.51,
+       519.42,
+       474.05,
+       528.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      464.51,
+      519.42,
+      474.05,
+      528.42
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       476.26,
+       519.42,
+       485.8,
+       528.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      476.26,
+      519.42,
+      485.8,
+      528.42
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "54–58",
+   "core": {
+    "text": "54–58",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       488.01,
+       519.42,
+       512.21,
+       528.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      488.01,
+      519.42,
+      512.21,
+      528.42
+     ]
+    }
+   ],
+   "targets": [
+    "r54",
+    "r55",
+    "r56",
+    "r57",
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       203.4,
+       90.42,
+       212.94,
+       99.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      200.01,
+      90.42,
+      216.33,
+      99.42
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       223.13,
+       103.41,
+       232.67,
+       112.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      219.74,
+      103.41,
+      236.06,
+      112.41
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "[36]",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       254.26,
+       116.39,
+       263.8,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      250.87,
+      116.39,
+      267.19,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "[59]",
+   "core": {
+    "text": "59",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       253.57,
+       155.39,
+       263.05,
+       164.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      250.24,
+      155.39,
+      266.38,
+      164.39
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "[60]",
+   "core": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       494.29,
+       207.38,
+       503.77,
+       216.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      490.96,
+      207.38,
+      507.1,
+      216.38
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "[60]",
+   "core": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       353.58,
+       259.42,
+       363.06,
+       268.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      350.25,
+      259.42,
+      366.39,
+      268.42
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       203.24,
+       380.86,
+       212.62,
+       389.86
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      200.01,
+      380.86,
+      215.85,
+      389.86
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       464.08,
+       406.88,
+       473.46,
+       415.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      460.85,
+      406.88,
+      476.69,
+      415.88
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "[61]",
+   "core": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       488.4,
+       233.4,
+       497.93,
+       242.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      485.01,
+      233.4,
+      501.33,
+      242.4
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "[62]",
+   "core": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       203.4,
+       246.39,
+       212.94,
+       255.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      246.39,
+      216.33,
+      255.39
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       203.4,
+       425.59,
+       212.94,
+       434.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      425.59,
+      216.33,
+      434.59
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "[63]",
+   "core": {
+    "text": "63",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       390.2,
+       451.61,
+       399.74,
+       460.61
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      386.81,
+      451.61,
+      403.13,
+      460.61
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 163.31,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      163.31,
+      269.76,
+      174.17
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 2,
+   "y": 496.38,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      496.38,
+      243.0,
+      507.18
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Active compensation for loss of TDH3 by TDH2",
+   "level": 2,
+   "page": 2,
+   "y": 514.35,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      514.35,
+      440.75,
+      525.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Active compensation might be caused by direct regulators of TDH3",
+   "level": 2,
+   "page": 3,
+   "y": 579.38,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      200.01,
+      579.38,
+      535.72,
+      590.93
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Mutations in Rap1p and Gcr1p disrupt compensatory expression changes of TDH2",
+   "level": 2,
+   "page": 5,
+   "y": 292.34,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      200.01,
+      292.34,
+      565.71,
+      317.15
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Expression changes are also seen for other, non-paralogous, metabolic genes",
+   "level": 2,
+   "page": 7,
+   "y": 134.79,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      200.01,
+      134.79,
+      573.64,
+      146.34
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 8,
+   "y": 195.51,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      200.01,
+      195.51,
+      263.62,
+      206.37
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Materials and methods",
+   "level": 1,
+   "page": 9,
+   "y": 639.3,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      200.01,
+      639.3,
+      327.69,
+      650.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Strains used in this study",
+   "level": 2,
+   "page": 9,
+   "y": 657.39,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      200.01,
+      657.39,
+      325.2,
+      668.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Gene expression data",
+   "level": 2,
+   "page": 10,
+   "y": 349.43,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      200.01,
+      349.43,
+      306.0,
+      360.81
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Measures of fluorescence changes over during population growth",
+   "level": 2,
+   "page": 10,
+   "y": 509.87,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      200.01,
+      509.87,
+      524.17,
+      521.42
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Flow cytometry",
+   "level": 2,
+   "page": 10,
+   "y": 670.37,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      200.01,
+      670.37,
+      277.86,
+      681.93
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Statistical analysis",
+   "level": 2,
+   "page": 11,
+   "y": 394.16,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      394.16,
+      291.3,
+      405.72
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Supporting information",
+   "level": 1,
+   "page": 11,
+   "y": 560.18,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      560.18,
+      332.13,
+      571.61
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 13,
+   "y": 77.22,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.01,
+      77.22,
+      264.0,
+      88.11
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

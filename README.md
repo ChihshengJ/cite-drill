@@ -9,9 +9,10 @@ cross-references, and title and author detection.
 Gold data is built without human annotation: publisher JATS/TEI is aligned to the PDF, and only
 papers that pass consistency checks are kept.
 
-Status: **P0 (go / no-go for the alignment approach): passed, 10/10 papers.** After human review,
-`scielo-ref-…` was rejected (about 11% of its citations are untagged in the XML) and replaced by
-`scielo-edur-…`. No scorers or adapters yet.
+Status: **P1 in progress.** There are 41 gold papers: 32 `easy` (PLOS, eLife, MDPI, BMC, PeerJ,
+Sci Rep) and the 9 from P0. Scorers for T1–T5, the `compare` report, and the `native_links` and
+`hover` adapters are working, and the first baselines are in `results/`. P0 (go / no-go for the
+alignment approach) passed 10/10.
 
 ## Usage
 
@@ -20,8 +21,15 @@ uv sync
 uv run cite-drill fetch                 # JATS + PDF into ~/.cache/cite-drill (CITE_DRILL_CACHE overrides)
 uv run cite-drill align --write-gold    # align, run the quality filter, write gold/<id>.json for papers that pass
 uv run cite-drill review                # http://127.0.0.1:8765/: gold over the pages, plus annotation
+uv run cite-drill run --adapter hover --tag easy      # predictions → runs/pred/<adapter>/
+uv run cite-drill score --adapter hover --tag easy    # print the scores; --save writes results/<adapter>.json
+uv run cite-drill compare results/hover.json new.json # change per group, and the papers that got worse
 uv run pytest
 ```
+
+The `hover` adapter runs `bun scripts/extract.ts` in a hover checkout (`HOVER_DIR`, default
+`~/hover`). Its version is `extract.ts`'s version plus hover's commit. For now hover is scored on
+`--tag easy` only, because its multilingual support is minimal.
 
 PDFs are never committed. The manifest keeps each paper's URL and sha256, and `fetch` downloads
 into the local cache.
@@ -57,6 +65,29 @@ and PDF it was made against. `cite-drill align` matches each one back to the new
 | `open`, `conflict`, `stale` | needs a code fix or a decision |
 
 Items you add are stored with `"source": "human"`.
+
+## Scoring
+
+`score/__init__.py` follows PLAN §7, with the decisions from P0:
+
+| task | a prediction counts when | reported |
+|---|---|---|
+| T1 references | region IoU ≥ 0.5, one-to-one. Failing that, the same text (≥ 0.9) on an overlapping region | P / R / F1, `by_geometry` (share matched by IoU), merged, split |
+| T2 fields | GROBID's four rules, scored only for fields the extractor produces | strict, soft, Levenshtein ≥ 0.8, Ratcliff/Obershelp ≥ 0.95 |
+| T3 citations | it covers half of the publisher's `<xref>` (*core*), and at most 30% of it lies outside the full citation (+3 pt, plus the gap to neighbouring citations it also covers) | P / R / F1 over `explicit` citations |
+| T4 linking | identity: its targets, mapped through T1, equal the gold targets; `candidates` score 1/\|C\|. landing: the jump resolves to a target entry | per tier, of matched citations and end to end |
+| T5 outline | same page, title similarity ≥ 0.8 (numbering stripped) | P / R / F1, level accuracy, landing (\|dy\| ≤ 20 pt) |
+
+- **Coverage along the text line:** citation coverage is measured horizontally along the text
+  line, not by area. Gold uses PDFium's loose character boxes, about twice as tall as the tight
+  glyph boxes other tools report.
+- **Multiple predictions per citation:** one prediction may cover several citations (`[1, 3]`),
+  and several predictions together may cover one (PLOS links `1` and `4` of `[1–4]` separately).
+- **Don't-care items:** `contextual` and `unlinked` citations, and optional (back-matter)
+  headings, are don't-care. Matching them neither scores nor costs.
+- **Partial gold:** where gold is partial (some XML items couldn't be placed), only recall counts.
+- **Error lists:** every result file lists, per paper, the false positives, the misses and the
+  wrong links.
 
 ## How gold data is built
 
@@ -131,6 +162,9 @@ in the XML: *inferred* ones (i) and ones you added (h).
   of *any* entry, but never past the bracket of a marker that starts with a name. Without a year
   match, a correction is made only when that author has a single entry. Counts: 21 of 115 xrefs in
   `scielo-edur-…` (each checked against its reference list) and 1 in `olh-28294`.
+- **Printed ranges (P1).** MDPI's XML lists every number (`[12,13,14,15,16,17]`) where the PDF
+  prints `[12–17]`. When a placed number is followed by a dash and a number in the PDF, the
+  missing consecutive xrefs up to that number become one range citation with every target.
 - **Translated abstracts.** `<trans-abstract>`s and the abstracts of `translation` sub-articles are
   parsed too (SciELO prints them on the first pages). Their citations count only if the abstract
   aligns as a whole. Untagged mentions in them are added, but don't count toward the 5% limit,
@@ -140,6 +174,34 @@ in the XML: *inferred* ones (i) and ones you added (h).
   or nested differently from the printed page. A prediction that matches one is neither rewarded
   nor penalised. A body heading has to start its line, so a JATS `Introduction` that Nat Commun
   doesn't print is reported as `not-printed` rather than placed on a word in running text.
+
+## P1 baselines (`results/`)
+
+On the 32 `easy` papers (2,310 explicit citations, 1,606 references, 538 required headings):
+
+| adapter | T1 refs F1 | T3 cites P / R / F1 | T4 identity (e2e) | T4 landing (e2e) | T5 outline F1 |
+|---|---|---|---|---|---|
+| `native_links@0.1` | – | 0.949 / 0.944 / 0.946 | – | 0.678 (0.640) | – |
+| `hover@0.1` | 0.895 | 0.450 / 0.911 / 0.602 | 0.895 (0.816) | 0.893 (0.813) | 0.768 |
+
+`native_links` lands on the entry only 68% of the time, because PLOS, BMC and Nature
+Communications link to the top of the reference *page* rather than the entry.
+
+What the hover numbers say:
+- **Duplicate imported links:** most false positives are links hover imports a second time.
+  `#mergeCitations` imports a link only when no detected citation overlaps it, but
+  `#rectsOverlap` uses a tolerance of -5 pt, which shrinks a single-digit link (about 5 pt wide)
+  to nothing. The overlap test never fires, and every such link is added again as an `imported`
+  citation (text `[null]` when the link isn't matched to an entry).
+- **Superscripts that aren't citations:** units (`m²`), affiliations and footnote marks are
+  detected as superscript citations.
+- **Reference boxes:** hover's reference highlight boxes (`pageRanges`) sit several points above
+  the printed text. Only 68% of matched entries pass IoU ≥ 0.5; the rest match by text.
+- **Lost range targets:** some ranges lose targets, for example `[64, 71]` → only entry 71, and
+  `[8–10]` → only entry 9.
+
+Rejected candidates are kept in `manifest/rejected.jsonl` with the checks they failed: 17 of 48,
+mostly broken glyphs (minus signs extracted as `�`).
 
 ### Known limitations
 

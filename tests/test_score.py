@@ -1,0 +1,102 @@
+"""Scoring rules on small synthetic papers."""
+
+from cite_drill.score import score_paper, summarise, text_rules
+
+
+def R(page, x0, y0, x1, y1):
+    return [{"page": page, "box": [x0, y0, x1, y1]}]
+
+
+def gold():
+    return {
+        "id": "t", "coverage": {"references": "complete", "citations": "complete", "outline": "complete"},
+        "references": [
+            {"id": "r1", "fields": {"first_author": "Smith", "year": "2020", "title": "Alpha beta"},
+             "text": "Smith J. Alpha beta. 2020.", "regions": R(5, 50, 100, 500, 120)},
+            {"id": "r2", "fields": {"year": "2019"}, "text": "Jones K. Gamma. 2019.", "regions": R(5, 50, 125, 500, 145)},
+            {"id": "r3", "fields": {}, "text": "Lee A. Delta. 2018.", "regions": R(5, 50, 150, 500, 170)},
+        ],
+        "citations": [
+            # "Smith (2020)": publisher tagged only "2020"
+            {"id": "c1", "text": "Smith (2020)", "core": {"text": "2020", "regions": R(0, 140, 100, 160, 110)},
+             "regions": R(0, 100, 100, 165, 110), "targets": ["r1"], "tier": "explicit", "source": "xml", "style": "author-year"},
+            # "[2, 3]": two xrefs
+            {"id": "c2", "text": "[2", "core": {"text": "2", "regions": R(0, 201, 200, 205, 210)},
+             "regions": R(0, 200, 200, 205, 210), "targets": ["r2"], "tier": "explicit", "source": "xml", "style": "numeric"},
+            {"id": "c3", "text": "3]", "core": {"text": "3", "regions": R(0, 209, 200, 213, 210)},
+             "regions": R(0, 209, 200, 214, 210), "targets": ["r3"], "tier": "explicit", "source": "xml", "style": "numeric"},
+            # a bare year: don't-care for detection
+            {"id": "c4", "text": "(2019)", "core": {"text": "2019", "regions": R(1, 100, 100, 120, 110)},
+             "regions": R(1, 98, 100, 122, 110), "targets": ["r2"], "tier": "contextual", "source": "xml", "style": "author-year"},
+        ],
+        "outline": [
+            {"title": "Introduction", "level": 1, "page": 0, "y": 50, "optional": False},
+            {"title": "Methods", "level": 1, "page": 1, "y": 50, "optional": False},
+            {"title": "Acknowledgements", "level": 1, "page": 4, "y": 50, "optional": True},
+        ],
+    }
+
+
+def test_references_fields_and_text_fallback():
+    pred = {"references": [
+        {"id": "a", "regions": R(5, 50, 100, 500, 120), "fields": {"year": "2020", "title": "Alpha  Beta"}},
+        # boxes 12 pt off (IoU < 0.5) but the right text: matched by the text fallback
+        {"id": "b", "regions": R(5, 50, 137, 500, 157), "text": "Jones K. Gamma. 2019."},
+        {"id": "c", "regions": R(5, 50, 300, 500, 320)},
+    ]}
+    s = score_paper(gold(), pred)
+    assert s["t1"]["tp"] == 2 and s["t1"]["tp_geometry"] == 1 and s["t1"]["pred"] == 3
+    t2 = summarise(s)["t2"]
+    assert "first_author" not in t2  # not produced by this extractor → not scored
+    assert t2["title"]["soft"] == 1.0 and t2["title"]["strict"] == 0.0
+    assert t2["year"]["n"] == 2 and t2["year"]["strict"] == 0.5  # b gives no year
+
+
+def test_citation_extents_groups_and_tiers():
+    pred = {"references": [{"id": "a", "regions": R(5, 50, 100, 500, 120)},
+                           {"id": "b", "regions": R(5, 50, 125, 500, 145)},
+                           {"id": "c", "regions": R(5, 50, 150, 500, 170)}],
+            "citations": [
+                {"id": "p1", "regions": R(0, 100, 100, 165, 110), "targets": ["a"],
+                 "landing": {"page": 5, "x": 50, "y": 99}},  # the full extent
+                {"id": "p2", "regions": R(0, 200, 200, 214, 210), "targets": ["b", "c"]},  # "[2, 3]" as one
+                {"id": "p3", "regions": R(1, 100, 100, 120, 110), "targets": ["b"]},  # the contextual year
+                {"id": "p4", "regions": R(2, 100, 100, 120, 110)},  # nothing there
+            ]}
+    s = score_paper(gold(), pred)
+    assert s["t3"] == {"gold": 3, "tp_gold": 3, "pred": 3, "tp_pred": 2}  # p3 is don't-care, p4 a false positive
+    assert s["errors"]["fp"] == ["p4"]
+    t4 = s["t4"]["explicit"]
+    assert t4["identity"] == 3 and t4["identity_n"] == 3
+    assert t4["landing"] == 1 and t4["landing_n"] == 1
+    assert s["t4"]["contextual"]["identity"] == 1
+
+
+def test_too_wide_prediction_and_candidates():
+    pred = {"references": [{"id": "a", "regions": R(5, 50, 100, 500, 120)},
+                           {"id": "b", "regions": R(5, 50, 125, 500, 145)}],
+            "citations": [
+                {"id": "wide", "regions": R(0, 20, 100, 300, 110), "targets": ["a"]},  # a whole line
+                {"id": "cand", "regions": R(1, 100, 100, 120, 110),
+                 "candidates": [{"ref": "a"}, {"ref": "b"}]},
+            ]}
+    s = score_paper(gold(), pred)
+    assert s["t3"]["tp_gold"] == 0 and s["errors"]["fp"] == ["wide"]
+    assert s["t4"]["contextual"]["identity"] == 0.5  # gold r2 among 2 candidates
+
+
+def test_outline_optional_and_partial_coverage():
+    pred = {"outline": [{"title": "1. Introduction", "level": 1, "page": 0, "y": 55},
+                        {"title": "Acknowledgements", "level": 2, "page": 4, "y": 50},
+                        {"title": "Stray", "level": 1, "page": 3, "y": 10}]}
+    s = score_paper(gold(), pred)
+    assert s["t5"] == {"gold": 2, "tp_gold": 1, "pred": 2, "tp_pred": 1, "level": 1, "landing_n": 1, "landing": 1}
+    g = gold()
+    g["coverage"]["outline"] = "partial"
+    m = summarise(score_paper(g, pred))["t5"]
+    assert m["precision"] is None and m["recall"] == 0.5
+
+
+def test_text_rules():
+    assert text_rules("Smith", "smith") == {"strict": False, "soft": True, "levenshtein": True, "ratcliff": True}
+    assert text_rules("A long title here", None)["levenshtein"] is False

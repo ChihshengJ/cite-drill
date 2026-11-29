@@ -1,0 +1,3277 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10754936",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  }
+ ],
+ "coverage": {
+  "references": "partial",
+  "citations": "complete",
+  "outline": "partial",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 0.9556,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 0.9444,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "f39bfb50e2d66be0ad5df040e294499d7641f5bc30779dd5d8bf3fb118e368a7",
+   "pdf": "89301e5c2304428b20b8e8c0753e04adda958458d2304ab4fae73ca2ed7f746d"
+  }
+ },
+ "metadata": {
+  "title": "Antibiotic quality and use practices amongst dairy farmers and drug retailers in central Kenyan highlands",
+  "authors": [
+   "Dishon M. Muloi",
+   "Peter Kurui",
+   "Garima Sharma",
+   "Linnet Ochieng",
+   "Fredrick Nganga",
+   "Fredrick Gudda",
+   "John Maingi Muthini",
+   "Delia Grace",
+   "Michel Dione",
+   "Arshnee Moodley",
+   "Caroline Muneri"
+  ],
+  "doi": "10.1038/s41598-023-50325-8",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Scientific Reports"
+ },
+ "tags": {
+  "style": "superscript",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      160.27,
+      682.86,
+      554.88,
+      735.73
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      156.62,
+      48.53,
+      554.94,
+      721.46
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      155.91,
+      48.44,
+      554.28,
+      160.19
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Boeckel",
+    "title": "Global trends in antimicrobial use in food animals",
+    "year": "2015"
+   },
+   "text": "1. Boeckel, T. P. V. et al. Global trends in antimicrobial use in food animals. Proc. Natl. Acad. Sci. U. S. A. 112, 5649–5654. https:// doi.org/10.1073/pnas.1503141112 (2015).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      160.27,
+      682.86,
+      554.18,
+      701.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Murray",
+    "title": "Global burden of bacterial antimicrobial resistance in 2019: A systematic analysis",
+    "year": "2022"
+   },
+   "text": "2. Murray, C. J. L. et al. Global burden of bacterial antimicrobial resistance in 2019: A systematic analysis. The Lancet 399, 629–655. https://doi.org/10.1016/S0140-6736(21)02724-0 (2022).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      160.27,
+      699.86,
+      554.16,
+      718.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Laurie Denyer",
+    "title": "Quick fix for care, productivity, hygiene and inequality: Reframing the entrenched problem of antibiotic overuse",
+    "year": "2019"
+   },
+   "text": "3. Laurie Denyer, W. & Clare, C. Quick fix for care, productivity, hygiene and inequality: Reframing the entrenched problem of antibiotic overuse. BMJ Glob. Health 4, e001590. https://doi.org/10.1136/bmjgh-2019-001590 (2019).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      160.27,
+      717.11,
+      554.88,
+      735.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {},
+   "text": "4. World Health Organization. World leaders and experts call for significant reduction in the use of antimicrobial drugs in global food systems. 2021. https://www.who.int/news/item/24-08-2021-world-leadersand-experts-call-for-significant-reduction-in-the\u0002use-of-antimicrobial-drugs-in-global-food-systems. Accessed August 2023.",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      160.27,
+      48.53,
+      554.17,
+      75.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Allerton",
+    "title": "Antimicrobial stewardship in veterinary medicine: A review of online resources",
+    "year": "2023"
+   },
+   "text": "5. Allerton, F. & Russell, J. Antimicrobial stewardship in veterinary medicine: A review of online resources. JAC-Antimicrob. Resist\u0002ance 5, dlad058. https://doi.org/10.1093/jacamr/dlad058 (2023).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      160.27,
+      73.93,
+      554.17,
+      92.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Wesangula",
+    "title": "Implementing the national action plan on antimicrobial resistance in Kenya: Global expectations, national realities",
+    "year": "2020"
+   },
+   "text": "6. Wesangula, E., Githii, S. & Ndegwa, L. Implementing the national action plan on antimicrobial resistance in Kenya: Global expecta\u0002tions, national realities. Int. J. Infect. Dis. 101, 41 (2020).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      160.26,
+      91.02,
+      554.06,
+      109.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Ajwang",
+    "title": "The influence of state of road and ownership of means of transport to smallholder dairy farmers’ choice of milk marketing outlet in kipkaren division of nandi county in Kenya",
+    "year": "2016"
+   },
+   "text": "7. Ajwang, F. & Munyua, C. The influence of state of road and ownership of means of transport to smallholder dairy farmers’ choice of milk marketing outlet in kipkaren division of nandi county in Kenya. Asian J. Agric. Extens. Econ. Sociol. 9, 1–6 (2016).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      160.26,
+      108.02,
+      554.3,
+      126.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Odero-Waitituh",
+    "title": "Smallholder dairy production in Kenya; a review",
+    "year": "2017"
+   },
+   "text": "8. Odero-Waitituh, J. Smallholder dairy production in Kenya; a review. Livestock Res. Rural Dev. 29, 139 (2017).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      160.25,
+      124.75,
+      496.53,
+      135.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Farrell",
+    "title": "Factors influencing dairy farmers' antibiotic use: An application of the COM-B model",
+    "year": "2023"
+   },
+   "text": "9. Farrell, S. et al. Factors influencing dairy farmers’ antibiotic use: An application of the COM-B model. J. Dairy Sci. 106, 4059–4071. https://doi.org/10.3168/jds.2022-22263 (2023).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      160.25,
+      133.25,
+      554.16,
+      152.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Virto",
+    "title": "Antibiotics in dairy production: Where is the problem?",
+    "year": "2022"
+   },
+   "text": "10. Virto, M., Santamarina-García, G., Amores, G. & Hernández, I. Antibiotics in dairy production: Where is the problem?. Dairy 3, 541–564 (2022).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.62,
+      150.24,
+      554.16,
+      169.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Muloi",
+    "title": "A cross-sectional survey of practices and knowledge among antibiotic retailers in Nairobi, Kenya",
+    "year": "2019"
+   },
+   "text": "11. Muloi, D. et al. A cross-sectional survey of practices and knowledge among antibiotic retailers in Nairobi, Kenya. J. Glob. Health 9, 145. https://doi.org/10.7189/jogh.09.020412 (2019).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.63,
+      167.4,
+      554.22,
+      186.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Kiambi",
+    "title": "Understanding antimicrobial use contexts in the poultry sector: Challenges for small-scale layer farms in Kenya",
+    "year": "2021"
+   },
+   "text": "12. Kiambi, S. et al. Understanding antimicrobial use contexts in the poultry sector: Challenges for small-scale layer farms in Kenya. Antibiotics 10, 896. https://doi.org/10.3390/antibiotics10020106 (2021).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.63,
+      184.4,
+      554.22,
+      203.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Kemp",
+    "title": "A cross-sectional survey of the knowledge, attitudes, and practices of antimicrobial users and providers in an area of high-density livestock-human population in Western Kenya",
+    "year": "2021"
+   },
+   "text": "13. Kemp, S. A., Pinchbeck, G. L., Fevre, E. M. & Williams, N. J. A cross-sectional survey of the knowledge, attitudes, and practices of antimicrobial users and providers in an area of high-density livestock-human population in Western Kenya. Front. Vet. Sci. 8, 56. https://doi.org/10.3389/fvets.2021.727365 (2021).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.62,
+      201.49,
+      554.2,
+      228.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Vayouly",
+    "title": "The quality of veterinary medicines and their implications for One Health",
+    "year": "2022"
+   },
+   "text": "16. Vayouly, V., Konnie, B., Paul, N. N. & Céline, C. The quality of veterinary medicines and their implications for One Health. BMJ Global Health 7, e008564. https://doi.org/10.1136/bmjgh-2022-008564 (2022).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.63,
+      260.87,
+      554.58,
+      279.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "label": "17.",
+   "fields": {
+    "first_author": "Luu-Quynh",
+    "title": "Quality testing of veterinary antimicrobial products used for livestock in Vietnam, 2018–2019",
+    "year": "2021"
+   },
+   "text": "17. Luu-Quynh, H., Nguyen-Thi-Bich, T., Ta-Hoang, L., Erickson, V. I. & Padungtod, P. Quality testing of veterinary antimicrobial products used for livestock in Vietnam, 2018–2019. PLoS One 16, e0247337. https://doi.org/10.1371/journal.pone.0247337 (2021).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.63,
+      277.97,
+      554.22,
+      296.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Kiplangat",
+    "title": "Farm gate dairy milk marketing channel choice in Kericho County, Kenya",
+    "year": "2018"
+   },
+   "text": "18. Kiplangat, N. E. & Vincent, N. Farm gate dairy milk marketing channel choice in Kericho County, Kenya. J. World Econ. Res. 7, 92 (2018).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.65,
+      294.7,
+      554.19,
+      313.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "label": "19.",
+   "fields": {
+    "first_author": "Ahlberg",
+    "title": "Analysis of antibiotic residues in milk from smallholder farms in Kenya",
+    "year": "2016"
+   },
+   "text": "19. Ahlberg, S., Korhonen, H., Lindfors, E. & Kang, E. Analysis of antibiotic residues in milk from smallholder farms in Kenya. Afr. J. Dairy Farm. Milk Prod. 3, 152–158 (2016).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.66,
+      311.86,
+      554.19,
+      330.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "label": "20.",
+   "fields": {},
+   "text": "20. Wieland, B. et al. AMUSE Livestock, version 2—Antimicrobial use in livestock production: A tool to harmonisedata collection on knowledge, attitude and practices. https://hdl.handle.net/10568/107443 (2019).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.66,
+      328.85,
+      554.19,
+      347.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Nohrborg",
+    "title": "Geographic and socioeconomic influence on knowledge and practices related to antimicrobial resistance among smallholder pig farmers in Uganda",
+    "year": "2022"
+   },
+   "text": "21. Nohrborg, S. et al. Geographic and socioeconomic influence on knowledge and practices related to antimicrobial resistance among smallholder pig farmers in Uganda. Antibiot.-Basel 11, 251. https://doi.org/10.3390/antibiotics11020251 (2022).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.66,
+      345.85,
+      554.13,
+      364.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "label": "22.",
+   "fields": {},
+   "text": "22. Codex Alimentarius. Maximum residue limits and risk management recommendations for residues of veterinary drugs in foods. https://www.fao.org/fao-who-codexalimentarius/codex-texts/maximum-residue-limits/en/ (2021).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.67,
+      362.94,
+      554.11,
+      381.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "label": "23.",
+   "fields": {},
+   "text": "23. Barton, K. http://CRAN.R-project.org/package=MuMIn (2010).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.67,
+      379.94,
+      361.78,
+      390.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "label": "24.",
+   "fields": {},
+   "text": "24. Hartig, F. & Hartig, M. F. DHARMa: Residual diagnostics for hierarchical (multi-level/mixed) regression models. R package. (2022).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.67,
+      388.34,
+      554.39,
+      398.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "label": "25.",
+   "fields": {
+    "first_author": "Rosseel",
+    "title": "lavaan: An R package for structural equation modeling",
+    "year": "2012"
+   },
+   "text": "25. Rosseel, Y. lavaan: An R package for structural equation modeling. J. Stat. Softw. 48, 1–36. https://doi.org/10.18637/jss.v048.i02 (2012).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.68,
+      396.67,
+      554.22,
+      415.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "label": "26.",
+   "fields": {
+    "first_author": "Rizopoulos",
+    "title": "ltm: An R package for latent variable modeling and item response analysis",
+    "year": "2006"
+   },
+   "text": "26. Rizopoulos, D. ltm: An R package for latent variable modeling and item response analysis. J. Stat. Softw. 17, 1–25. https://doi.org/ 10.18637/jss.v017.i05 (2006).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.69,
+      413.66,
+      554.25,
+      432.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "label": "27.",
+   "fields": {
+    "first_author": "Wilkinson",
+    "title": "Interventions to reduce antibiotic prescribing in LMICs: A scoping review of evidence from human and animal health systems",
+    "year": "2019"
+   },
+   "text": "27. Wilkinson, A., Ebata, A. & MacGregor, H. Interventions to reduce antibiotic prescribing in LMICs: A scoping review of evidence from human and animal health systems. Antibiotics 8, 2 (2019).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.7,
+      430.92,
+      554.17,
+      449.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "label": "28.",
+   "fields": {},
+   "text": "28. Government of Kenya. Veterinary Surgeons and Veterinary Paraprofessionals Act. https://faolex.fao.org/docs/pdf/ken112140.pdf (Kenya, 2011).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.7,
+      447.82,
+      554.94,
+      466.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "label": "29.",
+   "fields": {
+    "first_author": "Lloyd-David",
+    "title": "Antimicrobial Stewardship in Veterinary Medicine",
+    "year": "2018"
+   },
+   "text": "29. Lloyd-David, H. & Page-Stephen, W. Antimicrobial Stewardship in Veterinary Medicine. Microbiol. Spectr. 6, 3. https://doi.org/ 10.1128/microbiolspec.arba-0023-2017 (2018).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.72,
+      464.65,
+      554.25,
+      483.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "label": "30.",
+   "fields": {
+    "first_author": "Carmo",
+    "title": "Veterinary expert opinion on potential drivers and opportunities for changing antimicrobial usage practices in livestock in Denmark, Portugal, and Switzerland",
+    "year": "2018"
+   },
+   "text": "30. Carmo, L. P. et al. Veterinary expert opinion on potential drivers and opportunities for changing antimicrobial usage practices in livestock in Denmark, Portugal, and Switzerland. Front. Vet. Sci. 5, 859. https://doi.org/10.3389/fvets.2018.00029 (2018).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.74,
+      481.81,
+      554.2,
+      500.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "CR31",
+   "block": "b1",
+   "label": "31.",
+   "fields": {
+    "first_author": "Sangwan",
+    "title": "Is Education Alone Enough to Sustain Improvements of Antimicrobial Stewardship in General Practice in Australia? Results of an Intervention Follow-Up Study",
+    "year": "2023"
+   },
+   "text": "31. Sangwan, R., Neels, A. J., Gwini, S. M., Saha, S. K. & Athan, E. Is Education Alone Enough to Sustain Improvements of Antimi\u0002crobial Stewardship in General Practice in Australia? Results of an Intervention Follow-Up Study. Antibiot. Basel 12, 594. https:// doi.org/10.3390/antibiotics12030594 (2023).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.74,
+      498.9,
+      554.32,
+      526.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "CR32",
+   "block": "b1",
+   "label": "32.",
+   "fields": {
+    "first_author": "Satterfield",
+    "title": "The role of education in antimicrobial stewardship",
+    "year": "2020"
+   },
+   "text": "32. Satterfield, J., Miesner, A. R. & Percival, K. M. The role of education in antimicrobial stewardship. J. Hospital Infect. 105, 130–141. https://doi.org/10.1016/j.jhin.2020.03.028 (2020).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.75,
+      524.13,
+      554.28,
+      543.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "CR33",
+   "block": "b1",
+   "label": "33.",
+   "fields": {
+    "first_author": "Brown",
+    "title": "Antibiotic residues and antibiotic-resistant bacteria detected in milk marketed for human consumption in Kibera Nairobi",
+    "year": "2020"
+   },
+   "text": "33. Brown, K., Mugoh, M., Call, D. R. & Omulo, S. Antibiotic residues and antibiotic-resistant bacteria detected in milk marketed for human consumption in Kibera Nairobi. PLoS ONE 15, e0233413. https://doi.org/10.1371/journal.pone.0233413 (2020).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.75,
+      541.39,
+      554.32,
+      560.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "CR34",
+   "block": "b1",
+   "label": "34.",
+   "fields": {
+    "first_author": "Kosgey",
+    "title": "Antibiotic residues in milk from three popular kenyan milk vending machines",
+    "year": "2018"
+   },
+   "text": "34. Kosgey, A., Shitandi, A. & Marion, J. W. Antibiotic residues in milk from three popular kenyan milk vending machines. Am. J. Trop. Med. Hyg. 98, 1520–1522. https://doi.org/10.4269/ajtmh.17-0409 (2018).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.76,
+      558.29,
+      554.3,
+      577.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "CR35",
+   "block": "b1",
+   "label": "35.",
+   "fields": {
+    "first_author": "Orwa",
+    "title": "Assessment of sulphonamides and tetracyclines antibiotic residue contaminants in rural and peri urban dairy value chains in Kenya",
+    "year": "2017"
+   },
+   "text": "35. Orwa, J. D., Matofari, J. W., Muliro, P. S. & Lamuka, P. Assessment of sulphonamides and tetracyclines antibiotic residue contami\u0002nants in rural and peri urban dairy value chains in Kenya. Int. J. Food Contam. 4, 5. https://doi.org/10.1186/s40550-017-0050-1 (2017).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.77,
+      575.38,
+      554.31,
+      602.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "CR36",
+   "block": "b1",
+   "label": "36.",
+   "fields": {
+    "first_author": "Babu-Rajendran",
+    "title": "EPI-Net One Health reporting guideline for antimicrobial consumption and resistance surveillance data: A Delphi approach",
+    "year": "2023"
+   },
+   "text": "36. Babu-Rajendran, N. et al. EPI-Net One Health reporting guideline for antimicrobial consumption and resistance surveillance data: A Delphi approach. Lancet Reg. Health Europe 26, 100563. https://doi.org/10.1016/j.lanepe.2022.100563 (2023).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.78,
+      600.77,
+      554.37,
+      619.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "CR37",
+   "block": "b1",
+   "label": "37.",
+   "fields": {
+    "first_author": "Micoli",
+    "title": "The role of vaccines in combatting antimicrobial resistance",
+    "year": "2021"
+   },
+   "text": "37. Micoli, F., Bagnoli, F., Rappuoli, R. & Serruto, D. The role of vaccines in combatting antimicrobial resistance. Nat. Rev. Microbiol. 19, 287–302. https://doi.org/10.1038/s41579-020-00506-3 (2021).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.77,
+      617.77,
+      554.32,
+      636.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "CR38",
+   "block": "b1",
+   "label": "38.",
+   "fields": {
+    "first_author": "Nuvey",
+    "title": "Effectiveness and profitability of preventive veterinary interventions in controlling infectious diseases of ruminant livestock in sub-Saharan Africa: A scoping review",
+    "year": "2022"
+   },
+   "text": "38. Nuvey, F. S. et al. Effectiveness and profitability of preventive veterinary interventions in controlling infectious diseases of ruminant livestock in sub-Saharan Africa: A scoping review. BMC Vet. Res. 18, 332. https://doi.org/10.1186/s12917-022-03428-9 (2022).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.78,
+      634.76,
+      554.26,
+      653.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "CR39",
+   "block": "b1",
+   "label": "39.",
+   "fields": {
+    "first_author": "Newton",
+    "title": "Falsified medicines in Africa: All talk, no action",
+    "year": "2014"
+   },
+   "text": "39. Newton, P. N. et al. Falsified medicines in Africa: All talk, no action. Lancet Glob. Health 2, e509–e510. https://doi.org/10.1016/ S2214-109X(14)70279-7 (2014).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.78,
+      651.59,
+      554.31,
+      670.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "CR40",
+   "block": "b1",
+   "label": "40.",
+   "fields": {
+    "first_author": "Clifford",
+    "title": "Antimicrobial resistance in livestock and poor quality veterinary medicines",
+    "year": "2018"
+   },
+   "text": "40. Clifford, K. et al. Antimicrobial resistance in livestock and poor quality veterinary medicines. Bull. World Health Organ 96, 662–664. https://doi.org/10.2471/blt.18.209585 (2018).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.78,
+      668.59,
+      554.3,
+      687.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "CR41",
+   "block": "b1",
+   "label": "41.",
+   "fields": {
+    "first_author": "Pyzik",
+    "title": "Fighting the fakes: Tackling substandard and falsified medicines",
+    "year": "2022"
+   },
+   "text": "41. Pyzik, O. Z. & Abubakar, I. Fighting the fakes: Tackling substandard and falsified medicines. Nat. Rev. Dis. Prim. 8, 55. https://doi. org/10.1038/s41572-022-00387-1 (2022).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.77,
+      685.58,
+      554.31,
+      704.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "CR42",
+   "block": "b1",
+   "label": "42.",
+   "fields": {},
+   "text": "42. World Health Organization. WHO Global Surveillance and Monitoring System for substandard and falsified medical products. Geneva: World Health Organization. https://www.who.int/publications/i/item/9789241513425 (2017).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      156.78,
+      702.84,
+      554.33,
+      721.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "CR43",
+   "block": "b1",
+   "label": "43.",
+   "fields": {
+    "first_author": "Schäfermann",
+    "title": "Substandard and falsified antibiotics and medicines against noncommunicable diseases in Western Cameroon and Northeastern Democratic Republic of Congo",
+    "year": "2020"
+   },
+   "text": "43. Schäfermann, S. et al. Substandard and falsified antibiotics and medicines against noncommunicable diseases in Western Cameroon and Northeastern Democratic Republic of Congo. Am. J. Trop. Med. Hyg. 103, 894–908. https://doi.org/10.4269/ajtmh.20-0184 (2020).",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      156.64,
+      48.44,
+      554.22,
+      75.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "CR44",
+   "block": "b1",
+   "label": "44.",
+   "fields": {},
+   "text": "44. Herrington, J. E., Nayyar, G. M. & Breman, J. G. The Global Pandemic of Falsified Medicines: Laboratory and Field Innovations and Policy Perspectives (American Society of Tropical Medicine and Hygiene, 2015).",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      156.64,
+      73.93,
+      554.22,
+      92.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "CR45",
+   "block": "b1",
+   "label": "45.",
+   "fields": {
+    "first_author": "Bakker-t-Hart",
+    "title": "Current challenges in the detection and analysis of falsified medicines",
+    "year": "2021"
+   },
+   "text": "45. Bakker-’t Hart, I. M. E., Ohana, D. & Venhuis, B. J. Current challenges in the detection and analysis of falsified medicines. J. Pharmaceut. Biomed. Anal. 197, 113948. https://doi.org/10.1016/j.jpba.2021.113948 (2021). Acknowledgements This study was supported by the CGIAR Research Program on Agriculture for Nutrition and Health (A4NH), led by the International Food Policy Research Institute (IFPRI); we acknowledge the CGIAR Fund Donors (https://www.cgiar.org/funders/). CM was funded by African Academy of Sciences. This study also received",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      155.91,
+      90.92,
+      554.28,
+      160.19
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       254.37,
+       580.38,
+       257.18,
+       588.27
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      254.37,
+      580.38,
+      257.18,
+      588.27
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       315.21,
+       610.38,
+       318.01,
+       618.27
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      315.21,
+      610.38,
+      318.01,
+      618.27
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       409.56,
+       630.38,
+       412.37,
+       638.27
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      409.56,
+      630.38,
+      412.37,
+      638.27
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       390.57,
+       48.06,
+       393.38,
+       55.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      390.57,
+      48.06,
+      393.38,
+      55.96
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       428.04,
+       58.06,
+       430.85,
+       65.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      428.04,
+      58.06,
+      430.85,
+      65.96
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       422.74,
+       78.06,
+       425.55,
+       85.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      422.74,
+      78.06,
+      425.55,
+      85.96
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       380.57,
+       108.06,
+       383.38,
+       115.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      380.57,
+      108.06,
+      383.38,
+      115.96
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "8",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       384.73,
+       108.06,
+       387.54,
+       115.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      384.73,
+      108.06,
+      387.54,
+      115.96
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       293.73,
+       128.06,
+       296.54,
+       135.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      293.73,
+      128.06,
+      296.54,
+      135.96
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       445.61,
+       138.06,
+       451.21,
+       145.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      445.61,
+      138.06,
+      451.21,
+      145.96
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       383.25,
+       188.06,
+       388.89,
+       195.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      383.25,
+      188.06,
+      388.89,
+      195.96
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       390.28,
+       188.06,
+       395.92,
+       195.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      390.28,
+      188.06,
+      395.92,
+      195.96
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       384.25,
+       208.06,
+       389.89,
+       215.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      384.25,
+      208.06,
+      389.89,
+      215.96
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       391.27,
+       208.06,
+       396.91,
+       215.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      391.27,
+      208.06,
+      396.91,
+      215.96
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       292.7,
+       218.06,
+       298.33,
+       225.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      292.7,
+      218.06,
+      298.33,
+      225.96
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "targets_unplaced": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       415.41,
+       228.06,
+       421.05,
+       235.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      415.41,
+      228.06,
+      421.05,
+      235.96
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "targets_unplaced": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       481.23,
+       238.06,
+       486.87,
+       245.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      481.23,
+      238.06,
+      486.87,
+      245.96
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       424.62,
+       258.06,
+       430.26,
+       265.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      424.62,
+      258.06,
+      430.26,
+      265.96
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       546.53,
+       370.06,
+       552.13,
+       377.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      546.53,
+      370.06,
+      552.13,
+      377.96
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       182.54,
+       502.06,
+       188.19,
+       509.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      182.54,
+      502.06,
+      188.19,
+      509.96
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       453.79,
+       594.06,
+       459.42,
+       601.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      453.79,
+      594.06,
+      459.42,
+      601.96
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       460.79,
+       594.06,
+       466.42,
+       601.96
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      460.79,
+      594.06,
+      466.42,
+      601.96
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       279.14,
+       259.37,
+       284.78,
+       267.26
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      279.14,
+      259.37,
+      284.78,
+      267.26
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       337.41,
+       513.37,
+       343.05,
+       521.26
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      337.41,
+      513.37,
+      343.05,
+      521.26
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       223.94,
+       523.37,
+       229.58,
+       531.26
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      223.94,
+      523.37,
+      229.58,
+      531.26
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "25",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       263.43,
+       605.37,
+       269.07,
+       613.26
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      263.43,
+      605.37,
+      269.07,
+      613.26
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "26",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       181.56,
+       615.37,
+       187.18,
+       623.26
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      181.56,
+      615.37,
+      187.18,
+      623.26
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "26",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       546.45,
+       645.37,
+       552.09,
+       653.26
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      546.45,
+      645.37,
+      552.09,
+      653.26
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       532.39,
+       405.91,
+       538.04,
+       413.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      532.39,
+      405.91,
+      538.04,
+      413.8
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       539.43,
+       405.91,
+       545.07,
+       413.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      539.43,
+      405.91,
+      545.07,
+      413.8
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       546.46,
+       405.91,
+       552.1,
+       413.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      546.46,
+      405.91,
+      552.1,
+      413.8
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       448.57,
+       415.91,
+       454.2,
+       423.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      448.57,
+      415.91,
+      454.2,
+      423.8
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       337.01,
+       455.91,
+       342.66,
+       463.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      337.01,
+      455.91,
+      342.66,
+      463.8
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "30",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       459.38,
+       475.91,
+       465.01,
+       483.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      459.38,
+      475.91,
+      465.01,
+      483.8
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "31",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       168.09,
+       78.11,
+       173.76,
+       86.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      168.09,
+      78.11,
+      173.76,
+      86.0
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       175.2,
+       78.11,
+       180.86,
+       86.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      175.2,
+      78.11,
+      180.86,
+      86.0
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "33–35",
+   "core": {
+    "text": "33–35",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       468.71,
+       188.11,
+       483.12,
+       196.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      468.71,
+      188.11,
+      483.12,
+      196.0
+     ]
+    }
+   ],
+   "targets": [
+    "r33",
+    "r34",
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "36",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       313.54,
+       218.11,
+       319.17,
+       226.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      313.54,
+      218.11,
+      319.17,
+      226.0
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "37",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       371.38,
+       248.11,
+       377.01,
+       256.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      371.38,
+      248.11,
+      377.01,
+      256.0
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "38",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       309.17,
+       288.11,
+       314.81,
+       296.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      309.17,
+      288.11,
+      314.81,
+      296.0
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       273.42,
+       308.11,
+       279.04,
+       316.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      273.42,
+      308.11,
+      279.04,
+      316.0
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "39",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       280.37,
+       308.11,
+       285.99,
+       316.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      280.37,
+      308.11,
+      285.99,
+      316.0
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "40",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       287.32,
+       308.11,
+       292.94,
+       316.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      287.32,
+      308.11,
+      292.94,
+      316.0
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "41",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       250.02,
+       328.11,
+       255.66,
+       336.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      250.02,
+      328.11,
+      255.66,
+      336.0
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "42",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       257.05,
+       328.11,
+       262.69,
+       336.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      257.05,
+      328.11,
+      262.69,
+      336.0
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       209.51,
+       358.11,
+       215.09,
+       366.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      209.51,
+      358.11,
+      215.09,
+      366.0
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "43",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       221.8,
+       378.11,
+       227.43,
+       386.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      221.8,
+      378.11,
+      227.43,
+      386.0
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "44",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       228.79,
+       378.11,
+       234.42,
+       386.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      228.79,
+      378.11,
+      234.42,
+      386.0
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "45",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       308.48,
+       398.11,
+       314.15,
+       406.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      308.48,
+      398.11,
+      314.15,
+      406.0
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Methods",
+   "level": 1,
+   "page": 1,
+   "y": 318.53,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      155.91,
+      318.53,
+      197.86,
+      331.63
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Study area and population",
+   "level": 2,
+   "page": 1,
+   "y": 329.48,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      155.91,
+      329.48,
+      270.06,
+      341.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Study design and selection of farms and veterinary drug stores",
+   "level": 2,
+   "page": 1,
+   "y": 451.48,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      155.91,
+      451.48,
+      424.3,
+      463.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Data collection on dairy farms",
+   "level": 2,
+   "page": 1,
+   "y": 583.48,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      155.91,
+      583.48,
+      284.67,
+      595.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Data collection at veterinary drug stores",
+   "level": 2,
+   "page": 1,
+   "y": 655.48,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      155.91,
+      655.48,
+      328.79,
+      667.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Laboratory analysis of antibiotic residues in milk",
+   "level": 2,
+   "page": 2,
+   "y": 158.79,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      155.91,
+      158.79,
+      363.59,
+      170.7
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Laboratory analysis of veterinary drugs",
+   "level": 2,
+   "page": 2,
+   "y": 280.79,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      155.91,
+      280.79,
+      324.27,
+      292.7
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Modelling drivers of antibiotic use in dairy farms",
+   "level": 2,
+   "page": 2,
+   "y": 392.79,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      155.91,
+      392.79,
+      362.27,
+      404.7
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Analysis of knowledge of antibiotics and antibiotic use amongst veterinary drug store retailers",
+   "level": 2,
+   "page": 2,
+   "y": 544.79,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      155.91,
+      544.79,
+      554.19,
+      556.7
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 2,
+   "y": 685.83,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      155.91,
+      685.83,
+      190.5,
+      698.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Demographic characteristics of study participants",
+   "level": 2,
+   "page": 2,
+   "y": 696.79,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      155.91,
+      696.79,
+      369.26,
+      708.7
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Antibiotic access and use amongst dairy farmers",
+   "level": 2,
+   "page": 3,
+   "y": 139.52,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      155.91,
+      139.52,
+      362.95,
+      151.43
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Antibiotic residues in milk",
+   "level": 2,
+   "page": 3,
+   "y": 351.52,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      155.91,
+      351.52,
+      267.27,
+      363.43
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Knowledge of AMR and antibiotic use amongst veterinary pharmacists",
+   "level": 2,
+   "page": 3,
+   "y": 423.52,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      155.91,
+      423.52,
+      458.16,
+      435.43
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Quality of antibiotics purchased from veterinary drug stores",
+   "level": 2,
+   "page": 4,
+   "y": 273.32,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      155.91,
+      273.32,
+      412.96,
+      285.23
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 4,
+   "y": 374.37,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      155.91,
+      374.37,
+      206.0,
+      387.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusion",
+   "level": 1,
+   "page": 5,
+   "y": 508.57,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      155.91,
+      508.57,
+      207.75,
+      521.67
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 7,
+   "y": 116.48,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      155.91,
+      116.48,
+      250.96,
+      129.58
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 7,
+   "y": 236.48,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      155.91,
+      236.48,
+      256.1,
+      249.58
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data availability",
+   "level": 1,
+   "page": 5,
+   "y": 598.57,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      155.91,
+      598.57,
+      233.96,
+      611.67
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing interests",
+   "level": 1,
+   "page": 7,
+   "y": 287.46,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      155.91,
+      287.46,
+      253.16,
+      300.56
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 5,
+   "y": 671.57,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      155.91,
+      671.57,
+      208.64,
+      684.67
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

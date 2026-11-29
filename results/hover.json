@@ -1,0 +1,9160 @@
+{
+ "dataset": "cite-drill@0.1.0.dev0",
+ "gold_digest": "fc94816f8d0d806f",
+ "split": "tag:easy",
+ "adapter": {
+  "name": "hover",
+  "version": "0.1+47cda7d"
+ },
+ "groups": {
+  "all": {
+   "papers": 32,
+   "t1": {
+    "precision": 0.8592,
+    "recall": 0.9346,
+    "f1": 0.8953,
+    "by_geometry": 0.6835,
+    "merged": 27,
+    "split": 88,
+    "gold": 1606
+   },
+   "t2": {
+    "year": {
+     "strict": 0.9736,
+     "soft": 0.9736,
+     "levenshtein": 0.9736,
+     "ratcliff": 0.9736,
+     "n": 1399
+    }
+   },
+   "t3": {
+    "precision": 0.4495,
+    "recall": 0.9113,
+    "f1": 0.6021,
+    "gold": 2310
+   },
+   "t4": {
+    "explicit": {
+     "n": 2310,
+     "detected": 0.9113,
+     "identity": 0.8955,
+     "identity_e2e": 0.816,
+     "landing": 0.8926,
+     "landing_e2e": 0.8134
+    }
+   },
+   "t5": {
+    "precision": 0.7842,
+    "recall": 0.7528,
+    "f1": 0.7682,
+    "level": 0.9778,
+    "landing": 0.9531,
+    "gold": 538
+   }
+  },
+  "tag:easy": {
+   "papers": 32,
+   "t1": {
+    "precision": 0.8592,
+    "recall": 0.9346,
+    "f1": 0.8953,
+    "by_geometry": 0.6835,
+    "merged": 27,
+    "split": 88,
+    "gold": 1606
+   },
+   "t2": {
+    "year": {
+     "strict": 0.9736,
+     "soft": 0.9736,
+     "levenshtein": 0.9736,
+     "ratcliff": 0.9736,
+     "n": 1399
+    }
+   },
+   "t3": {
+    "precision": 0.4495,
+    "recall": 0.9113,
+    "f1": 0.6021,
+    "gold": 2310
+   },
+   "t4": {
+    "explicit": {
+     "n": 2310,
+     "detected": 0.9113,
+     "identity": 0.8955,
+     "identity_e2e": 0.816,
+     "landing": 0.8926,
+     "landing_e2e": 0.8134
+    }
+   },
+   "t5": {
+    "precision": 0.7842,
+    "recall": 0.7528,
+    "f1": 0.7682,
+    "level": 0.9778,
+    "landing": 0.9531,
+    "gold": 538
+   }
+  },
+  "lang:en": {
+   "papers": 32,
+   "t1": {
+    "precision": 0.8592,
+    "recall": 0.9346,
+    "f1": 0.8953,
+    "by_geometry": 0.6835,
+    "merged": 27,
+    "split": 88,
+    "gold": 1606
+   },
+   "t2": {
+    "year": {
+     "strict": 0.9736,
+     "soft": 0.9736,
+     "levenshtein": 0.9736,
+     "ratcliff": 0.9736,
+     "n": 1399
+    }
+   },
+   "t3": {
+    "precision": 0.4495,
+    "recall": 0.9113,
+    "f1": 0.6021,
+    "gold": 2310
+   },
+   "t4": {
+    "explicit": {
+     "n": 2310,
+     "detected": 0.9113,
+     "identity": 0.8955,
+     "identity_e2e": 0.816,
+     "landing": 0.8926,
+     "landing_e2e": 0.8134
+    }
+   },
+   "t5": {
+    "precision": 0.7842,
+    "recall": 0.7528,
+    "f1": 0.7682,
+    "level": 0.9778,
+    "landing": 0.9531,
+    "gold": 538
+   }
+  },
+  "style:numeric-bracket": {
+   "papers": 21,
+   "t1": {
+    "precision": 0.9476,
+    "recall": 0.9467,
+    "f1": 0.9472,
+    "by_geometry": 0.5923,
+    "merged": 13,
+    "split": 22,
+    "gold": 1013
+   },
+   "t2": {
+    "year": {
+     "strict": 0.9689,
+     "soft": 0.9689,
+     "levenshtein": 0.9689,
+     "ratcliff": 0.9689,
+     "n": 867
+    }
+   },
+   "t3": {
+    "precision": 0.473,
+    "recall": 0.9776,
+    "f1": 0.6376,
+    "gold": 1384
+   },
+   "t4": {
+    "explicit": {
+     "n": 1384,
+     "detected": 0.9776,
+     "identity": 0.929,
+     "identity_e2e": 0.9082,
+     "landing": 0.9335,
+     "landing_e2e": 0.9126
+    }
+   },
+   "t5": {
+    "precision": 0.8,
+    "recall": 0.7139,
+    "f1": 0.7545,
+    "level": 0.9628,
+    "landing": 0.9835,
+    "gold": 339
+   }
+  },
+  "style:author-year": {
+   "papers": 9,
+   "t1": {
+    "precision": 0.7093,
+    "recall": 0.9084,
+    "f1": 0.7966,
+    "by_geometry": 0.9099,
+    "merged": 9,
+    "split": 54,
+    "gold": 513
+   },
+   "t2": {
+    "year": {
+     "strict": 0.9936,
+     "soft": 0.9936,
+     "levenshtein": 0.9936,
+     "ratcliff": 0.9936,
+     "n": 466
+    }
+   },
+   "t3": {
+    "precision": 0.4228,
+    "recall": 0.8112,
+    "f1": 0.5558,
+    "gold": 842
+   },
+   "t4": {
+    "explicit": {
+     "n": 842,
+     "detected": 0.8112,
+     "identity": 0.8258,
+     "identity_e2e": 0.6698,
+     "landing": 0.8829,
+     "landing_e2e": 0.7162
+    }
+   },
+   "t5": {
+    "precision": 0.7602,
+    "recall": 0.7831,
+    "f1": 0.7715,
+    "level": 1.0,
+    "landing": 0.9,
+    "gold": 166
+   }
+  },
+  "style:superscript": {
+   "papers": 2,
+   "t1": {
+    "precision": 0.9744,
+    "recall": 0.95,
+    "f1": 0.962,
+    "by_geometry": 0.4474,
+    "merged": 5,
+    "split": 12,
+    "gold": 80
+   },
+   "t2": {
+    "year": {
+     "strict": 0.8939,
+     "soft": 0.8939,
+     "levenshtein": 0.8939,
+     "ratcliff": 0.8939,
+     "n": 66
+    }
+   },
+   "t3": {
+    "precision": 0.3178,
+    "recall": 0.8214,
+    "f1": 0.4582,
+    "gold": 84
+   },
+   "t4": {
+    "explicit": {
+     "n": 84,
+     "detected": 0.8214,
+     "identity": 0.9275,
+     "identity_e2e": 0.7619,
+     "landing": 0.1884,
+     "landing_e2e": 0.1548
+    }
+   },
+   "t5": {
+    "precision": null,
+    "recall": 1.0,
+    "f1": null,
+    "level": 1.0,
+    "landing": 0.9394,
+    "gold": 33
+   }
+  }
+ },
+ "papers": [
+  {
+   "id": "plos-pone.0270000",
+   "summary": {
+    "t1": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "by_geometry": 0.878,
+     "merged": 0,
+     "split": 0,
+     "gold": 41
+    },
+    "t2": {
+     "year": {
+      "strict": 0.9722,
+      "soft": 0.9722,
+      "levenshtein": 0.9722,
+      "ratcliff": 0.9722,
+      "n": 36
+     }
+    },
+    "t3": {
+     "precision": 0.473,
+     "recall": 1.0,
+     "f1": 0.6422,
+     "gold": 51
+    },
+    "t4": {
+     "explicit": {
+      "n": 51,
+      "detected": 1.0,
+      "identity": 1.0,
+      "identity_e2e": 1.0,
+      "landing": 0.902,
+      "landing_e2e": 0.902
+     }
+    },
+    "t5": {
+     "precision": 0.6154,
+     "recall": 0.6667,
+     "f1": 0.64,
+     "level": 0.75,
+     "landing": 1.0,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 41,
+     "pred": 41,
+     "tp": 41,
+     "tp_geometry": 36,
+     "merged": 0,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 36,
+      "strict": 35,
+      "soft": 35,
+      "levenshtein": 35,
+      "ratcliff": 35
+     }
+    },
+    "t3": {
+     "gold": 51,
+     "tp_gold": 51,
+     "pred": 74,
+     "tp_pred": 35
+    },
+    "t4": {
+     "explicit": {
+      "n": 51.0,
+      "matched": 51.0,
+      "identity_n": 51.0,
+      "identity": 51.0,
+      "landing_n": 51.0,
+      "landing": 46.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 12,
+     "tp_gold": 8,
+     "pred": 13,
+     "tp_pred": 8,
+     "level": 6,
+     "landing_n": 8,
+     "landing": 8
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "c13",
+     "c26",
+     "c35",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c44",
+     "c56",
+     "c57",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74"
+    ],
+    "fn": [],
+    "identity": []
+   }
+  },
+  {
+   "id": "pmc-PMC10756533",
+   "summary": {
+    "t1": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "by_geometry": 0.3,
+     "merged": 0,
+     "split": 0,
+     "gold": 90
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 83
+     }
+    },
+    "t3": {
+     "precision": 0.8221,
+     "recall": 1.0,
+     "f1": 0.9024,
+     "gold": 138
+    },
+    "t4": {
+     "explicit": {
+      "n": 138,
+      "detected": 1.0,
+      "identity": 1.0,
+      "identity_e2e": 1.0,
+      "landing": 0.9493,
+      "landing_e2e": 0.9493
+     }
+    },
+    "t5": {
+     "precision": 0.8333,
+     "recall": 0.3571,
+     "f1": 0.5,
+     "level": 0.7,
+     "landing": 1.0,
+     "gold": 28
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 90,
+     "pred": 90,
+     "tp": 90,
+     "tp_geometry": 27,
+     "merged": 0,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 83,
+      "strict": 83,
+      "soft": 83,
+      "levenshtein": 83,
+      "ratcliff": 83
+     }
+    },
+    "t3": {
+     "gold": 138,
+     "tp_gold": 138,
+     "pred": 163,
+     "tp_pred": 134
+    },
+    "t4": {
+     "explicit": {
+      "n": 138.0,
+      "matched": 138.0,
+      "identity_n": 138.0,
+      "identity": 138.0,
+      "landing_n": 138.0,
+      "landing": 131.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 28,
+     "tp_gold": 10,
+     "pred": 12,
+     "tp_pred": 10,
+     "level": 7,
+     "landing_n": 10,
+     "landing": 10
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c66",
+     "c126",
+     "c127",
+     "c128",
+     "c129",
+     "c130",
+     "c131",
+     "c132",
+     "c147",
+     "c148",
+     "c149",
+     "c150",
+     "c151",
+     "c152",
+     "c153",
+     "c154",
+     "c155",
+     "c156",
+     "c157",
+     "c158",
+     "c159",
+     "c160",
+     "c161",
+     "c162",
+     "c163"
+    ],
+    "fn": [],
+    "identity": []
+   }
+  },
+  {
+   "id": "pmc-PMC10756522",
+   "summary": {
+    "t1": {
+     "precision": 0.9189,
+     "recall": 0.9714,
+     "f1": 0.9444,
+     "by_geometry": 0.7941,
+     "merged": 0,
+     "split": 2,
+     "gold": 35
+    },
+    "t2": {
+     "year": {
+      "strict": 0.9688,
+      "soft": 0.9688,
+      "levenshtein": 0.9688,
+      "ratcliff": 0.9688,
+      "n": 32
+     }
+    },
+    "t3": {
+     "precision": 0.3889,
+     "recall": 1.0,
+     "f1": 0.56,
+     "gold": 37
+    },
+    "t4": {
+     "explicit": {
+      "n": 37,
+      "detected": 1.0,
+      "identity": 0.9189,
+      "identity_e2e": 0.9189,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 0.8,
+     "recall": 0.8,
+     "f1": 0.8,
+     "level": 0.75,
+     "landing": 1.0,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 35,
+     "pred": 37,
+     "tp": 34,
+     "tp_geometry": 27,
+     "merged": 0,
+     "split": 2
+    },
+    "t2": {
+     "year": {
+      "n": 32,
+      "strict": 31,
+      "soft": 31,
+      "levenshtein": 31,
+      "ratcliff": 31
+     }
+    },
+    "t3": {
+     "gold": 37,
+     "tp_gold": 37,
+     "pred": 72,
+     "tp_pred": 28
+    },
+    "t4": {
+     "explicit": {
+      "n": 37.0,
+      "matched": 37.0,
+      "identity_n": 37.0,
+      "identity": 34.0,
+      "landing_n": 37.0,
+      "landing": 37.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 10,
+     "tp_gold": 8,
+     "pred": 10,
+     "tp_pred": 8,
+     "level": 6,
+     "landing_n": 8,
+     "landing": 8
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c22",
+     "c23",
+     "c24",
+     "c25",
+     "c27",
+     "c28",
+     "c29",
+     "c30",
+     "c31",
+     "c32",
+     "c33",
+     "c34",
+     "c35",
+     "c36",
+     "c37",
+     "c38",
+     "c39",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c47",
+     "c48",
+     "c49",
+     "c50",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c32",
+      "pred": "c59",
+      "want": [
+       "r22"
+      ],
+      "got": [
+       "?",
+       "r22",
+       "r32"
+      ],
+      "unmatched_refs": [
+       "ref-33"
+      ]
+     },
+     {
+      "gold": "c33",
+      "pred": "c59",
+      "want": [
+       "r32"
+      ],
+      "got": [
+       "?",
+       "r22",
+       "r32"
+      ],
+      "unmatched_refs": [
+       "ref-33"
+      ]
+     },
+     {
+      "gold": "c34",
+      "pred": "c59",
+      "want": [
+       "r33"
+      ],
+      "got": [
+       "?",
+       "r22",
+       "r32"
+      ],
+      "unmatched_refs": [
+       "ref-33"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10756528",
+   "summary": {
+    "t1": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "by_geometry": 1.0,
+     "merged": 0,
+     "split": 0,
+     "gold": 17
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 17
+     }
+    },
+    "t3": {
+     "precision": 0.1647,
+     "recall": 1.0,
+     "f1": 0.2828,
+     "gold": 17
+    },
+    "t4": {
+     "explicit": {
+      "n": 17,
+      "detected": 1.0,
+      "identity": 1.0,
+      "identity_e2e": 1.0,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 0.7059,
+     "recall": 0.75,
+     "f1": 0.7273,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 17,
+     "pred": 17,
+     "tp": 17,
+     "tp_geometry": 17,
+     "merged": 0,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 17,
+      "strict": 17,
+      "soft": 17,
+      "levenshtein": 17,
+      "ratcliff": 17
+     }
+    },
+    "t3": {
+     "gold": 17,
+     "tp_gold": 17,
+     "pred": 85,
+     "tp_pred": 14
+    },
+    "t4": {
+     "explicit": {
+      "n": 17.0,
+      "matched": 17.0,
+      "identity_n": 17.0,
+      "identity": 17.0,
+      "landing_n": 17.0,
+      "landing": 17.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 16,
+     "tp_gold": 12,
+     "pred": 17,
+     "tp_pred": 12,
+     "level": 12,
+     "landing_n": 12,
+     "landing": 12
+    }
+   },
+   "errors": {
+    "fp": [
+     "c4",
+     "c5",
+     "c17",
+     "c18",
+     "c19",
+     "c20",
+     "c21",
+     "c22",
+     "c23",
+     "c24",
+     "c25",
+     "c26",
+     "c27",
+     "c28",
+     "c29",
+     "c30",
+     "c31",
+     "c32",
+     "c33",
+     "c34",
+     "c35",
+     "c36",
+     "c37",
+     "c38",
+     "c39",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c44",
+     "c45",
+     "c46",
+     "c47",
+     "c48",
+     "c49",
+     "c50",
+     "c51",
+     "c52",
+     "c53",
+     "c54",
+     "c55",
+     "c56",
+     "c57",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85"
+    ],
+    "fn": [],
+    "identity": []
+   }
+  },
+  {
+   "id": "pmc-PMC10756530",
+   "summary": {
+    "t1": {
+     "precision": 0.9048,
+     "recall": 0.95,
+     "f1": 0.9268,
+     "by_geometry": 0.8947,
+     "merged": 0,
+     "split": 2,
+     "gold": 40
+    },
+    "t2": {
+     "year": {
+      "strict": 0.9487,
+      "soft": 0.9487,
+      "levenshtein": 0.9487,
+      "ratcliff": 0.9487,
+      "n": 39
+     }
+    },
+    "t3": {
+     "precision": 0.5846,
+     "recall": 1.0,
+     "f1": 0.7379,
+     "gold": 47
+    },
+    "t4": {
+     "explicit": {
+      "n": 47,
+      "detected": 1.0,
+      "identity": 0.9362,
+      "identity_e2e": 0.9362,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 0.5385,
+     "recall": 0.5833,
+     "f1": 0.56,
+     "level": 0.8571,
+     "landing": 1.0,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 40,
+     "pred": 42,
+     "tp": 38,
+     "tp_geometry": 34,
+     "merged": 0,
+     "split": 2
+    },
+    "t2": {
+     "year": {
+      "n": 39,
+      "strict": 37,
+      "soft": 37,
+      "levenshtein": 37,
+      "ratcliff": 37
+     }
+    },
+    "t3": {
+     "gold": 47,
+     "tp_gold": 47,
+     "pred": 65,
+     "tp_pred": 38
+    },
+    "t4": {
+     "explicit": {
+      "n": 47.0,
+      "matched": 47.0,
+      "identity_n": 47.0,
+      "identity": 44.0,
+      "landing_n": 47.0,
+      "landing": 47.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 12,
+     "tp_gold": 7,
+     "pred": 13,
+     "tp_pred": 7,
+     "level": 6,
+     "landing_n": 7,
+     "landing": 7
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c19",
+     "c22",
+     "c23",
+     "c24",
+     "c25",
+     "c26",
+     "c27",
+     "c28",
+     "c29",
+     "c30",
+     "c31",
+     "c55",
+     "c56",
+     "c57",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c36",
+      "pred": "c47",
+      "want": [
+       "r3"
+      ],
+      "got": [
+       "?",
+       "r27",
+       "r29",
+       "r3",
+       "r32",
+       "r33"
+      ],
+      "unmatched_refs": [
+       "ref-30",
+       "ref-31"
+      ]
+     },
+     {
+      "gold": "c37",
+      "pred": "c47",
+      "want": [
+       "r27"
+      ],
+      "got": [
+       "?",
+       "r27",
+       "r29",
+       "r3",
+       "r32",
+       "r33"
+      ],
+      "unmatched_refs": [
+       "ref-30",
+       "ref-31"
+      ]
+     },
+     {
+      "gold": "c38",
+      "pred": "c47",
+      "want": [
+       "r29",
+       "r30",
+       "r31",
+       "r32",
+       "r33"
+      ],
+      "got": [
+       "?",
+       "r27",
+       "r29",
+       "r3",
+       "r32",
+       "r33"
+      ],
+      "unmatched_refs": [
+       "ref-30",
+       "ref-31"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10734991",
+   "summary": {
+    "t1": {
+     "precision": 0.96,
+     "recall": 1.0,
+     "f1": 0.9796,
+     "by_geometry": 0.2917,
+     "merged": 0,
+     "split": 0,
+     "gold": 24
+    },
+    "t2": {
+     "year": {
+      "strict": 0.9474,
+      "soft": 0.9474,
+      "levenshtein": 0.9474,
+      "ratcliff": 0.9474,
+      "n": 19
+     }
+    },
+    "t3": {
+     "precision": 0.641,
+     "recall": 1.0,
+     "f1": 0.7813,
+     "gold": 25
+    },
+    "t4": {
+     "explicit": {
+      "n": 25,
+      "detected": 1.0,
+      "identity": 1.0,
+      "identity_e2e": 1.0,
+      "landing": 0.92,
+      "landing_e2e": 0.92
+     }
+    },
+    "t5": {
+     "precision": null,
+     "recall": 0.1,
+     "f1": null,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 24,
+     "pred": 25,
+     "tp": 24,
+     "tp_geometry": 7,
+     "merged": 0,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 19,
+      "strict": 18,
+      "soft": 18,
+      "levenshtein": 18,
+      "ratcliff": 18
+     }
+    },
+    "t3": {
+     "gold": 25,
+     "tp_gold": 25,
+     "pred": 39,
+     "tp_pred": 25
+    },
+    "t4": {
+     "explicit": {
+      "n": 25.0,
+      "matched": 25.0,
+      "identity_n": 25.0,
+      "identity": 25.0,
+      "landing_n": 25.0,
+      "landing": 23.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 10,
+     "tp_gold": 1,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 1,
+     "landing_n": 1,
+     "landing": 1,
+     "partial": 1
+    }
+   },
+   "errors": {
+    "fp": [
+     "c3",
+     "c4",
+     "c28",
+     "c29",
+     "c30",
+     "c31",
+     "c32",
+     "c33",
+     "c34",
+     "c35",
+     "c36",
+     "c37",
+     "c38",
+     "c39"
+    ],
+    "fn": [],
+    "identity": []
+   }
+  },
+  {
+   "id": "pmc-PMC10763962",
+   "summary": {
+    "t1": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "by_geometry": 0.86,
+     "merged": 0,
+     "split": 0,
+     "gold": 50
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 47
+     }
+    },
+    "t3": {
+     "precision": 0.6475,
+     "recall": 1.0,
+     "f1": 0.7861,
+     "gold": 101
+    },
+    "t4": {
+     "explicit": {
+      "n": 101,
+      "detected": 1.0,
+      "identity": 0.9901,
+      "identity_e2e": 0.9901,
+      "landing": 0.9307,
+      "landing_e2e": 0.9307
+     }
+    },
+    "t5": {
+     "precision": 0.7143,
+     "recall": 0.2778,
+     "f1": 0.4,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 18
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 50,
+     "pred": 50,
+     "tp": 50,
+     "tp_geometry": 43,
+     "merged": 0,
+     "split": 0,
+     "partial": 1
+    },
+    "t2": {
+     "year": {
+      "n": 47,
+      "strict": 47,
+      "soft": 47,
+      "levenshtein": 47,
+      "ratcliff": 47
+     }
+    },
+    "t3": {
+     "gold": 101,
+     "tp_gold": 101,
+     "pred": 122,
+     "tp_pred": 79
+    },
+    "t4": {
+     "explicit": {
+      "n": 101.0,
+      "matched": 101.0,
+      "identity_n": 101.0,
+      "identity": 100.0,
+      "landing_n": 101.0,
+      "landing": 94.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 18,
+     "tp_gold": 5,
+     "pred": 7,
+     "tp_pred": 5,
+     "level": 5,
+     "landing_n": 5,
+     "landing": 5
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c28",
+     "c29",
+     "c30",
+     "c31",
+     "c36",
+     "c37",
+     "c38",
+     "c42",
+     "c45",
+     "c60",
+     "c64",
+     "c65",
+     "c67",
+     "c68",
+     "c69",
+     "c72",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c105",
+     "c106",
+     "c107",
+     "c108",
+     "c109",
+     "c110",
+     "c111",
+     "c112",
+     "c113",
+     "c114",
+     "c115",
+     "c116",
+     "c117",
+     "c118",
+     "c119",
+     "c120",
+     "c121",
+     "c122"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c22",
+      "pred": "c19",
+      "want": [
+       "r21"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-21"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10752532",
+   "summary": {
+    "t1": {
+     "precision": 0.8806,
+     "recall": 0.9365,
+     "f1": 0.9077,
+     "by_geometry": 0.8136,
+     "merged": 0,
+     "split": 3,
+     "gold": 63
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 59
+     }
+    },
+    "t3": {
+     "precision": 0.6429,
+     "recall": 1.0,
+     "f1": 0.7826,
+     "gold": 79
+    },
+    "t4": {
+     "explicit": {
+      "n": 79,
+      "detected": 1.0,
+      "identity": 0.9241,
+      "identity_e2e": 0.9241,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 0.75,
+     "recall": 0.4286,
+     "f1": 0.5455,
+     "level": 0.8333,
+     "landing": 1.0,
+     "gold": 14
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 63,
+     "pred": 67,
+     "tp": 59,
+     "tp_geometry": 48,
+     "merged": 0,
+     "split": 3
+    },
+    "t2": {
+     "year": {
+      "n": 59,
+      "strict": 59,
+      "soft": 59,
+      "levenshtein": 59,
+      "ratcliff": 59
+     }
+    },
+    "t3": {
+     "gold": 79,
+     "tp_gold": 79,
+     "pred": 98,
+     "tp_pred": 63
+    },
+    "t4": {
+     "explicit": {
+      "n": 79.0,
+      "matched": 79.0,
+      "identity_n": 79.0,
+      "identity": 73.0,
+      "landing_n": 79.0,
+      "landing": 79.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 14,
+     "tp_gold": 6,
+     "pred": 8,
+     "tp_pred": 6,
+     "level": 5,
+     "landing_n": 6,
+     "landing": 6
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c33",
+     "c34",
+     "c38",
+     "c44",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85",
+     "c86",
+     "c87",
+     "c88",
+     "c89",
+     "c90",
+     "c91",
+     "c92",
+     "c93",
+     "c94",
+     "c95",
+     "c96",
+     "c97",
+     "c98"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c1",
+      "pred": "c6",
+      "want": [
+       "r1"
+      ],
+      "got": [
+       "?",
+       "r2"
+      ],
+      "unmatched_refs": [
+       "ref-1"
+      ]
+     },
+     {
+      "gold": "c2",
+      "pred": "c6",
+      "want": [
+       "r2"
+      ],
+      "got": [
+       "?",
+       "r2"
+      ],
+      "unmatched_refs": [
+       "ref-1"
+      ]
+     },
+     {
+      "gold": "c7",
+      "pred": "c10",
+      "want": [
+       "r10",
+       "r11",
+       "r12",
+       "r13",
+       "r8",
+       "r9"
+      ],
+      "got": [
+       "?",
+       "r10",
+       "r11",
+       "r13",
+       "r8",
+       "r9"
+      ],
+      "unmatched_refs": [
+       "ref-12"
+      ]
+     },
+     {
+      "gold": "c39",
+      "pred": "c36",
+      "want": [
+       "r32",
+       "r33",
+       "r34",
+       "r35"
+      ],
+      "got": [
+       "?",
+       "r32",
+       "r33",
+       "r34"
+      ],
+      "unmatched_refs": [
+       "ref-35"
+      ]
+     },
+     {
+      "gold": "c48",
+      "pred": "c46",
+      "want": [
+       "r33",
+       "r34",
+       "r35"
+      ],
+      "got": [
+       "?",
+       "r33",
+       "r34"
+      ],
+      "unmatched_refs": [
+       "ref-35"
+      ]
+     },
+     {
+      "gold": "c58",
+      "pred": "c55",
+      "want": [
+       "r47"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-47"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10727445",
+   "summary": {
+    "t1": {
+     "precision": 0.963,
+     "recall": 1.0,
+     "f1": 0.9811,
+     "by_geometry": 0.9808,
+     "merged": 0,
+     "split": 2,
+     "gold": 52
+    },
+    "t2": {
+     "year": {
+      "strict": 0.963,
+      "soft": 0.963,
+      "levenshtein": 0.963,
+      "ratcliff": 0.963,
+      "n": 54
+     }
+    },
+    "t3": {
+     "precision": 0.7727,
+     "recall": 1.0,
+     "f1": 0.8718,
+     "gold": 72
+    },
+    "t4": {
+     "explicit": {
+      "n": 72,
+      "detected": 1.0,
+      "identity": 1.0,
+      "identity_e2e": 1.0,
+      "landing": 0.8472,
+      "landing_e2e": 0.8472
+     }
+    },
+    "t5": {
+     "precision": 0.7143,
+     "recall": 0.3125,
+     "f1": 0.4348,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 52,
+     "pred": 54,
+     "tp": 52,
+     "tp_geometry": 51,
+     "merged": 0,
+     "split": 2
+    },
+    "t2": {
+     "year": {
+      "n": 54,
+      "strict": 52,
+      "soft": 52,
+      "levenshtein": 52,
+      "ratcliff": 52
+     }
+    },
+    "t3": {
+     "gold": 72,
+     "tp_gold": 72,
+     "pred": 66,
+     "tp_pred": 51
+    },
+    "t4": {
+     "explicit": {
+      "n": 72.0,
+      "matched": 72.0,
+      "identity_n": 72.0,
+      "identity": 72.0,
+      "landing_n": 72.0,
+      "landing": 61.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 16,
+     "tp_gold": 5,
+     "pred": 7,
+     "tp_pred": 5,
+     "level": 5,
+     "landing_n": 5,
+     "landing": 5
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c28",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66"
+    ],
+    "fn": [],
+    "identity": []
+   }
+  },
+  {
+   "id": "pmc-PMC10721191",
+   "summary": {
+    "t1": {
+     "precision": 0.9462,
+     "recall": 1.0,
+     "f1": 0.9724,
+     "by_geometry": 0.9205,
+     "merged": 0,
+     "split": 5,
+     "gold": 88
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 88
+     }
+    },
+    "t3": {
+     "precision": 0.7544,
+     "recall": 1.0,
+     "f1": 0.86,
+     "gold": 129
+    },
+    "t4": {
+     "explicit": {
+      "n": 129,
+      "detected": 1.0,
+      "identity": 1.0,
+      "identity_e2e": 1.0,
+      "landing": 0.907,
+      "landing_e2e": 0.907
+     }
+    },
+    "t5": {
+     "precision": 0.7143,
+     "recall": 0.2273,
+     "f1": 0.3448,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 22
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 88,
+     "pred": 93,
+     "tp": 88,
+     "tp_geometry": 81,
+     "merged": 0,
+     "split": 5
+    },
+    "t2": {
+     "year": {
+      "n": 88,
+      "strict": 88,
+      "soft": 88,
+      "levenshtein": 88,
+      "ratcliff": 88
+     }
+    },
+    "t3": {
+     "gold": 129,
+     "tp_gold": 129,
+     "pred": 114,
+     "tp_pred": 86
+    },
+    "t4": {
+     "explicit": {
+      "n": 129.0,
+      "matched": 129.0,
+      "identity_n": 129.0,
+      "identity": 129.0,
+      "landing_n": 129.0,
+      "landing": 117.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 22,
+     "tp_gold": 5,
+     "pred": 7,
+     "tp_pred": 5,
+     "level": 5,
+     "landing_n": 5,
+     "landing": 5
+    }
+   },
+   "errors": {
+    "fp": [
+     "c43",
+     "c44",
+     "c45",
+     "c46",
+     "c51",
+     "c52",
+     "c53",
+     "c54",
+     "c55",
+     "c56",
+     "c64",
+     "c98",
+     "c99",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c105",
+     "c106",
+     "c107",
+     "c108",
+     "c109",
+     "c110",
+     "c111",
+     "c112",
+     "c113",
+     "c114"
+    ],
+    "fn": [],
+    "identity": []
+   }
+  },
+  {
+   "id": "pmc-PMC10796145",
+   "summary": {
+    "t1": {
+     "precision": 0.8533,
+     "recall": 0.9552,
+     "f1": 0.9014,
+     "by_geometry": 0.9844,
+     "merged": 0,
+     "split": 5,
+     "gold": 67
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 64
+     }
+    },
+    "t3": {
+     "precision": 0.4186,
+     "recall": 0.8257,
+     "f1": 0.5556,
+     "gold": 109
+    },
+    "t4": {
+     "explicit": {
+      "n": 109,
+      "detected": 0.8257,
+      "identity": 0.8889,
+      "identity_e2e": 0.7339,
+      "landing": 0.9,
+      "landing_e2e": 0.7431
+     }
+    },
+    "t5": {
+     "precision": 0.8148,
+     "recall": 1.0,
+     "f1": 0.898,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 22
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 67,
+     "pred": 75,
+     "tp": 64,
+     "tp_geometry": 63,
+     "merged": 0,
+     "split": 5
+    },
+    "t2": {
+     "year": {
+      "n": 64,
+      "strict": 64,
+      "soft": 64,
+      "levenshtein": 64,
+      "ratcliff": 64
+     }
+    },
+    "t3": {
+     "gold": 109,
+     "tp_gold": 90,
+     "pred": 215,
+     "tp_pred": 90
+    },
+    "t4": {
+     "explicit": {
+      "n": 109.0,
+      "matched": 90.0,
+      "identity_n": 90.0,
+      "identity": 80.0,
+      "landing_n": 90.0,
+      "landing": 81.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 22,
+     "tp_gold": 22,
+     "pred": 27,
+     "tp_pred": 22,
+     "level": 22,
+     "landing_n": 22,
+     "landing": 22
+    }
+   },
+   "errors": {
+    "fp": [
+     "c50",
+     "c51",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c105",
+     "c106",
+     "c107",
+     "c108",
+     "c109",
+     "c110",
+     "c111",
+     "c112",
+     "c113",
+     "c114",
+     "c115",
+     "c116",
+     "c117",
+     "c118",
+     "c119",
+     "c120",
+     "c121",
+     "c122",
+     "c123",
+     "c124",
+     "c125",
+     "c126",
+     "c127",
+     "c128",
+     "c129",
+     "c130",
+     "c131",
+     "c132",
+     "c133",
+     "c134",
+     "c135",
+     "c136",
+     "c137",
+     "c138",
+     "c139",
+     "c140",
+     "c141",
+     "c142",
+     "c143",
+     "c144",
+     "c145",
+     "c146",
+     "c147",
+     "c148",
+     "c149",
+     "c150",
+     "c151",
+     "c152",
+     "c153",
+     "c154",
+     "c155",
+     "c156",
+     "c157",
+     "c158",
+     "c159",
+     "c160",
+     "c161",
+     "c162",
+     "c163",
+     "c164",
+     "c165",
+     "c166",
+     "c167",
+     "c168",
+     "c169",
+     "c170",
+     "c171",
+     "c172",
+     "c173",
+     "c174",
+     "c175",
+     "c176",
+     "c177",
+     "c178",
+     "c179",
+     "c180",
+     "c181",
+     "c182",
+     "c183",
+     "c184",
+     "c185",
+     "c186",
+     "c187",
+     "c188",
+     "c189",
+     "c190",
+     "c191",
+     "c192",
+     "c193",
+     "c194",
+     "c195",
+     "c196",
+     "c197",
+     "c198",
+     "c199",
+     "c200",
+     "c201",
+     "c202",
+     "c203",
+     "c204",
+     "c205",
+     "c206",
+     "c207",
+     "c208",
+     "c209",
+     "c210",
+     "c211",
+     "c212",
+     "c213",
+     "c214",
+     "c215"
+    ],
+    "fn": [
+     "c9",
+     "c16",
+     "c17",
+     "c36",
+     "c58",
+     "c62",
+     "c67",
+     "c69",
+     "c70",
+     "c74",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c88",
+     "c100",
+     "c104",
+     "c108",
+     "c109"
+    ],
+    "identity": [
+     {
+      "gold": "c1",
+      "pred": "c1",
+      "want": [
+       "r13"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-14"
+      ]
+     },
+     {
+      "gold": "c10",
+      "pred": "c9",
+      "want": [
+       "r30"
+      ],
+      "got": [
+       "r29"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c26",
+      "pred": "c23",
+      "want": [
+       "r28"
+      ],
+      "got": [
+       "r7"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c45",
+      "pred": "c41",
+      "want": [
+       "r23"
+      ],
+      "got": [
+       "r53"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c46",
+      "pred": "c42",
+      "want": [
+       "r24"
+      ],
+      "got": [
+       "r56"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c47",
+      "pred": "c43",
+      "want": [
+       "r48"
+      ],
+      "got": [
+       "r65"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c51",
+      "pred": "c47",
+      "want": [
+       "r57"
+      ],
+      "got": [
+       "r24"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c59",
+      "pred": "c56",
+      "want": [
+       "r51"
+      ],
+      "got": [
+       "r33"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c87",
+      "pred": "c82",
+      "want": [
+       "r64"
+      ],
+      "got": [
+       "r45"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c101",
+      "pred": "c94",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r36"
+      ],
+      "unmatched_refs": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10746137",
+   "summary": {
+    "t1": {
+     "precision": 0.6571,
+     "recall": 0.7667,
+     "f1": 0.7077,
+     "by_geometry": 1.0,
+     "merged": 2,
+     "split": 6,
+     "gold": 30
+    },
+    "t2": {
+     "year": {
+      "strict": 0.913,
+      "soft": 0.913,
+      "levenshtein": 0.913,
+      "ratcliff": 0.913,
+      "n": 23
+     }
+    },
+    "t3": {
+     "precision": 0.2614,
+     "recall": 0.6216,
+     "f1": 0.368,
+     "gold": 37
+    },
+    "t4": {
+     "explicit": {
+      "n": 37,
+      "detected": 0.6216,
+      "identity": 0.6957,
+      "identity_e2e": 0.4324,
+      "landing": 0.6957,
+      "landing_e2e": 0.4324
+     }
+    },
+    "t5": {
+     "precision": 0.6667,
+     "recall": 1.0,
+     "f1": 0.8,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 30,
+     "pred": 35,
+     "tp": 23,
+     "tp_geometry": 23,
+     "merged": 2,
+     "split": 6
+    },
+    "t2": {
+     "year": {
+      "n": 23,
+      "strict": 21,
+      "soft": 21,
+      "levenshtein": 21,
+      "ratcliff": 21
+     }
+    },
+    "t3": {
+     "gold": 37,
+     "tp_gold": 23,
+     "pred": 88,
+     "tp_pred": 23
+    },
+    "t4": {
+     "explicit": {
+      "n": 37.0,
+      "matched": 23.0,
+      "identity_n": 23.0,
+      "identity": 16.0,
+      "landing_n": 23.0,
+      "landing": 16.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 12,
+     "tp_gold": 12,
+     "pred": 18,
+     "tp_pred": 12,
+     "level": 12,
+     "landing_n": 12,
+     "landing": 12
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "c13",
+     "c14",
+     "c15",
+     "c16",
+     "c17",
+     "c18",
+     "c19",
+     "c20",
+     "c21",
+     "c22",
+     "c23",
+     "c24",
+     "c25",
+     "c26",
+     "c27",
+     "c28",
+     "c51",
+     "c52",
+     "c54",
+     "c55",
+     "c56",
+     "c57",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85",
+     "c86",
+     "c87",
+     "c88"
+    ],
+    "fn": [
+     "c1",
+     "c4",
+     "c6",
+     "c10",
+     "c14",
+     "c16",
+     "c21",
+     "c25",
+     "c26",
+     "c30",
+     "c32",
+     "c33",
+     "c35",
+     "c36"
+    ],
+    "identity": [
+     {
+      "gold": "c2",
+      "pred": "c53",
+      "want": [
+       "r15"
+      ],
+      "got": [
+       "r12"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c12",
+      "pred": "c35",
+      "want": [
+       "r23"
+      ],
+      "got": [
+       "r11"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c15",
+      "pred": "c37",
+      "want": [
+       "r14"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-33"
+      ]
+     },
+     {
+      "gold": "c19",
+      "pred": "c40",
+      "want": [
+       "r21"
+      ],
+      "got": [
+       "r2"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c24",
+      "pred": "c44",
+      "want": [
+       "r21"
+      ],
+      "got": [
+       "r2"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c27",
+      "pred": "c45",
+      "want": [
+       "r3"
+      ],
+      "got": [
+       "r26"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c37",
+      "pred": "c50",
+      "want": [
+       "r30"
+      ],
+      "got": [
+       "r23"
+      ],
+      "unmatched_refs": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10752589",
+   "summary": {
+    "t1": {
+     "precision": 0.9241,
+     "recall": 1.0,
+     "f1": 0.9605,
+     "by_geometry": 0.9863,
+     "merged": 0,
+     "split": 3,
+     "gold": 73
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 73
+     }
+    },
+    "t3": {
+     "precision": 0.4587,
+     "recall": 0.8737,
+     "f1": 0.6016,
+     "gold": 198
+    },
+    "t4": {
+     "explicit": {
+      "n": 198,
+      "detected": 0.8737,
+      "identity": 0.8208,
+      "identity_e2e": 0.7172,
+      "landing": 0.8324,
+      "landing_e2e": 0.7273
+     }
+    },
+    "t5": {
+     "precision": 0.8077,
+     "recall": 1.0,
+     "f1": 0.8936,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 21
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 73,
+     "pred": 79,
+     "tp": 73,
+     "tp_geometry": 72,
+     "merged": 0,
+     "split": 3
+    },
+    "t2": {
+     "year": {
+      "n": 73,
+      "strict": 73,
+      "soft": 73,
+      "levenshtein": 73,
+      "ratcliff": 73
+     }
+    },
+    "t3": {
+     "gold": 198,
+     "tp_gold": 173,
+     "pred": 375,
+     "tp_pred": 172
+    },
+    "t4": {
+     "explicit": {
+      "n": 198.0,
+      "matched": 173.0,
+      "identity_n": 173.0,
+      "identity": 142.0,
+      "landing_n": 173.0,
+      "landing": 144.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 21,
+     "tp_gold": 21,
+     "pred": 26,
+     "tp_pred": 21,
+     "level": 21,
+     "landing_n": 21,
+     "landing": 21
+    }
+   },
+   "errors": {
+    "fp": [
+     "c163",
+     "c164",
+     "c165",
+     "c166",
+     "c167",
+     "c168",
+     "c169",
+     "c170",
+     "c175",
+     "c176",
+     "c177",
+     "c182",
+     "c183",
+     "c184",
+     "c185",
+     "c186",
+     "c187",
+     "c188",
+     "c189",
+     "c190",
+     "c191",
+     "c192",
+     "c193",
+     "c194",
+     "c195",
+     "c196",
+     "c197",
+     "c198",
+     "c199",
+     "c200",
+     "c201",
+     "c202",
+     "c203",
+     "c204",
+     "c205",
+     "c206",
+     "c207",
+     "c208",
+     "c209",
+     "c210",
+     "c211",
+     "c212",
+     "c213",
+     "c214",
+     "c215",
+     "c216",
+     "c217",
+     "c218",
+     "c219",
+     "c220",
+     "c221",
+     "c222",
+     "c223",
+     "c224",
+     "c225",
+     "c226",
+     "c227",
+     "c228",
+     "c229",
+     "c230",
+     "c231",
+     "c232",
+     "c233",
+     "c234",
+     "c235",
+     "c236",
+     "c237",
+     "c238",
+     "c239",
+     "c240",
+     "c241",
+     "c242",
+     "c243",
+     "c244",
+     "c245",
+     "c246",
+     "c247",
+     "c248",
+     "c249",
+     "c250",
+     "c251",
+     "c252",
+     "c253",
+     "c254",
+     "c255",
+     "c256",
+     "c257",
+     "c258",
+     "c259",
+     "c260",
+     "c261",
+     "c262",
+     "c263",
+     "c264",
+     "c265",
+     "c266",
+     "c267",
+     "c268",
+     "c269",
+     "c270",
+     "c271",
+     "c272",
+     "c273",
+     "c274",
+     "c275",
+     "c276",
+     "c277",
+     "c278",
+     "c279",
+     "c280",
+     "c281",
+     "c282",
+     "c283",
+     "c284",
+     "c285",
+     "c286",
+     "c287",
+     "c288",
+     "c289",
+     "c290",
+     "c291",
+     "c292",
+     "c293",
+     "c294",
+     "c295",
+     "c296",
+     "c297",
+     "c298",
+     "c299",
+     "c301",
+     "c302",
+     "c303",
+     "c304",
+     "c305",
+     "c306",
+     "c307",
+     "c308",
+     "c309",
+     "c310",
+     "c311",
+     "c312",
+     "c313",
+     "c314",
+     "c315",
+     "c316",
+     "c317",
+     "c318",
+     "c319",
+     "c320",
+     "c321",
+     "c322",
+     "c323",
+     "c324",
+     "c325",
+     "c326",
+     "c327",
+     "c328",
+     "c329",
+     "c330",
+     "c331",
+     "c332",
+     "c333",
+     "c334",
+     "c335",
+     "c336",
+     "c337",
+     "c338",
+     "c339",
+     "c340",
+     "c341",
+     "c342",
+     "c343",
+     "c344",
+     "c345",
+     "c346",
+     "c347",
+     "c348",
+     "c349",
+     "c350",
+     "c351",
+     "c352",
+     "c353",
+     "c355",
+     "c356",
+     "c357",
+     "c358",
+     "c359",
+     "c360",
+     "c361",
+     "c362",
+     "c363",
+     "c364",
+     "c365",
+     "c366",
+     "c367",
+     "c368",
+     "c369",
+     "c370",
+     "c371",
+     "c372",
+     "c373",
+     "c374",
+     "c375"
+    ],
+    "fn": [
+     "c19",
+     "c91",
+     "c112",
+     "c113",
+     "c119",
+     "c122",
+     "c123",
+     "c124",
+     "c125",
+     "c131",
+     "c132",
+     "c133",
+     "c134",
+     "c137",
+     "c138",
+     "c163",
+     "c167",
+     "c168",
+     "c169",
+     "c180",
+     "c181",
+     "c186",
+     "c188",
+     "c195",
+     "c198"
+    ],
+    "identity": [
+     {
+      "gold": "c6",
+      "pred": "c6",
+      "want": [
+       "r10"
+      ],
+      "got": [
+       "r49"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c8",
+      "pred": "c8",
+      "want": [
+       "r14"
+      ],
+      "got": [
+       "r50"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c13",
+      "pred": "c13",
+      "want": [
+       "r8"
+      ],
+      "got": [
+       "r47"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c14",
+      "pred": "c14",
+      "want": [
+       "r19"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-58"
+      ]
+     },
+     {
+      "gold": "c15",
+      "pred": "c15",
+      "want": [
+       "r32"
+      ],
+      "got": [
+       "r56"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c16",
+      "pred": "c16",
+      "want": [
+       "r34"
+      ],
+      "got": [
+       "r66"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c17",
+      "pred": "c17",
+      "want": [
+       "r42"
+      ],
+      "got": [
+       "r71"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c18",
+      "pred": "c18",
+      "want": [
+       "r47"
+      ],
+      "got": [
+       "r72"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c30",
+      "pred": "c29",
+      "want": [
+       "r26"
+      ],
+      "got": [
+       "r61"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c45",
+      "pred": "c44",
+      "want": [
+       "r18"
+      ],
+      "got": [
+       "r58"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c48",
+      "pred": "c47",
+      "want": [
+       "r37"
+      ],
+      "got": [
+       "r7"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c63",
+      "pred": "c62",
+      "want": [
+       "r10"
+      ],
+      "got": [
+       "r49"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c65",
+      "pred": "c64",
+      "want": [
+       "r14"
+      ],
+      "got": [
+       "r50"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c71",
+      "pred": "c70",
+      "want": [
+       "r50"
+      ],
+      "got": [
+       "r61"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c79",
+      "pred": "c78",
+      "want": [
+       "r10"
+      ],
+      "got": [
+       "r49"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c80",
+      "pred": "c79",
+      "want": [
+       "r13"
+      ],
+      "got": [
+       "r50"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c103",
+      "pred": "c101",
+      "want": [
+       "r17"
+      ],
+      "got": [
+       "r53"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c104",
+      "pred": "c102",
+      "want": [
+       "r21"
+      ],
+      "got": [
+       "r59"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c108",
+      "pred": "c106",
+      "want": [
+       "r59"
+      ],
+      "got": [
+       "r17"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c120",
+      "pred": "c300",
+      "want": [
+       "r17"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-73"
+      ]
+     },
+     {
+      "gold": "c121",
+      "pred": "c300",
+      "want": [
+       "r33"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-73"
+      ]
+     },
+     {
+      "gold": "c126",
+      "pred": "c115",
+      "want": [
+       "r18"
+      ],
+      "got": [
+       "r69"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c142",
+      "pred": "c125",
+      "want": [
+       "r61"
+      ],
+      "got": [
+       "r46"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c151",
+      "pred": "c134",
+      "want": [
+       "r68"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-73"
+      ]
+     },
+     {
+      "gold": "c155",
+      "pred": "c138",
+      "want": [
+       "r15"
+      ],
+      "got": [
+       "r59"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c156",
+      "pred": "c139",
+      "want": [
+       "r17"
+      ],
+      "got": [
+       "r62"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c157",
+      "pred": "c140",
+      "want": [
+       "r21"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-73"
+      ]
+     },
+     {
+      "gold": "c158",
+      "pred": "c141",
+      "want": [
+       "r33"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-73"
+      ]
+     },
+     {
+      "gold": "c159",
+      "pred": "c142",
+      "want": [
+       "r54"
+      ],
+      "got": [
+       "r3"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c162",
+      "pred": "c145",
+      "want": [
+       "r68"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-73"
+      ]
+     },
+     {
+      "gold": "c164",
+      "pred": "c146",
+      "want": [
+       "r33"
+      ],
+      "got": [
+       "r1"
+      ],
+      "unmatched_refs": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10754500",
+   "summary": {
+    "t1": {
+     "precision": 0.7476,
+     "recall": 0.939,
+     "f1": 0.8324,
+     "by_geometry": 0.9351,
+     "merged": 1,
+     "split": 17,
+     "gold": 82
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 77
+     }
+    },
+    "t3": {
+     "precision": 0.3966,
+     "recall": 0.7603,
+     "f1": 0.5212,
+     "gold": 121
+    },
+    "t4": {
+     "explicit": {
+      "n": 121,
+      "detected": 0.7603,
+      "identity": 0.8587,
+      "identity_e2e": 0.6529,
+      "landing": 0.8804,
+      "landing_e2e": 0.6694
+     }
+    },
+    "t5": {
+     "precision": 0.6429,
+     "recall": 0.7826,
+     "f1": 0.7059,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 23
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 82,
+     "pred": 103,
+     "tp": 77,
+     "tp_geometry": 72,
+     "merged": 1,
+     "split": 17
+    },
+    "t2": {
+     "year": {
+      "n": 77,
+      "strict": 77,
+      "soft": 77,
+      "levenshtein": 77,
+      "ratcliff": 77
+     }
+    },
+    "t3": {
+     "gold": 121,
+     "tp_gold": 92,
+     "pred": 232,
+     "tp_pred": 92
+    },
+    "t4": {
+     "explicit": {
+      "n": 121.0,
+      "matched": 92.0,
+      "identity_n": 92.0,
+      "identity": 79.0,
+      "landing_n": 92.0,
+      "landing": 81.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 23,
+     "tp_gold": 18,
+     "pred": 28,
+     "tp_pred": 18,
+     "level": 18,
+     "landing_n": 18,
+     "landing": 18
+    }
+   },
+   "errors": {
+    "fp": [
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "c13",
+     "c14",
+     "c15",
+     "c16",
+     "c86",
+     "c106",
+     "c107",
+     "c108",
+     "c109",
+     "c110",
+     "c111",
+     "c112",
+     "c113",
+     "c114",
+     "c115",
+     "c116",
+     "c117",
+     "c118",
+     "c119",
+     "c120",
+     "c121",
+     "c122",
+     "c123",
+     "c124",
+     "c125",
+     "c126",
+     "c127",
+     "c128",
+     "c129",
+     "c130",
+     "c131",
+     "c132",
+     "c133",
+     "c134",
+     "c135",
+     "c136",
+     "c137",
+     "c138",
+     "c139",
+     "c140",
+     "c141",
+     "c142",
+     "c143",
+     "c144",
+     "c145",
+     "c146",
+     "c147",
+     "c148",
+     "c149",
+     "c150",
+     "c151",
+     "c152",
+     "c153",
+     "c154",
+     "c155",
+     "c156",
+     "c157",
+     "c158",
+     "c159",
+     "c160",
+     "c161",
+     "c162",
+     "c163",
+     "c164",
+     "c165",
+     "c166",
+     "c167",
+     "c168",
+     "c169",
+     "c170",
+     "c171",
+     "c172",
+     "c173",
+     "c174",
+     "c175",
+     "c176",
+     "c177",
+     "c179",
+     "c180",
+     "c181",
+     "c182",
+     "c183",
+     "c184",
+     "c185",
+     "c186",
+     "c187",
+     "c188",
+     "c189",
+     "c190",
+     "c191",
+     "c192",
+     "c193",
+     "c194",
+     "c195",
+     "c196",
+     "c197",
+     "c198",
+     "c199",
+     "c200",
+     "c201",
+     "c202",
+     "c203",
+     "c204",
+     "c205",
+     "c206",
+     "c207",
+     "c209",
+     "c210",
+     "c211",
+     "c212",
+     "c213",
+     "c214",
+     "c215",
+     "c216",
+     "c217",
+     "c218",
+     "c219",
+     "c220",
+     "c221",
+     "c222",
+     "c223",
+     "c224",
+     "c225",
+     "c226",
+     "c227",
+     "c228",
+     "c229",
+     "c230",
+     "c231",
+     "c232"
+    ],
+    "fn": [
+     "c5",
+     "c6",
+     "c7",
+     "c15",
+     "c16",
+     "c17",
+     "c26",
+     "c33",
+     "c36",
+     "c43",
+     "c53",
+     "c61",
+     "c62",
+     "c67",
+     "c74",
+     "c75",
+     "c77",
+     "c78",
+     "c85",
+     "c86",
+     "c90",
+     "c91",
+     "c94",
+     "c99",
+     "c105",
+     "c107",
+     "c108",
+     "c116",
+     "c121"
+    ],
+    "identity": [
+     {
+      "gold": "c9",
+      "pred": "c20",
+      "want": [
+       "r29"
+      ],
+      "got": [
+       "r63"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c44",
+      "pred": "c48",
+      "want": [
+       "r46"
+      ],
+      "got": [
+       "r39"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c48",
+      "pred": "c52",
+      "want": [
+       "r55"
+      ],
+      "got": [
+       "r30"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c51",
+      "pred": "c55",
+      "want": [
+       "r36"
+      ],
+      "got": [
+       "r21"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c52",
+      "pred": "c56",
+      "want": [
+       "r21"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-10"
+      ]
+     },
+     {
+      "gold": "c59",
+      "pred": "c62",
+      "want": [
+       "r36"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-43"
+      ]
+     },
+     {
+      "gold": "c66",
+      "pred": "c178",
+      "want": [
+       "r5"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-22"
+      ]
+     },
+     {
+      "gold": "c68",
+      "pred": "c67",
+      "want": [
+       "r36"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-43"
+      ]
+     },
+     {
+      "gold": "c71",
+      "pred": "c70",
+      "want": [
+       "r69"
+      ],
+      "got": [
+       "r43"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c87",
+      "pred": "c80",
+      "want": [
+       "r66"
+      ],
+      "got": [
+       "r35"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c88",
+      "pred": "c81",
+      "want": [
+       "r59"
+      ],
+      "got": [
+       "r67"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c92",
+      "pred": "c83",
+      "want": [
+       "r42"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-22"
+      ]
+     },
+     {
+      "gold": "c97",
+      "pred": "c208",
+      "want": [
+       "r37"
+      ],
+      "got": [
+       "r61"
+      ],
+      "unmatched_refs": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10752588",
+   "summary": {
+    "t1": {
+     "precision": 0.4162,
+     "recall": 0.9114,
+     "f1": 0.5714,
+     "by_geometry": 0.9444,
+     "merged": 2,
+     "split": 9,
+     "gold": 79
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 72
+     }
+    },
+    "t3": {
+     "precision": null,
+     "recall": 0.6689,
+     "f1": null,
+     "gold": 148
+    },
+    "t4": {
+     "explicit": {
+      "n": 148,
+      "detected": 0.6689,
+      "identity": 0.8485,
+      "identity_e2e": 0.5676,
+      "landing": 0.8788,
+      "landing_e2e": 0.5878
+     }
+    },
+    "t5": {
+     "precision": 0.8387,
+     "recall": 1.0,
+     "f1": 0.9123,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 26
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 79,
+     "pred": 173,
+     "tp": 72,
+     "tp_geometry": 68,
+     "merged": 2,
+     "split": 9
+    },
+    "t2": {
+     "year": {
+      "n": 72,
+      "strict": 72,
+      "soft": 72,
+      "levenshtein": 72,
+      "ratcliff": 72
+     }
+    },
+    "t3": {
+     "gold": 148,
+     "tp_gold": 99,
+     "pred": 0,
+     "tp_pred": 0,
+     "partial": 1
+    },
+    "t4": {
+     "explicit": {
+      "n": 148.0,
+      "matched": 99.0,
+      "identity_n": 99.0,
+      "identity": 84.0,
+      "landing_n": 99.0,
+      "landing": 87.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 26,
+     "tp_gold": 26,
+     "pred": 31,
+     "tp_pred": 26,
+     "level": 26,
+     "landing_n": 26,
+     "landing": 26
+    }
+   },
+   "errors": {
+    "fp": [
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "c13",
+     "c14",
+     "c15",
+     "c16",
+     "c17",
+     "c18",
+     "c19",
+     "c20",
+     "c21",
+     "c22",
+     "c23",
+     "c24",
+     "c25",
+     "c26",
+     "c27",
+     "c50",
+     "c51",
+     "c52",
+     "c53",
+     "c54",
+     "c55",
+     "c56",
+     "c57",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85",
+     "c86",
+     "c87",
+     "c88",
+     "c89",
+     "c90",
+     "c91",
+     "c92",
+     "c93",
+     "c94",
+     "c95",
+     "c96",
+     "c97",
+     "c98",
+     "c99",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c114",
+     "c115",
+     "c116",
+     "c117",
+     "c118",
+     "c119",
+     "c120",
+     "c121",
+     "c122",
+     "c123",
+     "c124",
+     "c125",
+     "c126",
+     "c127",
+     "c128",
+     "c129",
+     "c130",
+     "c131",
+     "c132",
+     "c133",
+     "c134",
+     "c135",
+     "c136",
+     "c137",
+     "c138",
+     "c139",
+     "c140",
+     "c141",
+     "c142",
+     "c143",
+     "c144",
+     "c145",
+     "c146",
+     "c147",
+     "c148",
+     "c149",
+     "c150",
+     "c151",
+     "c152",
+     "c153",
+     "c154",
+     "c160",
+     "c161",
+     "c162",
+     "c163",
+     "c164",
+     "c165",
+     "c166",
+     "c167",
+     "c168",
+     "c169",
+     "c170",
+     "c171",
+     "c172",
+     "c173",
+     "c174",
+     "c175",
+     "c176",
+     "c177",
+     "c178",
+     "c179",
+     "c180",
+     "c181",
+     "c182",
+     "c183",
+     "c184",
+     "c185",
+     "c186",
+     "c187",
+     "c188",
+     "c200",
+     "c201",
+     "c202",
+     "c203",
+     "c204",
+     "c205",
+     "c206",
+     "c207",
+     "c208",
+     "c209",
+     "c210",
+     "c211",
+     "c212",
+     "c213",
+     "c214",
+     "c215",
+     "c216",
+     "c217",
+     "c218",
+     "c219",
+     "c220",
+     "c221",
+     "c222",
+     "c271",
+     "c272",
+     "c273",
+     "c274",
+     "c275",
+     "c276",
+     "c277",
+     "c278",
+     "c279",
+     "c280",
+     "c281",
+     "c282",
+     "c283",
+     "c284",
+     "c285",
+     "c286",
+     "c287",
+     "c288",
+     "c289",
+     "c290",
+     "c291",
+     "c292",
+     "c293",
+     "c294",
+     "c295",
+     "c296",
+     "c297",
+     "c298",
+     "c299",
+     "c300",
+     "c301",
+     "c302",
+     "c303",
+     "c304",
+     "c305",
+     "c306",
+     "c307",
+     "c308",
+     "c309",
+     "c310",
+     "c311",
+     "c312",
+     "c313",
+     "c314",
+     "c315",
+     "c316",
+     "c317",
+     "c318",
+     "c319",
+     "c320",
+     "c321",
+     "c322",
+     "c323",
+     "c324",
+     "c325",
+     "c326",
+     "c327",
+     "c328",
+     "c329",
+     "c330",
+     "c331",
+     "c332",
+     "c333",
+     "c334",
+     "c335",
+     "c336",
+     "c337",
+     "c338",
+     "c339",
+     "c340",
+     "c341",
+     "c342",
+     "c343",
+     "c344",
+     "c345",
+     "c346",
+     "c347",
+     "c348",
+     "c350",
+     "c351",
+     "c352",
+     "c353",
+     "c354",
+     "c355",
+     "c356",
+     "c357",
+     "c358",
+     "c359",
+     "c360",
+     "c361",
+     "c362",
+     "c363",
+     "c364",
+     "c365",
+     "c366",
+     "c367",
+     "c368",
+     "c369",
+     "c370",
+     "c371",
+     "c372",
+     "c373",
+     "c374",
+     "c375",
+     "c376",
+     "c377",
+     "c378",
+     "c379",
+     "c380",
+     "c381",
+     "c382",
+     "c383",
+     "c384",
+     "c385",
+     "c386",
+     "c387",
+     "c388",
+     "c389",
+     "c390",
+     "c391",
+     "c392",
+     "c393",
+     "c394",
+     "c395",
+     "c396",
+     "c397",
+     "c398",
+     "c399",
+     "c400",
+     "c401",
+     "c402",
+     "c403",
+     "c404"
+    ],
+    "fn": [
+     "c1",
+     "c36",
+     "c38",
+     "c39",
+     "c42",
+     "c44",
+     "c45",
+     "c58",
+     "c62",
+     "c76",
+     "c85",
+     "c92",
+     "c97",
+     "c98",
+     "c101",
+     "c105",
+     "c106",
+     "c109",
+     "c111",
+     "c113",
+     "c116",
+     "c117",
+     "c118",
+     "c121",
+     "c122",
+     "c124",
+     "c126",
+     "c127",
+     "c128",
+     "c129",
+     "c130",
+     "c131",
+     "c132",
+     "c133",
+     "c134",
+     "c135",
+     "c136",
+     "c137",
+     "c138",
+     "c139",
+     "c140",
+     "c141",
+     "c142",
+     "c143",
+     "c144",
+     "c145",
+     "c146",
+     "c147",
+     "c148"
+    ],
+    "identity": [
+     {
+      "gold": "c6",
+      "pred": "c29",
+      "want": [
+       "r52"
+      ],
+      "got": [
+       "r43"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c12",
+      "pred": "c35",
+      "want": [
+       "r36"
+      ],
+      "got": [
+       "r39"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c28",
+      "pred": "c106",
+      "want": [
+       "r73"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-83"
+      ]
+     },
+     {
+      "gold": "c31",
+      "pred": "c109",
+      "want": [
+       "r1"
+      ],
+      "got": [
+       "r64"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c32",
+      "pred": "c110",
+      "want": [
+       "r11"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-13"
+      ]
+     },
+     {
+      "gold": "c47",
+      "pred": "c189",
+      "want": [
+       "r6"
+      ],
+      "got": [
+       "r56"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c48",
+      "pred": "c190",
+      "want": [
+       "r7"
+      ],
+      "got": [
+       "r61"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c49",
+      "pred": "c191",
+      "want": [
+       "r12"
+      ],
+      "got": [
+       "r13"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c74",
+      "pred": "c349",
+      "want": [
+       "r2"
+      ],
+      "got": [
+       "r71"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c79",
+      "pred": "c240",
+      "want": [
+       "r11"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-13"
+      ]
+     },
+     {
+      "gold": "c81",
+      "pred": "c242",
+      "want": [
+       "r40"
+      ],
+      "got": [
+       "r37"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c82",
+      "pred": "c243",
+      "want": [
+       "r17"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-5"
+      ]
+     },
+     {
+      "gold": "c84",
+      "pred": "c245",
+      "want": [
+       "r5"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-146"
+      ]
+     },
+     {
+      "gold": "c102",
+      "pred": "c258",
+      "want": [
+       "r27"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-30"
+      ]
+     },
+     {
+      "gold": "c112",
+      "pred": "c264",
+      "want": [
+       "r70"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-164"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10754495",
+   "summary": {
+    "t1": {
+     "precision": 0.7971,
+     "recall": 0.9016,
+     "f1": 0.8462,
+     "by_geometry": 0.9455,
+     "merged": 2,
+     "split": 8,
+     "gold": 61
+    },
+    "t2": {
+     "year": {
+      "strict": 0.9818,
+      "soft": 0.9818,
+      "levenshtein": 0.9818,
+      "ratcliff": 0.9818,
+      "n": 55
+     }
+    },
+    "t3": {
+     "precision": 0.2459,
+     "recall": 0.6716,
+     "f1": 0.36,
+     "gold": 67
+    },
+    "t4": {
+     "explicit": {
+      "n": 67,
+      "detected": 0.6716,
+      "identity": 0.7556,
+      "identity_e2e": 0.5075,
+      "landing": 0.7778,
+      "landing_e2e": 0.5224
+     }
+    },
+    "t5": {
+     "precision": 0.7222,
+     "recall": 1.0,
+     "f1": 0.8387,
+     "level": 1.0,
+     "landing": 0.9231,
+     "gold": 13
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 61,
+     "pred": 69,
+     "tp": 55,
+     "tp_geometry": 52,
+     "merged": 2,
+     "split": 8
+    },
+    "t2": {
+     "year": {
+      "n": 55,
+      "strict": 54,
+      "soft": 54,
+      "levenshtein": 54,
+      "ratcliff": 54
+     }
+    },
+    "t3": {
+     "gold": 67,
+     "tp_gold": 45,
+     "pred": 183,
+     "tp_pred": 45
+    },
+    "t4": {
+     "explicit": {
+      "n": 67.0,
+      "matched": 45.0,
+      "identity_n": 45.0,
+      "identity": 34.0,
+      "landing_n": 45.0,
+      "landing": 35.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 13,
+     "tp_gold": 13,
+     "pred": 18,
+     "tp_pred": 13,
+     "level": 13,
+     "landing_n": 13,
+     "landing": 12
+    }
+   },
+   "errors": {
+    "fp": [
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "c13",
+     "c14",
+     "c15",
+     "c16",
+     "c17",
+     "c18",
+     "c46",
+     "c47",
+     "c48",
+     "c49",
+     "c50",
+     "c51",
+     "c56",
+     "c57",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85",
+     "c86",
+     "c87",
+     "c88",
+     "c89",
+     "c90",
+     "c91",
+     "c92",
+     "c93",
+     "c94",
+     "c95",
+     "c96",
+     "c97",
+     "c98",
+     "c99",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c105",
+     "c106",
+     "c107",
+     "c119",
+     "c120",
+     "c121",
+     "c122",
+     "c123",
+     "c124",
+     "c125",
+     "c126",
+     "c127",
+     "c128",
+     "c129",
+     "c130",
+     "c131",
+     "c132",
+     "c133",
+     "c134",
+     "c135",
+     "c136",
+     "c137",
+     "c138",
+     "c139",
+     "c140",
+     "c141",
+     "c142",
+     "c143",
+     "c144",
+     "c145",
+     "c146",
+     "c147",
+     "c148",
+     "c149",
+     "c150",
+     "c151",
+     "c152",
+     "c153",
+     "c154",
+     "c155",
+     "c156",
+     "c157",
+     "c158",
+     "c159",
+     "c160",
+     "c161",
+     "c162",
+     "c163",
+     "c164",
+     "c165",
+     "c166",
+     "c167",
+     "c168",
+     "c169",
+     "c170",
+     "c171",
+     "c172",
+     "c173",
+     "c174",
+     "c175",
+     "c176",
+     "c177",
+     "c178",
+     "c179",
+     "c180",
+     "c181",
+     "c182",
+     "c183"
+    ],
+    "fn": [
+     "c4",
+     "c5",
+     "c10",
+     "c20",
+     "c30",
+     "c31",
+     "c33",
+     "c34",
+     "c35",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c48",
+     "c49",
+     "c58",
+     "c59",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c67"
+    ],
+    "identity": [
+     {
+      "gold": "c2",
+      "pred": "c2",
+      "want": [
+       "r6"
+      ],
+      "got": [
+       "r17"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c8",
+      "pred": "c21",
+      "want": [
+       "r49"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-24"
+      ]
+     },
+     {
+      "gold": "c9",
+      "pred": "c22",
+      "want": [
+       "r21"
+      ],
+      "got": [
+       "r55"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c11",
+      "pred": "c23",
+      "want": [
+       "r44"
+      ],
+      "got": [
+       "r51"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c12",
+      "pred": "c24",
+      "want": [
+       "r55"
+      ],
+      "got": [
+       "r52"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c17",
+      "pred": "c29",
+      "want": [
+       "r12"
+      ],
+      "got": [
+       "r13"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c19",
+      "pred": "c31",
+      "want": [
+       "r14"
+      ],
+      "got": [
+       "r56"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c21",
+      "pred": "c32",
+      "want": [
+       "r42"
+      ],
+      "got": [
+       "r26"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c28",
+      "pred": "c39",
+      "want": [
+       "r48"
+      ],
+      "got": [
+       "r1"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c50",
+      "pred": "c108",
+      "want": [
+       "r60"
+      ],
+      "got": [
+       "r4"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c65",
+      "pred": "c117",
+      "want": [
+       "r31"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-38"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10781351",
+   "summary": {
+    "t1": {
+     "precision": 0.9556,
+     "recall": 0.9556,
+     "f1": 0.9556,
+     "by_geometry": 0.3488,
+     "merged": 2,
+     "split": 0,
+     "gold": 45
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 27
+     }
+    },
+    "t3": {
+     "precision": null,
+     "recall": 1.0,
+     "f1": null,
+     "gold": 43
+    },
+    "t4": {
+     "explicit": {
+      "n": 43,
+      "detected": 1.0,
+      "identity": 0.9302,
+      "identity_e2e": 0.9302,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 0.7778,
+     "recall": 0.7778,
+     "f1": 0.7778,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 18
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 45,
+     "pred": 45,
+     "tp": 43,
+     "tp_geometry": 15,
+     "merged": 2,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 27,
+      "strict": 27,
+      "soft": 27,
+      "levenshtein": 27,
+      "ratcliff": 27
+     }
+    },
+    "t3": {
+     "gold": 43,
+     "tp_gold": 43,
+     "pred": 0,
+     "tp_pred": 0,
+     "partial": 1
+    },
+    "t4": {
+     "explicit": {
+      "n": 43.0,
+      "matched": 43.0,
+      "identity_n": 43.0,
+      "identity": 40.0,
+      "landing_n": 43.0,
+      "landing": 43.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 18,
+     "tp_gold": 14,
+     "pred": 18,
+     "tp_pred": 14,
+     "level": 14,
+     "landing_n": 14,
+     "landing": 14
+    }
+   },
+   "errors": {
+    "fp": [
+     "c36",
+     "c37",
+     "c38",
+     "c39",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c44",
+     "c45",
+     "c46",
+     "c47",
+     "c48",
+     "c51",
+     "c53",
+     "c54",
+     "c55"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c9",
+      "pred": "c8",
+      "want": [
+       "r9"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-9"
+      ]
+     },
+     {
+      "gold": "c15",
+      "pred": "c14",
+      "want": [
+       "r15"
+      ],
+      "got": [
+       "r14"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c21",
+      "pred": "c19",
+      "want": [
+       "r21"
+      ],
+      "got": [
+       "r20"
+      ],
+      "unmatched_refs": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10781327",
+   "summary": {
+    "t1": {
+     "precision": 0.9211,
+     "recall": 0.9211,
+     "f1": 0.9211,
+     "by_geometry": 0.3714,
+     "merged": 1,
+     "split": 0,
+     "gold": 38
+    },
+    "t2": {
+     "year": {
+      "strict": 0.9429,
+      "soft": 0.9429,
+      "levenshtein": 0.9429,
+      "ratcliff": 0.9429,
+      "n": 35
+     }
+    },
+    "t3": {
+     "precision": 0.5806,
+     "recall": 1.0,
+     "f1": 0.7347,
+     "gold": 22
+    },
+    "t4": {
+     "explicit": {
+      "n": 22,
+      "detected": 1.0,
+      "identity": 0.7727,
+      "identity_e2e": 0.7727,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 9
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 38,
+     "pred": 38,
+     "tp": 35,
+     "tp_geometry": 13,
+     "merged": 1,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 35,
+      "strict": 33,
+      "soft": 33,
+      "levenshtein": 33,
+      "ratcliff": 33
+     }
+    },
+    "t3": {
+     "gold": 22,
+     "tp_gold": 22,
+     "pred": 31,
+     "tp_pred": 18
+    },
+    "t4": {
+     "explicit": {
+      "n": 22.0,
+      "matched": 22.0,
+      "identity_n": 22.0,
+      "identity": 17.0,
+      "landing_n": 22.0,
+      "landing": 22.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 9,
+     "tp_gold": 9,
+     "pred": 9,
+     "tp_pred": 9,
+     "level": 9,
+     "landing_n": 9,
+     "landing": 9
+    }
+   },
+   "errors": {
+    "fp": [
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c12",
+     "c16",
+     "c17",
+     "c20",
+     "c21",
+     "c22",
+     "c25"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c3",
+      "pred": "c2",
+      "want": [
+       "r3",
+       "r4",
+       "r5",
+       "r6",
+       "r7"
+      ],
+      "got": [
+       "?",
+       "r3",
+       "r5",
+       "r6"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c4",
+      "pred": "c3",
+      "want": [
+       "r10",
+       "r8",
+       "r9"
+      ],
+      "got": [
+       "?",
+       "r10",
+       "r9"
+      ],
+      "unmatched_refs": [
+       "ref-8"
+      ]
+     },
+     {
+      "gold": "c18",
+      "pred": "c28",
+      "want": [
+       "r7"
+      ],
+      "got": [
+       "r34",
+       "r35",
+       "r36",
+       "r37",
+       "r6"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c19",
+      "pred": "c28",
+      "want": [
+       "r34",
+       "r35",
+       "r36",
+       "r37"
+      ],
+      "got": [
+       "r34",
+       "r35",
+       "r36",
+       "r37",
+       "r6"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c22",
+      "pred": "c31",
+      "want": [
+       "r38"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-38"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10815717",
+   "summary": {
+    "t1": {
+     "precision": 0.9891,
+     "recall": 0.9891,
+     "f1": 0.9891,
+     "by_geometry": 0.3077,
+     "merged": 2,
+     "split": 0,
+     "gold": 92
+    },
+    "t2": {
+     "year": {
+      "strict": 0.989,
+      "soft": 0.989,
+      "levenshtein": 0.989,
+      "ratcliff": 0.989,
+      "n": 91
+     }
+    },
+    "t3": {
+     "precision": 0.816,
+     "recall": 1.0,
+     "f1": 0.8987,
+     "gold": 128
+    },
+    "t4": {
+     "explicit": {
+      "n": 128,
+      "detected": 1.0,
+      "identity": 0.9609,
+      "identity_e2e": 0.9609,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 17
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 92,
+     "pred": 92,
+     "tp": 91,
+     "tp_geometry": 28,
+     "merged": 2,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 91,
+      "strict": 90,
+      "soft": 90,
+      "levenshtein": 90,
+      "ratcliff": 90
+     }
+    },
+    "t3": {
+     "gold": 128,
+     "tp_gold": 128,
+     "pred": 125,
+     "tp_pred": 102
+    },
+    "t4": {
+     "explicit": {
+      "n": 128.0,
+      "matched": 128.0,
+      "identity_n": 128.0,
+      "identity": 123.0,
+      "landing_n": 128.0,
+      "landing": 128.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 17,
+     "tp_gold": 17,
+     "pred": 17,
+     "tp_pred": 17,
+     "level": 17,
+     "landing_n": 17,
+     "landing": 17
+    }
+   },
+   "errors": {
+    "fp": [
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "c13",
+     "c14",
+     "c15",
+     "c16",
+     "c17",
+     "c18",
+     "c19",
+     "c20",
+     "c21",
+     "c22",
+     "c23",
+     "c24",
+     "c105",
+     "c106",
+     "c107"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c5",
+      "pred": "c4",
+      "want": [
+       "r5"
+      ],
+      "got": [
+       "r4"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c48",
+      "pred": "c57",
+      "want": [
+       "r45",
+       "r46",
+       "r47"
+      ],
+      "got": [
+       "r45",
+       "r46"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c94",
+      "pred": "c94",
+      "want": [
+       "r74"
+      ],
+      "got": [
+       "r73"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c104",
+      "pred": "c104",
+      "want": [
+       "r80"
+      ],
+      "got": [
+       "r79"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c128",
+      "pred": "c125",
+      "want": [
+       "r92"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-92"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10815497",
+   "summary": {
+    "t1": {
+     "precision": 0.9516,
+     "recall": 0.9672,
+     "f1": 0.9593,
+     "by_geometry": 0.1695,
+     "merged": 5,
+     "split": 0,
+     "gold": 61
+    },
+    "t2": {
+     "year": {
+      "strict": 0.8571,
+      "soft": 0.8571,
+      "levenshtein": 0.8571,
+      "ratcliff": 0.8571,
+      "n": 56
+     }
+    },
+    "t3": {
+     "precision": 0.9483,
+     "recall": 1.0,
+     "f1": 0.9735,
+     "gold": 75
+    },
+    "t4": {
+     "explicit": {
+      "n": 75,
+      "detected": 1.0,
+      "identity": 0.8267,
+      "identity_e2e": 0.8267,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 61,
+     "pred": 62,
+     "tp": 59,
+     "tp_geometry": 10,
+     "merged": 5,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 56,
+      "strict": 48,
+      "soft": 48,
+      "levenshtein": 48,
+      "ratcliff": 48
+     }
+    },
+    "t3": {
+     "gold": 75,
+     "tp_gold": 75,
+     "pred": 58,
+     "tp_pred": 55
+    },
+    "t4": {
+     "explicit": {
+      "n": 75.0,
+      "matched": 75.0,
+      "identity_n": 75.0,
+      "identity": 62.0,
+      "landing_n": 75.0,
+      "landing": 75.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 10,
+     "tp_gold": 10,
+     "pred": 10,
+     "tp_pred": 10,
+     "level": 10,
+     "landing_n": 10,
+     "landing": 10
+    }
+   },
+   "errors": {
+    "fp": [
+     "c49",
+     "c50",
+     "c51"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c24",
+      "pred": "c12",
+      "want": [
+       "r15",
+       "r16",
+       "r17",
+       "r18",
+       "r19",
+       "r20",
+       "r21"
+      ],
+      "got": [
+       "r14",
+       "r16",
+       "r17",
+       "r18",
+       "r19",
+       "r20",
+       "r21"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c32",
+      "pred": "c17",
+      "want": [
+       "r25"
+      ],
+      "got": [
+       "r24"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c34",
+      "pred": "c19",
+      "want": [
+       "r26"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-26",
+       "ref-191"
+      ]
+     },
+     {
+      "gold": "c35",
+      "pred": "c19",
+      "want": [
+       "r27"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-26",
+       "ref-191"
+      ]
+     },
+     {
+      "gold": "c47",
+      "pred": "c30",
+      "want": [
+       "r39"
+      ],
+      "got": [
+       "r38"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c48",
+      "pred": "c31",
+      "want": [
+       "r40"
+      ],
+      "got": [
+       "r39"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c49",
+      "pred": "c32",
+      "want": [
+       "r41"
+      ],
+      "got": [
+       "r40",
+       "r42"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c50",
+      "pred": "c32",
+      "want": [
+       "r42"
+      ],
+      "got": [
+       "r40",
+       "r42"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c53",
+      "pred": "c35",
+      "want": [
+       "r47"
+      ],
+      "got": [
+       "r46"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c58",
+      "pred": "c40",
+      "want": [
+       "r52"
+      ],
+      "got": [
+       "r51"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c62",
+      "pred": "c53",
+      "want": [
+       "r60"
+      ],
+      "got": [
+       "r59"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c63",
+      "pred": "c54",
+      "want": [
+       "r61"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-61"
+      ]
+     },
+     {
+      "gold": "c66",
+      "pred": "c57",
+      "want": [
+       "r60"
+      ],
+      "got": [
+       "r59"
+      ],
+      "unmatched_refs": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10815882",
+   "summary": {
+    "t1": {
+     "precision": 0.9804,
+     "recall": 0.9804,
+     "f1": 0.9804,
+     "by_geometry": 0.3,
+     "merged": 3,
+     "split": 0,
+     "gold": 51
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 47
+     }
+    },
+    "t3": {
+     "precision": 0.8171,
+     "recall": 1.0,
+     "f1": 0.8993,
+     "gold": 82
+    },
+    "t4": {
+     "explicit": {
+      "n": 82,
+      "detected": 1.0,
+      "identity": 0.8293,
+      "identity_e2e": 0.8293,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 51,
+     "pred": 51,
+     "tp": 50,
+     "tp_geometry": 15,
+     "merged": 3,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 47,
+      "strict": 47,
+      "soft": 47,
+      "levenshtein": 47,
+      "ratcliff": 47
+     }
+    },
+    "t3": {
+     "gold": 82,
+     "tp_gold": 82,
+     "pred": 82,
+     "tp_pred": 67
+    },
+    "t4": {
+     "explicit": {
+      "n": 82.0,
+      "matched": 82.0,
+      "identity_n": 82.0,
+      "identity": 68.0,
+      "landing_n": 82.0,
+      "landing": 82.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 16,
+     "tp_gold": 16,
+     "pred": 16,
+     "tp_pred": 16,
+     "level": 16,
+     "landing_n": 16,
+     "landing": 16
+    }
+   },
+   "errors": {
+    "fp": [
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "c13",
+     "c14",
+     "c15",
+     "c16",
+     "c17"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c2",
+      "pred": "c2",
+      "want": [
+       "r2",
+       "r3",
+       "r4",
+       "r5"
+      ],
+      "got": [
+       "r2",
+       "r3",
+       "r4"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c4",
+      "pred": "c19",
+      "want": [
+       "r7"
+      ],
+      "got": [
+       "r6",
+       "r8"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c5",
+      "pred": "c19",
+      "want": [
+       "r8"
+      ],
+      "got": [
+       "r6",
+       "r8"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c7",
+      "pred": "c21",
+      "want": [
+       "r5"
+      ],
+      "got": [
+       "r4"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c12",
+      "pred": "c25",
+      "want": [
+       "r11",
+       "r12",
+       "r13"
+      ],
+      "got": [
+       "r10",
+       "r12",
+       "r13"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c16",
+      "pred": "c28",
+      "want": [
+       "r7"
+      ],
+      "got": [
+       "r6"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c26",
+      "pred": "c36",
+      "want": [
+       "r22"
+      ],
+      "got": [
+       "r21"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c28",
+      "pred": "c38",
+      "want": [
+       "r22"
+      ],
+      "got": [
+       "r21"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c31",
+      "pred": "c40",
+      "want": [
+       "r23",
+       "r24",
+       "r25"
+      ],
+      "got": [
+       "r22",
+       "r24",
+       "r25"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c32",
+      "pred": "c41",
+      "want": [
+       "r26"
+      ],
+      "got": [
+       "r25"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c33",
+      "pred": "c42",
+      "want": [
+       "r26"
+      ],
+      "got": [
+       "r25"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c64",
+      "pred": "c68",
+      "want": [
+       "r1"
+      ],
+      "got": [
+       "r1",
+       "r46"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c65",
+      "pred": "c68",
+      "want": [
+       "r47"
+      ],
+      "got": [
+       "r1",
+       "r46"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c82",
+      "pred": "c82",
+      "want": [
+       "r51"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-51"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10780290",
+   "summary": {
+    "t1": {
+     "precision": 0.9677,
+     "recall": 0.9375,
+     "f1": 0.9524,
+     "by_geometry": 0.4333,
+     "merged": 0,
+     "split": 0,
+     "gold": 32
+    },
+    "t2": {
+     "year": {
+      "strict": 0.9655,
+      "soft": 0.9655,
+      "levenshtein": 0.9655,
+      "ratcliff": 0.9655,
+      "n": 29
+     }
+    },
+    "t3": {
+     "precision": 0.3924,
+     "recall": 1.0,
+     "f1": 0.5636,
+     "gold": 45
+    },
+    "t4": {
+     "explicit": {
+      "n": 45,
+      "detected": 1.0,
+      "identity": 0.8889,
+      "identity_e2e": 0.8889,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 14
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 32,
+     "pred": 31,
+     "tp": 30,
+     "tp_geometry": 13,
+     "merged": 0,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 29,
+      "strict": 28,
+      "soft": 28,
+      "levenshtein": 28,
+      "ratcliff": 28
+     }
+    },
+    "t3": {
+     "gold": 45,
+     "tp_gold": 45,
+     "pred": 79,
+     "tp_pred": 31
+    },
+    "t4": {
+     "explicit": {
+      "n": 45.0,
+      "matched": 45.0,
+      "identity_n": 45.0,
+      "identity": 40.0,
+      "landing_n": 45.0,
+      "landing": 45.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 14,
+     "tp_gold": 14,
+     "pred": 14,
+     "tp_pred": 14,
+     "level": 14,
+     "landing_n": 14,
+     "landing": 14
+    }
+   },
+   "errors": {
+    "fp": [
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "c13",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c44",
+     "c45",
+     "c46",
+     "c47",
+     "c48",
+     "c49",
+     "c50",
+     "c51",
+     "c52",
+     "c53",
+     "c54",
+     "c55",
+     "c56",
+     "c57",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c20",
+      "pred": "c24",
+      "want": [
+       "r16",
+       "r17",
+       "r18"
+      ],
+      "got": [
+       "r17"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c25",
+      "pred": "c27",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r19"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c28",
+      "pred": "c30",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r19",
+       "r22"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c29",
+      "pred": "c30",
+      "want": [
+       "r22"
+      ],
+      "got": [
+       "r19",
+       "r22"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c45",
+      "pred": "c79",
+      "want": [
+       "r32"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-32"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10740263",
+   "summary": {
+    "t1": {
+     "precision": 0.6667,
+     "recall": 0.6667,
+     "f1": 0.6667,
+     "by_geometry": 0.5,
+     "merged": 0,
+     "split": 0,
+     "gold": 15
+    },
+    "t2": {
+     "year": {
+      "strict": 0.7,
+      "soft": 0.7,
+      "levenshtein": 0.7,
+      "ratcliff": 0.7,
+      "n": 10
+     }
+    },
+    "t3": {
+     "precision": 0.1371,
+     "recall": 1.0,
+     "f1": 0.2411,
+     "gold": 25
+    },
+    "t4": {
+     "explicit": {
+      "n": 25,
+      "detected": 1.0,
+      "identity": 0.36,
+      "identity_e2e": 0.36,
+      "landing": 0.52,
+      "landing_e2e": 0.52
+     }
+    },
+    "t5": {
+     "precision": 0.5455,
+     "recall": 1.0,
+     "f1": 0.7059,
+     "level": 1.0,
+     "landing": 0.8333,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 15,
+     "pred": 15,
+     "tp": 10,
+     "tp_geometry": 5,
+     "merged": 0,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 10,
+      "strict": 7,
+      "soft": 7,
+      "levenshtein": 7,
+      "ratcliff": 7
+     }
+    },
+    "t3": {
+     "gold": 25,
+     "tp_gold": 25,
+     "pred": 124,
+     "tp_pred": 17
+    },
+    "t4": {
+     "explicit": {
+      "n": 25.0,
+      "matched": 25.0,
+      "identity_n": 25.0,
+      "identity": 9.0,
+      "landing_n": 25.0,
+      "landing": 13.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 6,
+     "tp_gold": 6,
+     "pred": 11,
+     "tp_pred": 6,
+     "level": 6,
+     "landing_n": 6,
+     "landing": 5
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c19",
+     "c20",
+     "c21",
+     "c22",
+     "c23",
+     "c24",
+     "c25",
+     "c26",
+     "c27",
+     "c28",
+     "c29",
+     "c30",
+     "c31",
+     "c32",
+     "c33",
+     "c34",
+     "c35",
+     "c36",
+     "c37",
+     "c38",
+     "c39",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c44",
+     "c45",
+     "c46",
+     "c47",
+     "c48",
+     "c49",
+     "c50",
+     "c51",
+     "c52",
+     "c53",
+     "c54",
+     "c55",
+     "c56",
+     "c57",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85",
+     "c86",
+     "c87",
+     "c88",
+     "c89",
+     "c90",
+     "c91",
+     "c92",
+     "c93",
+     "c94",
+     "c95",
+     "c96",
+     "c97",
+     "c98",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c105",
+     "c106",
+     "c107",
+     "c108",
+     "c109",
+     "c110",
+     "c111",
+     "c112",
+     "c113",
+     "c114",
+     "c115",
+     "c116",
+     "c117",
+     "c118",
+     "c119",
+     "c120",
+     "c121",
+     "c122",
+     "c123",
+     "c124"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c1",
+      "pred": "c3",
+      "want": [
+       "r4"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c5",
+      "pred": "c7",
+      "want": [
+       "r1"
+      ],
+      "got": [
+       "?",
+       "r1",
+       "r13"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c6",
+      "pred": "c7",
+      "want": [
+       "r4"
+      ],
+      "got": [
+       "?",
+       "r1",
+       "r13"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c7",
+      "pred": "c7",
+      "want": [
+       "r13"
+      ],
+      "got": [
+       "?",
+       "r1",
+       "r13"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c10",
+      "pred": "c10",
+      "want": [
+       "r10"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-10"
+      ]
+     },
+     {
+      "gold": "c14",
+      "pred": "c14",
+      "want": [
+       "r6"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-6"
+      ]
+     },
+     {
+      "gold": "c15",
+      "pred": "c15",
+      "want": [
+       "r15"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-15"
+      ]
+     },
+     {
+      "gold": "c17",
+      "pred": "c17",
+      "want": [
+       "r6"
+      ],
+      "got": [
+       "?",
+       "r11",
+       "r12",
+       "r14"
+      ],
+      "unmatched_refs": [
+       "ref-6"
+      ]
+     },
+     {
+      "gold": "c18",
+      "pred": "c17",
+      "want": [
+       "r11"
+      ],
+      "got": [
+       "?",
+       "r11",
+       "r12",
+       "r14"
+      ],
+      "unmatched_refs": [
+       "ref-6"
+      ]
+     },
+     {
+      "gold": "c19",
+      "pred": "c17",
+      "want": [
+       "r12"
+      ],
+      "got": [
+       "?",
+       "r11",
+       "r12",
+       "r14"
+      ],
+      "unmatched_refs": [
+       "ref-6"
+      ]
+     },
+     {
+      "gold": "c20",
+      "pred": "c17",
+      "want": [
+       "r14"
+      ],
+      "got": [
+       "?",
+       "r11",
+       "r12",
+       "r14"
+      ],
+      "unmatched_refs": [
+       "ref-6"
+      ]
+     },
+     {
+      "gold": "c21",
+      "pred": "c18",
+      "want": [
+       "r6"
+      ],
+      "got": [
+       "?",
+       "r11",
+       "r12",
+       "r14"
+      ],
+      "unmatched_refs": [
+       "ref-6"
+      ]
+     },
+     {
+      "gold": "c22",
+      "pred": "c18",
+      "want": [
+       "r11"
+      ],
+      "got": [
+       "?",
+       "r11",
+       "r12",
+       "r14"
+      ],
+      "unmatched_refs": [
+       "ref-6"
+      ]
+     },
+     {
+      "gold": "c23",
+      "pred": "c18",
+      "want": [
+       "r12"
+      ],
+      "got": [
+       "?",
+       "r11",
+       "r12",
+       "r14"
+      ],
+      "unmatched_refs": [
+       "ref-6"
+      ]
+     },
+     {
+      "gold": "c24",
+      "pred": "c18",
+      "want": [
+       "r14"
+      ],
+      "got": [
+       "?",
+       "r11",
+       "r12",
+       "r14"
+      ],
+      "unmatched_refs": [
+       "ref-6"
+      ]
+     },
+     {
+      "gold": "c25",
+      "pred": "c99",
+      "want": [
+       "r5"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-5"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10740247",
+   "summary": {
+    "t1": {
+     "precision": 0.9184,
+     "recall": 0.9184,
+     "f1": 0.9184,
+     "by_geometry": 0.2889,
+     "merged": 0,
+     "split": 1,
+     "gold": 49
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 37
+     }
+    },
+    "t3": {
+     "precision": 0.1015,
+     "recall": 1.0,
+     "f1": 0.1844,
+     "gold": 43
+    },
+    "t4": {
+     "explicit": {
+      "n": 43,
+      "detected": 1.0,
+      "identity": 0.907,
+      "identity_e2e": 0.907,
+      "landing": 0.6279,
+      "landing_e2e": 0.6279
+     }
+    },
+    "t5": {
+     "precision": 0.8462,
+     "recall": 1.0,
+     "f1": 0.9167,
+     "level": 1.0,
+     "landing": 0.9545,
+     "gold": 22
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 49,
+     "pred": 49,
+     "tp": 45,
+     "tp_geometry": 13,
+     "merged": 0,
+     "split": 1
+    },
+    "t2": {
+     "year": {
+      "n": 37,
+      "strict": 37,
+      "soft": 37,
+      "levenshtein": 37,
+      "ratcliff": 37
+     }
+    },
+    "t3": {
+     "gold": 43,
+     "tp_gold": 43,
+     "pred": 325,
+     "tp_pred": 33
+    },
+    "t4": {
+     "explicit": {
+      "n": 43.0,
+      "matched": 43.0,
+      "identity_n": 43.0,
+      "identity": 39.0,
+      "landing_n": 43.0,
+      "landing": 27.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 22,
+     "tp_gold": 22,
+     "pred": 26,
+     "tp_pred": 22,
+     "level": 22,
+     "landing_n": 22,
+     "landing": 21
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c17",
+     "c19",
+     "c20",
+     "c21",
+     "c22",
+     "c23",
+     "c24",
+     "c25",
+     "c26",
+     "c27",
+     "c28",
+     "c29",
+     "c30",
+     "c31",
+     "c32",
+     "c33",
+     "c34",
+     "c35",
+     "c36",
+     "c38",
+     "c39",
+     "c40",
+     "c41",
+     "c43",
+     "c45",
+     "c52",
+     "c55",
+     "c56",
+     "c57",
+     "c58",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85",
+     "c86",
+     "c87",
+     "c88",
+     "c89",
+     "c90",
+     "c91",
+     "c92",
+     "c93",
+     "c94",
+     "c95",
+     "c96",
+     "c97",
+     "c98",
+     "c99",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c105",
+     "c106",
+     "c107",
+     "c108",
+     "c109",
+     "c110",
+     "c111",
+     "c112",
+     "c113",
+     "c114",
+     "c115",
+     "c116",
+     "c117",
+     "c118",
+     "c119",
+     "c120",
+     "c121",
+     "c122",
+     "c123",
+     "c124",
+     "c125",
+     "c126",
+     "c127",
+     "c128",
+     "c134",
+     "c135",
+     "c136",
+     "c137",
+     "c138",
+     "c139",
+     "c140",
+     "c141",
+     "c142",
+     "c143",
+     "c144",
+     "c145",
+     "c146",
+     "c147",
+     "c148",
+     "c149",
+     "c150",
+     "c151",
+     "c152",
+     "c153",
+     "c154",
+     "c155",
+     "c156",
+     "c157",
+     "c158",
+     "c159",
+     "c160",
+     "c161",
+     "c162",
+     "c163",
+     "c164",
+     "c165",
+     "c166",
+     "c167",
+     "c168",
+     "c169",
+     "c170",
+     "c171",
+     "c172",
+     "c173",
+     "c174",
+     "c175",
+     "c176",
+     "c177",
+     "c178",
+     "c179",
+     "c180",
+     "c181",
+     "c182",
+     "c183",
+     "c184",
+     "c185",
+     "c186",
+     "c187",
+     "c188",
+     "c189",
+     "c190",
+     "c191",
+     "c192",
+     "c193",
+     "c194",
+     "c195",
+     "c196",
+     "c197",
+     "c198",
+     "c199",
+     "c200",
+     "c201",
+     "c202",
+     "c203",
+     "c204",
+     "c205",
+     "c206",
+     "c207",
+     "c208",
+     "c209",
+     "c210",
+     "c211",
+     "c212",
+     "c213",
+     "c214",
+     "c215",
+     "c216",
+     "c217",
+     "c218",
+     "c219",
+     "c220",
+     "c221",
+     "c222",
+     "c223",
+     "c224",
+     "c225",
+     "c226",
+     "c227",
+     "c228",
+     "c229",
+     "c230",
+     "c231",
+     "c232",
+     "c233",
+     "c234",
+     "c235",
+     "c236",
+     "c237",
+     "c238",
+     "c239",
+     "c240",
+     "c241",
+     "c242",
+     "c243",
+     "c244",
+     "c245",
+     "c246",
+     "c247",
+     "c248",
+     "c249",
+     "c250",
+     "c251",
+     "c252",
+     "c253",
+     "c254",
+     "c255",
+     "c256",
+     "c257",
+     "c258",
+     "c259",
+     "c260",
+     "c261",
+     "c262",
+     "c263",
+     "c264",
+     "c265",
+     "c266",
+     "c267",
+     "c268",
+     "c269",
+     "c270",
+     "c273",
+     "c275",
+     "c276",
+     "c277",
+     "c278",
+     "c279",
+     "c280",
+     "c281",
+     "c282",
+     "c283",
+     "c284",
+     "c285",
+     "c286",
+     "c287",
+     "c288",
+     "c289",
+     "c290",
+     "c291",
+     "c292",
+     "c293",
+     "c294",
+     "c295",
+     "c296",
+     "c297",
+     "c298",
+     "c299",
+     "c300",
+     "c301",
+     "c302",
+     "c303",
+     "c304",
+     "c305",
+     "c306",
+     "c307",
+     "c308",
+     "c309",
+     "c310",
+     "c311",
+     "c312",
+     "c313",
+     "c314",
+     "c315",
+     "c316",
+     "c317",
+     "c318",
+     "c319",
+     "c320",
+     "c321",
+     "c322",
+     "c323",
+     "c324",
+     "c325"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c36",
+      "pred": "c130",
+      "want": [
+       "r37"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-37"
+      ]
+     },
+     {
+      "gold": "c41",
+      "pred": "c272",
+      "want": [
+       "r47"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-47",
+       "ref-48"
+      ]
+     },
+     {
+      "gold": "c42",
+      "pred": "c272",
+      "want": [
+       "r48"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-47",
+       "ref-48"
+      ]
+     },
+     {
+      "gold": "c43",
+      "pred": "c274",
+      "want": [
+       "r49"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-49"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10734155",
+   "summary": {
+    "t1": {
+     "precision": 1.0,
+     "recall": 0.6667,
+     "f1": 0.8,
+     "by_geometry": 0.8,
+     "merged": 0,
+     "split": 1,
+     "gold": 45
+    },
+    "t2": {
+     "year": {
+      "strict": 0.7826,
+      "soft": 0.7826,
+      "levenshtein": 0.7826,
+      "ratcliff": 0.7826,
+      "n": 23
+     }
+    },
+    "t3": {
+     "precision": 0.28,
+     "recall": 0.6316,
+     "f1": 0.388,
+     "gold": 57
+    },
+    "t4": {
+     "explicit": {
+      "n": 57,
+      "detected": 0.6316,
+      "identity": 0.9167,
+      "identity_e2e": 0.5789,
+      "landing": 0.8333,
+      "landing_e2e": 0.5263
+     }
+    },
+    "t5": {
+     "precision": 0.625,
+     "recall": 1.0,
+     "f1": 0.7692,
+     "level": 1.0,
+     "landing": 0.9,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 45,
+     "pred": 30,
+     "tp": 30,
+     "tp_geometry": 24,
+     "merged": 0,
+     "split": 1,
+     "partial": 1
+    },
+    "t2": {
+     "year": {
+      "n": 23,
+      "strict": 18,
+      "soft": 18,
+      "levenshtein": 18,
+      "ratcliff": 18
+     }
+    },
+    "t3": {
+     "gold": 57,
+     "tp_gold": 36,
+     "pred": 100,
+     "tp_pred": 28
+    },
+    "t4": {
+     "explicit": {
+      "n": 57.0,
+      "matched": 36.0,
+      "identity_n": 36.0,
+      "identity": 33.0,
+      "landing_n": 36.0,
+      "landing": 30.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 10,
+     "tp_gold": 10,
+     "pred": 16,
+     "tp_pred": 10,
+     "level": 10,
+     "landing_n": 10,
+     "landing": 9
+    }
+   },
+   "errors": {
+    "fp": [
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c20",
+     "c24",
+     "c26",
+     "c35",
+     "c39",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c44",
+     "c45",
+     "c46",
+     "c47",
+     "c48",
+     "c49",
+     "c50",
+     "c51",
+     "c52",
+     "c53",
+     "c54",
+     "c55",
+     "c56",
+     "c57",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85",
+     "c86",
+     "c87",
+     "c88",
+     "c89",
+     "c90",
+     "c91",
+     "c92",
+     "c93",
+     "c94",
+     "c95",
+     "c96",
+     "c97",
+     "c98",
+     "c99",
+     "c100"
+    ],
+    "fn": [
+     "c31",
+     "c33",
+     "c34",
+     "c35",
+     "c36",
+     "c38",
+     "c39",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c44",
+     "c47",
+     "c48",
+     "c49",
+     "c50",
+     "c51",
+     "c52",
+     "c53",
+     "c54",
+     "c55"
+    ],
+    "identity": [
+     {
+      "gold": "c29",
+      "pred": "c33",
+      "want": [
+       "r31"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-31"
+      ]
+     },
+     {
+      "gold": "c30",
+      "pred": "c33",
+      "want": [
+       "r32"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-31"
+      ]
+     },
+     {
+      "gold": "c46",
+      "pred": "c37",
+      "want": [
+       "r42"
+      ],
+      "got": [
+       "r2"
+      ],
+      "unmatched_refs": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10734129",
+   "summary": {
+    "t1": {
+     "precision": 0.9545,
+     "recall": 0.9545,
+     "f1": 0.9545,
+     "by_geometry": 0.8333,
+     "merged": 0,
+     "split": 0,
+     "gold": 44
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 14
+     }
+    },
+    "t3": {
+     "precision": 0.3589,
+     "recall": 1.0,
+     "f1": 0.5282,
+     "gold": 101
+    },
+    "t4": {
+     "explicit": {
+      "n": 101,
+      "detected": 1.0,
+      "identity": 0.901,
+      "identity_e2e": 0.901,
+      "landing": 0.9307,
+      "landing_e2e": 0.9307
+     }
+    },
+    "t5": {
+     "precision": null,
+     "recall": 0.9429,
+     "f1": null,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 35
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 44,
+     "pred": 44,
+     "tp": 42,
+     "tp_geometry": 35,
+     "merged": 0,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 14,
+      "strict": 14,
+      "soft": 14,
+      "levenshtein": 14,
+      "ratcliff": 14
+     }
+    },
+    "t3": {
+     "gold": 101,
+     "tp_gold": 101,
+     "pred": 209,
+     "tp_pred": 75
+    },
+    "t4": {
+     "explicit": {
+      "n": 101.0,
+      "matched": 101.0,
+      "identity_n": 101.0,
+      "identity": 91.0,
+      "landing_n": 101.0,
+      "landing": 94.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 35,
+     "tp_gold": 33,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 33,
+     "landing_n": 33,
+     "landing": 33,
+     "partial": 1
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c32",
+     "c47",
+     "c53",
+     "c55",
+     "c57",
+     "c59",
+     "c60",
+     "c71",
+     "c90",
+     "c91",
+     "c92",
+     "c93",
+     "c94",
+     "c95",
+     "c96",
+     "c97",
+     "c98",
+     "c99",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c105",
+     "c106",
+     "c107",
+     "c108",
+     "c109",
+     "c110",
+     "c111",
+     "c112",
+     "c113",
+     "c114",
+     "c115",
+     "c116",
+     "c117",
+     "c118",
+     "c119",
+     "c120",
+     "c121",
+     "c122",
+     "c123",
+     "c124",
+     "c125",
+     "c126",
+     "c127",
+     "c128",
+     "c129",
+     "c130",
+     "c131",
+     "c132",
+     "c133",
+     "c134",
+     "c135",
+     "c136",
+     "c137",
+     "c138",
+     "c139",
+     "c140",
+     "c141",
+     "c142",
+     "c143",
+     "c144",
+     "c145",
+     "c146",
+     "c147",
+     "c148",
+     "c149",
+     "c150",
+     "c151",
+     "c152",
+     "c153",
+     "c154",
+     "c155",
+     "c156",
+     "c157",
+     "c158",
+     "c159",
+     "c160",
+     "c161",
+     "c162",
+     "c163",
+     "c164",
+     "c165",
+     "c166",
+     "c167",
+     "c168",
+     "c169",
+     "c170",
+     "c171",
+     "c172",
+     "c173",
+     "c174",
+     "c175",
+     "c176",
+     "c177",
+     "c178",
+     "c179",
+     "c180",
+     "c181",
+     "c182",
+     "c183",
+     "c184",
+     "c185",
+     "c186",
+     "c187",
+     "c188",
+     "c189",
+     "c190",
+     "c191",
+     "c192",
+     "c193",
+     "c194",
+     "c195",
+     "c196",
+     "c197",
+     "c198",
+     "c199",
+     "c200",
+     "c201",
+     "c202",
+     "c203",
+     "c204",
+     "c205",
+     "c206",
+     "c207",
+     "c208",
+     "c209"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c4",
+      "pred": "c10",
+      "want": [
+       "r4"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c8",
+      "pred": "c13",
+      "want": [
+       "r4",
+       "r5",
+       "r6",
+       "r7",
+       "r8"
+      ],
+      "got": [
+       "?",
+       "r5",
+       "r6",
+       "r7",
+       "r8"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c9",
+      "pred": "c14",
+      "want": [
+       "r4"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c14",
+      "pred": "c18",
+      "want": [
+       "r4"
+      ],
+      "got": [
+       "?",
+       "r12",
+       "r13",
+       "r7"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c15",
+      "pred": "c18",
+      "want": [
+       "r7"
+      ],
+      "got": [
+       "?",
+       "r12",
+       "r13",
+       "r7"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c16",
+      "pred": "c18",
+      "want": [
+       "r12"
+      ],
+      "got": [
+       "?",
+       "r12",
+       "r13",
+       "r7"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c17",
+      "pred": "c18",
+      "want": [
+       "r13"
+      ],
+      "got": [
+       "?",
+       "r12",
+       "r13",
+       "r7"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c30",
+      "pred": "c28",
+      "want": [
+       "r4"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c97",
+      "pred": "c85",
+      "want": [
+       "r4"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c101",
+      "pred": "c89",
+      "want": [
+       "r44"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-44"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10729427",
+   "summary": {
+    "t1": {
+     "precision": 0.7949,
+     "recall": 0.7561,
+     "f1": 0.775,
+     "by_geometry": 0.8387,
+     "merged": 0,
+     "split": 6,
+     "gold": 41
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 24
+     }
+    },
+    "t3": {
+     "precision": 0.3406,
+     "recall": 0.8507,
+     "f1": 0.4864,
+     "gold": 67
+    },
+    "t4": {
+     "explicit": {
+      "n": 67,
+      "detected": 0.8507,
+      "identity": 0.9123,
+      "identity_e2e": 0.7761,
+      "landing": 0.9123,
+      "landing_e2e": 0.7761
+     }
+    },
+    "t5": {
+     "precision": 0.8276,
+     "recall": 1.0,
+     "f1": 0.9057,
+     "level": 1.0,
+     "landing": 0.9583,
+     "gold": 24
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 41,
+     "pred": 39,
+     "tp": 31,
+     "tp_geometry": 26,
+     "merged": 0,
+     "split": 6
+    },
+    "t2": {
+     "year": {
+      "n": 24,
+      "strict": 24,
+      "soft": 24,
+      "levenshtein": 24,
+      "ratcliff": 24
+     }
+    },
+    "t3": {
+     "gold": 67,
+     "tp_gold": 57,
+     "pred": 138,
+     "tp_pred": 47
+    },
+    "t4": {
+     "explicit": {
+      "n": 67.0,
+      "matched": 57.0,
+      "identity_n": 57.0,
+      "identity": 52.0,
+      "landing_n": 57.0,
+      "landing": 52.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 24,
+     "tp_gold": 24,
+     "pred": 29,
+     "tp_pred": 24,
+     "level": 24,
+     "landing_n": 24,
+     "landing": 23
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c16",
+     "c17",
+     "c24",
+     "c26",
+     "c27",
+     "c28",
+     "c29",
+     "c30",
+     "c51",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85",
+     "c86",
+     "c87",
+     "c88",
+     "c89",
+     "c90",
+     "c91",
+     "c92",
+     "c93",
+     "c94",
+     "c95",
+     "c96",
+     "c97",
+     "c98",
+     "c99",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c105",
+     "c106",
+     "c107",
+     "c108",
+     "c109",
+     "c110",
+     "c111",
+     "c112",
+     "c113",
+     "c114",
+     "c115",
+     "c116",
+     "c117",
+     "c118",
+     "c119",
+     "c120",
+     "c121",
+     "c122",
+     "c123",
+     "c124",
+     "c125",
+     "c126",
+     "c127",
+     "c128",
+     "c129",
+     "c130",
+     "c131",
+     "c132",
+     "c133",
+     "c134",
+     "c135",
+     "c136",
+     "c137",
+     "c138"
+    ],
+    "fn": [
+     "c50",
+     "c52",
+     "c54",
+     "c55",
+     "c56",
+     "c57",
+     "c61",
+     "c64",
+     "c66",
+     "c67"
+    ],
+    "identity": [
+     {
+      "gold": "c2",
+      "pred": "c3",
+      "want": [
+       "r2"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-2"
+      ]
+     },
+     {
+      "gold": "c49",
+      "pred": "c48",
+      "want": [
+       "r33"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-33"
+      ]
+     },
+     {
+      "gold": "c51",
+      "pred": "c49",
+      "want": [
+       "r31",
+       "r32",
+       "r33",
+       "r34",
+       "r35"
+      ],
+      "got": [
+       "?",
+       "r31",
+       "r32"
+      ],
+      "unmatched_refs": [
+       "ref-33"
+      ]
+     },
+     {
+      "gold": "c53",
+      "pred": "c50",
+      "want": [
+       "r2"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-2"
+      ]
+     },
+     {
+      "gold": "c58",
+      "pred": "c52",
+      "want": [
+       "r33"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-33"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10749086",
+   "summary": {
+    "t1": {
+     "precision": 0.7955,
+     "recall": 0.7447,
+     "f1": 0.7692,
+     "by_geometry": 0.8571,
+     "merged": 2,
+     "split": 2,
+     "gold": 47
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 35
+     }
+    },
+    "t3": {
+     "precision": 0.602,
+     "recall": 1.0,
+     "f1": 0.7516,
+     "gold": 59
+    },
+    "t4": {
+     "explicit": {
+      "n": 59,
+      "detected": 1.0,
+      "identity": 0.6949,
+      "identity_e2e": 0.6949,
+      "landing": 0.9661,
+      "landing_e2e": 0.9661
+     }
+    },
+    "t5": {
+     "precision": 0.75,
+     "recall": 0.5,
+     "f1": 0.6,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 47,
+     "pred": 44,
+     "tp": 35,
+     "tp_geometry": 30,
+     "merged": 2,
+     "split": 2
+    },
+    "t2": {
+     "year": {
+      "n": 35,
+      "strict": 35,
+      "soft": 35,
+      "levenshtein": 35,
+      "ratcliff": 35
+     }
+    },
+    "t3": {
+     "gold": 59,
+     "tp_gold": 59,
+     "pred": 98,
+     "tp_pred": 59
+    },
+    "t4": {
+     "explicit": {
+      "n": 59.0,
+      "matched": 59.0,
+      "identity_n": 59.0,
+      "landing_n": 59.0,
+      "landing": 57.0,
+      "identity": 41.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 12,
+     "tp_gold": 6,
+     "pred": 8,
+     "tp_pred": 6,
+     "level": 6,
+     "landing_n": 6,
+     "landing": 6
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c18",
+     "c26",
+     "c28",
+     "c31",
+     "c32",
+     "c33",
+     "c34",
+     "c35",
+     "c36",
+     "c37",
+     "c38",
+     "c39",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c44",
+     "c45",
+     "c46",
+     "c47",
+     "c68",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c78",
+     "c84",
+     "c87",
+     "c90",
+     "c92"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c1",
+      "pred": "c77",
+      "want": [
+       "r29"
+      ],
+      "got": []
+     },
+     {
+      "gold": "c3",
+      "pred": "c80",
+      "want": [
+       "r29"
+      ],
+      "got": []
+     },
+     {
+      "gold": "c11",
+      "pred": "c81",
+      "want": [
+       "r21"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-23"
+      ]
+     },
+     {
+      "gold": "c14",
+      "pred": "c82",
+      "want": [
+       "r31"
+      ],
+      "got": []
+     },
+     {
+      "gold": "c15",
+      "pred": "c83",
+      "want": [
+       "r33"
+      ],
+      "got": []
+     },
+     {
+      "gold": "c16",
+      "pred": "c85",
+      "want": [
+       "r35"
+      ],
+      "got": []
+     },
+     {
+      "gold": "c19",
+      "pred": "c86",
+      "want": [
+       "r33"
+      ],
+      "got": []
+     },
+     {
+      "gold": "c21",
+      "pred": "c88",
+      "want": [
+       "r28"
+      ],
+      "got": []
+     },
+     {
+      "gold": "c33",
+      "pred": "c93",
+      "want": [
+       "r16"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-17"
+      ]
+     },
+     {
+      "gold": "c38",
+      "pred": "c94",
+      "want": [
+       "r16"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-17"
+      ]
+     },
+     {
+      "gold": "c46",
+      "pred": "c62",
+      "want": [
+       "r27"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-30"
+      ]
+     },
+     {
+      "gold": "c47",
+      "pred": "c63",
+      "want": [
+       "r30"
+      ],
+      "got": [
+       "r12"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c51",
+      "pred": "c95",
+      "want": [
+       "r34"
+      ],
+      "got": []
+     },
+     {
+      "gold": "c52",
+      "pred": "c96",
+      "want": [
+       "r32"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-31"
+      ]
+     },
+     {
+      "gold": "c54",
+      "pred": "c97",
+      "want": [
+       "r4"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-4"
+      ]
+     },
+     {
+      "gold": "c55",
+      "pred": "c98",
+      "want": [
+       "r40"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-36"
+      ]
+     },
+     {
+      "gold": "c57",
+      "pred": "c70",
+      "want": [
+       "r41"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-38"
+      ]
+     },
+     {
+      "gold": "c58",
+      "pred": "c71",
+      "want": [
+       "r26"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-29"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10749093",
+   "summary": {
+    "t1": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "by_geometry": 0.5667,
+     "merged": 0,
+     "split": 0,
+     "gold": 30
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 30
+     }
+    },
+    "t3": {
+     "precision": 0.4579,
+     "recall": 0.98,
+     "f1": 0.6242,
+     "gold": 50
+    },
+    "t4": {
+     "explicit": {
+      "n": 50,
+      "detected": 0.98,
+      "identity": 0.9796,
+      "identity_e2e": 0.96,
+      "landing": 1.0,
+      "landing_e2e": 0.98
+     }
+    },
+    "t5": {
+     "precision": 0.75,
+     "recall": 0.2857,
+     "f1": 0.4138,
+     "level": 1.0,
+     "landing": 0.0,
+     "gold": 21
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 30,
+     "pred": 30,
+     "tp": 30,
+     "tp_geometry": 17,
+     "merged": 0,
+     "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 30,
+      "strict": 30,
+      "soft": 30,
+      "levenshtein": 30,
+      "ratcliff": 30
+     }
+    },
+    "t3": {
+     "gold": 50,
+     "tp_gold": 49,
+     "pred": 107,
+     "tp_pred": 49
+    },
+    "t4": {
+     "explicit": {
+      "n": 50.0,
+      "matched": 49.0,
+      "identity_n": 49.0,
+      "identity": 48.0,
+      "landing_n": 49.0,
+      "landing": 49.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 21,
+     "tp_gold": 6,
+     "pred": 8,
+     "tp_pred": 6,
+     "level": 6,
+     "landing_n": 6,
+     "landing": 0
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c8",
+     "c15",
+     "c16",
+     "c17",
+     "c18",
+     "c19",
+     "c21",
+     "c22",
+     "c23",
+     "c24",
+     "c25",
+     "c26",
+     "c27",
+     "c28",
+     "c29",
+     "c30",
+     "c31",
+     "c32",
+     "c33",
+     "c34",
+     "c35",
+     "c36",
+     "c38",
+     "c39",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c44",
+     "c46",
+     "c47",
+     "c48",
+     "c49",
+     "c50",
+     "c51",
+     "c56",
+     "c57",
+     "c58",
+     "c60",
+     "c63",
+     "c64",
+     "c65",
+     "c67",
+     "c69",
+     "c70",
+     "c71",
+     "c79",
+     "c83",
+     "c88",
+     "c92",
+     "c93",
+     "c104",
+     "c105"
+    ],
+    "fn": [
+     "c42"
+    ],
+    "identity": [
+     {
+      "gold": "c43",
+      "pred": "c59",
+      "want": [
+       "r3"
+      ],
+      "got": [
+       "r2"
+      ],
+      "unmatched_refs": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10749089",
+   "summary": {
+    "t1": {
+     "precision": 0.7551,
+     "recall": 0.8409,
+     "f1": 0.7957,
+     "by_geometry": 0.7297,
+     "merged": 0,
+     "split": 4,
+     "gold": 44
+    },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 37
+     }
+    },
+    "t3": {
+     "precision": 0.6543,
+     "recall": 1.0,
+     "f1": 0.791,
+     "gold": 53
+    },
+    "t4": {
+     "explicit": {
+      "n": 53,
+      "detected": 1.0,
+      "identity": 0.7547,
+      "identity_e2e": 0.7547,
+      "landing": 1.0,
+      "landing_e2e": 1.0
+     }
+    },
+    "t5": {
+     "precision": 0.8571,
+     "recall": 0.375,
+     "f1": 0.5217,
+     "level": 1.0,
+     "landing": 0.0,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 44,
+     "pred": 49,
+     "tp": 37,
+     "tp_geometry": 27,
+     "merged": 0,
+     "split": 4
+    },
+    "t2": {
+     "year": {
+      "n": 37,
+      "strict": 37,
+      "soft": 37,
+      "levenshtein": 37,
+      "ratcliff": 37
+     }
+    },
+    "t3": {
+     "gold": 53,
+     "tp_gold": 53,
+     "pred": 81,
+     "tp_pred": 53
+    },
+    "t4": {
+     "explicit": {
+      "n": 53.0,
+      "matched": 53.0,
+      "identity_n": 53.0,
+      "identity": 40.0,
+      "landing_n": 53.0,
+      "landing": 53.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 16,
+     "tp_gold": 6,
+     "pred": 7,
+     "tp_pred": 6,
+     "level": 6,
+     "landing_n": 6,
+     "landing": 0
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "c13",
+     "c14",
+     "c15",
+     "c16",
+     "c17",
+     "c18",
+     "c19",
+     "c20",
+     "c21",
+     "c22",
+     "c23",
+     "c24",
+     "c25",
+     "c41",
+     "c71",
+     "c76"
+    ],
+    "fn": [],
+    "identity": [
+     {
+      "gold": "c4",
+      "pred": "c64",
+      "want": [
+       "r3"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-3"
+      ]
+     },
+     {
+      "gold": "c7",
+      "pred": "c67",
+      "want": [
+       "r29"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-32"
+      ]
+     },
+     {
+      "gold": "c15",
+      "pred": "c75",
+      "want": [
+       "r32"
+      ],
+      "got": []
+     },
+     {
+      "gold": "c21",
+      "pred": "c34",
+      "want": [
+       "r2"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-2"
+      ]
+     },
+     {
+      "gold": "c26",
+      "pred": "c77",
+      "want": [
+       "r31"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-35"
+      ]
+     },
+     {
+      "gold": "c27",
+      "pred": "c39",
+      "want": [
+       "r14"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-16"
+      ]
+     },
+     {
+      "gold": "c32",
+      "pred": "c79",
+      "want": [
+       "r11"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-12"
+      ]
+     },
+     {
+      "gold": "c36",
+      "pred": "c46",
+      "want": [
+       "r2"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-2"
+      ]
+     },
+     {
+      "gold": "c37",
+      "pred": "c47",
+      "want": [
+       "r16"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-19"
+      ]
+     },
+     {
+      "gold": "c43",
+      "pred": "c52",
+      "want": [
+       "r14"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-16"
+      ]
+     },
+     {
+      "gold": "c44",
+      "pred": "c53",
+      "want": [
+       "r2"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-2"
+      ]
+     },
+     {
+      "gold": "c45",
+      "pred": "c80",
+      "want": [
+       "r15"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-18"
+      ]
+     },
+     {
+      "gold": "c51",
+      "pred": "c81",
+      "want": [
+       "r32"
+      ],
+      "got": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmc-PMC10756882",
+   "summary": {
+    "t1": {
+     "precision": 0.9459,
+     "recall": 0.9459,
+     "f1": 0.9459,
+     "by_geometry": 0.2857,
+     "merged": 4,
+     "split": 7,
+     "gold": 37
+    },
+    "t2": {
+     "year": {
+      "strict": 0.9688,
+      "soft": 0.9688,
+      "levenshtein": 0.9688,
+      "ratcliff": 0.9688,
+      "n": 32
+     }
+    },
+    "t3": {
+     "precision": null,
+     "recall": 0.7429,
+     "f1": null,
+     "gold": 35
+    },
+    "t4": {
+     "explicit": {
+      "n": 35,
+      "detected": 0.7429,
+      "identity": 1.0,
+      "identity_e2e": 0.7429,
+      "landing": 0.0385,
+      "landing_e2e": 0.0286
+     }
+    },
+    "t5": {
+     "precision": null,
+     "recall": 1.0,
+     "f1": null,
+     "level": 1.0,
+     "landing": 0.9333,
+     "gold": 15
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 37,
+     "pred": 37,
+     "tp": 35,
+     "tp_geometry": 10,
+     "merged": 4,
+     "split": 7
+    },
+    "t2": {
+     "year": {
+      "n": 32,
+      "strict": 31,
+      "soft": 31,
+      "levenshtein": 31,
+      "ratcliff": 31
+     }
+    },
+    "t3": {
+     "gold": 35,
+     "tp_gold": 26,
+     "pred": 0,
+     "tp_pred": 0,
+     "partial": 1
+    },
+    "t4": {
+     "explicit": {
+      "n": 35.0,
+      "matched": 26.0,
+      "identity_n": 26.0,
+      "identity": 26.0,
+      "landing_n": 26.0,
+      "landing": 1.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 15,
+     "tp_gold": 15,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 15,
+     "landing_n": 15,
+     "landing": 14,
+     "partial": 1
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c22",
+     "c29",
+     "c30",
+     "c31",
+     "c32",
+     "c33",
+     "c34",
+     "c35",
+     "c36",
+     "c37",
+     "c39",
+     "c40",
+     "c41",
+     "c42",
+     "c43",
+     "c44",
+     "c45",
+     "c46",
+     "c47",
+     "c48",
+     "c49",
+     "c50",
+     "c51",
+     "c52",
+     "c53",
+     "c54",
+     "c55",
+     "c56",
+     "c57",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85",
+     "c86",
+     "c87",
+     "c88",
+     "c89",
+     "c90",
+     "c91",
+     "c92",
+     "c93",
+     "c94",
+     "c95",
+     "c96",
+     "c97",
+     "c98",
+     "c99",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c105",
+     "c106",
+     "c107",
+     "c108",
+     "c109",
+     "c110",
+     "c111",
+     "c112",
+     "c113",
+     "c114",
+     "c115",
+     "c116",
+     "c117",
+     "c118",
+     "c119",
+     "c120",
+     "c121",
+     "c122",
+     "c123",
+     "c124",
+     "c128",
+     "c129",
+     "c130",
+     "c131",
+     "c132",
+     "c133",
+     "c134",
+     "c135",
+     "c136",
+     "c137",
+     "c138",
+     "c139",
+     "c140",
+     "c141",
+     "c142",
+     "c143",
+     "c144",
+     "c145",
+     "c146",
+     "c147",
+     "c148",
+     "c149",
+     "c150",
+     "c151",
+     "c152",
+     "c153",
+     "c154",
+     "c155",
+     "c156",
+     "c157",
+     "c158",
+     "c159",
+     "c160",
+     "c161",
+     "c162",
+     "c163",
+     "c164",
+     "c165",
+     "c166",
+     "c167",
+     "c168",
+     "c169",
+     "c170",
+     "c171",
+     "c172",
+     "c173",
+     "c174",
+     "c175",
+     "c176",
+     "c177",
+     "c178",
+     "c179",
+     "c180",
+     "c181",
+     "c182",
+     "c183",
+     "c184",
+     "c185",
+     "c186",
+     "c187",
+     "c188",
+     "c189",
+     "c190",
+     "c191",
+     "c192",
+     "c193",
+     "c194",
+     "c195",
+     "c196",
+     "c197",
+     "c199",
+     "c200",
+     "c201",
+     "c202",
+     "c203",
+     "c204",
+     "c205",
+     "c206",
+     "c207",
+     "c208",
+     "c209",
+     "c210",
+     "c211",
+     "c212",
+     "c213",
+     "c214",
+     "c215",
+     "c216",
+     "c217",
+     "c218",
+     "c219",
+     "c220",
+     "c221",
+     "c222",
+     "c223",
+     "c224",
+     "c225",
+     "c226",
+     "c227",
+     "c228",
+     "c229",
+     "c230",
+     "c231",
+     "c232",
+     "c233",
+     "c234",
+     "c235",
+     "c236",
+     "c237",
+     "c238",
+     "c239",
+     "c240",
+     "c241",
+     "c242",
+     "c243",
+     "c244",
+     "c245",
+     "c246",
+     "c247",
+     "c248",
+     "c249",
+     "c250",
+     "c251",
+     "c252",
+     "c253",
+     "c254",
+     "c255",
+     "c256",
+     "c257",
+     "c258",
+     "c259",
+     "c260",
+     "c261",
+     "c262",
+     "c263",
+     "c264",
+     "c265",
+     "c266",
+     "c267",
+     "c268",
+     "c269",
+     "c270",
+     "c271",
+     "c272",
+     "c273",
+     "c274",
+     "c275",
+     "c276",
+     "c277",
+     "c278",
+     "c279",
+     "c280",
+     "c281",
+     "c282",
+     "c283",
+     "c284",
+     "c285",
+     "c286",
+     "c287",
+     "c288",
+     "c289",
+     "c290",
+     "c291",
+     "c292",
+     "c293",
+     "c294",
+     "c295",
+     "c296",
+     "c297",
+     "c298",
+     "c299",
+     "c300",
+     "c301",
+     "c302",
+     "c303",
+     "c304",
+     "c305",
+     "c306",
+     "c307",
+     "c308",
+     "c309",
+     "c310",
+     "c311",
+     "c312",
+     "c313",
+     "c314",
+     "c315",
+     "c316",
+     "c317",
+     "c318",
+     "c319",
+     "c320",
+     "c321",
+     "c322",
+     "c323",
+     "c324",
+     "c325",
+     "c326",
+     "c327",
+     "c328",
+     "c329",
+     "c330",
+     "c331",
+     "c332",
+     "c333",
+     "c334",
+     "c335",
+     "c336",
+     "c337",
+     "c338",
+     "c339",
+     "c340",
+     "c341",
+     "c342",
+     "c343",
+     "c344",
+     "c345",
+     "c346",
+     "c347",
+     "c348",
+     "c349",
+     "c350",
+     "c351",
+     "c352",
+     "c353",
+     "c354",
+     "c355",
+     "c356",
+     "c357",
+     "c358",
+     "c359",
+     "c360",
+     "c361",
+     "c362",
+     "c363",
+     "c364",
+     "c365",
+     "c366",
+     "c367",
+     "c368",
+     "c369"
+    ],
+    "fn": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c19",
+     "c26",
+     "c30",
+     "c32"
+    ],
+    "identity": []
+   }
+  },
+  {
+   "id": "pmc-PMC10754936",
+   "summary": {
+    "t1": {
+     "precision": 1.0,
+     "recall": 0.9535,
+     "f1": 0.9762,
+     "by_geometry": 0.5854,
+     "merged": 1,
+     "split": 5,
+     "gold": 43
+    },
+    "t2": {
+     "year": {
+      "strict": 0.8235,
+      "soft": 0.8235,
+      "levenshtein": 0.8235,
+      "ratcliff": 0.8235,
+      "n": 34
+     }
+    },
+    "t3": {
+     "precision": 0.3178,
+     "recall": 0.8776,
+     "f1": 0.4666,
+     "gold": 49
+    },
+    "t4": {
+     "explicit": {
+      "n": 49,
+      "detected": 0.8776,
+      "identity": 0.8837,
+      "identity_e2e": 0.7755,
+      "landing": 0.2791,
+      "landing_e2e": 0.2449
+     }
+    },
+    "t5": {
+     "precision": null,
+     "recall": 1.0,
+     "f1": null,
+     "level": 1.0,
+     "landing": 0.9444,
+     "gold": 18
+    }
+   },
+   "counts": {
+    "t1": {
+     "gold": 43,
+     "pred": 41,
+     "tp": 41,
+     "tp_geometry": 24,
+     "merged": 1,
+     "split": 5,
+     "partial": 1
+    },
+    "t2": {
+     "year": {
+      "n": 34,
+      "strict": 28,
+      "soft": 28,
+      "levenshtein": 28,
+      "ratcliff": 28
+     }
+    },
+    "t3": {
+     "gold": 49,
+     "tp_gold": 43,
+     "pred": 107,
+     "tp_pred": 34
+    },
+    "t4": {
+     "explicit": {
+      "n": 49.0,
+      "matched": 43.0,
+      "identity_n": 43.0,
+      "identity": 38.0,
+      "landing_n": 43.0,
+      "landing": 12.0
+     },
+     "contextual": {},
+     "unlinked": {}
+    },
+    "t5": {
+     "gold": 18,
+     "tp_gold": 18,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 18,
+     "landing_n": 18,
+     "landing": 17,
+     "partial": 1
+    }
+   },
+   "errors": {
+    "fp": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c15",
+     "c16",
+     "c17",
+     "c18",
+     "c19",
+     "c20",
+     "c21",
+     "c22",
+     "c27",
+     "c35",
+     "c48",
+     "c51",
+     "c58",
+     "c59",
+     "c60",
+     "c61",
+     "c62",
+     "c63",
+     "c64",
+     "c65",
+     "c66",
+     "c67",
+     "c68",
+     "c69",
+     "c70",
+     "c71",
+     "c72",
+     "c73",
+     "c74",
+     "c75",
+     "c76",
+     "c77",
+     "c78",
+     "c79",
+     "c80",
+     "c81",
+     "c82",
+     "c83",
+     "c84",
+     "c85",
+     "c86",
+     "c87",
+     "c88",
+     "c89",
+     "c90",
+     "c91",
+     "c92",
+     "c93",
+     "c94",
+     "c95",
+     "c96",
+     "c97",
+     "c98",
+     "c99",
+     "c100",
+     "c101",
+     "c102",
+     "c103",
+     "c104",
+     "c105",
+     "c106",
+     "c107"
+    ],
+    "fn": [
+     "c7",
+     "c9",
+     "c19",
+     "c35",
+     "c36",
+     "c39"
+    ],
+    "identity": [
+     {
+      "gold": "c15",
+      "pred": "c31",
+      "want": [
+       "r14"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-14"
+      ]
+     },
+     {
+      "gold": "c16",
+      "pred": "c32",
+      "want": [
+       "r15"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-15"
+      ]
+     },
+     {
+      "gold": "c44",
+      "pred": "c54",
+      "want": [
+       "r41"
+      ],
+      "got": [
+       "?",
+       "r41"
+      ],
+      "unmatched_refs": [
+       "ref-42"
+      ]
+     },
+     {
+      "gold": "c45",
+      "pred": "c54",
+      "want": [
+       "r42"
+      ],
+      "got": [
+       "?",
+       "r41"
+      ],
+      "unmatched_refs": [
+       "ref-42"
+      ]
+     },
+     {
+      "gold": "c49",
+      "pred": "c57",
+      "want": [
+       "r45"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-45"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

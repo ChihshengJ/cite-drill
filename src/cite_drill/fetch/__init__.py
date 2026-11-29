@@ -16,7 +16,7 @@ import httpx
 from ..manifest import Entry
 from ..paths import paper_cache
 
-USER_AGENT = "cite-drill/0.1 (citation benchmark; +https://github.com/ChihshengJ/cite-drill)"
+USER_AGENT = "cite-drill/0.1 (citation benchmark)"
 
 
 class FetchError(RuntimeError):

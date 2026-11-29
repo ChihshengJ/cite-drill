@@ -1,0 +1,7373 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10721191",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "b89eab5a287cb4e612656f3115d5df14b6056c14d126433d0a91d81134fc1b04",
+   "pdf": "7ac5bd9a61a4cbd552148b4cc0ee8e9455b54310766f9e69a19a9b623916cc8d"
+  }
+ },
+ "metadata": {
+  "title": "A dynamic population of prophase CENP-C is required for meiotic chromosome segregation",
+  "authors": [
+   "Jessica E. Fellmeth",
+   "Janet K. Jang",
+   "Manisha Persaud",
+   "Hannah Sturm",
+   "Neha Changela",
+   "Aashka Parikh",
+   "Kim S. McKim"
+  ],
+  "doi": "10.1371/journal.pgen.1011066",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "PLOS Genetics"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      204.89,
+      652.08,
+      571.24,
+      710.75
+     ]
+    },
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      77.39,
+      574.7,
+      686.02
+     ]
+    },
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      77.39,
+      575.16,
+      699.01
+     ]
+    },
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      77.39,
+      575.06,
+      708.23
+     ]
+    },
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      77.39,
+      576.12,
+      701.2
+     ]
+    },
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      77.39,
+      576.06,
+      520.03
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "pgen.1011066.ref001",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Nagaoka",
+    "title": "Human aneuploidy: mechanisms and new insights into an age-old problem",
+    "year": "2012"
+   },
+   "text": "1. Nagaoka SI, Hassold TJ, Hunt PA. Human aneuploidy: mechanisms and new insights into an age-old problem. Nat Rev Genet. 2012; 13(7):493–504. https://doi.org/10.1038/nrg3245 PMID: 22705668; PubMed Central PMCID: PMC3551553.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      204.89,
+      652.08,
+      567.44,
+      678.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "pgen.1011066.ref002",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Gruhn",
+    "title": "Errors of the Egg: The Establishment and Progression of Human Aneuploidy Research in the Maternal Germline",
+    "year": "2022"
+   },
+   "text": "2. Gruhn JR, Hoffmann ER. Errors of the Egg: The Establishment and Progression of Human Aneuploidy Research in the Maternal Germline. Annu Rev Genet. 2022; 56:369–90. Epub 20220902. https://doi. org/10.1146/annurev-genet-072820-033609 PMID: 36055648.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      204.89,
+      684.11,
+      571.24,
+      710.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "pgen.1011066.ref003",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Nechemia-Arbely",
+    "title": "Replicating centromeric chromatin: spatial and temporal control of CENP-A assembly",
+    "year": "2012"
+   },
+   "text": "3. Nechemia-Arbely Y, Fachinetti D, Cleveland DW. Replicating centromeric chromatin: spatial and tem\u0002poral control of CENP-A assembly. Exp Cell Res. 2012; 318(12):1353–60. Epub 2012/05/09. https:// doi.org/10.1016/j.yexcr.2012.04.007 PMID: 22561213; PubMed Central PMCID: PMC3616609.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      204.89,
+      77.39,
+      569.08,
+      104.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "pgen.1011066.ref004",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Swartz",
+    "title": "Quiescent Cells Actively Replenish CENP-A Nucleosomes to Maintain Centromere Identity and Proliferative Potential",
+    "year": "2019"
+   },
+   "text": "4. Swartz SZ, McKay LS, Su KC, Bury L, Padeganeh A, Maddox PS, et al. Quiescent Cells Actively Replenish CENP-A Nucleosomes to Maintain Centromere Identity and Proliferative Potential. Dev Cell. 2019; 51(1):35–48.e7. Epub 2019/08/20. https://doi.org/10.1016/j.devcel.2019.07.016 PMID: 31422918; PubMed Central PMCID: PMC6783363.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      204.89,
+      109.36,
+      573.36,
+      145.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "pgen.1011066.ref005",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Rosin",
+    "title": "Centromeres Drive a Hard Bargain.",
+    "year": "2017"
+   },
+   "text": "5. Rosin LF, Mellone BG. Centromeres Drive a Hard Bargain. Trends Genet. 2017; 33(2):101–17. Epub 2017/01/11. https://doi.org/10.1016/j.tig.2016.12.001 PMID: 28069312; PubMed Central PMCID: PMC5467322.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      204.89,
+      150.86,
+      566.67,
+      177.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "pgen.1011066.ref006",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Kixmoeller",
+    "title": "The centromere comes into focus: from CENP-A nucleosomes to kinetochore connections with the spindle.",
+    "year": "2020"
+   },
+   "text": "6. Kixmoeller K, Allu PK, Black BE. The centromere comes into focus: from CENP-A nucleosomes to kinetochore connections with the spindle. Open Biol. 2020; 10(6):200051. Epub 2020/06/10. https://doi. org/10.1098/rsob.200051 PMID: 32516549; PubMed Central PMCID: PMC7333888.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      204.89,
+      182.89,
+      574.7,
+      209.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "pgen.1011066.ref007",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Sridhar",
+    "title": "Kinetochore Architecture Employs Diverse Linker Strategies Across Evolution.",
+    "year": "2022"
+   },
+   "text": "7. Sridhar S, Fukagawa T. Kinetochore Architecture Employs Diverse Linker Strategies Across Evolution. Front Cell Dev Biol. 2022; 10:862637. Epub 2022/07/09. https://doi.org/10.3389/fcell.2022.862637 PMID: 35800888; PubMed Central PMCID: PMC9252888.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      204.89,
+      214.87,
+      573.15,
+      241.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "pgen.1011066.ref008",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Jansen",
+    "title": "Propagation of centromeric chromatin requires exit from mitosis",
+    "year": "2007"
+   },
+   "text": "8. Jansen LE, Black BE, Foltz DR, Cleveland DW. Propagation of centromeric chromatin requires exit from mitosis. J Cell Biol. 2007; 176(6):795–805. https://doi.org/10.1083/jcb.200701066 PMID: 17339380; PubMed Central PMCID: PMC2064054.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      204.89,
+      246.9,
+      559.66,
+      273.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "pgen.1011066.ref009",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Mellone",
+    "title": "Assembly of Drosophila centromeric chromatin proteins during mitosis",
+    "year": "2011"
+   },
+   "text": "9. Mellone BG, Grive KJ, Shteyn V, Bowers SR, Oderberg I, Karpen GH. Assembly of Drosophila centro\u0002meric chromatin proteins during mitosis. PLoS Genet. 2011; 7(5):e1002068. https://doi.org/10.1371/ journal.pgen.1002068 PMID: 21589899; PubMed Central PMCID: PMC3093364.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      204.89,
+      278.87,
+      570.59,
+      305.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "pgen.1011066.ref010",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Schuh",
+    "title": "Incorporation of Drosophila CID/CENP-A and CENP-C into centromeres during early embryonic anaphase",
+    "year": "2007"
+   },
+   "text": "10. Schuh M, Lehner CF, Heidmann S. Incorporation of Drosophila CID/CENP-A and CENP-C into centro\u0002meres during early embryonic anaphase. Curr Biol. 2007; 17(3):237–43. https://doi.org/10.1016/j.cub. 2006.11.051 PMID: 17222555.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      310.9,
+      572.01,
+      337.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "pgen.1011066.ref011",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Chen",
+    "title": "CAL1 is the Drosophila CENP-A assembly factor",
+    "year": "2014"
+   },
+   "text": "11. Chen CC, Dechassa ML, Bettini E, Ledoux MB, Belisario C, Heun P, et al. CAL1 is the Drosophila CENP-A assembly factor. J Cell Biol. 2014; 204(3):313–29. https://doi.org/10.1083/jcb.201305036 PMID: 24469636; PubMed Central PMCID: PMC3912524.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      342.88,
+      558.19,
+      369.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "pgen.1011066.ref012",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Camahort",
+    "title": "Scm3 is essential to recruit the histone h3 variant cse4 to centromeres and to maintain a functional kinetochore",
+    "year": "2007"
+   },
+   "text": "12. Camahort R, Li B, Florens L, Swanson SK, Washburn MP, Gerton JL. Scm3 is essential to recruit the histone h3 variant cse4 to centromeres and to maintain a functional kinetochore. Molecular cell. 2007; 26(6):853–65. Epub 2007/06/16. https://doi.org/10.1016/j.molcel.2007.05.013 PMID: 17569568.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      374.91,
+      568.42,
+      401.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "pgen.1011066.ref013",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Foltz",
+    "title": "Centromere-specific assembly of CENP-a nucleosomes is mediated by HJURP",
+    "year": "2009"
+   },
+   "text": "13. Foltz DR, Jansen LE, Bailey AO, Yates JR 3rd, Bassett EA, Wood S, et al. Centromere-specific assem\u0002bly of CENP-a nucleosomes is mediated by HJURP. Cell. 2009; 137(3):472–84. Epub 2009/05/05. https://doi.org/10.1016/j.cell.2009.02.039 PMID: 19410544; PubMed Central PMCID: PMC2747366.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      406.88,
+      574.18,
+      433.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "pgen.1011066.ref014",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Williams",
+    "title": "Fission yeast Scm3 mediates stable assembly of Cnp1/CENP-A into centromeric chromatin",
+    "year": "2009"
+   },
+   "text": "14. Williams JS, Hayashi T, Yanagida M, Russell P. Fission yeast Scm3 mediates stable assembly of Cnp1/CENP-A into centromeric chromatin. Mol Cell. 2009; 33(3):287–98. https://doi.org/10.1016/j. molcel.2009.01.017 PMID: 19217403; PubMed Central PMCID: PMC2677390.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      438.86,
+      558.2,
+      465.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "pgen.1011066.ref015",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Sanchez-Pulido",
+    "title": "Common ancestry of the CENP-A chaperones Scm3 and HJURP",
+    "year": "2009"
+   },
+   "text": "15. Sanchez-Pulido L, Pidoux AL, Ponting CP, Allshire RC. Common ancestry of the CENP-A chaperones Scm3 and HJURP. Cell. 2009; 137(7):1173–4. https://doi.org/10.1016/j.cell.2009.06.010 PMID: 19563746; PubMed Central PMCID: PMC4397584.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      470.89,
+      571.06,
+      497.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "pgen.1011066.ref016",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Dunleavy",
+    "title": "HJURP is a cell-cycle-dependent maintenance and deposition factor of CENP-A at centromeres",
+    "year": "2009"
+   },
+   "text": "16. Dunleavy EM, Roche D, Tagami H, Lacoste N, Ray-Gallet D, Nakamura Y, et al. HJURP is a cell-cycle\u0002dependent maintenance and deposition factor of CENP-A at centromeres. Cell. 2009; 137(3):485–97. https://doi.org/10.1016/j.cell.2009.02.040 PMID: 19410545.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      502.86,
+      573.35,
+      529.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "pgen.1011066.ref017",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "Pidoux",
+    "title": "Fission yeast Scm3: A CENP-A receptor required for integrity of subkinetochore chromatin",
+    "year": "2009"
+   },
+   "text": "17. Pidoux AL, Choi ES, Abbott JK, Liu X, Kagansky A, Castillo AG, et al. Fission yeast Scm3: A CENP-A receptor required for integrity of subkinetochore chromatin. Molecular cell. 2009; 33(3):299–311. Epub 2009/02/17. https://doi.org/10.1016/j.molcel.2009.01.019 PMID: 19217404; PubMed Central PMCID: PMC2697330.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      534.9,
+      570.98,
+      570.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "pgen.1011066.ref018",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "Erhardt",
+    "title": "Genome-wide analysis reveals a cell cycle-dependent mechanism controlling centromere propagation",
+    "year": "2008"
+   },
+   "text": "18. Erhardt S, Mellone BG, Betts CM, Zhang W, Karpen GH, Straight AF. Genome-wide analysis reveals a cell cycle-dependent mechanism controlling centromere propagation. J Cell Biol. 2008; 183(5):805–18. Epub 2008/12/03. https://doi.org/10.1083/jcb.200806038 PMID: 19047461; PubMed Central PMCID: PMC2592830.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      576.39,
+      573.52,
+      612.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "pgen.1011066.ref019",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "Medina-Pritchard",
+    "title": "Structural basis for centromere maintenance by Drosophila CENP-A chaperone CAL1",
+    "year": "2020"
+   },
+   "text": "19. Medina-Pritchard B, Lazou V, Zou J, Byron O, Abad MA, Rappsilber J, et al. Structural basis for centro\u0002mere maintenance by Drosophila CENP-A chaperone CAL1. EMBO J. 2020; 39(7):e103234. Epub 2020/03/07. https://doi.org/10.15252/embj.2019103234 PMID: 32134144; PubMed Central PMCID: PMC7110144.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      617.89,
+      572.97,
+      653.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "pgen.1011066.ref020",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Schittenhelm",
+    "title": "Detrimental incorporation of excess Cenp-A/Cid and Cenp-C into Drosophila centromeres is prevented by limiting amounts of the bridging factor Cal1",
+    "year": "2010"
+   },
+   "text": "20. Schittenhelm RB, Althoff F, Heidmann S, Lehner CF. Detrimental incorporation of excess Cenp-A/Cid and Cenp-C into Drosophila centromeres is prevented by limiting amounts of the bridging factor Cal1. J Cell Sci. 2010; 123(Pt 21):3768–79. https://doi.org/10.1242/jcs.067934 PMID: 20940262.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      200.52,
+      659.39,
+      572.74,
+      686.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "pgen.1011066.ref021",
+   "block": "b1",
+   "label": "21",
+   "fields": {
+    "first_author": "Goshima",
+    "title": "Genes required for mitotic spindle assembly in Drosophila S2 cells",
+    "year": "2007"
+   },
+   "text": "21. Goshima G, Wollman R, Goodwin SS, Zhang N, Scholey JM, Vale RD, et al. Genes required for mitotic spindle assembly in Drosophila S2 cells. Science. 2007; 316(5823):417–21. https://doi.org/10.1126/ science.1141314 PMID: 17412918.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      77.39,
+      572.69,
+      103.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "pgen.1011066.ref022",
+   "block": "b1",
+   "label": "22",
+   "fields": {
+    "first_author": "Orr",
+    "title": "Drosophila CENP-C is essential for centromere identity",
+    "year": "2011"
+   },
+   "text": "22. Orr B, Sunkel CE. Drosophila CENP-C is essential for centromere identity. Chromosoma. 2011; 120 (1):83–96. Epub 2010/09/24. https://doi.org/10.1007/s00412-010-0293-6 PMID: 20862486.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      109.36,
+      563.14,
+      126.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "pgen.1011066.ref023",
+   "block": "b1",
+   "label": "23",
+   "fields": {
+    "first_author": "Roure",
+    "title": "Reconstituting Drosophila Centromere Identity in Human Cells",
+    "year": "2019"
+   },
+   "text": "23. Roure V, Medina-Pritchard B, Lazou V, Rago L, Anselm E, Venegas D, et al. Reconstituting Drosophila Centromere Identity in Human Cells. Cell reports. 2019; 29(2):464–79 e5. https://doi.org/10.1016/j. celrep.2019.08.067 PMID: 31597104; PubMed Central PMCID: PMC6900781.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      132.0,
+      573.19,
+      158.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "pgen.1011066.ref024",
+   "block": "b1",
+   "label": "24",
+   "fields": {
+    "first_author": "Kwenda",
+    "title": "Nucleolar activity and CENP-C regulate CENP-A and CAL1 availability for centromere assembly in meiosis",
+    "year": "2016"
+   },
+   "text": "24. Kwenda L, Collins CM, Dattoli AA, Dunleavy EM. Nucleolar activity and CENP-C regulate CENP-A and CAL1 availability for centromere assembly in meiosis. Development. 2016; 143(8):1400–12. https://doi. org/10.1242/dev.130625 PMID: 27095496; PubMed Central PMCID: PMC4852514.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      163.9,
+      574.19,
+      190.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "pgen.1011066.ref025",
+   "block": "b1",
+   "label": "25",
+   "fields": {
+    "first_author": "Moree",
+    "title": "CENP-C recruits M18BP1 to centromeres to promote CENP-A chromatin assembly",
+    "year": "2011"
+   },
+   "text": "25. Moree B, Meyer CB, Fuller CJ, Straight AF. CENP-C recruits M18BP1 to centromeres to promote CENP-A chromatin assembly. J Cell Biol. 2011; 194(6):855–71. Epub 20110912. https://doi.org/10. 1083/jcb.201106079 PMID: 21911481; PubMed Central PMCID: PMC3207292.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      195.87,
+      560.85,
+      222.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "pgen.1011066.ref026",
+   "block": "b1",
+   "label": "26",
+   "fields": {
+    "first_author": "Bernad",
+    "title": "Xenopus HJURP and condensin II are required for CENP-A assembly",
+    "year": "2011"
+   },
+   "text": "26. Bernad R, Sa´nchez P, Rivera T, Rodrı´guez-Corsino M, Boyarchuk E, Vassias I, et al. Xenopus HJURP and condensin II are required for CENP-A assembly. J Cell Biol. 2011; 192(4):569–82. Epub 20110214. https://doi.org/10.1083/jcb.201005136 PMID: 21321101; PubMed Central PMCID: PMC3044122.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      227.64,
+      575.16,
+      254.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "pgen.1011066.ref027",
+   "block": "b1",
+   "label": "27",
+   "fields": {
+    "first_author": "Dattoli",
+    "title": "Asymmetric assembly of centromeres epigenetically regulates stem cell fate",
+    "year": "2020"
+   },
+   "text": "27. Dattoli AA, Carty BL, Kochendoerfer AM, Morgan C, Walshe AE, Dunleavy EM. Asymmetric assembly of centromeres epigenetically regulates stem cell fate. J Cell Biol. 2020; 219(4). https://doi.org/10.1083/ jcb.201910084 PMID: 32328637; PubMed Central PMCID: PMC7147107.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      259.88,
+      574.69,
+      286.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "pgen.1011066.ref028",
+   "block": "b1",
+   "label": "28",
+   "fields": {
+    "first_author": "Raychaudhuri",
+    "title": "Transgenerational propagation and quantitative maintenance of paternal centromeres depends on cid/cenp-a presence in Drosophila sperm",
+    "year": "2012"
+   },
+   "text": "28. Raychaudhuri N, Dubruille R, Orsi GA, Bagheri HC, Loppin B, Lehner CF. Transgenerational propaga\u0002tion and quantitative maintenance of paternal centromeres depends on cid/cenp-a presence in Dro\u0002sophila sperm. PLoS Biol. 2012; 10(12):e1001434. https://doi.org/10.1371/journal.pbio.1001434 PMID: 23300376.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      291.91,
+      574.66,
+      327.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "pgen.1011066.ref029",
+   "block": "b1",
+   "label": "29",
+   "fields": {
+    "first_author": "Dunleavy",
+    "title": "The cell cycle timing of centromeric chromatin assembly in Drosophila meiosis is distinct from mitosis yet requires CAL1 and CENP-C.",
+    "year": "2012"
+   },
+   "text": "29. Dunleavy EM, Beier NL, Gorgescu W, Tang J, Costes SV, Karpen GH. The cell cycle timing of centro\u0002meric chromatin assembly in Drosophila meiosis is distinct from mitosis yet requires CAL1 and CENP\u0002C. PLoS Biol. 2012; 10(12):e1001460. https://doi.org/10.1371/journal.pbio.1001460 PMID: 23300382; PubMed Central PMCID: PMC3531500.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      333.41,
+      570.79,
+      369.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "pgen.1011066.ref030",
+   "block": "b1",
+   "label": "30",
+   "fields": {
+    "first_author": "Screpanti",
+    "title": "Direct binding of Cenp-C to the Mis12 complex joins the inner and outer kinetochore",
+    "year": "2011"
+   },
+   "text": "30. Screpanti E, De Antoni A, Alushin GM, Petrovic A, Melis T, Nogales E, et al. Direct binding of Cenp-C to the Mis12 complex joins the inner and outer kinetochore. Curr Biol. 2011; 21(5):391–8. https://doi.org/ 10.1016/j.cub.2010.12.039 PMID: 21353556; PubMed Central PMCID: PMC3074538.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      374.91,
+      574.57,
+      401.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "pgen.1011066.ref031",
+   "block": "b1",
+   "label": "31",
+   "fields": {
+    "first_author": "Petrovic",
+    "title": "Structure of the MIS12 Complex and Molecular Basis of Its Interaction with CENP-C at Human Kinetochores",
+    "year": "2016"
+   },
+   "text": "31. Petrovic A, Keller J, Liu Y, Overlack K, John J, Dimitrova YN, et al. Structure of the MIS12 Complex and Molecular Basis of Its Interaction with CENP-C at Human Kinetochores. Cell. 2016; 167(4):1028–40 e15. Epub 2016/11/25. https://doi.org/10.1016/j.cell.2016.10.005 PMID: 27881301; PubMed Central PMCID: PMC5101189.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      406.88,
+      574.37,
+      442.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "pgen.1011066.ref032",
+   "block": "b1",
+   "label": "32",
+   "fields": {
+    "first_author": "Tanaka",
+    "title": "CENP-C functions as a scaffold for effectors with essential kinetochore functions in mitosis and meiosis",
+    "year": "2009"
+   },
+   "text": "32. Tanaka K, Chang HL, Kagami A, Watanabe Y. CENP-C functions as a scaffold for effectors with essen\u0002tial kinetochore functions in mitosis and meiosis. Dev Cell. 2009; 17(3):334–43. https://doi.org/10.1016/ j.devcel.2009.08.004 PMID: 19758558.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      448.38,
+      574.88,
+      474.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "pgen.1011066.ref033",
+   "block": "b1",
+   "label": "33",
+   "fields": {
+    "first_author": "Liu",
+    "title": "Insights from the reconstitution of the divergent outer kinetochore of Drosophila melanogaster.",
+    "year": "2016"
+   },
+   "text": "33. Liu Y, Petrovic A, Rombaut P, Mosalaganti S, Keller J, Raunser S, et al. Insights from the reconstitution of the divergent outer kinetochore of Drosophila melanogaster. Open Biol. 2016; 6(2):150236. https:// doi.org/10.1098/rsob.150236 PMID: 26911624; PubMed Central PMCID: PMC4772808.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      480.36,
+      573.28,
+      507.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "pgen.1011066.ref034",
+   "block": "b1",
+   "label": "34",
+   "fields": {
+    "first_author": "Przewloka",
+    "title": "Molecular analysis of core kinetochore composition and assembly in Drosophila melanogaster.",
+    "year": "2007"
+   },
+   "text": "34. Przewloka MR, Zhang W, Costa P, Archambault V, D’Avino PP, Lilley KS, et al. Molecular analysis of core kinetochore composition and assembly in Drosophila melanogaster. PloS one. 2007; 2(5):e478. https://doi.org/10.1371/journal.pone.0000478 PMID: 17534428; PubMed Central PMCID: PMC1868777.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      512.39,
+      566.35,
+      548.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "pgen.1011066.ref035",
+   "block": "b1",
+   "label": "35",
+   "fields": {
+    "first_author": "Przewloka",
+    "title": "CENP-C is a structural platform for kinetochore assembly",
+    "year": "2011"
+   },
+   "text": "35. Przewloka MR, Venkei Z, Bolanos-Garcia VM, Debski J, Dadlez M, Glover DM. CENP-C is a structural platform for kinetochore assembly. Curr Biol. 2011; 21(5):399–405. https://doi.org/10.1016/j.cub.2011. 02.005 PMID: 21353555.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      553.89,
+      571.83,
+      580.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "pgen.1011066.ref036",
+   "block": "b1",
+   "label": "36",
+   "fields": {
+    "first_author": "Fellmeth",
+    "title": "Meiotic CENP-C is a shepherd: bridging the space between the centromere and the kinetochore in time and space",
+    "year": "2020"
+   },
+   "text": "36. Fellmeth JE, McKim KS. Meiotic CENP-C is a shepherd: bridging the space between the centromere and the kinetochore in time and space. Essays Biochem. 2020; 64(2):251–61. Epub 2020/08/15. https://doi.org/10.1042/EBC20190080 PMID: 32794572.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      585.86,
+      565.05,
+      612.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "pgen.1011066.ref037",
+   "block": "b1",
+   "label": "37",
+   "fields": {
+    "first_author": "Venkei",
+    "title": "Drosophila Mis12 complex acts as a single functional unit essential for anaphase chromosome movement and a robust spindle assembly checkpoint",
+    "year": "2011"
+   },
+   "text": "37. Venkei Z, Przewloka MR, Glover DM. Drosophila Mis12 complex acts as a single functional unit essen\u0002tial for anaphase chromosome movement and a robust spindle assembly checkpoint. Genetics. 2011; 187(1):131–40. https://doi.org/10.1534/genetics.110.119628 PMID: 20980244.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      617.89,
+      572.67,
+      644.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "pgen.1011066.ref038",
+   "block": "b1",
+   "label": "38",
+   "fields": {
+    "first_author": "Richter",
+    "title": "Network of protein interactions within the Drosophila inner kinetochore.",
+    "year": "2016"
+   },
+   "text": "38. Richter MM, Poznanski J, Zdziarska A, Czarnocki-Cieciura M, Lipinszki Z, Dadlez M, et al. Network of protein interactions within the Drosophila inner kinetochore. Open Biol. 2016; 6(2):150238. https://doi. org/10.1098/rsob.150238 PMID: 26911623; PubMed Central PMCID: PMC4772809.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      649.87,
+      568.8,
+      676.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "pgen.1011066.ref039",
+   "block": "b1",
+   "label": "39",
+   "fields": {
+    "first_author": "Smoak",
+    "title": "Long-Term Retention of CENP-A Nucleosomes in Mammalian Oocytes Underpins Transgenerational Inheritance of Centromere Identity",
+    "year": "2016"
+   },
+   "text": "39. Smoak EM, Stein P, Schultz RM, Lampson MA, Black BE. Long-Term Retention of CENP-A Nucleo\u0002somes in Mammalian Oocytes Underpins Transgenerational Inheritance of Centromere Identity. Curr Biol. 2016; 26(8):1110–6. https://doi.org/10.1016/j.cub.2016.02.061 PMID: 27040782; PubMed Central PMCID: PMC4846481.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      200.52,
+      681.9,
+      566.99,
+      699.01
+     ]
+    },
+    {
+     "page": 25,
+     "box": [
+      221.5,
+      77.39,
+      574.36,
+      94.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "pgen.1011066.ref040",
+   "block": "b1",
+   "label": "40",
+   "fields": {
+    "first_author": "Mihajlovic",
+    "title": "Segregating Chromosomes in the Mammalian Oocyte",
+    "year": "2018"
+   },
+   "text": "40. Mihajlovic AI, FitzHarris G. Segregating Chromosomes in the Mammalian Oocyte. Curr Biol. 2018; 28 (16):R895–R907. Epub 2018/08/22. https://doi.org/10.1016/j.cub.2018.06.057 PMID: 30130515.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      99.89,
+      567.95,
+      117.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "pgen.1011066.ref041",
+   "block": "b1",
+   "label": "41",
+   "fields": {
+    "first_author": "Toth",
+    "title": "Oogenesis: Ageing Oocyte Chromosomes Rely on Amazing Protein Stability",
+    "year": "2016"
+   },
+   "text": "41. Toth A, Jessberger R. Oogenesis: Ageing Oocyte Chromosomes Rely on Amazing Protein Stability. Curr Biol. 2016; 26(8):R329–31. Epub 2016/04/27. https://doi.org/10.1016/j.cub.2016.02.059 PMID: 27115691.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      122.4,
+      563.49,
+      148.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "pgen.1011066.ref042",
+   "block": "b1",
+   "label": "42",
+   "fields": {
+    "first_author": "Das",
+    "title": "Maternal inheritance of centromeres through the germline",
+    "year": "2020"
+   },
+   "text": "42. Das A, Black BE, Lampson MA. Maternal inheritance of centromeres through the germline. Curr Top Dev Biol. 2020; 140:35–54. Epub 2020/06/28. https://doi.org/10.1016/bs.ctdb.2020.03.004 PMID: 32591081.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      154.37,
+      564.15,
+      180.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "pgen.1011066.ref043",
+   "block": "b1",
+   "label": "43",
+   "fields": {
+    "first_author": "Hemmerich",
+    "title": "Dynamics of inner kinetochore assembly and maintenance in living cells",
+    "year": "2008"
+   },
+   "text": "43. Hemmerich P, Weidtkamp-Peters S, Hoischen C, Schmiedeberg L, Erliandri I, Diekmann S. Dynamics of inner kinetochore assembly and maintenance in living cells. J Cell Biol. 2008; 180(6):1101–14. Epub 2008/03/19. https://doi.org/10.1083/jcb.200710052 PMID: 18347072; PubMed Central PMCID: PMC2290840.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      186.41,
+      572.17,
+      222.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "pgen.1011066.ref044",
+   "block": "b1",
+   "label": "44",
+   "fields": {
+    "first_author": "Jia",
+    "title": "Automatic stage identification of Drosophila egg chamber based on DAPI images.",
+    "year": "2016"
+   },
+   "text": "44. Jia D, Xu Q, Xie Q, Mio W, Deng WM. Automatic stage identification of Drosophila egg chamber based on DAPI images. Sci Rep. 2016; 6:18850. https://doi.org/10.1038/srep18850 PMID: 26732176; PubMed Central PMCID: PMC4702167.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      227.9,
+      571.65,
+      254.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "pgen.1011066.ref045",
+   "block": "b1",
+   "label": "45",
+   "fields": {
+    "first_author": "Spradling",
+    "year": "1993",
+    "title": "The Development of Drosophila melanogaster."
+   },
+   "text": "45. Spradling AC. Developmental genetics of oogenesis. In: Bate M, Arias AM, editors. The Development of Drosophila melanogaster. Cold Spring Harbor, NY: Cold Spring Harbor Laboratory Press; 1993. p. 1–70.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      259.88,
+      568.96,
+      286.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "pgen.1011066.ref046",
+   "block": "b1",
+   "label": "46",
+   "fields": {
+    "first_author": "Rorth",
+    "title": "Gal4 in the Drosophila female germline",
+    "year": "1998"
+   },
+   "text": "46. Rorth P. Gal4 in the Drosophila female germline. Mech Dev. 1998; 78(1–2):113–8. https://doi.org/10. 1016/s0925-4773(98)00157-9 PMID: 9858703",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      291.91,
+      565.6,
+      308.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "pgen.1011066.ref047",
+   "block": "b1",
+   "label": "47",
+   "fields": {
+    "first_author": "Radford",
+    "title": "The Chromosomal Passenger Complex is required for Meiotic Acentrosomal Spindle Assembly and Chromosome Bi-orientation",
+    "year": "2012"
+   },
+   "text": "47. Radford SJ, Jang JK, McKim KS. The Chromosomal Passenger Complex is required for Meiotic Acen\u0002trosomal Spindle Assembly and Chromosome Bi-orientation. Genetics. 2012; 192:417–29. https://doi. org/10.1534/genetics.112.143495 PMID: 22865736.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      314.36,
+      571.26,
+      341.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "pgen.1011066.ref048",
+   "block": "b1",
+   "label": "48",
+   "fields": {
+    "first_author": "Sugimura",
+    "title": "Bruno inhibits the expression of mitotic cyclins during the prophase I meiotic arrest of Drosophila oocytes",
+    "year": "2006"
+   },
+   "text": "48. Sugimura I, Lilly MA. Bruno inhibits the expression of mitotic cyclins during the prophase I meiotic arrest of Drosophila oocytes. Dev Cell. 2006; 10(1):127–35. https://doi.org/10.1016/j.devcel.2005.10.018 PMID: 16399084.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      346.39,
+      575.06,
+      372.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "pgen.1011066.ref049",
+   "block": "b1",
+   "label": "49",
+   "fields": {
+    "first_author": "Carty",
+    "title": "CENP-C functions in centromere assembly, the maintenance of CENP-A asymmetry and epigenetic age in Drosophila germline stem cells",
+    "year": "2021"
+   },
+   "text": "49. Carty BL, Dattoli AA, Dunleavy EM. CENP-C functions in centromere assembly, the maintenance of CENP-A asymmetry and epigenetic age in Drosophila germline stem cells. PLoS Genet. 2021; 17(5): e1009247. Epub 20210520. https://doi.org/10.1371/journal.pgen.1009247 PMID: 34014920; PubMed Central PMCID: PMC8136707.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      378.37,
+      569.51,
+      414.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "pgen.1011066.ref050",
+   "block": "b1",
+   "label": "50",
+   "fields": {
+    "first_author": "Yan",
+    "title": "A regulatory network of Drosophila germline stem cell self-renewal",
+    "year": "2014"
+   },
+   "text": "50. Yan D, Neumu¨ller RA, Buckner M, Ayers K, Li H, Hu Y, et al. A regulatory network of Drosophila germ\u0002line stem cell self-renewal. Dev Cell. 2014; 28(4):459–73. Epub 2014/03/01. https://doi.org/10.1016/j. devcel.2014.01.020 PMID: 24576427; PubMed Central PMCID: PMC3998650.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      419.94,
+      569.85,
+      446.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "pgen.1011066.ref051",
+   "block": "b1",
+   "label": "51",
+   "fields": {
+    "first_author": "Hornung",
+    "title": "A cooperative mechanism drives budding yeast kinetochore assembly downstream of CENP-A",
+    "year": "2014"
+   },
+   "text": "51. Hornung P, Troc P, Malvezzi F, Maier M, Demianova Z, Zimniak T, et al. A cooperative mechanism drives budding yeast kinetochore assembly downstream of CENP-A. J Cell Biol. 2014; 206(4):509–24. https://doi.org/10.1083/jcb.201403081 PMID: 25135934; PubMed Central PMCID: PMC4137059.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      452.03,
+      571.25,
+      478.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "pgen.1011066.ref052",
+   "block": "b1",
+   "label": "52",
+   "fields": {
+    "first_author": "Baker",
+    "year": "1976",
+    "title": "The Genetics and Biology of Drosophila"
+   },
+   "text": "52. Baker BS, Hall JC. Meiotic mutants: genetic control of meiotic recombination and chromosome segre\u0002gation. In: Ashburner M, Novitski E, editors. The Genetics and Biology of Drosophila. 1a. New York: Academic Press; 1976. p. 351–434.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      483.87,
+      568.78,
+      510.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "pgen.1011066.ref053",
+   "block": "b1",
+   "label": "53",
+   "fields": {
+    "first_author": "Hughes",
+    "title": "The E3 ubiquitin ligase Sina regulates the assembly and disassembly of the synaptonemal complex in Drosophila females.",
+    "year": "2019"
+   },
+   "text": "53. Hughes SE, Hemenway E, Guo F, Yi K, Yu Z, Hawley RS. The E3 ubiquitin ligase Sina regulates the assembly and disassembly of the synaptonemal complex in Drosophila females. PLoS Genet. 2019; 15 (5):e1008161. Epub 2019/05/21. https://doi.org/10.1371/journal.pgen.1008161 PMID: 31107865; PubMed Central PMCID: PMC6544331.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      515.9,
+      574.41,
+      551.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "pgen.1011066.ref054",
+   "block": "b1",
+   "label": "54",
+   "fields": {
+    "first_author": "Hartmann",
+    "title": "Centromere-Proximal Meiotic Crossovers in Drosophila melanogaster Are Suppressed by Both Highly Repetitive Heterochromatin and Proximity to the Centromere",
+    "year": "2019"
+   },
+   "text": "54. Hartmann M, Umbanhowar J, Sekelsky J. Centromere-Proximal Meiotic Crossovers in Drosophila mel\u0002anogaster Are Suppressed by Both Highly Repetitive Heterochromatin and Proximity to the Centro\u0002mere. Genetics. 2019; 213(1):113–25. Epub 2019/07/28. https://doi.org/10.1534/genetics.119.302509 PMID: 31345993; PubMed Central PMCID: PMC6727794.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      557.4,
+      573.17,
+      593.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "pgen.1011066.ref055",
+   "block": "b1",
+   "label": "55",
+   "fields": {
+    "first_author": "Hatkevich",
+    "title": "Centromeric SMC1 promotes centromere clustering and stabilizes meiotic homolog pairing",
+    "year": "2019"
+   },
+   "text": "55. Hatkevich T, Boudreau V, Rubin T, Maddox PS, Huynh JR, Sekelsky J. Centromeric SMC1 promotes centromere clustering and stabilizes meiotic homolog pairing. PLoS Genet. 2019; 15(10):e1008412. Epub 2019/10/15. https://doi.org/10.1371/journal.pgen.1008412 PMID: 31609962; PubMed Central PMCID: PMC6812850.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      598.9,
+      567.51,
+      634.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "pgen.1011066.ref056",
+   "block": "b1",
+   "label": "56",
+   "fields": {
+    "first_author": "Gyuricza",
+    "title": "Dynamic and Stable Cohesins Regulate Synaptonemal Complex Assembly and Chromosome Segregation",
+    "year": "2016"
+   },
+   "text": "56. Gyuricza MR, Manheimer KB, Apte V, Krishnan B, Joyce EF, McKee BD, et al. Dynamic and Stable Cohesins Regulate Synaptonemal Complex Assembly and Chromosome Segregation. Curr Biol. 2016; 26(13):1688–98. Epub 2016/06/14. https://doi.org/10.1016/j.cub.2016.05.006 PMID: 27291057; PubMed Central PMCID: PMC4942336.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      640.4,
+      573.92,
+      676.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "pgen.1011066.ref057",
+   "block": "b1",
+   "label": "57",
+   "fields": {
+    "first_author": "Tanneti",
+    "title": "A Pathway for Synapsis Initiation during Zygotene in Drosophila Oocytes",
+    "year": "2011"
+   },
+   "text": "57. Tanneti NS, Landy K, Joyce EF, McKim KS. A Pathway for Synapsis Initiation during Zygotene in Dro\u0002sophila Oocytes. Curr Biol. 2011; 21(21):1852–7. https://doi.org/10.1016/j.cub.2011.10.005 PMID: 22036181.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      200.52,
+      681.9,
+      569.54,
+      708.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "pgen.1011066.ref058",
+   "block": "b1",
+   "label": "58",
+   "fields": {
+    "first_author": "Unhavaithaya",
+    "title": "Centromere proteins CENP-C and CAL1 functionally interact in meiosis for centromere clustering, pairing, and chromosome segregation",
+    "year": "2013"
+   },
+   "text": "58. Unhavaithaya Y, Orr-Weaver TL. Centromere proteins CENP-C and CAL1 functionally interact in meio\u0002sis for centromere clustering, pairing, and chromosome segregation. Proc Natl Acad Sci U S A. 2013; 110(49):19878–83. https://doi.org/10.1073/pnas.1320074110 PMID: 24248385; PubMed Central PMCID: PMC3856785.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      77.39,
+      574.09,
+      113.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "pgen.1011066.ref059",
+   "block": "b1",
+   "label": "59",
+   "fields": {
+    "first_author": "Radford",
+    "title": "Lateral and End-On Kinetochore Attachments Are Coordinated to Achieve Bi-orientation in Drosophila Oocytes.",
+    "year": "2015"
+   },
+   "text": "59. Radford SJ, Hoang TL, Głuszek AA, Ohkura H, McKim KS. Lateral and End-On Kinetochore Attach\u0002ments Are Coordinated to Achieve Bi-orientation in Drosophila Oocytes. PLoS Genet. 2015; 11(10): e1005605. https://doi.org/10.1371/journal.pgen.1005605 PMID: 26473960.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      118.88,
+      563.21,
+      145.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "pgen.1011066.ref060",
+   "block": "b1",
+   "label": "60",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Sister centromere fusion during meiosis I depends on maintaining cohesins and destabilizing microtubule attachments.",
+    "year": "2019"
+   },
+   "text": "60. Wang LI, Das A, McKim KS. Sister centromere fusion during meiosis I depends on maintaining cohesins and destabilizing microtubule attachments. PLoS Genet. 2019; 15(5):e1008072. Epub 2019/06/01. https://doi.org/10.1371/journal.pgen.1008072 PMID: 31150390; PubMed Central PMCID: PMC6581285.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      150.86,
+      576.12,
+      186.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "pgen.1011066.ref061",
+   "block": "b1",
+   "label": "61",
+   "fields": {
+    "first_author": "Saurin",
+    "title": "Kinase and Phosphatase Cross-Talk at the Kinetochore.",
+    "year": "2018"
+   },
+   "text": "61. Saurin AT. Kinase and Phosphatase Cross-Talk at the Kinetochore. Front Cell Dev Biol. 2018; 6:62. Epub 2018/07/05. https://doi.org/10.3389/fcell.2018.00062 PMID: 29971233; PubMed Central PMCID: PMC6018199.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      192.36,
+      573.22,
+      218.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "pgen.1011066.ref062",
+   "block": "b1",
+   "label": "62",
+   "fields": {
+    "first_author": "Lampson",
+    "title": "Mechanisms to Avoid and Correct Erroneous Kinetochore-Microtubule Attachments",
+    "year": "2017"
+   },
+   "text": "62. Lampson MA, Grishchuk EL. Mechanisms to Avoid and Correct Erroneous Kinetochore-Microtubule Attachments. Biology (Basel). 2017; 6(1). Epub 2017/01/10. https://doi.org/10.3390/biology6010001 PMID: 28067761; PubMed Central PMCID: PMC5371994.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      224.39,
+      564.25,
+      250.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "pgen.1011066.ref063",
+   "block": "b1",
+   "label": "63",
+   "fields": {
+    "first_author": "Doodhi",
+    "title": "Swap and stop—Kinetochores play error correction with microtubules: Mechanisms of kinetochore-microtubule error correction: Mechanisms of kinetochore-microtubule error correction",
+    "year": "2022"
+   },
+   "text": "63. Doodhi H, Tanaka TU. Swap and stop—Kinetochores play error correction with microtubules: Mecha\u0002nisms of kinetochore-microtubule error correction: Mechanisms of kinetochore-microtubule error cor\u0002rection. Bioessays. 2022; 44(5):e2100246. Epub 20220308. https://doi.org/10.1002/bies.202100246 PMID: 35261042; PubMed Central PMCID: PMC9344824.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      256.36,
+      568.36,
+      292.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r64",
+   "xml_id": "pgen.1011066.ref064",
+   "block": "b1",
+   "label": "64",
+   "fields": {
+    "first_author": "Telley",
+    "title": "Aster migration determines the length scale of nuclear separation in the Drosophila syncytial embryo",
+    "year": "2012"
+   },
+   "text": "64. Telley IA, Gaspar I, Ephrussi A, Surrey T. Aster migration determines the length scale of nuclear sepa\u0002ration in the Drosophila syncytial embryo. J Cell Biol. 2012; 197(7):887–95. Epub 2012/06/20. https:// doi.org/10.1083/jcb.201204019 PMID: 22711698; PubMed Central PMCID: PMC3384421.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      297.86,
+      571.09,
+      324.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r65",
+   "xml_id": "pgen.1011066.ref065",
+   "block": "b1",
+   "label": "65",
+   "fields": {
+    "first_author": "Watanabe",
+    "title": "CDK1-mediated CENP-C phosphorylation modulates CENP-A binding and mitotic kinetochore localization",
+    "year": "2019"
+   },
+   "text": "65. Watanabe R, Hara M, Okumura EI, Herve S, Fachinetti D, Ariyoshi M, et al. CDK1-mediated CENP-C phosphorylation modulates CENP-A binding and mitotic kinetochore localization. J Cell Biol. 2019; 218 (12):4042–62. Epub 2019/11/05. https://doi.org/10.1083/jcb.201907006 PMID: 31676716; PubMed Central PMCID: PMC6891089.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      329.89,
+      572.16,
+      365.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r66",
+   "xml_id": "pgen.1011066.ref066",
+   "block": "b1",
+   "label": "66",
+   "fields": {
+    "first_author": "Stephens",
+    "title": "Individual pericentromeres display coordinated motion and stretching in the yeast spindle",
+    "year": "2013"
+   },
+   "text": "66. Stephens AD, Snider CE, Haase J, Haggerty RA, Vasquez PA, Forest MG, et al. Individual pericentro\u0002meres display coordinated motion and stretching in the yeast spindle. J Cell Biol. 2013; 203(3):407–16. Epub 2013/11/06. https://doi.org/10.1083/jcb.201307104 PMID: 24189271; PubMed Central PMCID: PMC3824013.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      371.39,
+      572.72,
+      407.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r67",
+   "xml_id": "pgen.1011066.ref067",
+   "block": "b1",
+   "label": "67",
+   "fields": {
+    "first_author": "Stephens",
+    "title": "Cohesin, condensin, and the intramolecular centromere loop together generate the mitotic chromatin spring",
+    "year": "2011"
+   },
+   "text": "67. Stephens AD, Haase J, Vicci L, Taylor RM, 2nd, Bloom K. Cohesin, condensin, and the intramolecular centromere loop together generate the mitotic chromatin spring. J Cell Biol. 2011; 193(7):1167–80. Epub 2011/06/29. https://doi.org/10.1083/jcb.201103138 PMID: 21708976; PubMed Central PMCID: PMC3216333.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      412.89,
+      570.13,
+      448.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r68",
+   "xml_id": "pgen.1011066.ref068",
+   "block": "b1",
+   "label": "68",
+   "fields": {
+    "first_author": "Hughes",
+    "title": "Topoisomerase II is required for the proper separation of heterochromatic regions during Drosophila melanogaster female meiosis.",
+    "year": "2014"
+   },
+   "text": "68. Hughes SE, Hawley RS. Topoisomerase II is required for the proper separation of heterochromatic regions during Drosophila melanogaster female meiosis. PLoS Genet. 2014; 10(10):e1004650. https:// doi.org/10.1371/journal.pgen.1004650 PMID: 25340780; PubMed Central PMCID: PMC4207608.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      454.39,
+      572.63,
+      481.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r69",
+   "xml_id": "pgen.1011066.ref069",
+   "block": "b1",
+   "label": "69",
+   "fields": {
+    "first_author": "Weng",
+    "title": "Rejuvenation of Meiotic Cohesion in Oocytes during Prophase I Is Required for Chiasma Maintenance and Accurate Chromosome Segregation.",
+    "year": "2014"
+   },
+   "text": "69. Weng KA, Jeffreys CA, Bickel SE. Rejuvenation of Meiotic Cohesion in Oocytes during Prophase I Is Required for Chiasma Maintenance and Accurate Chromosome Segregation. PLoS Genet. 2014; 10 (9):e1004607. https://doi.org/10.1371/journal.pgen.1004607 PMID: 25211017; PubMed Central PMCID: PMC4161318.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      486.37,
+      565.29,
+      522.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r70",
+   "xml_id": "pgen.1011066.ref070",
+   "block": "b1",
+   "label": "70",
+   "fields": {
+    "first_author": "Dunleavy",
+    "title": "Centromere Dynamics in Male and Female Germ Cells.",
+    "year": "2017"
+   },
+   "text": "70. Dunleavy EM, Collins CM. Centromere Dynamics in Male and Female Germ Cells. Prog Mol Subcell Biol. 2017; 56:357–75. https://doi.org/10.1007/978-3-319-58592-5_15 PMID: 28840245.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      527.87,
+      564.01,
+      545.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r71",
+   "xml_id": "pgen.1011066.ref071",
+   "block": "b1",
+   "label": "71",
+   "fields": {
+    "first_author": "Heun",
+    "title": "Mislocalization of the Drosophila centromere-specific histone CID promotes formation of functional ectopic kinetochores",
+    "year": "2006"
+   },
+   "text": "71. Heun P, Erhardt S, Blower MD, Weiss S, Skora AD, Karpen GH. Mislocalization of the Drosophila cen\u0002tromere-specific histone CID promotes formation of functional ectopic kinetochores. Dev Cell. 2006; 10 (3):303–15. https://doi.org/10.1016/j.devcel.2006.01.014 PMID: 16516834; PubMed Central PMCID: PMC3192491.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      550.37,
+      572.94,
+      586.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r72",
+   "xml_id": "pgen.1011066.ref072",
+   "block": "b1",
+   "label": "72",
+   "fields": {
+    "first_author": "Moreno-Moreno",
+    "title": "Proteolysis restricts localization of CID, the centromere-specific histone H3 variant of Drosophila, to centromeres",
+    "year": "2006"
+   },
+   "text": "72. Moreno-Moreno O, Torras-Llort M, Azorin F. Proteolysis restricts localization of CID, the centromere\u0002specific histone H3 variant of Drosophila, to centromeres. Nucleic Acids Res. 2006; 34(21):6247–55. Epub 20061107. https://doi.org/10.1093/nar/gkl902 PMID: 17090596; PubMed Central PMCID: PMC1693906.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      591.87,
+      566.26,
+      627.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r73",
+   "xml_id": "pgen.1011066.ref073",
+   "block": "b1",
+   "label": "73",
+   "fields": {
+    "first_author": "Dong",
+    "title": "Recent insights into mechanisms preventing ectopic centromere formation.",
+    "year": "2021"
+   },
+   "text": "73. Dong Q, Yang J, Gao J, Li F. Recent insights into mechanisms preventing ectopic centromere forma\u0002tion. Open Biol. 2021; 11(9):210189. Epub 20210908. https://doi.org/10.1098/rsob.210189 PMID: 34493071; PubMed Central PMCID: PMC8424319.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      633.37,
+      566.38,
+      659.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r74",
+   "xml_id": "pgen.1011066.ref074",
+   "block": "b1",
+   "label": "74",
+   "fields": {
+    "first_author": "Nagpal",
+    "title": "Dynamic changes in CCAN organization through CENP-C during cell-cycle progression",
+    "year": "2015"
+   },
+   "text": "74. Nagpal H, Hori T, Furukawa A, Sugase K, Osakabe A, Kurumizaka H, et al. Dynamic changes in CCAN organization through CENP-C during cell-cycle progression. Mol Biol Cell. 2015; 26(21):3768–76. Epub 2015/09/12. https://doi.org/10.1091/mbc.E15-07-0531 PMID: 26354420; PubMed Central PMCID: PMC4626062.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      200.52,
+      665.4,
+      574.84,
+      701.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r75",
+   "xml_id": "pgen.1011066.ref075",
+   "block": "b1",
+   "label": "75",
+   "fields": {
+    "first_author": "Watanabe",
+    "title": "Geometry and force behind kinetochore orientation: lessons from meiosis.",
+    "year": "2012"
+   },
+   "text": "75. Watanabe Y. Geometry and force behind kinetochore orientation: lessons from meiosis. Nat Rev Mol Cell Biol. 2012; 13(6):370–82. https://doi.org/10.1038/nrm3349 PMID: 22588367.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      77.39,
+      566.18,
+      94.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r76",
+   "xml_id": "pgen.1011066.ref076",
+   "block": "b1",
+   "label": "76",
+   "fields": {
+    "first_author": "Nasmyth",
+    "title": "A meiotic mystery: How sister kinetochores avoid being pulled in opposite directions during the first division",
+    "year": "2015"
+   },
+   "text": "76. Nasmyth K. A meiotic mystery: How sister kinetochores avoid being pulled in opposite directions during the first division. Bioessays. 2015; 37(6):657–65. https://doi.org/10.1002/bies.201500006 PMID: 25874377.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      100.03,
+      573.78,
+      126.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r77",
+   "xml_id": "pgen.1011066.ref077",
+   "block": "b1",
+   "label": "77",
+   "fields": {
+    "first_author": "Watanabe",
+    "title": "Mobility of kinetochore proteins measured by FRAP analysis in living cells",
+    "year": "2022"
+   },
+   "text": "77. Watanabe R, Hirano Y, Hara M, Hiraoka Y, Fukagawa T. Mobility of kinetochore proteins measured by FRAP analysis in living cells. Chromosome Res. 2022; 30(1):43–57. Epub 2022/01/09. https://doi.org/ 10.1007/s10577-021-09678-x PMID: 34997387; PubMed Central PMCID: PMC8942963.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      131.94,
+      571.05,
+      158.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r78",
+   "xml_id": "pgen.1011066.ref078",
+   "block": "b1",
+   "label": "78",
+   "fields": {
+    "first_author": "Defachelles",
+    "title": "RZZ and Mad1 dynamics in Drosophila mitosis",
+    "year": "2015"
+   },
+   "text": "78. Defachelles L, Raich N, Terracol R, Baudin X, Williams B, Goldberg M, et al. RZZ and Mad1 dynamics in Drosophila mitosis. Chromosome Res. 2015; 23(2):333–42. Epub 20150314. https://doi.org/10.1007/ s10577-015-9472-x PMID: 25772408; PubMed Central PMCID: PMC4469085.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      163.9,
+      575.7,
+      190.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r79",
+   "xml_id": "pgen.1011066.ref079",
+   "block": "b1",
+   "label": "79",
+   "fields": {
+    "first_author": "Bodor",
+    "title": "Assembly in G1 phase and long-term stability are unique intrinsic features of CENP-A nucleosomes",
+    "year": "2013"
+   },
+   "text": "79. Bodor DL, Valente LP, Mata JF, Black BE, Jansen LE. Assembly in G1 phase and long-term stability are unique intrinsic features of CENP-A nucleosomes. Mol Biol Cell. 2013; 24(7):923–32. https://doi. org/10.1091/mbc.E13-01-0034 PMID: 23363600; PubMed Central PMCID: PMC3608502.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      195.87,
+      563.8,
+      222.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r80",
+   "xml_id": "pgen.1011066.ref080",
+   "block": "b1",
+   "label": "80",
+   "fields": {
+    "first_author": "Das",
+    "title": "Epigenetic, genetic and maternal effects enable stable centromere inheritance",
+    "year": "2022"
+   },
+   "text": "80. Das A, Iwata-Otsubo A, Destouni A, Dawicki-McKenna JM, Boese KG, Black BE, et al. Epigenetic, genetic and maternal effects enable stable centromere inheritance. Nat Cell Biol. 2022; 24(5):748–56. Epub 2022/05/10. https://doi.org/10.1038/s41556-022-00897-w PMID: 35534577; PubMed Central PMCID: PMC9107508.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      227.9,
+      569.25,
+      263.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r81",
+   "xml_id": "pgen.1011066.ref081",
+   "block": "b1",
+   "label": "81",
+   "fields": {
+    "first_author": "Heeger",
+    "title": "Genetic interactions of separase regulatory subunits reveal the diverged Drosophila Cenp-C homolog",
+    "year": "2005"
+   },
+   "text": "81. Heeger S, Leismann O, Schittenhelm R, Schraidt O, Heidmann S, Lehner CF. Genetic interactions of separase regulatory subunits reveal the diverged Drosophila Cenp-C homolog. Genes Dev. 2005; 19 (17):2041–53. https://doi.org/10.1101/gad.347805 PMID: 16140985.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      269.4,
+      566.8,
+      296.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r82",
+   "xml_id": "pgen.1011066.ref082",
+   "block": "b1",
+   "label": "82",
+   "fields": {
+    "first_author": "Głuszek",
+    "title": "The microtubule catastrophe promoter Sentin delays stable kinetochore-microtubule attachment in oocytes",
+    "year": "2015"
+   },
+   "text": "82. Głuszek AA, Cullen CF, Li W, Battaglia RA, Radford SJ, Costa MF, et al. The microtubule catastrophe promoter Sentin delays stable kinetochore-microtubule attachment in oocytes. J Cell Biol. 2015; 211 (6):1113–20. https://doi.org/10.1083/jcb.201507006 PMID: 26668329; PubMed Central PMCID: PMC4687879.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      301.38,
+      569.24,
+      337.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r83",
+   "xml_id": "pgen.1011066.ref083",
+   "block": "b1",
+   "label": "83",
+   "fields": {
+    "first_author": "McKim",
+    "title": "Cytological analysis of meiosis in fixed Drosophila ovaries",
+    "year": "2009"
+   },
+   "text": "83. McKim KS, Joyce EF, Jang JK. Cytological analysis of meiosis in fixed Drosophila ovaries. Methods in molecular biology (Clifton, NJ. 2009; 558:197–216. https://doi.org/10.1007/978-1-60761-103-5_12 PMID: 19685326.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      342.88,
+      570.04,
+      369.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r84",
+   "xml_id": "pgen.1011066.ref084",
+   "block": "b1",
+   "label": "84",
+   "fields": {
+    "first_author": "Radford",
+    "title": "Techniques for Imaging Prometaphase and Metaphase of Meiosis I in Fixed Drosophila Oocytes",
+    "year": "2016"
+   },
+   "text": "84. Radford SJ, McKim KS. Techniques for Imaging Prometaphase and Metaphase of Meiosis I in Fixed Drosophila Oocytes. Journal of visualized experiments: JoVE. 2016; 116(116):e54666. https://doi.org/ 10.3791/54666 PMID: 27842371.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      374.91,
+      570.49,
+      401.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r85",
+   "xml_id": "pgen.1011066.ref085",
+   "block": "b1",
+   "label": "85",
+   "fields": {
+    "first_author": "Gilliland",
+    "title": "Congression of achiasmate chromosomes to the metaphase plate in Drosophila melanogaster oocytes",
+    "year": "2009"
+   },
+   "text": "85. Gilliland WD, Hughes SF, Vietti DR, Hawley RS. Congression of achiasmate chromosomes to the meta\u0002phase plate in Drosophila melanogaster oocytes. Dev Biol. 2009; 325(1):122–8. https://doi.org/10. 1016/j.ydbio.2008.10.003 PMID: 18977343.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      406.88,
+      576.06,
+      433.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r86",
+   "xml_id": "pgen.1011066.ref086",
+   "block": "b1",
+   "label": "86",
+   "fields": {
+    "first_author": "Schittenhelm",
+    "title": "Intrakinetochore localization and essential functional domains of Drosophila Spc105",
+    "year": "2009"
+   },
+   "text": "86. Schittenhelm RB, Chaleckis R, Lehner CF. Intrakinetochore localization and essential functional domains of Drosophila Spc105. EMBO J. 2009; 28(16):2374–86. https://doi.org/10.1038/emboj.2009. 188 PMID: 19590494; PubMed Central PMCID: PMC2735171.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      438.86,
+      568.73,
+      465.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r87",
+   "xml_id": "pgen.1011066.ref087",
+   "block": "b1",
+   "label": "87",
+   "fields": {
+    "first_author": "Page",
+    "title": "c(3)G encodes a Drosophila synaptonemal complex protein.",
+    "year": "2001"
+   },
+   "text": "87. Page SL, Hawley RS. c(3)G encodes a Drosophila synaptonemal complex protein. Genes Dev. 2001; 15(23):3130–43. https://doi.org/10.1101/gad.935001 PMID: 11731477.",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      470.89,
+      568.42,
+      488.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r88",
+   "xml_id": "pgen.1011066.ref088",
+   "block": "b1",
+   "label": "88",
+   "fields": {
+    "first_author": "Lantz",
+    "title": "The Drosophila ORB RNA-binding protein is required for the formation of the egg chamber and establishment of polarity",
+    "year": "1994"
+   },
+   "text": "88. Lantz V, Chang JS, Horabin JI, Bopp D, Schedl P. The Drosophila ORB RNA-binding protein is required for the formation of the egg chamber and establishment of polarity. Genes & Dev. 1994; 8:598–613. https://doi.org/10.1101/gad.8.5.598 PMID: 7523244",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      200.52,
+      493.4,
+      575.73,
+      520.03
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       481.08,
+       285.79,
+       485.87,
+       294.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      477.69,
+      285.79,
+      485.87,
+      294.79
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       488.08,
+       285.79,
+       492.87,
+       294.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      488.08,
+      285.79,
+      492.87,
+      294.79
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3–5]",
+   "core": {
+    "text": "3–5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       414.92,
+       402.8,
+       429.62,
+       411.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      411.53,
+      402.8,
+      433.01,
+      411.8
+     ]
+    }
+   ],
+   "targets": [
+    "r3",
+    "r4",
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       307.72,
+       428.82,
+       312.51,
+       437.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      304.33,
+      428.82,
+      315.9,
+      437.82
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       203.4,
+       454.79,
+       208.19,
+       463.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      454.79,
+      211.58,
+      463.79
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       447.41,
+       480.81,
+       452.2,
+       489.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      444.02,
+      480.81,
+      455.59,
+      489.81
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       390.49,
+       545.78,
+       395.28,
+       554.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      387.1,
+      545.78,
+      395.28,
+      554.78
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "8–11",
+   "core": {
+    "text": "8–11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       397.49,
+       545.78,
+       416.94,
+       554.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      397.49,
+      545.78,
+      416.94,
+      554.78
+     ]
+    }
+   ],
+   "targets": [
+    "r8",
+    "r9",
+    "r10",
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[11–17]",
+   "core": {
+    "text": "11–17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       424.56,
+       584.79,
+       448.76,
+       593.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      421.17,
+      584.79,
+      452.15,
+      593.79
+     ]
+    }
+   ],
+   "targets": [
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[18–21]",
+   "core": {
+    "text": "18–21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       277.9,
+       610.81,
+       302.1,
+       619.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      274.51,
+      610.81,
+      305.49,
+      619.81
+     ]
+    }
+   ],
+   "targets": [
+    "r18",
+    "r19",
+    "r20",
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "[11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       252.84,
+       636.77,
+       262.38,
+       645.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      249.45,
+      636.77,
+      262.38,
+      645.77
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       264.59,
+       636.77,
+       274.13,
+       645.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      264.59,
+      636.77,
+      274.13,
+      645.77
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       276.34,
+       636.77,
+       285.88,
+       645.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      276.34,
+      636.77,
+      285.88,
+      645.77
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       288.09,
+       636.77,
+       297.63,
+       645.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      288.09,
+      636.77,
+      297.63,
+      645.77
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "[19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       285.15,
+       662.79,
+       294.69,
+       671.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      281.76,
+      662.79,
+      294.69,
+      671.79
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       296.9,
+       662.79,
+       306.44,
+       671.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      296.9,
+      662.79,
+      306.44,
+      671.79
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       381.87,
+       688.82,
+       386.66,
+       697.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      378.48,
+      688.82,
+      386.66,
+      697.82
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       388.87,
+       688.82,
+       398.41,
+       697.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      388.87,
+      688.82,
+      398.41,
+      697.82
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[8",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       462.54,
+       77.39,
+       467.33,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      459.15,
+      77.39,
+      467.33,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "24–26",
+   "core": {
+    "text": "24–26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       469.54,
+       77.39,
+       493.74,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      469.54,
+      77.39,
+      493.74,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r24",
+    "r25",
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       331.98,
+       103.41,
+       341.52,
+       112.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      328.59,
+      103.41,
+      344.91,
+      112.41
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       374.95,
+       116.39,
+       384.49,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      371.56,
+      116.39,
+      384.49,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       386.7,
+       116.39,
+       396.24,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      386.7,
+      116.39,
+      396.24,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       398.45,
+       116.39,
+       407.99,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      398.45,
+      116.39,
+      407.99,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "[30–32]",
+   "core": {
+    "text": "30–32",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       398.88,
+       142.41,
+       423.08,
+       151.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      395.49,
+      142.41,
+      426.47,
+      151.41
+     ]
+    }
+   ],
+   "targets": [
+    "r30",
+    "r31",
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[33–35]",
+   "core": {
+    "text": "33–35",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       494.74,
+       142.41,
+       518.95,
+       151.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      491.36,
+      142.41,
+      522.34,
+      151.41
+     ]
+    }
+   ],
+   "targets": [
+    "r33",
+    "r34",
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[36]",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       219.73,
+       194.4,
+       229.27,
+       203.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      216.34,
+      194.4,
+      232.66,
+      203.4
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "[37]",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       203.4,
+       207.38,
+       212.94,
+       216.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      207.38,
+      216.33,
+      216.38
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[34",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       321.32,
+       207.38,
+       330.86,
+       216.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      317.93,
+      207.38,
+      330.86,
+      216.38
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       333.07,
+       207.38,
+       342.61,
+       216.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      333.07,
+      207.38,
+      342.61,
+      216.38
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[31",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       397.52,
+       220.42,
+       407.06,
+       229.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      394.13,
+      220.42,
+      407.06,
+      229.42
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       409.27,
+       220.42,
+       418.81,
+       229.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      409.27,
+      220.42,
+      418.81,
+      229.42
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "38",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       421.02,
+       220.42,
+       430.56,
+       229.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      421.02,
+      220.42,
+      430.56,
+      229.42
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "[39]",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       203.4,
+       272.41,
+       212.94,
+       281.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      272.41,
+      216.33,
+      281.41
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[40",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       299.38,
+       285.39,
+       308.92,
+       294.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      295.99,
+      285.39,
+      308.92,
+      294.39
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "41",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       311.13,
+       285.39,
+       320.67,
+       294.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      311.13,
+      285.39,
+      320.67,
+      294.39
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "[39",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       394.8,
+       298.37,
+       404.34,
+       307.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      391.41,
+      298.37,
+      404.34,
+      307.37
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "42",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       406.55,
+       298.37,
+       416.09,
+       307.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      406.55,
+      298.37,
+      416.09,
+      307.37
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "[43]",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       310.32,
+       311.41,
+       319.86,
+       320.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      306.93,
+      311.41,
+      323.25,
+      320.41
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[39]",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       499.68,
+       363.4,
+       509.22,
+       372.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      496.29,
+      363.4,
+      512.61,
+      372.4
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "[44",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       255.27,
+       597.82,
+       264.81,
+       606.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      251.88,
+      597.82,
+      264.81,
+      606.82
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "45",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       267.02,
+       597.82,
+       276.56,
+       606.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      267.02,
+      597.82,
+      276.56,
+      606.82
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "[44",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       205.15,
+       502.04,
+       212.78,
+       509.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      202.45,
+      502.04,
+      212.78,
+      509.24
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c44",
+   "text": "45",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       214.53,
+       502.04,
+       222.15,
+       509.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      214.53,
+      502.04,
+      222.15,
+      509.24
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c45",
+   "text": "[47]",
+   "core": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       521.67,
+       530.55,
+       529.29,
+       537.75
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      518.96,
+      530.55,
+      532.0,
+      537.75
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c46",
+   "text": "[46]",
+   "core": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       412.26,
+       616.93,
+       421.8,
+       625.93
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      408.87,
+      616.93,
+      425.19,
+      625.93
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "[47",
+   "core": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       444.06,
+       220.42,
+       453.6,
+       229.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      440.67,
+      220.42,
+      453.6,
+      229.42
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "48",
+   "core": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       455.81,
+       220.42,
+       465.35,
+       229.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      455.81,
+      220.42,
+      465.35,
+      229.42
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "[49",
+   "core": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       439.36,
+       584.79,
+       448.9,
+       593.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      435.97,
+      584.79,
+      448.9,
+      593.79
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "50",
+   "core": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       451.11,
+       584.79,
+       460.65,
+       593.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      451.11,
+      584.79,
+      460.65,
+      593.79
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "[30",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       502.68,
+       366.24,
+       512.22,
+       375.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      499.29,
+      366.24,
+      512.22,
+      375.24
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "33–35",
+   "core": {
+    "text": "33–35",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       514.43,
+       366.24,
+       538.63,
+       375.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      514.43,
+      366.24,
+      538.63,
+      375.24
+     ]
+    }
+   ],
+   "targets": [
+    "r33",
+    "r34",
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "51",
+   "core": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       540.84,
+       366.24,
+       550.38,
+       375.24
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      540.84,
+      366.24,
+      550.38,
+      375.24
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "[52]",
+   "core": {
+    "text": "52",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       310.27,
+       496.29,
+       319.81,
+       505.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.88,
+      496.29,
+      323.2,
+      505.29
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "[53]",
+   "core": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       508.58,
+       509.27,
+       518.12,
+       518.27
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      505.19,
+      509.27,
+      521.51,
+      518.27
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "[54",
+   "core": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       289.12,
+       587.28,
+       298.66,
+       596.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      285.73,
+      587.28,
+      298.66,
+      596.28
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "55",
+   "core": {
+    "text": "55",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       300.87,
+       587.28,
+       310.41,
+       596.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      300.87,
+      587.28,
+      310.41,
+      596.28
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "[56",
+   "core": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       545.65,
+       600.26,
+       555.19,
+       609.26
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      542.26,
+      600.26,
+      555.19,
+      609.26
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "57",
+   "core": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       557.4,
+       600.26,
+       566.94,
+       609.26
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      557.4,
+      600.26,
+      566.94,
+      609.26
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "[58]",
+   "core": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       235.55,
+       599.19,
+       245.09,
+       608.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      232.16,
+      599.19,
+      248.48,
+      608.19
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "[59]",
+   "core": {
+    "text": "59",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       284.81,
+       246.39,
+       294.35,
+       255.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      281.42,
+      246.39,
+      297.74,
+      255.39
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "[60]",
+   "core": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       500.92,
+       272.41,
+       510.46,
+       281.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      497.53,
+      272.41,
+      513.85,
+      281.41
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "[61–63]",
+   "core": {
+    "text": "61–63",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       475.92,
+       389.42,
+       499.88,
+       398.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      472.59,
+      389.42,
+      503.21,
+      398.42
+     ]
+    }
+   ],
+   "targets": [
+    "r61",
+    "r62",
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "[64]",
+   "core": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       340.31,
+       662.79,
+       349.85,
+       671.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      336.92,
+      662.79,
+      353.24,
+      671.79
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "[58]",
+   "core": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       402.4,
+       701.8,
+       411.94,
+       710.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      399.01,
+      701.8,
+      415.33,
+      710.8
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "[19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       203.4,
+       506.78,
+       212.94,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.01,
+      506.78,
+      212.94,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       215.15,
+       506.78,
+       224.69,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      215.15,
+      506.78,
+      224.69,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "[10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       502.23,
+       649.81,
+       511.77,
+       658.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      498.84,
+      649.81,
+      511.77,
+      658.81
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       513.98,
+       649.81,
+       523.52,
+       658.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      513.98,
+      649.81,
+      523.52,
+      658.81
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       277.44,
+       662.8,
+       286.98,
+       671.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      274.05,
+      662.8,
+      290.37,
+      671.8
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "[65]",
+   "core": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       387.77,
+       675.78,
+       397.31,
+       684.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      384.38,
+      675.78,
+      400.7,
+      684.78
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "[66",
+   "core": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       203.41,
+       285.39,
+       212.95,
+       294.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.02,
+      285.39,
+      212.95,
+      294.39
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "67",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       215.16,
+       285.39,
+       224.7,
+       294.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      215.16,
+      285.39,
+      224.7,
+      294.39
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "[68]",
+   "core": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       463.68,
+       402.4,
+       473.22,
+       411.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      460.29,
+      402.4,
+      476.61,
+      411.4
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "[11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       414.41,
+       532.8,
+       423.95,
+       541.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      411.02,
+      532.8,
+      423.95,
+      541.8
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       426.16,
+       532.8,
+       435.7,
+       541.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      426.16,
+      532.8,
+      435.7,
+      541.8
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       437.91,
+       532.8,
+       447.45,
+       541.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      437.91,
+      532.8,
+      447.45,
+      541.8
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       449.66,
+       532.8,
+       459.2,
+       541.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      449.66,
+      532.8,
+      459.2,
+      541.8
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       487.77,
+       636.77,
+       492.56,
+       645.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      484.38,
+      636.77,
+      492.56,
+      645.77
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       494.77,
+       636.77,
+       504.31,
+       645.77
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      494.77,
+      636.77,
+      504.31,
+      645.77
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "[28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       344.17,
+       649.81,
+       353.71,
+       658.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      340.78,
+      649.81,
+      353.71,
+      658.81
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       355.92,
+       649.81,
+       365.46,
+       658.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      355.92,
+      649.81,
+      365.46,
+      658.81
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       545.88,
+       681.47,
+       553.5,
+       688.67
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      543.17,
+      681.47,
+      556.2,
+      688.67
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c84",
+   "text": "[39]",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       547.02,
+       662.79,
+       556.55,
+       671.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      543.62,
+      662.79,
+      559.94,
+      671.79
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "[24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       457.72,
+       688.82,
+       467.26,
+       697.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      454.33,
+      688.82,
+      467.26,
+      697.82
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       469.47,
+       688.82,
+       479.01,
+       697.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      469.47,
+      688.82,
+      479.01,
+      697.82
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       481.22,
+       688.82,
+       490.76,
+       697.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      481.22,
+      688.82,
+      490.76,
+      697.82
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "[41",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       429.32,
+       199.33,
+       438.86,
+       208.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      425.93,
+      199.33,
+      438.86,
+      208.33
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "56",
+   "core": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       441.07,
+       199.33,
+       450.61,
+       208.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      441.07,
+      199.33,
+      450.61,
+      208.33
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "[69]",
+   "core": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       540.44,
+       212.31,
+       549.98,
+       221.31
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      537.05,
+      212.31,
+      553.37,
+      221.31
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "[70]",
+   "core": {
+    "text": "70",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       410.73,
+       264.3,
+       420.27,
+       273.3
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      407.34,
+      264.3,
+      423.66,
+      273.3
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "[71–73]",
+   "core": {
+    "text": "71–73",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       255.9,
+       316.29,
+       280.1,
+       325.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      252.51,
+      316.29,
+      283.49,
+      325.29
+     ]
+    }
+   ],
+   "targets": [
+    "r71",
+    "r72",
+    "r73"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "[19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       382.15,
+       129.37,
+       391.69,
+       138.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      378.76,
+      129.37,
+      391.69,
+      138.37
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c94",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       393.9,
+       129.37,
+       403.44,
+       138.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      393.9,
+      129.37,
+      403.44,
+      138.37
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c95",
+   "text": "35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       405.65,
+       129.37,
+       415.19,
+       138.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      405.65,
+      129.37,
+      415.19,
+      138.37
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c96",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       525.07,
+       142.41,
+       534.61,
+       151.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      521.68,
+      142.41,
+      538.0,
+      151.41
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c97",
+   "text": "[74]",
+   "core": {
+    "text": "74",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       290.88,
+       207.38,
+       300.42,
+       216.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      287.49,
+      207.38,
+      303.81,
+      216.38
+     ]
+    }
+   ],
+   "targets": [
+    "r74"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c98",
+   "text": "[65]",
+   "core": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       253.35,
+       220.42,
+       262.89,
+       229.42
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      249.96,
+      220.42,
+      266.28,
+      229.42
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c99",
+   "text": "[58]",
+   "core": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       540.61,
+       331.09,
+       550.15,
+       340.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      537.22,
+      331.09,
+      553.54,
+      340.09
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c100",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       246.15,
+       370.09,
+       255.69,
+       379.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      242.76,
+      370.09,
+      259.08,
+      379.09
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c101",
+   "text": "[56]",
+   "core": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       272.57,
+       396.11,
+       282.11,
+       405.11
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      269.18,
+      396.11,
+      285.5,
+      405.11
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c102",
+   "text": "[75",
+   "core": {
+    "text": "75",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       460.45,
+       409.09,
+       469.99,
+       418.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      457.06,
+      409.09,
+      469.99,
+      418.09
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c103",
+   "text": "76",
+   "core": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       472.2,
+       409.09,
+       481.74,
+       418.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      472.2,
+      409.09,
+      481.74,
+      418.09
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c104",
+   "text": "[22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       222.62,
+       506.78,
+       232.16,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      219.23,
+      506.78,
+      232.16,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c105",
+   "text": "34",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       234.37,
+       506.78,
+       243.91,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      234.37,
+      506.78,
+      243.91,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c106",
+   "text": "35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       246.12,
+       506.78,
+       255.66,
+       515.78
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      246.12,
+      506.78,
+      255.66,
+      515.78
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c107",
+   "text": "[43",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       371.95,
+       558.82,
+       381.49,
+       567.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      368.56,
+      558.82,
+      381.49,
+      567.82
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c108",
+   "text": "77",
+   "core": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       383.7,
+       558.82,
+       393.24,
+       567.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      383.7,
+      558.82,
+      393.24,
+      567.82
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c109",
+   "text": "[78]",
+   "core": {
+    "text": "78",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       441.79,
+       571.8,
+       451.33,
+       580.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      438.4,
+      571.8,
+      454.72,
+      580.8
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c110",
+   "text": "[33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       525.76,
+       649.81,
+       535.3,
+       658.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      522.37,
+      649.81,
+      535.3,
+      658.81
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c111",
+   "text": "38",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       537.51,
+       649.81,
+       547.05,
+       658.81
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      537.51,
+      649.81,
+      547.05,
+      658.81
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c112",
+   "text": "[58]",
+   "core": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       493.84,
+       662.8,
+       503.38,
+       671.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      490.45,
+      662.8,
+      506.77,
+      671.8
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c113",
+   "text": "[68]",
+   "core": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       368.26,
+       77.39,
+       377.8,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      364.87,
+      77.39,
+      381.19,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c114",
+   "text": "[66",
+   "core": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       228.23,
+       116.39,
+       237.77,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      224.84,
+      116.39,
+      237.77,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c115",
+   "text": "67",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       239.98,
+       116.39,
+       249.52,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      239.98,
+      116.39,
+      249.52,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c116",
+   "text": "[79",
+   "core": {
+    "text": "79",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       343.09,
+       159.59,
+       352.63,
+       168.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      339.7,
+      159.59,
+      352.63,
+      168.59
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c117",
+   "text": "80",
+   "core": {
+    "text": "80",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       354.84,
+       159.59,
+       364.38,
+       168.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      354.84,
+      159.59,
+      364.38,
+      168.59
+     ]
+    }
+   ],
+   "targets": [
+    "r80"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c118",
+   "text": "[39]",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       203.4,
+       211.58,
+       212.94,
+       220.58
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      200.01,
+      211.58,
+      216.33,
+      220.58
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c119",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       389.18,
+       454.79,
+       393.97,
+       463.79
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      385.79,
+      454.79,
+      397.36,
+      463.79
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c120",
+   "text": "[58]",
+   "core": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       453.79,
+       688.82,
+       463.19,
+       697.82
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      450.54,
+      688.82,
+      466.44,
+      697.82
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c121",
+   "text": "[81]",
+   "core": {
+    "text": "81",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       203.26,
+       103.41,
+       212.66,
+       112.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.01,
+      103.41,
+      215.91,
+      112.41
+     ]
+    }
+   ],
+   "targets": [
+    "r81"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c122",
+   "text": "[81]",
+   "core": {
+    "text": "81",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       226.56,
+       116.39,
+       235.96,
+       125.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      223.31,
+      116.39,
+      239.21,
+      125.39
+     ]
+    }
+   ],
+   "targets": [
+    "r81"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c123",
+   "text": "[82]",
+   "core": {
+    "text": "82",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       492.65,
+       239.98,
+       502.19,
+       248.98
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      489.26,
+      239.98,
+      505.58,
+      248.98
+     ]
+    }
+   ],
+   "targets": [
+    "r82"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c124",
+   "text": "[83]",
+   "core": {
+    "text": "83",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       203.4,
+       617.22,
+       212.94,
+       626.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.01,
+      617.22,
+      216.33,
+      626.22
+     ]
+    }
+   ],
+   "targets": [
+    "r83"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c125",
+   "text": "[84]",
+   "core": {
+    "text": "84",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       379.6,
+       701.8,
+       389.14,
+       710.8
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      376.21,
+      701.8,
+      392.53,
+      710.8
+     ]
+    }
+   ],
+   "targets": [
+    "r84"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c126",
+   "text": "[85]",
+   "core": {
+    "text": "85",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       310.04,
+       77.39,
+       319.58,
+       86.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      306.65,
+      77.39,
+      322.97,
+      86.39
+     ]
+    }
+   ],
+   "targets": [
+    "r85"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c127",
+   "text": "[86]",
+   "core": {
+    "text": "86",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       375.69,
+       344.12,
+       385.23,
+       353.12
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      372.3,
+      344.12,
+      388.62,
+      353.12
+     ]
+    }
+   ],
+   "targets": [
+    "r86"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c128",
+   "text": "[87]",
+   "core": {
+    "text": "87",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       382.78,
+       357.11,
+       392.32,
+       366.11
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      379.39,
+      357.11,
+      395.71,
+      366.11
+     ]
+    }
+   ],
+   "targets": [
+    "r87"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c129",
+   "text": "[88]",
+   "core": {
+    "text": "88",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       287.19,
+       370.09,
+       296.73,
+       379.09
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      283.8,
+      370.09,
+      300.12,
+      379.09
+     ]
+    }
+   ],
+   "targets": [
+    "r88"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 254.3,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      254.3,
+      269.76,
+      265.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 2,
+   "y": 483.34,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      483.34,
+      243.0,
+      494.14
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "CENP-C loads onto centromeres during prophase I",
+   "level": 2,
+   "page": 2,
+   "y": 501.37,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      501.37,
+      455.15,
+      512.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Centromeric CENP-C exchanges during prophase I",
+   "level": 2,
+   "page": 5,
+   "y": 77.31,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      200.01,
+      77.31,
+      455.26,
+      88.85
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "CENP-C regulates centromere clustering, recombination, and Mis12 loading in early prophase I",
+   "level": 2,
+   "page": 5,
+   "y": 474.38,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      200.01,
+      474.38,
+      540.64,
+      499.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Prophase CENP-C plays a critical role in maintenance of centromeres and kinetochores",
+   "level": 2,
+   "page": 9,
+   "y": 643.39,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      200.01,
+      643.39,
+      567.69,
+      668.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Rescue of the CENP-C phenotype by late prophase expression of a wild-type allele",
+   "level": 2,
+   "page": 10,
+   "y": 422.34,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      200.01,
+      422.34,
+      556.22,
+      447.9
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Regulation of CENP-C loading and centromere integrity",
+   "level": 2,
+   "page": 13,
+   "y": 449.38,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.01,
+      449.38,
+      481.43,
+      460.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 14,
+   "y": 483.28,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.01,
+      483.28,
+      263.62,
+      494.14
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Prophase dynamics of centromere proteins in oocytes",
+   "level": 2,
+   "page": 14,
+   "y": 501.37,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      200.01,
+      501.37,
+      466.58,
+      512.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Early prophase function: centromere clustering and cohesion",
+   "level": 2,
+   "page": 17,
+   "y": 273.63,
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      200.01,
+      273.63,
+      504.0,
+      285.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Late prophase function: kinetochore assembly",
+   "level": 2,
+   "page": 17,
+   "y": 449.38,
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      200.01,
+      449.38,
+      429.0,
+      460.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Implications of the CENP-C prophase I pool",
+   "level": 2,
+   "page": 18,
+   "y": 141.14,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      200.01,
+      141.14,
+      421.64,
+      152.52
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Materials and methods",
+   "level": 1,
+   "page": 18,
+   "y": 340.3,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      200.01,
+      340.3,
+      327.69,
+      351.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Drosophila strains and genetics",
+   "level": 2,
+   "page": 18,
+   "y": 358.25,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      200.01,
+      358.25,
+      355.5,
+      370.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "HA- and GFP-tagged transgenes",
+   "level": 2,
+   "page": 19,
+   "y": 143.58,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.01,
+      143.58,
+      361.63,
+      155.12
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Fertility trials, nondisjunction, and crossover assays",
+   "level": 2,
+   "page": 19,
+   "y": 267.17,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.01,
+      267.17,
+      458.54,
+      278.73
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Cytology and immunofluorescence of early prophase oocytes",
+   "level": 2,
+   "page": 19,
+   "y": 533.74,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.01,
+      533.74,
+      502.47,
+      545.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Cytology and immunofluorescence of metaphase I oocytes",
+   "level": 2,
+   "page": 19,
+   "y": 670.37,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      200.01,
+      670.37,
+      489.71,
+      681.93
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Antibodies",
+   "level": 2,
+   "page": 20,
+   "y": 286.67,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      200.01,
+      286.67,
+      255.1,
+      297.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Quantification and statistical analysis",
+   "level": 2,
+   "page": 20,
+   "y": 462.37,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      200.01,
+      462.37,
+      388.08,
+      473.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Supporting information",
+   "level": 1,
+   "page": 21,
+   "y": 217.13,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      200.01,
+      217.13,
+      332.13,
+      228.56
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 22,
+   "y": 635.76,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      200.01,
+      635.76,
+      264.0,
+      646.64
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

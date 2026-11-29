@@ -1,0 +1,5508 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10734129",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  },
+  {
+   "w": 595.28,
+   "h": 793.7
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "partial",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 0.9714,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "7068cbda61fec9bb8458507b9794981c47378580c9a57cdfc20ca63af5f977f2",
+   "pdf": "fa9181ad3296617ee17539bd0fa682ef28367c268dda6e715cccaf4ae60965b2"
+  }
+ },
+ "metadata": {
+  "title": "Empowering community health professionals for effective air pollution information communication",
+  "authors": [
+   "Tricia Tan",
+   "Cornelia Junghans",
+   "Diana Varaden"
+  ],
+  "doi": "10.1186/s12889-023-17462-1",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "BMC Public Health"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      615.51,
+      538.13,
+      732.39
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      82.61,
+      538.61,
+      730.5
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {},
+   "text": "1. Global Burden of Disease Collaborative Network. Global Burden of Disease Study 2019 (GBD 2019). Seattle, United States: Institute for Health Metrics and Evaluation (IHME)., 2020. [Online] [cited November 24, 2023]. Available from https://www.healthdata.org/research-analysis/gbd.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      615.51,
+      538.13,
+      651.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {},
+   "text": "2. Public Health England. Health matters: air pollution https://www. gov.uk/government/publications/health-matters-air-pollution/ health-matters-air-pollution.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      651.51,
+      503.16,
+      678.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {},
+   "text": "3. World Health Organisation. New WHO Global Air Quality Guidelines aim to save millions of lives from air pollution. [Online] [cited June 19, 2023]. Avail\u0002able from: https://www.who.int/news/item/22-09-2021-new-who-global-air\u0002quality-guidelines-aim-to-save-millions-of-lives-from-air-pollution.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      678.51,
+      536.94,
+      714.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {},
+   "text": "4. Public Health England. Review of interventions to improve out\u0002door air quality and public health. 2019 [cited May 6, 2022]; Available from: https://www.gov.uk/government/publications/ improving-outdoor-air-quality-and-health-review-of-interventions.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      714.51,
+      498.08,
+      732.39
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      71.69,
+      82.61,
+      260.12,
+      100.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Riley",
+    "title": "How do we effectively communicate air pollution to change public attitudes and behaviours? A review",
+    "year": "2021"
+   },
+   "text": "5. Riley R, de Preux L, Capella P, et al. How do we effectively communicate air pollution to change public attitudes and behaviours? A review. Sustain Sci. 2021;16:2027–47. https://doi.org/10.1007/s11625-021-01038-2.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      100.61,
+      282.22,
+      127.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Laumbach",
+    "title": "Personal interventions to reduce exposure to Outdoor Air Pollution",
+    "year": "2022"
+   },
+   "text": "6. Laumbach R, Cromar K. Personal interventions to reduce exposure to Outdoor Air Pollution. Annu Rev Public Health. 2022. https://doi.org/10.1146/ annurev-publhealth-052120-103607.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      127.61,
+      289.4,
+      154.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Kelly",
+    "title": "Air pollution and public health: emerging hazards and improved understanding of risk",
+    "year": "2015"
+   },
+   "text": "7. Kelly FJ, Fussell JC. Air pollution and public health: emerging hazards and improved understanding of risk. Environ Geochem Health. 2015;37:631–49. https://doi.org/10.1007/s10653-015-9720-1.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      154.61,
+      283.42,
+      181.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Laumbach",
+    "title": "What can individuals do to reduce personal health risks from air pollution?",
+    "year": "2015"
+   },
+   "text": "8. Laumbach R, Meng Q, Kipen H. What can individuals do to reduce personal health risks from air pollution? J Thorac Dis. 2015;7(1):96–107. https://doi. org/10.3978/j.issn.2072-1439.2014.12.21.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      181.61,
+      283.52,
+      208.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "D’Antoni",
+    "title": "Psychosocial and demographic predictors of adherence and non-adherence to health advice accompanying air quality warning systems: a systematic review",
+    "year": "2017"
+   },
+   "text": "9. D’Antoni D, Smith L, Auyeung V, Weinman J. Psychosocial and demographic predictors of adherence and non-adherence to health advice accompany\u0002ing air quality warning systems: a systematic review. Environ Health. 2017. https://doi.org/10.1186/s12940-017-0307-4.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      208.61,
+      284.64,
+      244.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "D’Antoni",
+    "title": "The effect of evidence and theory-based health advice accompanying smartphone air quality alerts on adherence to preventative recommendations during poor air quality days: a randomised controlled trial",
+    "year": "2019"
+   },
+   "text": "10. D’Antoni D, Auyeung V, Walton H, Fuller GW, Grieve A, Weinman J. The effect of evidence and theory-based health advice accompanying smartphone air quality alerts on adherence to preventative recommendations during poor air quality days: a randomised controlled trial. Environ Int. 2019. https://doi. org/10.1016/j.envint.2019.01.002.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      244.61,
+      285.54,
+      289.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {},
+   "text": "11. Briscoe C, Aboud F. (2012). Behaviour change communication targeting four health behaviours in developing countries: A review of change techniques. Social science & medicine (1982). 75. 612 – 21. https://doi.org/10.1016/j. socscimed.2012.03.016. PMID: 22541798.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      289.61,
+      286.57,
+      325.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "A conversation on the impacts and mitigation of air pollution",
+    "year": "2021",
+    "title": "Nat Commun"
+   },
+   "text": "12. A conversation on the impacts and mitigation of air pollution. Nat Commun. 2021;12(1):5821. https://doi.org/10.1038/s41467-021-25518-2.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      325.61,
+      287.56,
+      343.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {},
+   "text": "13. Department for Environment Food & Rural Affairs. Guide to UK Air Pollution Information Resources. 2014 [cited 2022 May 1]; Available from: www.gov.uk/ defra.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      343.61,
+      289.53,
+      370.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "label": "14.",
+   "fields": {},
+   "text": "14. Daily Air Quality Index. - Defra, UK [Internet]. [cited 2022 Jun 17]. Available from: https://uk-air.defra.gov.uk/air-pollution/daqi.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      370.61,
+      279.51,
+      388.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "label": "15.",
+   "fields": {},
+   "text": "15. London Air. London Air Quality Network Guide - What is Air Pollution [Internet]. [cited 2021 Nov 15]. Available from: https://www.londonair.org.uk/ LondonAir/guide/WhatIsPollution.aspx.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      388.61,
+      288.36,
+      415.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "label": "16.",
+   "fields": {},
+   "text": "16. Ramírez AS, Ramondt S, Van Bogart K, Perez-Zuniga R. Public Awareness of Air Pollution and Health threats: challenges and opportunities for Communica\u0002tion Strategies to Improve Environmental Health Literacy. J Health Communi\u0002cation. https://doi.org/10.1080/10810730.2019.1574320.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      415.61,
+      290.36,
+      451.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "label": "17.",
+   "fields": {},
+   "text": "17. Mclaren J, Williams ID. The impact of communicating information about air pollution events on public health. Sci Total Environ 2015 https://doi. org/10.1016/j.scitotenv.2015.07.149.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      451.61,
+      274.26,
+      478.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "label": "18.",
+   "fields": {},
+   "text": "18. Peinel G, Rose T. Dissemination of Air Quality Information: Lessons Learnt in European Field Trials. 2004 [cited May 1, 2022] http://enviroinfo.eu/sites/ default/files/pdfs/vol109/0118.pdf.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      478.61,
+      281.86,
+      505.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "label": "19.",
+   "fields": {},
+   "text": "19. World Health Organisation. WHO Strategic Communications Framework for Effective Commucications [Online] [cited June 19, 2023]. https://www.who. int/docs/default-source/documents/communicating-for-health/communica\u0002tion-framework.pdf.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      505.61,
+      290.36,
+      541.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Fitzpatrick-Lewis",
+    "title": "Communication about environmental health risks: a systematic review",
+    "year": "2010"
+   },
+   "text": "20. Fitzpatrick-Lewis D, Yost J, Ciliska D, et al. Communication about environmen\u0002tal health risks: a systematic review. Environ Health. 2010;9:67. https://doi. org/10.1186/1476-069X-9-67.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      541.61,
+      289.56,
+      568.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "label": "21.",
+   "fields": {},
+   "text": "21. Global Action Plan. Mobilising Health Professionals on Air Pollution.2021 [Online] [cited June 19, 2023]. https://www.globalactionplan.org.uk/files/ mobilising_health_professionals_insights_report_exec_summary.pdf.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      568.61,
+      277.6,
+      595.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "label": "22.",
+   "fields": {},
+   "text": "22. Global Action Plan. The Case for Clean Air How local authorities can lead the clean air revolution. [online] [cited May 13, 2022]; Available from: https:// www.globalactionplan.org.uk/files/15252_-_gap_report_-_the_case_for_ clean_air_final.pdf.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      595.61,
+      286.18,
+      631.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "label": "23.",
+   "fields": {},
+   "text": "23. Chief Medical Officer’s Annual. Report 2022 Air pollution [cited 2023 Jan 10]; Available from: file:///C:/Users/dvaraden/Desktop/chief-medical-officers\u0002annual-report-air-pollution-dec-2022.pdf.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      631.61,
+      286.57,
+      658.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "label": "24.",
+   "fields": {
+    "first_author": "Spence Laschinger",
+    "title": "Towards a comprehensive theory of nurse/patient empowerment: applying KanterÕs empowerment theory to patient care",
+    "year": "2010"
+   },
+   "text": "24. Spence Laschinger PD, HK, Gilbert SSM, Smith M S N LM, Leslie SNKB, Heather Spence Laschinger CK. Towards a comprehensive theory of nurse/patient empowerment: applying KanterÕs empowerment theory to patient care. J Nurs Adm Manag. 2010;18:4–DOI. https://doi. org/10.1111/j.1365-2834.2009.01046.x.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      658.61,
+      268.02,
+      703.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "label": "25.",
+   "fields": {},
+   "text": "25. Faulkner BS, C N RNJ, Laschinger H. The effects of structural and psychologi\u0002cal empowerment on perceived respect in acute care nurses. https://doi. org/10.1111/j.1365-2834.2007.00781.x.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      56.69,
+      703.61,
+      285.13,
+      730.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "label": "26.",
+   "fields": {
+    "first_author": "Laschinger",
+    "title": "Impact of structural and psychological empowerment on job strain in nursing work settings: Expanding Kanter’s model",
+    "year": "2001"
+   },
+   "text": "26. Laschinger HKS, Finegan J, Shamian J, Wilk P. Impact of structural and psychological empowerment on job strain in nursing work settings: Expanding Kanter’s model. J Nurs Adm. 2001;31(5):260–72. https://doi. org/10.1097/00005110-200105000-00006.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      82.61,
+      517.77,
+      118.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "label": "27.",
+   "fields": {},
+   "text": "27. Naccarella L, Butterworth I, Moore T. Transforming health professionals into population health change agents. J Public Health Res. 2016;5(643). https:// doi.org/10.4081/jphr.2016.643.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      118.61,
+      530.69,
+      145.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "label": "28.",
+   "fields": {
+    "first_author": "Ingram",
+    "title": "Women’s Health Leadership to Enhance Community Health Workers as Change agents",
+    "year": "2016"
+   },
+   "text": "28. Ingram M, Chang J, Kunz S, Piper R, de Zapien JG, Strawder K. Women’s Health Leadership to Enhance Community Health Workers as Change agents. Health Promot Pract. 2016;17(3):391–9. https://doi.org/10.1177/1524839916637047.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      145.61,
+      538.58,
+      172.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "label": "29.",
+   "fields": {},
+   "text": "29. Wiggins N, Kaan S, Rios-Campos T, Gaonkar R, Morgan ER, Robinson J. Prepar\u0002ing Community Health Workers for Their Role as Agents of Social Change: Experience of the Community Capacitation Center. Journal of Community Practice. 2013;21(3):186–202. [online] [cited May 13, 2022]; Available from: https://chwcentral.org/wp-content/uploads/2013/10/Wiggins-Kaan-et\u0002al_2013_Preparing-CHWs-for-their-role-as-agents-of-social-change.pdf.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      172.61,
+      536.98,
+      226.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "label": "30.",
+   "fields": {},
+   "text": "30. Barnes KE. The Utilization of Public Health Nurses as Agents of Behav\u0002ioral Change in the community. Public Health Nurses 1101; https://doi. org/10.2105/ajph.65.10.1099.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      226.61,
+      518.94,
+      253.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "CR31",
+   "block": "b1",
+   "label": "31.",
+   "fields": {
+    "first_author": "Kitzinger",
+    "title": "Qualitative research: introducing focus groups",
+    "year": "1995"
+   },
+   "text": "31. Kitzinger J. Qualitative research: introducing focus groups. BMJ. 1995;311(7000):299. https://doi.org/10.1136/bmj.311.7000.299.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      253.61,
+      497.25,
+      271.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "CR32",
+   "block": "b1",
+   "label": "32.",
+   "fields": {},
+   "text": "32. Community Health and Wellbeing Worker. : employer demand scoping - GOV.UK [Internet]. [cited 2022 Jul 14]. Avail\u0002able from: https://www.gov.uk/government/consultations/ community-health-and-wellbeing-worker-employer-demand-scoping.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      271.61,
+      519.7,
+      307.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "CR33",
+   "block": "b1",
+   "label": "33.",
+   "fields": {},
+   "text": "33. NHS - Social Prescribing Link Worker [Internet]. [cited 2022 Jul 29]. Available from: https://www.healthcareers.nhs.uk/explore-roles/wider\u0002healthcare-team/roles-wider-healthcare-team/clinical-support-staff/ social-prescribing-link-worker/social-prescribing-link-worker",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      307.61,
+      518.52,
+      343.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "CR34",
+   "block": "b1",
+   "label": "34.",
+   "fields": {},
+   "text": "34. Onwuegbuzie AJ, Dickinson WB, Leech NL, Zoran AG. A Qualitative Frame\u0002work for Collecting and Analyzing Data in Focus Group Research. 2009; https://doi.org/10.1177/16094069090080030.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      343.61,
+      529.1,
+      370.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "CR35",
+   "block": "b1",
+   "label": "35.",
+   "fields": {},
+   "text": "35. Vardoulakis S, Kettle R, Paul Cosford •, Lincoln P, Holgate S, Grigg J et al. Local action on outdoor air pollution to improve public health. International Journal of Public Health [Internet]. [cited 2022 May 17];63:2018. https://doi. org/10.1007/s00038-018-1104-8.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      370.61,
+      534.3,
+      406.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "CR36",
+   "block": "b1",
+   "label": "36.",
+   "fields": {},
+   "text": "36. National Institute for Health and Care Excellence. Behaviour change: general approaches. 2007 [cited 2022 May 17]; Available from: https://www.nice.org. uk/guidance/ph6.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      406.61,
+      534.58,
+      433.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "CR37",
+   "block": "b1",
+   "label": "37.",
+   "fields": {},
+   "text": "37. AIR QUALITY IN CITY OF LONDON: A GUIDE FOR PUBLIC HEALTH PROFES\u0002SIONALS. 2012 [cited 2022 May 13]; Available from: https://www.london.gov. uk/sites/default/files/col_air_quality_for_public_health_professionals.pdf.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      433.61,
+      535.79,
+      460.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "CR38",
+   "block": "b1",
+   "label": "38.",
+   "fields": {},
+   "text": "38. Clean Air Hub [Internet]. [cited 2022 Jun 17]. Available from: https://www. cleanairhub.org.uk/.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      460.61,
+      527.13,
+      478.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "CR39",
+   "block": "b1",
+   "label": "39.",
+   "fields": {},
+   "text": "39. WHO. Personal interventions and risk communication on air pollu\u0002tion [Internet]. 2020. 104 p. Available from: https://apps.who.int/iris/ handle/10665/333781.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      478.61,
+      510.84,
+      505.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "CR40",
+   "block": "b1",
+   "label": "40.",
+   "fields": {},
+   "text": "40. Oltra C, Sala R. Communicating the risks of urban air pollution to the public. A study of urban air pollution information services. Revista Internacional de Contaminacion Ambiental. 2015;31(4):361–75. [cited 2022 May 13]; Available from: https://www.redalyc.org/journal/370/37043336004/html/.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      505.61,
+      535.54,
+      541.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "CR41",
+   "block": "b1",
+   "label": "41.",
+   "fields": {
+    "first_author": "Bish",
+    "title": "Perceptions of structural empowerment: nurse leaders in rural health services",
+    "year": "2014"
+   },
+   "text": "41. Bish NMR, Kenny NMAR, Trobe Rural Health School L. Perceptions of structural empowerment: nurse leaders in rural health services. J Nurs Adm Manag. 2014;22:29–37. https://doi.org/10.1111/jonm.12029.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      541.61,
+      538.61,
+      568.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "CR42",
+   "block": "b1",
+   "label": "42.",
+   "fields": {},
+   "text": "42. Leung F-H, Ratnapalan M, Med S, Bs MB, Frcpc M. Spotlight on focus groups. Canadian Family Physician. 2009 Feb 55(2):218. [cited 2022 May 10]; Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2642503/.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      568.61,
+      536.77,
+      595.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "CR43",
+   "block": "b1",
+   "label": "43.",
+   "fields": {
+    "first_author": "Osun",
+    "title": "Gender differences in advice giving",
+    "year": "2021"
+   },
+   "text": "43. Osun E. Gender differences in advice giving. SSRN Electron J. 2021. https:// doi.org/10.2139/ssrn.3942905.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      595.61,
+      529.4,
+      613.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "CR44",
+   "block": "b1",
+   "label": "44.",
+   "fields": {},
+   "text": "44. Karoff MQ, Norton CL, Tucker AR, Gass MA, Foerster E, Behavioral Health\u0002care MA. Qualitative Gender Analysis of Women Field Guides’ Experiences in Outdoor Behavioral Healthcare: A Feminist Social Work Perspective. Affilia: Journal of Women and Social Work. 2019;34(1):48– https://doi. org/10.1177/0886109918790932.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      304.72,
+      613.61,
+      526.38,
+      658.5
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[1]",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       156.44,
+       170.69,
+       161.36,
+       185.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      153.24,
+      170.69,
+      164.55,
+      185.22
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "[2]",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       59.89,
+       230.69,
+       64.81,
+       245.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.69,
+      230.69,
+      68.0,
+      245.22
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "[3]",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       81.15,
+       266.69,
+       86.07,
+       281.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      77.96,
+      266.69,
+      89.27,
+      281.22
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       98.43,
+       350.69,
+       103.35,
+       365.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      95.24,
+      350.69,
+      106.54,
+      365.22
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       106.89,
+       422.69,
+       111.81,
+       437.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      103.69,
+      422.69,
+      111.81,
+      437.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "6",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       116.34,
+       422.69,
+       121.26,
+       437.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      116.34,
+      422.69,
+      121.26,
+      437.22
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       202.82,
+       470.69,
+       207.74,
+       485.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      199.61,
+      470.69,
+      210.93,
+      485.22
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "[4–8]",
+   "core": {
+    "text": "4–8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       126.04,
+       542.69,
+       141.8,
+       557.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      122.84,
+      542.69,
+      145.0,
+      557.22
+     ]
+    }
+   ],
+   "targets": [
+    "r4",
+    "r5",
+    "r6",
+    "r7",
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       59.89,
+       602.69,
+       64.81,
+       617.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.69,
+      602.69,
+      68.0,
+      617.22
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "[9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       193.79,
+       650.69,
+       198.71,
+       665.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      190.62,
+      650.69,
+      198.71,
+      665.22
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       205.04,
+       650.69,
+       214.88,
+       665.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      205.04,
+      650.69,
+      214.88,
+      665.22
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "[11]",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       234.24,
+       674.69,
+       244.08,
+       689.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      231.03,
+      674.69,
+      247.27,
+      689.22
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       210.03,
+       722.69,
+       214.95,
+       737.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      206.84,
+      722.69,
+      218.14,
+      737.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "[4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       407.04,
+       122.69,
+       411.96,
+       137.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      403.84,
+      122.69,
+      411.96,
+      137.22
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       418.47,
+       122.69,
+       423.39,
+       137.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      418.47,
+      122.69,
+      423.39,
+      137.22
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       429.91,
+       122.69,
+       439.75,
+       137.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      429.91,
+      122.69,
+      439.75,
+      137.22
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       446.27,
+       122.69,
+       456.11,
+       137.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      446.27,
+      122.69,
+      456.11,
+      137.22
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       345.56,
+       158.69,
+       355.4,
+       173.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      342.37,
+      158.69,
+      358.59,
+      173.22
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "[14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       344.68,
+       218.69,
+       354.52,
+       233.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      341.48,
+      218.69,
+      354.52,
+      233.22
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       359.05,
+       218.69,
+       368.89,
+       233.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      359.05,
+      218.69,
+      368.89,
+      233.22
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       307.92,
+       242.69,
+       317.76,
+       257.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      304.72,
+      242.69,
+      320.95,
+      257.22
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       340.41,
+       278.69,
+       345.33,
+       293.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      337.21,
+      278.69,
+      348.52,
+      293.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       525.55,
+       290.69,
+       535.39,
+       305.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      522.36,
+      290.69,
+      538.58,
+      305.22
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "[17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       406.17,
+       338.69,
+       416.01,
+       353.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      402.99,
+      338.69,
+      416.01,
+      353.22
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       422.84,
+       338.69,
+       432.68,
+       353.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      422.84,
+      338.69,
+      432.68,
+      353.22
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       464.9,
+       374.69,
+       474.74,
+       389.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      461.71,
+      374.69,
+      477.94,
+      389.22
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       307.92,
+       482.69,
+       312.84,
+       497.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      304.72,
+      482.69,
+      312.84,
+      497.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       318.32,
+       482.69,
+       328.16,
+       497.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.32,
+      482.69,
+      328.16,
+      497.22
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       307.92,
+       530.69,
+       317.76,
+       545.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      304.72,
+      530.69,
+      320.95,
+      545.22
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       390.05,
+       566.69,
+       394.97,
+       581.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      386.86,
+      566.69,
+      398.17,
+      581.22
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       481.78,
+       602.69,
+       486.7,
+       617.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      478.58,
+      602.69,
+      486.7,
+      617.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       492.34,
+       602.69,
+       502.18,
+       617.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      492.34,
+      602.69,
+      502.18,
+      617.22
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       507.83,
+       602.69,
+       517.67,
+       617.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      507.83,
+      602.69,
+      517.67,
+      617.22
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       523.31,
+       602.69,
+       533.15,
+       617.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      523.31,
+      602.69,
+      533.15,
+      617.22
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       494.65,
+       662.69,
+       499.57,
+       677.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      491.46,
+      662.69,
+      499.57,
+      677.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       506.52,
+       662.69,
+       516.36,
+       677.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      506.52,
+      662.69,
+      516.36,
+      677.22
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       523.31,
+       662.69,
+       533.15,
+       677.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      523.31,
+      662.69,
+      533.15,
+      677.22
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       348.17,
+       710.69,
+       353.09,
+       725.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      344.97,
+      710.69,
+      353.09,
+      725.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       360.52,
+       710.69,
+       365.44,
+       725.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      360.52,
+      710.69,
+      365.44,
+      725.22
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "[21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       206.11,
+       86.69,
+       215.95,
+       101.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      202.91,
+      86.69,
+      215.95,
+      101.22
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       220.96,
+       86.69,
+       230.8,
+       101.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      220.96,
+      86.69,
+      230.8,
+      101.22
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       107.66,
+       134.69,
+       117.5,
+       149.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      104.47,
+      134.69,
+      120.7,
+      149.22
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "Antoni et al. (2019)",
+   "core": {
+    "text": "Antoni et al. (2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       80.56,
+       266.69,
+       167.11,
+       281.22
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      80.56,
+      266.69,
+      170.3,
+      281.22
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "[10]",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       275.28,
+       278.69,
+       285.12,
+       293.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      272.09,
+      278.69,
+      288.32,
+      293.22
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "[13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       278.48,
+       362.69,
+       288.32,
+       377.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      275.31,
+      362.69,
+      288.32,
+      377.22
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       56.69,
+       374.69,
+       66.53,
+       389.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      56.69,
+      374.69,
+      66.53,
+      389.22
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       97.26,
+       494.69,
+       107.1,
+       509.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      94.06,
+      494.69,
+      110.29,
+      509.22
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "[24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       208.08,
+       518.69,
+       217.92,
+       533.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      204.89,
+      518.69,
+      217.92,
+      533.22
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "25",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       224.43,
+       518.69,
+       234.27,
+       533.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      224.43,
+      518.69,
+      234.27,
+      533.22
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "[24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       205.41,
+       554.69,
+       215.25,
+       569.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      202.2,
+      554.69,
+      215.25,
+      569.22
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "25",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       220.79,
+       554.69,
+       230.63,
+       569.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      220.79,
+      554.69,
+      230.63,
+      569.22
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       159.9,
+       578.69,
+       169.74,
+       593.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      156.7,
+      578.69,
+      172.94,
+      593.22
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       171.26,
+       638.69,
+       181.1,
+       653.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      168.07,
+      638.69,
+      184.29,
+      653.22
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       259.67,
+       674.69,
+       269.5,
+       689.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      256.47,
+      674.69,
+      272.7,
+      689.22
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "[27]",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       382.17,
+       98.69,
+       392.01,
+       113.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      378.98,
+      98.69,
+      395.21,
+      113.22
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "[28–30]",
+   "core": {
+    "text": "28–30",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       398.76,
+       122.69,
+       424.37,
+       137.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      395.58,
+      122.69,
+      427.56,
+      137.22
+     ]
+    }
+   ],
+   "targets": [
+    "r28",
+    "r29",
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       407.94,
+       146.69,
+       417.78,
+       161.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      404.74,
+      146.69,
+      420.98,
+      161.22
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "[31]",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       331.03,
+       230.69,
+       340.87,
+       245.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      327.84,
+      230.69,
+      344.07,
+      245.22
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "[32]",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       162.86,
+       86.69,
+       172.7,
+       101.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      159.68,
+      86.69,
+      175.89,
+      101.22
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "[29]",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       256.54,
+       146.69,
+       266.38,
+       161.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      253.35,
+      146.69,
+      269.57,
+      161.22
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "[33]",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       127.24,
+       374.69,
+       137.08,
+       389.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      124.05,
+      374.69,
+      140.27,
+      389.22
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "[34]",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       432.68,
+       230.69,
+       442.52,
+       245.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      429.49,
+      230.69,
+      445.72,
+      245.22
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "[25]",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       329.71,
+       98.69,
+       339.55,
+       113.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      326.52,
+      98.69,
+      342.75,
+      113.22
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       275.28,
+       386.69,
+       285.12,
+       401.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      272.11,
+      386.69,
+      288.32,
+      401.22
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "[26]",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       232.84,
+       122.69,
+       242.68,
+       137.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      229.66,
+      122.69,
+      245.88,
+      137.22
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       277.52,
+       182.69,
+       287.36,
+       197.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      274.32,
+      182.69,
+      290.55,
+      197.22
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "[35]",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       248.61,
+       326.69,
+       258.45,
+       341.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      245.42,
+      326.69,
+      261.65,
+      341.22
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       180.43,
+       374.69,
+       185.35,
+       389.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      177.24,
+      374.69,
+      185.35,
+      389.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       190.57,
+       374.69,
+       200.4,
+       389.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      190.57,
+      374.69,
+      200.4,
+      389.22
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       205.62,
+       374.69,
+       215.46,
+       389.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      205.62,
+      374.69,
+      215.46,
+      389.22
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "[36]",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       146.72,
+       410.69,
+       156.56,
+       425.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      143.53,
+      410.69,
+      159.76,
+      425.22
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "[24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       194.84,
+       470.69,
+       204.68,
+       485.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      191.66,
+      470.69,
+      204.68,
+      485.22
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "26",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       209.48,
+       470.69,
+       219.32,
+       485.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      209.48,
+      470.69,
+      219.32,
+      485.22
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "[37]",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       321.82,
+       122.69,
+       331.66,
+       137.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      318.62,
+      122.69,
+      334.85,
+      137.22
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "[38]",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       307.92,
+       146.69,
+       317.76,
+       161.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      304.72,
+      146.69,
+      320.95,
+      161.22
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "[39]",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       480.68,
+       242.69,
+       490.52,
+       257.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      477.47,
+      242.69,
+      493.72,
+      257.22
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       307.92,
+       338.69,
+       312.84,
+       353.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      304.72,
+      338.69,
+      312.84,
+      353.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       318.13,
+       338.69,
+       323.05,
+       353.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      318.13,
+      338.69,
+      323.05,
+      353.22
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "[39]",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       523.31,
+       386.69,
+       533.15,
+       401.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      520.12,
+      386.69,
+      536.35,
+      401.22
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "[40]",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       250.32,
+       122.69,
+       260.16,
+       137.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      247.11,
+      122.69,
+      263.35,
+      137.22
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "[5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       208.5,
+       206.69,
+       213.42,
+       221.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      205.3,
+      206.69,
+      213.42,
+      221.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       218.43,
+       206.69,
+       223.35,
+       221.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      218.43,
+      206.69,
+      223.35,
+      221.22
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       228.36,
+       206.69,
+       238.2,
+       221.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      228.36,
+      206.69,
+      238.2,
+      221.22
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       226.75,
+       218.69,
+       236.59,
+       233.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      223.58,
+      218.69,
+      239.78,
+      233.22
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "[9]",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       271.2,
+       266.69,
+       276.12,
+       281.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      268.01,
+      266.69,
+      279.31,
+      281.22
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "[16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       258.04,
+       410.69,
+       267.88,
+       425.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      254.87,
+      410.69,
+      267.88,
+      425.22
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       275.28,
+       410.69,
+       285.12,
+       425.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      275.28,
+      410.69,
+      285.12,
+      425.22
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "[16]",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       145.91,
+       446.69,
+       155.75,
+       461.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      142.71,
+      446.69,
+      158.94,
+      461.22
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       257.69,
+       602.69,
+       267.53,
+       617.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      254.5,
+      602.69,
+      270.73,
+      617.22
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       194.02,
+       722.69,
+       198.94,
+       737.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      190.81,
+      722.69,
+      202.14,
+      737.22
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "[16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       421.39,
+       98.69,
+       431.23,
+       113.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      418.19,
+      98.69,
+      431.23,
+      113.22
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "40",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       438.48,
+       98.69,
+       448.32,
+       113.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      438.48,
+      98.69,
+      448.32,
+      113.22
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "[40]",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       494.39,
+       122.69,
+       504.23,
+       137.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      491.19,
+      122.69,
+      507.42,
+      137.22
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c94",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       473.49,
+       182.69,
+       483.33,
+       197.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      470.29,
+      182.69,
+      486.52,
+      197.22
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c95",
+   "text": "[41]",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       478.27,
+       218.69,
+       488.11,
+       233.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      475.06,
+      218.69,
+      491.3,
+      233.22
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c96",
+   "text": "[24]",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       446.46,
+       254.69,
+       456.3,
+       269.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      443.28,
+      254.69,
+      459.5,
+      269.22
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c97",
+   "text": "[4]",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       408.47,
+       350.69,
+       413.39,
+       365.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      405.28,
+      350.69,
+      416.59,
+      365.22
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c98",
+   "text": "[39]",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       417.88,
+       422.69,
+       427.72,
+       437.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      414.7,
+      422.69,
+      430.92,
+      437.22
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c99",
+   "text": "[42]",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       523.31,
+       554.69,
+       533.15,
+       569.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      520.11,
+      554.69,
+      536.35,
+      569.22
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c100",
+   "text": "[43]",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       368.93,
+       602.69,
+       378.77,
+       617.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      365.73,
+      602.69,
+      381.96,
+      617.22
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c101",
+   "text": "[44]",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       443.09,
+       614.69,
+       452.93,
+       629.22
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      439.87,
+      614.69,
+      456.12,
+      629.22
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Background",
+   "level": 1,
+   "page": 1,
+   "y": 85.81,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.69,
+      85.81,
+      112.45,
+      98.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Behaviour change communication",
+   "level": 2,
+   "page": 1,
+   "y": 291.06,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.69,
+      291.06,
+      192.99,
+      302.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Current communication approaches",
+   "level": 2,
+   "page": 1,
+   "y": 87.06,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      304.72,
+      87.06,
+      447.64,
+      98.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Novel approaches in communication: trusted information sources",
+   "level": 2,
+   "page": 1,
+   "y": 399.06,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      304.72,
+      399.06,
+      532.19,
+      422.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methods",
+   "level": 1,
+   "page": 2,
+   "y": 421.81,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      56.69,
+      421.81,
+      97.27,
+      434.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Theoretical framework",
+   "level": 2,
+   "page": 2,
+   "y": 435.06,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      56.69,
+      435.06,
+      146.59,
+      446.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Study design",
+   "level": 2,
+   "page": 2,
+   "y": 183.06,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      304.72,
+      183.06,
+      356.56,
+      194.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Participants and recruitment",
+   "level": 2,
+   "page": 2,
+   "y": 447.06,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      304.72,
+      447.06,
+      418.49,
+      458.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Healthcare Care Professionals (HCPs)",
+   "level": 3,
+   "page": 3,
+   "y": 170.69,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      56.49,
+      170.69,
+      207.56,
+      185.22
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Social Prescribing Link Workers (SPLW)",
+   "level": 3,
+   "page": 3,
+   "y": 254.69,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      56.69,
+      254.69,
+      224.64,
+      269.22
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Data analysis",
+   "level": 2,
+   "page": 3,
+   "y": 135.06,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      304.72,
+      135.06,
+      356.93,
+      146.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 3,
+   "y": 361.81,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      304.72,
+      361.81,
+      337.83,
+      374.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Air pollution knowledge",
+   "level": 2,
+   "page": 4,
+   "y": 231.06,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      56.69,
+      231.06,
+      153.05,
+      242.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Structural resources and support",
+   "level": 2,
+   "page": 4,
+   "y": 663.06,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      56.69,
+      663.06,
+      186.89,
+      674.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Time constraints",
+   "level": 2,
+   "page": 4,
+   "y": 123.06,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      304.72,
+      123.06,
+      370.27,
+      134.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Lack of supporting services",
+   "level": 2,
+   "page": 4,
+   "y": 243.06,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      304.72,
+      243.06,
+      412.93,
+      254.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Physical collaterals for engagement",
+   "level": 2,
+   "page": 4,
+   "y": 591.06,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      304.72,
+      591.06,
+      445.35,
+      602.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Structural knowledge",
+   "level": 2,
+   "page": 5,
+   "y": 363.06,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      56.69,
+      363.06,
+      142.58,
+      374.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Lack of knowledge",
+   "level": 2,
+   "page": 5,
+   "y": 435.06,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      56.69,
+      435.06,
+      131.19,
+      446.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Advice to be distributed",
+   "level": 2,
+   "page": 5,
+   "y": 195.06,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      304.72,
+      195.06,
+      400.11,
+      206.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Confidence as advisor",
+   "level": 2,
+   "page": 6,
+   "y": 87.06,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      56.69,
+      87.06,
+      143.37,
+      98.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Difficulty in approaching topic",
+   "level": 2,
+   "page": 6,
+   "y": 195.06,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      56.69,
+      195.06,
+      177.24,
+      206.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conflicting information",
+   "level": 2,
+   "page": 6,
+   "y": 519.06,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      56.69,
+      519.06,
+      149.57,
+      530.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Resource and skill building",
+   "level": 2,
+   "page": 6,
+   "y": 315.06,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      304.72,
+      315.06,
+      411.27,
+      326.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Responsibility as advisors",
+   "level": 2,
+   "page": 6,
+   "y": 471.06,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      304.72,
+      471.06,
+      406.45,
+      482.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Expectation to advise",
+   "level": 2,
+   "page": 6,
+   "y": 567.06,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      304.72,
+      567.06,
+      390.09,
+      578.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Trust and connection",
+   "level": 2,
+   "page": 7,
+   "y": 219.06,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      56.69,
+      219.06,
+      140.54,
+      230.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Receptiveness to advice",
+   "level": 2,
+   "page": 7,
+   "y": 375.06,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      56.69,
+      375.06,
+      151.46,
+      386.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Personal risk level",
+   "level": 2,
+   "page": 7,
+   "y": 471.06,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      56.69,
+      471.06,
+      127.66,
+      482.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Hierarchy of needs",
+   "level": 2,
+   "page": 7,
+   "y": 639.06,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      56.69,
+      639.06,
+      130.81,
+      650.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Ability to engage in advice",
+   "level": 2,
+   "page": 7,
+   "y": 339.06,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      304.72,
+      339.06,
+      410.29,
+      350.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 8,
+   "y": 229.81,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      56.69,
+      229.81,
+      105.59,
+      242.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Limitations",
+   "level": 2,
+   "page": 9,
+   "y": 375.06,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      304.72,
+      375.06,
+      349.49,
+      386.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusion",
+   "level": 1,
+   "page": 10,
+   "y": 85.81,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      56.69,
+      85.81,
+      107.36,
+      98.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 10,
+   "y": 182.89,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      182.89,
+      369.32,
+      192.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 10,
+   "y": 308.89,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      308.89,
+      372.89,
+      318.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Funding",
+   "level": 1,
+   "page": 10,
+   "y": 362.89,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      362.89,
+      331.73,
+      372.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data Availability",
+   "level": 1,
+   "page": 10,
+   "y": 398.89,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      398.89,
+      358.0,
+      408.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Declarations",
+   "level": 1,
+   "page": 10,
+   "y": 439.24,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      439.24,
+      354.61,
+      450.48
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Ethics approval and consent to participate",
+   "level": 1,
+   "page": 10,
+   "y": 458.89,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      458.89,
+      440.98,
+      468.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Consent for publication",
+   "level": 1,
+   "page": 10,
+   "y": 503.89,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      503.89,
+      380.83,
+      513.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing interests",
+   "level": 1,
+   "page": 10,
+   "y": 530.89,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      530.89,
+      370.54,
+      540.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Abbreviations",
+   "level": 1,
+   "page": 10,
+   "y": 610.71,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      56.69,
+      610.71,
+      102.35,
+      619.88
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 10,
+   "y": 606.23,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      304.72,
+      606.23,
+      340.12,
+      615.39
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

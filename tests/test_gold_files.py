@@ -32,3 +32,13 @@ def test_gold_file(path):
             assert 0 <= reg["page"] < n_pages
             assert x0 <= x1 and y0 <= y1
             assert -2 <= x0 and x1 <= p["w"] + 2 and -2 <= y0 and y1 <= p["h"] + 2
+
+
+def test_mdpi_printed_range_is_one_citation():
+    """MDPI's XML lists [11,12,13,14] where the PDF prints [11–14] (P1, 2026-11-29)."""
+    path = GOLD_DIR / "pmc-PMC10815717.json"
+    if not path.exists():
+        pytest.skip("paper not in this gold set")
+    g = json.loads(path.read_text())
+    c = next(c for c in g["citations"] if c["core"]["text"] == "11–14")
+    assert len(c["targets"]) == 4 and c["text"] == "[11–14]"

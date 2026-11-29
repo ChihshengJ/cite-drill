@@ -1,0 +1,2650 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10746137",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "0959435fa606f6c12b574e01bf1d7f8cd702d6f83b73650ecd73adf96cfc5f37",
+   "pdf": "ea52cd50e7aa2a18595d57e22e59b240d40ce8d877d0337b47ecc64bf646e582"
+  }
+ },
+ "metadata": {
+  "title": "Effects of neoadjuvant stereotactic body radiotherapy plus adebrelimab and chemotherapy for triple-negative breast cancer: A pilot study",
+  "authors": [
+   "Guanglei Chen",
+   "Xi Gu",
+   "Jinqi Xue",
+   "Xu Zhang",
+   "Xiaopeng Yu",
+   "Yu Zhang",
+   "Ailin Li",
+   "Yi Zhao",
+   "Guijin He",
+   "Meiyue Tang",
+   "Fei Xing",
+   "Jianqiao Yin",
+   "Xiaobo Bian",
+   "Ye Han",
+   "Shuo Cao",
+   "Chao Liu",
+   "Xiaofan Jiang",
+   "Keliang Zhang",
+   "Yan Xia",
+   "Huajun Li",
+   "Nan Niu",
+   "Caigang Liu"
+  ],
+  "doi": "10.7554/eLife.91737",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "eLife"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.52,
+      289.79,
+      574.99,
+      721.09
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      168.52,
+      35.24,
+      575.01,
+      722.05
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      168.38,
+      35.24,
+      574.99,
+      112.26
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "bib1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ahmed",
+    "year": "2021",
+    "title": "A systematic review of neo-adjuvant radiotherapy in the treatment of breast cancer"
+   },
+   "text": "Ahmed M, Jozsa F, Douek M. 2021. A systematic review of neo-adjuvant radiotherapy in the treatment of breast cancer. Ecancermedicalscience 15:1175. DOI: https://doi.org/10.3332/ecancer.2021.1175, PMID: 33680089",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      289.79,
+      571.36,
+      309.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "bib2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Atun",
+    "year": "2015",
+    "title": "Expanding global access to radiotherapy"
+   },
+   "text": "Atun R, Jaffray DA, Barton MB, Bray F, Baumann M, Vikram B, Hanna TP, Knaul FM, Lievens Y, Lui TYM, Milosevic M, O’Sullivan B, Rodin DL, Rosenblatt E, Van Dyk J, Yap ML, Zubizarreta E, Gospodarowicz M. 2015. Expanding global access to radiotherapy. The Lancet. Oncology 16:1153–1186. DOI: https://doi.org/10.1016/ S1470-2045(15)00222-3, PMID: 26419354",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      309.87,
+      570.08,
+      349.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "bib3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bondiau",
+    "year": "2013",
+    "title": "Phase 1 clinical trial of stereotactic body radiation therapy concomitant with neoadjuvant chemotherapy for breast cancer"
+   },
+   "text": "Bondiau PY, Courdi A, Bahadoran P, Chamorey E, Queille-Roussel C, Lallement M, Birtwisle-Peyrottes I, Chapellier C, Pacquelet-Cheli S, Ferrero JM. 2013. Phase 1 clinical trial of stereotactic body radiation therapy concomitant with neoadjuvant chemotherapy for breast cancer. International Journal of Radiation Oncology, Biology, Physics 85:1193–1199. DOI: https://doi.org/10.1016/j.ijrobp.2012.10.034, PMID: 23332384",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      350.03,
+      566.53,
+      389.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "bib4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chen",
+    "year": "2020",
+    "title": "SBRT combined with PD-1/PD-L1 inhibitors in NSCLC treatment: a focus on the mechanisms, advances, and future challenges"
+   },
+   "text": "Chen Y, Gao M, Huang Z, Yu J, Meng X. 2020. SBRT combined with PD-1/PD-L1 inhibitors in NSCLC treatment: a focus on the mechanisms, advances, and future challenges. Journal of Hematology & Oncology 13:105. DOI: https://doi.org/10.1186/s13045-020-00940-z, PMID: 32723363",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      390.19,
+      572.24,
+      419.89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "bib5",
+   "block": "b1",
+   "fields": {
+    "first_author": "Citrin",
+    "year": "2017",
+    "title": "Recent Developments in Radiotherapy"
+   },
+   "text": "Citrin DE. 2017. Recent Developments in Radiotherapy. The New England Journal of Medicine 377:2200–2201. DOI: https://doi.org/10.1056/NEJMc1713349, PMID: 29171815",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      420.31,
+      569.45,
+      439.97
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "bib6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Costa",
+    "year": "2017",
+    "title": "Targeting Epidermal Growth Factor Receptor in triple negative breast cancer: New discoveries and practical insights for drug development"
+   },
+   "text": "Costa R, Shah AN, Santa-Maria CA, Cruz MR, Mahalingam D, Carneiro BA, Chae YK, Cristofanilli M, Gradishar WJ, Giles FJ. 2017. Targeting Epidermal Growth Factor Receptor in triple negative breast cancer: New discoveries and practical insights for drug development. Cancer Treatment Reviews 53:111–119. DOI: https://doi.org/10.1016/j.ctrv.2016.12.010, PMID: 28104566",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      440.39,
+      561.19,
+      480.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "bib7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Deng",
+    "year": "2014",
+    "title": "Irradiation and anti-PD-L1 treatment synergistically promote antitumor immunity in mice"
+   },
+   "text": "Deng L, Liang H, Burnette B, Beckett M, Darga T, Weichselbaum RR, Fu YX. 2014. Irradiation and anti-PD-L1 treatment synergistically promote antitumor immunity in mice. The Journal of Clinical Investigation 124:687– 695. DOI: https://doi.org/10.1172/JCI67313, PMID: 24382348",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      480.55,
+      564.58,
+      510.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "bib8",
+   "block": "b1",
+   "fields": {
+    "first_author": "Emens",
+    "year": "2021",
+    "title": "Corrigendum to “First-line atezolizumab plus nab-paclitaxel for unresectable, locally advanced, or metastatic triple-negative breast cancer: IMpassion130 final overall survival analysis”: Annals of Oncology 2021; 32: 983-993"
+   },
+   "text": "Emens LA, Adams S, Barrios CH, Diéras V, Iwata H, Loi S, Rugo HS, Schneeweiss A, Winer EP, Patel S, Henschel V, Swat A, Kaul M, Molinero L, Patel S, Chui SY, Schmid P. 2021. Corrigendum to “First-line atezolizumab plus nab-paclitaxel for unresectable, locally advanced, or metastatic triple-negative breast cancer: IMpassion130 final overall survival analysis”: Annals of Oncology 2021; 32: 983-993. Annals of Oncology 32:1650. DOI: https://doi.org/10.1016/j.annonc.2021.10.002, PMID: 34740469",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      510.67,
+      574.99,
+      560.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "bib9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gradishar",
+    "year": "2022",
+    "title": "Breast Cancer, Version 3.2022, NCCN Clinical Practice Guidelines in Oncology"
+   },
+   "text": "Gradishar WJ, Moran MS, Abraham J, Aft R, Agnese D, Allison KH, Anderson B, Burstein HJ, Chew H, Dang C, Elias AD, Giordano SH, Goetz MP, Goldstein LJ, Hurvitz SA, Isakoff SJ, Jankowitz RC, Javid SH, Krishnamurthy J, Leitch M, et al. 2022. Breast Cancer, Version 3.2022, NCCN Clinical Practice Guidelines in Oncology. Journal of the National Comprehensive Cancer Network 20:691–722. DOI: https://doi.org/10.6004/ jnccn.2022.0030, PMID: 35714673",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.52,
+      560.87,
+      571.77,
+      610.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "bib10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Han",
+    "year": "2022",
+    "title": "Combination of OX40 Co-Stimulation, Radiotherapy, and PD-1 Inhibition in a Syngeneic Murine Triple-Negative Breast Cancer Model"
+   },
+   "text": "Han MG, Wee CW, Kang MH, Kim MJ, Jeon SH, Kim IA. 2022. Combination of OX40 Co-Stimulation, Radiotherapy, and PD-1 Inhibition in a Syngeneic Murine Triple-Negative Breast Cancer Model. Cancers 14:2692. DOI: https://doi.org/10.3390/cancers14112692, PMID: 35681672",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.52,
+      611.07,
+      546.84,
+      640.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "bib11",
+   "block": "b1",
+   "fields": {
+    "first_author": "Holyoake",
+    "year": "2021",
+    "title": "SPARC, a phase-I trial of pre-operative, margin intensified, stereotactic body radiation therapy for pancreatic cancer"
+   },
+   "text": "Holyoake DLP, Robinson M, Silva M, Grose D, McIntosh D, Sebag-Montefiore D, Radhakrishna G, Mukherjee S, Hawkins MA. 2021. SPARC, a phase-I trial of pre-operative, margin intensified, stereotactic body radiation therapy for pancreatic cancer. Radiotherapy and Oncology 155:278–284. DOI: https://doi.org/10.1016/j. radonc.2020.11.007, PMID: 33217498",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.52,
+      641.19,
+      569.58,
+      680.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "bib12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Keenan",
+    "year": "2020",
+    "title": "Role of Immunotherapy in Triple-Negative Breast Cancer"
+   },
+   "text": "Keenan TE, Tolaney SM. 2020. Role of Immunotherapy in Triple-Negative Breast Cancer. Journal of the National Comprehensive Cancer Network 18:479–489. DOI: https://doi.org/10.6004/jnccn.2020.7554, PMID: 32259782",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.52,
+      681.35,
+      571.17,
+      701.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "bib13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kishi",
+    "year": "2020",
+    "title": "Preoperative Stereotactic Body Radiotherapy to Portal Vein Tumour Thrombus in Hepatocellular Carcinoma: Clinical and Pathological Analysis"
+   },
+   "text": "Kishi N, Kanayama N, Hirata T, Ohira S, Wada K, Kawaguchi Y, Konishi K, Nagata S, Nakatsuka SI, Marubashi S, Tomokuni A, Wada H, Kobayashi S, Tomita Y, Teshima T. 2020. Preoperative Stereotactic Body Radiotherapy to Medicine Portal Vein Tumour Thrombus in Hepatocellular Carcinoma: Clinical and Pathological Analysis. Scientific Reports 10:4105. DOI: https://doi.org/10.1038/s41598-020-60871-0, PMID: 32139751",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.52,
+      701.43,
+      571.41,
+      721.09
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      541.82,
+      35.24,
+      574.99,
+      44.89
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      175.53,
+      52.62,
+      545.82,
+      72.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "bib14",
+   "block": "b1",
+   "fields": {
+    "first_author": "Liu",
+    "year": "2022",
+    "title": "Feasibility and Short-Term Toxicity of a Consecutively Delivered Five Fraction Stereotactic Body Radiation Therapy Regimen in Early-Stage Breast Cancer Patients Receiving Partial Breast Irradiation"
+   },
+   "text": "Liu Y, Veale C, Hablitz D, Krontiras H, Dalton A, Meyers K, Dobelbower M, Lancaster R, Bredel M, Parker C, Keene K, Thomas E, Boggs D. 2022. Feasibility and Short-Term Toxicity of a Consecutively Delivered Five Fraction Stereotactic Body Radiation Therapy Regimen in Early-Stage Breast Cancer Patients Receiving Partial Breast Irradiation. Frontiers in Oncology 12:901312. DOI: https://doi.org/10.3389/fonc.2022.901312, PMID: 35880164",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      72.42,
+      569.06,
+      122.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "bib15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Loi",
+    "year": "2019",
+    "title": "Tumor-infiltrating lymphocytes and prognosis: a pooled individual patient analysis of early-stage triple-negative breast cancers"
+   },
+   "text": "Loi S, Drubay D, Adams S, Pruneri G, Francis PA, Lacroix-Triki M, Joensuu H, Dieci MV, Badve S, Demaria S, Gray R, Munzone E, Lemonnier J, Sotiriou C, Piccart MJ, Kellokumpu-Lehtinen PL, Vingiani A, Gray K, Andre F, Denkert C, et al. 2019. Tumor-infiltrating lymphocytes and prognosis: a pooled individual patient analysis of early-stage triple-negative breast cancers. Journal of Clinical Oncology 37:559–569. DOI: https://doi.org/10. 1200/JCO.18.01010, PMID: 30650045",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      122.42,
+      570.76,
+      172.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "bib16",
+   "block": "b1",
+   "fields": {
+    "first_author": "McArthur",
+    "year": "2022",
+    "title": "Abstract PD10-01: The PEARL trial: Pre-operative pembrolizumab with radiation therapy in early stage triple negative breast cancer"
+   },
+   "text": "McArthur HL, Shiao S, Karlan S, Basho R, Amersi F, Burnison M, Mirhadi A, Chung A, Chung CT, Dang C, Richardson H, Giuliano AE, Kapoor N, Larkin B, Godinez H, Dunn SA, Khameneh NH, Knott S, McAndrew P, Mita M, et al. 2022. Abstract PD10-01: The PEARL trial: Pre-operative pembrolizumab with radiation therapy in early stage triple negative breast cancer. Cancer Research 82:D10-01. DOI: https://doi.org/10.1158/1538-7445. SABCS21-PD10-01",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      172.42,
+      574.7,
+      222.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "bib17",
+   "block": "b1",
+   "fields": {
+    "first_author": "Miles",
+    "year": "2021",
+    "title": "Primary results from IMpassion131, a double-blind, placebo-controlled, randomised phase III trial of first-line paclitaxel with or without atezolizumab for unresectable locally advanced/metastatic triple-negative breast cancer"
+   },
+   "text": "Miles D, Gligorov J, André F, Cameron D, Schneeweiss A, Barrios C, Xu B, Wardley A, Kaen D, Andrade L, Semiglazov V, Reinisch M, Patel S, Patre M, Morales L, Patel SL, Kaul M, Barata T, O’Shaughnessy J, IMpassion131 investigators. 2021. Primary results from IMpassion131, a double-blind, placebo-controlled, randomised phase III trial of first-line paclitaxel with or without atezolizumab for unresectable locally advanced/ metastatic triple-negative breast cancer. Annals of Oncology 32:994–1004. DOI: https://doi.org/10.1016/j. annonc.2021.05.801, PMID: 34219000",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      222.42,
+      573.77,
+      282.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "bib18",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mittendorf",
+    "year": "2020",
+    "title": "Neoadjuvant atezolizumab in combination with sequential nab-paclitaxel and anthracycline-based chemotherapy versus placebo and chemotherapy in patients with early-stage triple-negative breast cancer (IMpassion031): a randomised, double-blind, phase 3 trial"
+   },
+   "text": "Mittendorf EA, Zhang H, Barrios CH, Saji S, Jung KH, Hegg R, Koehler A, Sohn J, Iwata H, Telli ML, Ferrario C, Punie K, Penault-Llorca F, Patel S, Duc AN, Liste-Hermoso M, Maiya V, Molinero L, Chui SY, Harbeck N. 2020. Neoadjuvant atezolizumab in combination with sequential nab-paclitaxel and anthracycline-based chemotherapy versus placebo and chemotherapy in patients with early-stage triple-negative breast cancer (IMpassion031): a randomised, double-blind, phase 3 trial. Lancet 396:1090–1100. DOI: https://doi.org/10. 1016/S0140-6736(20)31953-X, PMID: 32966830",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      282.42,
+      566.45,
+      342.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "bib19",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nicosia",
+    "year": "2022",
+    "title": "Stereotactic body radiotherapy (SBRT) and concomitant systemic therapy in oligoprogressive breast cancer patients"
+   },
+   "text": "Nicosia L, Figlia V, Ricottone N, Cuccia F, Mazzola R, Giaj-Levra N, Ricchetti F, Rigo M, Jafari F, Maria Magrini S, Girlando A, Alongi F. 2022. Stereotactic body radiotherapy (SBRT) and concomitant systemic therapy in oligoprogressive breast cancer patients. Clinical & Experimental Metastasis 39:581–588. DOI: https://doi.org/ 10.1007/s10585-022-10167-6, PMID: 35511313",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      342.42,
+      568.27,
+      382.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "bib20",
+   "block": "b1",
+   "fields": {
+    "first_author": "Novikov",
+    "year": "2021",
+    "title": "Preoperative stereotactic ablative body radiotherapy with postoperative conventional irradiation of soft tissue sarcomas: Protocol overview with a preliminary safety report"
+   },
+   "text": "Novikov SN, Gafton GI, Ebert MA, Fedosova EA, Melnik JS, Zinovev GV, Gafton IG, Sinyachkin MS, Kanaev SV. 2021. Preoperative stereotactic ablative body radiotherapy with postoperative conventional irradiation of soft tissue sarcomas: Protocol overview with a preliminary safety report. Radiotherapy and Oncology 161:126–131. DOI: https://doi.org/10.1016/j.radonc.2021.05.025, PMID: 34089751",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      382.42,
+      571.33,
+      422.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "bib21",
+   "block": "b1",
+   "fields": {
+    "first_author": "Park",
+    "year": "2015",
+    "title": "PD-1 Restrains Radiotherapy-Induced Abscopal Effect"
+   },
+   "text": "Park SS, Dong H, Liu X, Harrington SM, Krco CJ, Grams MP, Mansfield AS, Furutani KM, Olivier KR, Kwon ED. 2015. PD-1 Restrains Radiotherapy-Induced Abscopal Effect. Cancer Immunology Research 3:610–619. DOI: https://doi.org/10.1158/2326-6066.CIR-14-0138, PMID: 25701325",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      422.42,
+      563.32,
+      452.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "bib22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pilones",
+    "year": "2020",
+    "title": "Converging focal radiation and immunotherapy in a preclinical model of triple negative breast cancer: contribution of VISTA blockade"
+   },
+   "text": "Pilones KA, Hensler M, Daviaud C, Kraynak J, Fucikova J, Galluzzi L, Demaria S, Formenti SC. 2020. Converging focal radiation and immunotherapy in a preclinical model of triple negative breast cancer: contribution of VISTA blockade. Oncoimmunology 9:1830524. DOI: https://doi.org/10.1080/2162402X.2020.1830524, PMID: 33150045",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      452.42,
+      574.7,
+      492.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "bib23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Piras",
+    "year": "2023",
+    "title": "Stereotactic radiotherapy in early-stage breast cancer in neoadjuvant and exclusive settings: a systematic review"
+   },
+   "text": "Piras A, Sanfratello A, Boldrini L, D’Aviero A, Pernice G, Sortino G, Valerio MR, Gennari R, D’Angelo I, Marazzi F, Angileri T, Daidone A. 2023. Stereotactic radiotherapy in early-stage breast cancer in neoadjuvant and exclusive settings: a systematic review. Oncology Research and Treatment 46:116–123. DOI: https://doi.org/10. 1159/000528640, PMID: 36509043",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      492.42,
+      575.01,
+      532.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "bib24",
+   "block": "b1",
+   "fields": {
+    "first_author": "Poggio",
+    "year": "2018",
+    "title": "Platinum-based neoadjuvant chemotherapy in triple-negative breast cancer: a systematic review and meta-analysis"
+   },
+   "text": "Poggio F, Bruzzone M, Ceppi M, Pondé NF, La Valle G, Del Mastro L, de Azambuja E, Lambertini M. 2018. Platinum-based neoadjuvant chemotherapy in triple-negative breast cancer: a systematic review and meta\u0002analysis. Annals of Oncology 29:1497–1508. DOI: https://doi.org/10.1093/annonc/mdy127, PMID: 29873695",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      532.42,
+      565.1,
+      562.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "bib25",
+   "block": "b1",
+   "fields": {
+    "first_author": "Schmid",
+    "year": "2020",
+    "title": "Pembrolizumab for Early Triple-Negative Breast Cancer. Reply"
+   },
+   "text": "Schmid P, Dent R, O’Shaughnessy J. 2020. Pembrolizumab for Early Triple-Negative Breast Cancer. Reply. The New England Journal of Medicine 382:e108. DOI: https://doi.org/10.1056/NEJMc2006684, PMID: 32579835",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      562.42,
+      566.39,
+      582.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "bib26",
+   "block": "b1",
+   "fields": {
+    "first_author": "Takanen",
+    "year": "2022",
+    "title": "Stereotactic partial breast irradiation in primary breast cancer: A comprehensive review of the current status and future directions"
+   },
+   "text": "Takanen S, Pinnarò P, Farina I, Sperati F, Botti C, Vici P, Soriani A, Marucci L, Sanguineti G. 2022. Stereotactic partial breast irradiation in primary breast cancer: A comprehensive review of the current status and future directions. Frontiers in Oncology 12:953810. DOI: https://doi.org/10.3389/fonc.2022.953810, PMID: 36313648",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      582.42,
+      573.42,
+      612.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "bib27",
+   "block": "b1",
+   "fields": {
+    "first_author": "Viani",
+    "year": "2021",
+    "title": "Stereotactic body radiotherapy to treat breast cancer oligometastases: A systematic review with meta-analysis"
+   },
+   "text": "Viani GA, Gouveia AG, Louie AV, Korzeniowski M, Pavoni JF, Hamamura AC, Moraes FY. 2021. Stereotactic body radiotherapy to treat breast cancer oligometastases: A systematic review with meta-analysis. Radiotherapy and Oncology 164:245–250. DOI: https://doi.org/10.1016/j.radonc.2021.09.031, PMID: 34624408",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      612.42,
+      572.95,
+      642.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "bib28",
+   "block": "b1",
+   "fields": {
+    "first_author": "Voorwerk",
+    "year": "2019",
+    "title": "Publisher Correction: Immune induction strategies in metastatic triple-negative breast cancer to enhance the sensitivity to PD-1 blockade: the TONIC trial"
+   },
+   "text": "Voorwerk L, Slagter M, Horlings HM, Sikorska K, van de Vijver KK, de Maaker M, Nederlof I, Kluin RJC, Warren S, Ong S, Wiersma TG, Russell NS, Lalezari F, Schouten PC, Bakker NAM, Ketelaars SLC, Peters D, Lange CAH, van Werkhoven E, van Tinteren H, et al. 2019. Publisher Correction: Immune induction strategies in metastatic triple-negative breast cancer to enhance the sensitivity to PD-1 blockade: the TONIC trial. Nature Medicine 25:1175. DOI: https://doi.org/10.1038/s41591-019-0520-5, PMID: 31209337",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.53,
+      642.42,
+      573.27,
+      692.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "bib29",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wang",
+    "year": "2022",
+    "title": "Adebrelimab or placebo plus carboplatin and etoposide as first-line treatment for extensive-stage small-cell lung cancer (CAPSTONE-1): a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial"
+   },
+   "text": "Wang J, Zhou C, Yao W, Wang Q, Min X, Chen G, Xu X, Li X, Xu F, Fang Y, Yang R, Yu G, Gong Y, Zhao J, Fan Y, Liu Q, Cao L, Yao Y, Liu Y, Li X, et al. 2022. Adebrelimab or placebo plus carboplatin and etoposide as first-line treatment for extensive-stage small-cell lung cancer (CAPSTONE-1): a multicentre, randomised, double-blind, Medicine placebo-controlled, phase 3 trial. The Lancet. Oncology 23:739–747. DOI: https://doi.org/10.1016/S1470- 2045(22)00224-8, PMID: 35576956",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      168.52,
+      692.42,
+      570.55,
+      722.05
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      541.82,
+      35.24,
+      574.99,
+      44.89
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      175.53,
+      52.42,
+      555.89,
+      72.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "bib30",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yan",
+    "year": "2023",
+    "title": "Adebrelimab (SHR-1316) in Combination With Chemotherapy as Perioperative Treatment in Patients With Resectable Stage II to III NSCLCs: An Open-Label, Multicenter, Phase 1b Trial"
+   },
+   "text": "Yan W, Zhong WZ, Liu YH, Chen Q, Xing W, Zhang Q, Liu L, Ge D, Chen K, Yang F, Lin X, Song L, Shi W, Wu YL. 2023. Adebrelimab (SHR-1316) in Combination With Chemotherapy as Perioperative Treatment in Patients With Resectable Stage II to III NSCLCs: An Open-Label, Multicenter, Phase 1b Trial. Journal of Thoracic Oncology 18:194–203. DOI: https://doi.org/10.1016/j.jtho.2022.09.222, PMID: 36191882",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      168.38,
+      72.42,
+      567.93,
+      112.26
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(Costa et al., 2017)",
+   "core": {
+    "text": "Costa et al., 2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       231.57,
+       187.24,
+       307.09,
+       198.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      229.07,
+      187.24,
+      309.03,
+      198.29
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "(Loi et al., 2019)",
+   "core": {
+    "text": "Loi et al., 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       503.11,
+       199.23,
+       570.5,
+       210.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      500.61,
+      199.23,
+      572.48,
+      210.29
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(Keenan and Tolaney, 2020)",
+   "core": {
+    "text": "Keenan and Tolaney, 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       524.41,
+       211.23,
+       575.32,
+       222.28
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       168.53,
+       223.23,
+       228.11,
+       234.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      521.91,
+      211.23,
+      575.32,
+      222.28
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      223.23,
+      230.26,
+      234.28
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(Gradishar et al., 2022)",
+   "core": {
+    "text": "Gradishar et al., 2022",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       332.83,
+       247.22,
+       423.59,
+       258.27
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      330.33,
+      247.22,
+      425.76,
+      258.27
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(Schmid et al., 2020)",
+   "core": {
+    "text": "Schmid et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       171.03,
+       271.22,
+       251.24,
+       282.27
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      271.22,
+      253.38,
+      282.27
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(Mittendorf et al., 2020)",
+   "core": {
+    "text": "Mittendorf et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       333.21,
+       271.22,
+       429.55,
+       282.27
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      330.71,
+      271.22,
+      431.7,
+      282.27
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(Atun et al., 2015",
+   "core": {
+    "text": "Atun et al., 2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       525.38,
+       307.21,
+       575.03,
+       318.26
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       168.53,
+       319.2,
+       190.06,
+       330.26
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      522.87,
+      307.21,
+      575.03,
+      318.26
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      319.2,
+      190.06,
+      330.26
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "Citrin, 2017",
+   "core": {
+    "text": "Citrin, 2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       195.37,
+       319.2,
+       246.48,
+       330.26
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      195.37,
+      319.2,
+      246.48,
+      330.26
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "(Chen et al., 2020)",
+   "core": {
+    "text": "Chen et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       345.66,
+       343.2,
+       417.0,
+       354.25
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      343.16,
+      343.2,
+      419.14,
+      354.25
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(Nicosia et al., 2022",
+   "core": {
+    "text": "Nicosia et al., 2022",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       258.57,
+       367.19,
+       343.84,
+       378.24
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      256.07,
+      367.19,
+      343.84,
+      378.24
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "Viani et al., 2021",
+   "core": {
+    "text": "Viani et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       349.61,
+       367.19,
+       424.82,
+       378.24
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      349.61,
+      367.19,
+      424.82,
+      378.24
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "(Piras et al., 2023)",
+   "core": {
+    "text": "Piras et al., 2023",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       554.37,
+       379.19,
+       575.25,
+       390.24
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       168.53,
+       391.19,
+       218.62,
+       402.24
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      551.87,
+      379.19,
+      575.25,
+      390.24
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      391.19,
+      220.85,
+      402.24
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(Holyoake et al., 2021",
+   "core": {
+    "text": "Holyoake et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       534.84,
+       391.19,
+       575.16,
+       402.24
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       168.53,
+       403.18,
+       216.03,
+       414.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      532.34,
+      391.19,
+      575.16,
+      402.24
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      403.18,
+      216.03,
+      414.23
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "Kishi et al., 2020",
+   "core": {
+    "text": "Kishi et al., 2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       220.81,
+       403.18,
+       291.61,
+       414.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      220.81,
+      403.18,
+      291.61,
+      414.23
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "Liu et al., 2022",
+   "core": {
+    "text": "Liu et al., 2022",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       296.03,
+       403.18,
+       358.62,
+       414.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      296.03,
+      403.18,
+      358.62,
+      414.23
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "Novikov et al., 2021",
+   "core": {
+    "text": "Novikov et al., 2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       363.08,
+       403.18,
+       448.68,
+       414.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      363.08,
+      403.18,
+      448.68,
+      414.23
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "(Deng et al., 2014",
+   "core": {
+    "text": "Deng et al., 2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       258.45,
+       439.17,
+       332.61,
+       450.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      255.95,
+      439.17,
+      332.61,
+      450.23
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "Han et al., 2022",
+   "core": {
+    "text": "Han et al., 2022",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       337.65,
+       439.17,
+       406.01,
+       450.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      337.65,
+      439.17,
+      406.01,
+      450.23
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "Park et al., 2015",
+   "core": {
+    "text": "Park et al., 2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       410.87,
+       439.17,
+       481.46,
+       450.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      410.87,
+      439.17,
+      481.46,
+      450.23
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "(Schmid et al., 2020)",
+   "core": {
+    "text": "Schmid et al., 2020",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       493.15,
+       291.85,
+       572.87,
+       302.91
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      490.65,
+      291.85,
+      575.01,
+      302.91
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "(Mittendorf et al., 2020)",
+   "core": {
+    "text": "Mittendorf et al., 2020",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       271.2,
+       303.85,
+       368.6,
+       314.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      268.7,
+      303.85,
+      370.74,
+      314.9
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "(Ahmed et al., 2021)",
+   "core": {
+    "text": "Ahmed et al., 2021",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       438.94,
+       339.84,
+       520.73,
+       350.89
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      436.44,
+      339.84,
+      523.23,
+      350.89
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "(Deng et al., 2014",
+   "core": {
+    "text": "Deng et al., 2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       410.39,
+       387.83,
+       488.9,
+       398.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      407.89,
+      387.83,
+      488.9,
+      398.88
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "Park et al., 2015",
+   "core": {
+    "text": "Park et al., 2015",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       495.28,
+       387.83,
+       570.22,
+       398.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      495.28,
+      387.83,
+      570.22,
+      398.88
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "Pilones et al., 2020",
+   "core": {
+    "text": "Pilones et al., 2020",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       168.52,
+       399.83,
+       250.47,
+       410.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      168.52,
+      399.83,
+      250.47,
+      410.88
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "(Voorwerk et al., 2019)",
+   "core": {
+    "text": "Voorwerk et al., 2019",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       477.3,
+       435.82,
+       570.53,
+       446.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      474.8,
+      435.82,
+      572.51,
+      446.87
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "(Bondiau et al., 2013)",
+   "core": {
+    "text": "Bondiau et al., 2013",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       310.67,
+       471.81,
+       397.23,
+       482.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      308.17,
+      471.81,
+      399.46,
+      482.86
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "(Piras et al., 2023",
+   "core": {
+    "text": "Piras et al., 2023",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       263.04,
+       483.81,
+       335.93,
+       494.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      260.54,
+      483.81,
+      335.93,
+      494.86
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "Takanen et al., 2022",
+   "core": {
+    "text": "Takanen et al., 2022",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       341.07,
+       483.81,
+       427.77,
+       494.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      341.07,
+      483.81,
+      427.77,
+      494.86
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "(McArthur et al., 2022)",
+   "core": {
+    "text": "McArthur et al., 2022",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       549.63,
+       531.79,
+       575.16,
+       542.85
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       168.52,
+       543.79,
+       241.24,
+       554.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      547.13,
+      531.79,
+      575.16,
+      542.85
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      168.52,
+      543.79,
+      243.42,
+      554.84
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "(Poggio et al., 2018)",
+   "core": {
+    "text": "Poggio et al., 2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       370.53,
+       579.78,
+       455.2,
+       590.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      368.03,
+      579.78,
+      457.4,
+      590.83
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "(Emens et al., 2021)",
+   "core": {
+    "text": "Emens et al., 2021",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       189.11,
+       591.78,
+       269.61,
+       602.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      186.61,
+      591.78,
+      272.11,
+      602.83
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "(Miles et al., 2021)",
+   "core": {
+    "text": "Miles et al., 2021",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       358.0,
+       591.78,
+       433.01,
+       602.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      355.5,
+      591.78,
+      435.51,
+      602.83
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "(Schmid et al., 2020)",
+   "core": {
+    "text": "Schmid et al., 2020",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       357.45,
+       663.76,
+       442.14,
+       674.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      354.95,
+      663.76,
+      444.28,
+      674.81
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "(Mittendorf et al., 2020)",
+   "core": {
+    "text": "Mittendorf et al., 2020",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       528.33,
+       663.76,
+       576.05,
+       674.81
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       168.51,
+       675.76,
+       216.89,
+       686.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      525.82,
+      663.76,
+      576.05,
+      674.81
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      168.51,
+      675.76,
+      219.04,
+      686.81
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "(Wang et al., 2022",
+   "core": {
+    "text": "Wang et al., 2022",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       207.59,
+       659.55,
+       285.15,
+       670.6
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      205.08,
+      659.55,
+      285.15,
+      670.6
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "Yan et al., 2023",
+   "core": {
+    "text": "Yan et al., 2023",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       290.55,
+       659.55,
+       358.55,
+       670.6
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      290.55,
+      659.55,
+      358.55,
+      670.6
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 145.48,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      145.48,
+      249.91,
+      162.32
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methods",
+   "level": 1,
+   "page": 1,
+   "y": 523.97,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      523.97,
+      227.35,
+      540.81
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Patients",
+   "level": 2,
+   "page": 1,
+   "y": 540.87,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      540.87,
+      214.75,
+      555.31
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Study design and treatment",
+   "level": 2,
+   "page": 1,
+   "y": 683.05,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      683.05,
+      327.4,
+      697.49
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Outcomes",
+   "level": 2,
+   "page": 2,
+   "y": 205.37,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      168.53,
+      205.37,
+      226.27,
+      219.8
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Statistical analysis",
+   "level": 2,
+   "page": 2,
+   "y": 290.37,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      168.53,
+      290.37,
+      271.01,
+      304.8
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 3,
+   "y": 120.18,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      375.76,
+      120.18,
+      423.21,
+      137.02
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Patient characteristics",
+   "level": 2,
+   "page": 3,
+   "y": 137.09,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      375.76,
+      137.09,
+      500.89,
+      151.52
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Outcomes",
+   "level": 2,
+   "page": 3,
+   "y": 259.78,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      375.76,
+      259.78,
+      433.51,
+      274.21
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Safety",
+   "level": 2,
+   "page": 3,
+   "y": 490.47,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      375.76,
+      490.47,
+      411.98,
+      504.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 3,
+   "y": 646.28,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      168.53,
+      646.28,
+      237.24,
+      663.12
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 7,
+   "y": 173.62,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      168.53,
+      173.62,
+      299.45,
+      190.46
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Additional information",
+   "level": 1,
+   "page": 7,
+   "y": 266.62,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      168.53,
+      266.62,
+      318.1,
+      283.46
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing interests",
+   "level": 1,
+   "page": 7,
+   "y": 300.01,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      168.53,
+      300.01,
+      254.36,
+      310.71
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 7,
+   "y": 408.0,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      168.53,
+      408.0,
+      256.18,
+      418.7
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Ethics",
+   "level": 1,
+   "page": 7,
+   "y": 574.01,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      168.53,
+      574.01,
+      193.37,
+      584.71
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Additional files",
+   "level": 1,
+   "page": 8,
+   "y": 51.24,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      51.24,
+      268.37,
+      68.08
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data availability",
+   "level": 1,
+   "page": 8,
+   "y": 121.3,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      121.3,
+      235.9,
+      132.0
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 8,
+   "y": 272.03,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      272.03,
+      241.63,
+      288.87
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}
