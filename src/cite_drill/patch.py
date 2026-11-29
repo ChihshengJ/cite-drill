@@ -107,6 +107,7 @@ def apply(gold: dict, annotations: list[dict]) -> tuple[dict, list[dict]]:
                 refs = [r for r in g["references"] if r["id"] in ids]
                 g["citations"].append({
                     "id": "c0", "text": a.get("text") or "", "core": {"text": a.get("text") or "", "regions": a["regions"]},
+                    "key": {"text": a.get("text") or "", "regions": a["regions"]},
                     "style": default_style, "regions": a["regions"], "targets": ids,
                     "tier": _tier(a.get("text") or "", refs), "source": "human", "context": "body"})
                 st.update(status="applied")

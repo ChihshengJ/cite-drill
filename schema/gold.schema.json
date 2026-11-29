@@ -298,6 +298,7 @@
           "id",
           "text",
           "core",
+          "key",
           "style",
           "regions",
           "targets",
@@ -353,7 +354,7 @@
               "regions"
             ],
             "additionalProperties": false,
-            "description": "The publisher's <xref> extent (can be just the year). A prediction matches a citation when it covers the core and stays within the full extent (plus slack).",
+            "description": "The publisher's <xref> extent (can be just the year, or the whole citation).",
             "properties": {
               "text": {
                 "type": "string"
@@ -386,6 +387,24 @@
               "human"
             ],
             "description": "Absent when the targets are the publisher's rids. corrected: the marker names exactly one other entry by surname and year, so the publisher's rid was replaced. human: changed in the review app."
+          },
+          "key": {
+            "type": "object",
+            "required": [
+              "text",
+              "regions"
+            ],
+            "additionalProperties": false,
+            "description": "The part a prediction must cover: the number of a numeric marker (= core), the year with its a/b suffix of an author-year one, else the core. Keyed on the year so a year-only prediction counts the same whether the publisher tagged '2014' or 'Drew and Couper-Kuhlen's (2014)'.",
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "regions": {
+                "$ref": "#/$defs/regions",
+                "minItems": 1
+              }
+            }
           }
         }
       }

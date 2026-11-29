@@ -7,11 +7,13 @@ T1 references   one-to-one by region IoU >= 0.5 (or text similarity for text-onl
                 merged = a prediction covering half of two or more gold entries, split = a gold
                 entry holding half of two or more predictions.
 T2 fields       first_author / year / title of matched entries, under GROBID's four rules.
-T3 citations    a prediction matches a gold citation when it covers at least half of its core
-                (the publisher's <xref>) and at most 30% of it lies outside the full extent
+T3 citations    a prediction matches a gold citation when it covers at least half of its key
+                (the number, or the year of an author-year citation) and at most 30% of it
+                lies outside the full extent
                 (extended over the gap to neighbouring matched citations on the same line, plus
                 3 pt). One prediction may cover several gold citations ("[1, 3]"). Only
                 ``explicit`` citations are required; contextual and unlinked ones are don't-care.
+                ``extent``: the mean share of the full citation that matched predictions cover.
 T4 linking      identity (predicted reference ids mapped through T1; candidate sets score
                 1/|candidates|) and landing (the jump point resolves to a target entry), per tier.
 T5 outline      same page and title similarity >= 0.8; optional (back-matter) headings are
@@ -164,9 +166,12 @@ def score_citations(gold: dict, pred: dict, ref_map: dict[str, str] | None) -> d
     required = {g["id"] for g in gcs if g["tier"] == "explicit"}
 
     # which gold citations each prediction covers (measured along the text line)
+    def key(g):
+        return (g.get("key") or g["core"])["regions"]
+
     def cover(p, g) -> float:
-        w = width(g["core"]["regions"])
-        return x_cover(p["regions"], g["core"]["regions"]) / w if w else 0.0
+        w = width(key(g))
+        return x_cover(p["regions"], key(g)) / w if w else 0.0
 
     covers: list[list[int]] = []
     for p in pcs:
@@ -197,8 +202,7 @@ def score_citations(gold: dict, pred: dict, ref_map: dict[str, str] | None) -> d
             continue
         zone = line_hull(g["regions"])
         parts = [i for i in free if cover(pcs[i], g) > 0 and outside(pcs[i], zone) <= T3_OUTSIDE]
-        if parts and x_cover([r for i in parts for r in pcs[i]["regions"]], g["core"]["regions"]) \
-                >= T3_CORE * width(g["core"]["regions"]):
+        if parts and x_cover([r for i in parts for r in pcs[i]["regions"]], key(g)) >= T3_CORE * width(key(g)):
             taken[k] = parts[0]
             for i in parts:
                 pred_of[i] = [k]
@@ -214,7 +218,12 @@ def score_citations(gold: dict, pred: dict, ref_map: dict[str, str] | None) -> d
         else:
             status.append("fp")
     det = {"gold": len(required), "tp_gold": sum(1 for k in taken if gcs[k]["id"] in required),
-           "pred": sum(s != "dontcare" for s in status), "tp_pred": status.count("tp")}
+           "pred": sum(s != "dontcare" for s in status), "tp_pred": status.count("tp"), "extent": 0.0}
+    for k, i in taken.items():
+        if gcs[k]["id"] in required:
+            regs = [r for j, ks in pred_of.items() if k in ks for r in pcs[j]["regions"]]
+            w = width(gcs[k]["regions"])
+            det["extent"] += min(1.0, x_cover(regs, gcs[k]["regions"]) / w) if w else 1.0
 
     # ---- T4
     link: dict = {t: defaultdict(float) for t in ("explicit", "contextual", "unlinked")}
@@ -376,7 +385,8 @@ def summarise(counts: dict) -> dict:
                      | {"n": v["n"]} for f, v in counts["t2"].items()}
     if "t3" in counts:
         c = counts["t3"]
-        out["t3"] = {**_prf(c["tp_gold"], c["gold"], c["tp_pred"], c["pred"]), "gold": c["gold"]}
+        out["t3"] = {**_prf(c["tp_gold"], c["gold"], c["tp_pred"], c["pred"]),
+                     "extent": _ratio(c.get("extent", 0), c["tp_gold"]), "gold": c["gold"]}
     if "t4" in counts:
         t4 = {}
         for tier, c in counts["t4"].items():

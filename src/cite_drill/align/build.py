@@ -850,6 +850,29 @@ def _style(pdf, ps: int, pe: int, numeric_marker: bool) -> str:
     return "numeric"
 
 
+YEAR_KEY = re.compile(r"(?<!\d)(1[5-9]\d\d|20\d\d)[a-z]?(?![\da-z])|n\.\s?d\.", re.I)
+
+
+def _key(pdf, c: dict) -> dict:
+    """The part of a citation a prediction must cover (decided 2026-11-29): the number of a
+    numeric marker (the core), the year (with its a/b suffix) of an author-year one. Publishers
+    tag "2014" in one paper and "Drew and Couper-Kuhlen's (2014)" in another; keying on the year
+    makes a year-only prediction count the same way in both. Falls back to the core when the
+    citation has no year ("n.d." counts as one; a title-only citation has none)."""
+    core = {"text": c["text"], "regions": char_regions(pdf, c["chars"], merge=False)}
+    if c["numeric"]:
+        return core
+    chars = c["full_chars"]
+    text = "".join(pdf.chars[i] for i in chars)
+    hits = [[chars[k] for k in range(m.start(), m.end())] for m in YEAR_KEY.finditer(text)]
+    if not hits:
+        return core
+    in_core = [h for h in hits if set(h) & set(c["chars"])]
+    pick = in_core or hits[:1]
+    idx = sorted({i for h in pick for i in h})
+    return {"text": _chars_text(pdf, idx), "regions": char_regions(pdf, idx, merge=False)}
+
+
 def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry, keys) -> dict:
     ref_id = {s.ref.id: f"r{k + 1}" for k, s in enumerate(states)}
     blocks = []
@@ -887,6 +910,7 @@ def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report
             "id": f"c{n}",
             "text": c["full_text"],
             "core": {"text": c["text"], "regions": char_regions(pdf, c["chars"], merge=False)},
+            "key": _key(pdf, c),
             "style": _style(pdf, ps, pe, c["numeric"]),
             "regions": char_regions(pdf, c["full_chars"], merge=False),
             "targets": [ref_id[r] for r in rids],

@@ -74,7 +74,7 @@ Items you add are stored with `"source": "human"`.
 |---|---|---|
 | T1 references | region IoU ≥ 0.5, one-to-one. Failing that, the same text (≥ 0.9) on an overlapping region | P / R / F1, `by_geometry` (share matched by IoU), merged, split |
 | T2 fields | GROBID's four rules, scored only for fields the extractor produces | strict, soft, Levenshtein ≥ 0.8, Ratcliff/Obershelp ≥ 0.95 |
-| T3 citations | it covers half of the publisher's `<xref>` (*core*), and at most 30% of it lies outside the full citation (+3 pt, plus the gap to neighbouring citations it also covers) | P / R / F1 over `explicit` citations |
+| T3 citations | it covers half of the citation's *key*, and at most 30% of it lies outside the full citation (+3 pt, plus the gap to neighbouring citations it also covers). The key is the number of a numeric citation and the year (with `a`/`b`) of an author-year one | P / R / F1 over `explicit` citations; `extent`: the share of the full citation covered |
 | T4 linking | identity: its targets, mapped through T1, equal the gold targets; `candidates` score 1/\|C\|. landing: the jump resolves to a target entry | per tier, of matched citations and end to end |
 | T5 outline | same page, title similarity ≥ 0.8 (numbering stripped) | P / R / F1, level accuracy, landing (\|dy\| ≤ 20 pt) |
 
@@ -140,7 +140,11 @@ in the XML: *inferred* ones (i) and ones you added (h).
   `<xref>`, which is often just the year. `full` is the citation as a reader sees it:
   `Geels und Schot 2007`, `Montero (1999-2000)`, `1977a`, `(GUERRA, 2008, p. 10)`, `[3]`. Numeric
   markers don't extend over a name before them (`Risman²⁰` stays `20`). A prediction matches if it
-  covers the core and stays within the full extent plus some slack.
+  covers the core and stays within the full extent plus some slack. *Revised in P1:* a
+  prediction must cover the **year** of an author-year citation (gold `key`), not the core.
+  Publishers tag `2014` in one paper and `Drew and Couper-Kuhlen's (2014)` in another, so keying
+  on the core made a year-only prediction count in one and miss in the other. `extent` reports
+  how much of the full citation was covered.
 - **Citation tiers.** Parsers are context-free, so each citation records what its marker alone
   can identify:
   - `explicit`: it holds the target's number or its first author's surname, also counting the
@@ -179,12 +183,12 @@ in the XML: *inferred* ones (i) and ones you added (h).
 
 On the 32 `easy` papers (2,310 explicit citations, 1,606 references, 538 required headings):
 
-| adapter | T1 refs F1 | T3 cites P / R / F1 | T4 identity (e2e) | T4 landing (e2e) | T5 outline F1 |
+| adapter | T1 refs F1 | T3 cites P / R / F1 (extent) | T4 identity (e2e) | T4 landing (e2e) | T5 outline F1 |
 |---|---|---|---|---|---|
-| `native_links@0.1` | – | 0.949 / 0.944 / 0.946 | – | 0.678 (0.640) | – |
-| `hover@0.1` | 0.895 | 0.450 / 0.911 / 0.602 | 0.895 (0.816) | 0.893 (0.813) | 0.768 |
+| `native_links@0.1` | – | 0.972 / 0.969 / 0.971 (0.782) | – | 0.686 (0.665) | – |
+| `hover@0.1` | 0.895 | 0.450 / 0.912 / 0.602 (0.843) | 0.895 (0.817) | 0.893 (0.814) | 0.768 |
 
-`native_links` lands on the entry only 68% of the time, because PLOS, BMC and Nature
+`native_links` lands on the entry only 69% of the time, because PLOS, BMC and Nature
 Communications link to the top of the reference *page* rather than the entry.
 
 What the hover numbers say:

@@ -77,8 +77,8 @@ kbd{font:11px ui-monospace,Menlo,monospace;border:1px solid var(--line);border-b
   <label class="l"><input type="checkbox" data-l="block" checked><span class="sw" style="background:var(--block)"></span>Reference blocks</label>
   <label class="l"><input type="checkbox" data-l="ann" checked><span class="sw" style="background:var(--ann)"></span>Your additions not yet in gold</label>
   <div style="color:var(--mute);font-size:12px;margin:4px 0 0 18px">Citations: solid = explicit, dashed yellow = contextual (year/page only),
-    dotted grey = unlinked, purple = inferred (untagged in the XML), magenta = added by you. The darker fill is the publisher's
-    <code>&lt;xref&gt;</code> (core); the outline is the full citation. Dashed headings are optional (back matter).</div>
+    dotted grey = unlinked, purple = inferred (untagged in the XML), magenta = added by you. The darker fill is the part a
+    prediction must cover (the number, or the year); the outline is the full citation. Dashed headings are optional (back matter).</div>
   <h2>Quality filter</h2><table class="m" id="checks"></table>
   <h2>In the XML but not placed</h2><div id="fails"></div>
   <h2>Keys</h2>
@@ -157,7 +157,7 @@ async function showPaper(id) {
   G.references.forEach(r => draw("ref", r.id, r.regions));
   G.outline.forEach(h => draw("head", h.id, h.regions || [], [h.optional && "optional", h.source === "human" && "human"].filter(Boolean).join(" ")));
   G.citations.forEach(c => {
-    (c.core?.regions || []).forEach(r => { const [x0, y0, x1, y1] = r.box, rc = document.createElementNS(NS, "rect");
+    ((c.key || c.core)?.regions || []).forEach(r => { const [x0, y0, x1, y1] = r.box, rc = document.createElementNS(NS, "rect");
       rc.setAttribute("x", x0); rc.setAttribute("y", y0); rc.setAttribute("width", Math.max(x1 - x0, .5)); rc.setAttribute("height", Math.max(y1 - y0, .5));
       rc.setAttribute("class", "core"); svgs[r.page].appendChild(rc); });
     draw("cit", c.id, c.regions, [c.tier, c.source !== "xml" && c.source].filter(Boolean).join(" "));

@@ -64,7 +64,7 @@ def test_citation_extents_groups_and_tiers():
                 {"id": "p4", "regions": R(2, 100, 100, 120, 110)},  # nothing there
             ]}
     s = score_paper(gold(), pred)
-    assert s["t3"] == {"gold": 3, "tp_gold": 3, "pred": 3, "tp_pred": 2}  # p3 is don't-care, p4 a false positive
+    assert s["t3"] == {"gold": 3, "tp_gold": 3, "pred": 3, "tp_pred": 2, "extent": 3.0}  # p3 don't-care, p4 FP
     assert s["errors"]["fp"] == ["p4"]
     t4 = s["t4"]["explicit"]
     assert t4["identity"] == 3 and t4["identity_n"] == 3
@@ -100,3 +100,17 @@ def test_outline_optional_and_partial_coverage():
 def test_text_rules():
     assert text_rules("Smith", "smith") == {"strict": False, "soft": True, "levenshtein": True, "ratcliff": True}
     assert text_rules("A long title here", None)["levenshtein"] is False
+
+
+def test_year_is_enough_whatever_the_publisher_tagged():
+    """Frontiers tags "Drew and Couper-Kuhlen's (2014)" as a whole and links only the year: covering
+    the year counts, and ``extent`` shows how much of the citation was covered (2026-11-29)."""
+    g = gold()
+    g["citations"] = [{"id": "c1", "text": "Drew (2014)", "core": {"text": "Drew (2014)", "regions": R(0, 100, 100, 160, 110)},
+                       "key": {"text": "2014", "regions": R(0, 135, 100, 155, 110)},
+                       "regions": R(0, 100, 100, 160, 110), "targets": ["r1"], "tier": "explicit", "source": "xml",
+                       "style": "author-year"}]
+    year_only = {"citations": [{"id": "p", "regions": R(0, 133, 100, 158, 110)}]}
+    s = summarise(score_paper(g, year_only))["t3"]
+    assert s["recall"] == 1.0 and s["precision"] == 1.0
+    assert abs(s["extent"] - 25 / 60) < 0.01

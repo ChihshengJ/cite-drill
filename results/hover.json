@@ -1,6 +1,6 @@
 {
  "dataset": "cite-drill@0.1.0.dev0",
- "gold_digest": "fc94816f8d0d806f",
+ "gold_digest": "3639fe096e645293",
  "split": "tag:easy",
  "adapter": {
   "name": "hover",
@@ -28,19 +28,20 @@
     }
    },
    "t3": {
-    "precision": 0.4495,
-    "recall": 0.9113,
-    "f1": 0.6021,
+    "precision": 0.4498,
+    "recall": 0.9117,
+    "f1": 0.6024,
+    "extent": 0.8432,
     "gold": 2310
    },
    "t4": {
     "explicit": {
      "n": 2310,
-     "detected": 0.9113,
+     "detected": 0.9117,
      "identity": 0.8955,
-     "identity_e2e": 0.816,
-     "landing": 0.8926,
-     "landing_e2e": 0.8134
+     "identity_e2e": 0.8165,
+     "landing": 0.8927,
+     "landing_e2e": 0.8139
     }
    },
    "t5": {
@@ -73,19 +74,20 @@
     }
    },
    "t3": {
-    "precision": 0.4495,
-    "recall": 0.9113,
-    "f1": 0.6021,
+    "precision": 0.4498,
+    "recall": 0.9117,
+    "f1": 0.6024,
+    "extent": 0.8432,
     "gold": 2310
    },
    "t4": {
     "explicit": {
      "n": 2310,
-     "detected": 0.9113,
+     "detected": 0.9117,
      "identity": 0.8955,
-     "identity_e2e": 0.816,
-     "landing": 0.8926,
-     "landing_e2e": 0.8134
+     "identity_e2e": 0.8165,
+     "landing": 0.8927,
+     "landing_e2e": 0.8139
     }
    },
    "t5": {
@@ -118,19 +120,20 @@
     }
    },
    "t3": {
-    "precision": 0.4495,
-    "recall": 0.9113,
-    "f1": 0.6021,
+    "precision": 0.4498,
+    "recall": 0.9117,
+    "f1": 0.6024,
+    "extent": 0.8432,
     "gold": 2310
    },
    "t4": {
     "explicit": {
      "n": 2310,
-     "detected": 0.9113,
+     "detected": 0.9117,
      "identity": 0.8955,
-     "identity_e2e": 0.816,
-     "landing": 0.8926,
-     "landing_e2e": 0.8134
+     "identity_e2e": 0.8165,
+     "landing": 0.8927,
+     "landing_e2e": 0.8139
     }
    },
    "t5": {
@@ -166,6 +169,7 @@
     "precision": 0.473,
     "recall": 0.9776,
     "f1": 0.6376,
+    "extent": 0.7858,
     "gold": 1384
    },
    "t4": {
@@ -208,19 +212,20 @@
     }
    },
    "t3": {
-    "precision": 0.4228,
-    "recall": 0.8112,
-    "f1": 0.5558,
+    "precision": 0.4235,
+    "recall": 0.8124,
+    "f1": 0.5567,
+    "extent": 0.9482,
     "gold": 842
    },
    "t4": {
     "explicit": {
      "n": 842,
-     "detected": 0.8112,
-     "identity": 0.8258,
-     "identity_e2e": 0.6698,
-     "landing": 0.8829,
-     "landing_e2e": 0.7162
+     "detected": 0.8124,
+     "identity": 0.826,
+     "identity_e2e": 0.671,
+     "landing": 0.883,
+     "landing_e2e": 0.7173
     }
    },
    "t5": {
@@ -256,6 +261,7 @@
     "precision": 0.3178,
     "recall": 0.8214,
     "f1": 0.4582,
+    "extent": 0.9293,
     "gold": 84
    },
    "t4": {
@@ -304,6 +310,7 @@
      "precision": 0.473,
      "recall": 1.0,
      "f1": 0.6422,
+     "extent": 0.7561,
      "gold": 51
     },
     "t4": {
@@ -347,7 +354,8 @@
      "gold": 51,
      "tp_gold": 51,
      "pred": 74,
-     "tp_pred": 35
+     "tp_pred": 35,
+     "extent": 38.56238595025541
     },
     "t4": {
      "explicit": {
@@ -442,6 +450,7 @@
      "precision": 0.8221,
      "recall": 1.0,
      "f1": 0.9024,
+     "extent": 0.7369,
      "gold": 138
     },
     "t4": {
@@ -485,7 +494,8 @@
      "gold": 138,
      "tp_gold": 138,
      "pred": 163,
-     "tp_pred": 134
+     "tp_pred": 134,
+     "extent": 101.68813036421422
     },
     "t4": {
      "explicit": {
@@ -570,6 +580,7 @@
      "precision": 0.3889,
      "recall": 1.0,
      "f1": 0.56,
+     "extent": 0.751,
      "gold": 37
     },
     "t4": {
@@ -613,7 +624,8 @@
      "gold": 37,
      "tp_gold": 37,
      "pred": 72,
-     "tp_pred": 28
+     "tp_pred": 28,
+     "extent": 27.78605301412746
     },
     "t4": {
      "explicit": {
@@ -759,6 +771,7 @@
      "precision": 0.1647,
      "recall": 1.0,
      "f1": 0.2828,
+     "extent": 0.707,
      "gold": 17
     },
     "t4": {
@@ -802,7 +815,8 @@
      "gold": 17,
      "tp_gold": 17,
      "pred": 85,
-     "tp_pred": 14
+     "tp_pred": 14,
+     "extent": 12.018562732199282
     },
     "t4": {
      "explicit": {
@@ -929,6 +943,7 @@
      "precision": 0.5846,
      "recall": 1.0,
      "f1": 0.7379,
+     "extent": 0.7496,
      "gold": 47
     },
     "t4": {
@@ -972,7 +987,8 @@
      "gold": 47,
      "tp_gold": 47,
      "pred": 65,
-     "tp_pred": 38
+     "tp_pred": 38,
+     "extent": 35.229633045887674
     },
     "t4": {
      "explicit": {
@@ -1117,6 +1133,7 @@
      "precision": 0.641,
      "recall": 1.0,
      "f1": 0.7813,
+     "extent": 0.6798,
      "gold": 25
     },
     "t4": {
@@ -1160,7 +1177,8 @@
      "gold": 25,
      "tp_gold": 25,
      "pred": 39,
-     "tp_pred": 25
+     "tp_pred": 25,
+     "extent": 16.994166476011323
     },
     "t4": {
      "explicit": {
@@ -1231,6 +1249,7 @@
      "precision": 0.6475,
      "recall": 1.0,
      "f1": 0.7861,
+     "extent": 0.7452,
      "gold": 101
     },
     "t4": {
@@ -1275,7 +1294,8 @@
      "gold": 101,
      "tp_gold": 101,
      "pred": 122,
-     "tp_pred": 79
+     "tp_pred": 79,
+     "extent": 75.26874971204006
     },
     "t4": {
      "explicit": {
@@ -1388,6 +1408,7 @@
      "precision": 0.6429,
      "recall": 1.0,
      "f1": 0.7826,
+     "extent": 0.7776,
      "gold": 79
     },
     "t4": {
@@ -1431,7 +1452,8 @@
      "gold": 79,
      "tp_gold": 79,
      "pred": 98,
-     "tp_pred": 63
+     "tp_pred": 63,
+     "extent": 61.43289125969189
     },
     "t4": {
      "explicit": {
@@ -1623,6 +1645,7 @@
      "precision": 0.7727,
      "recall": 1.0,
      "f1": 0.8718,
+     "extent": 0.7915,
      "gold": 72
     },
     "t4": {
@@ -1666,7 +1689,8 @@
      "gold": 72,
      "tp_gold": 72,
      "pred": 66,
-     "tp_pred": 51
+     "tp_pred": 51,
+     "extent": 56.98457704872297
     },
     "t4": {
      "explicit": {
@@ -1737,6 +1761,7 @@
      "precision": 0.7544,
      "recall": 1.0,
      "f1": 0.86,
+     "extent": 0.8025,
      "gold": 129
     },
     "t4": {
@@ -1780,7 +1805,8 @@
      "gold": 129,
      "tp_gold": 129,
      "pred": 114,
-     "tp_pred": 86
+     "tp_pred": 86,
+     "extent": 103.5249003748704
     },
     "t4": {
      "explicit": {
@@ -1864,6 +1890,7 @@
      "precision": 0.4186,
      "recall": 0.8257,
      "f1": 0.5556,
+     "extent": 0.9613,
      "gold": 109
     },
     "t4": {
@@ -1907,7 +1934,8 @@
      "gold": 109,
      "tp_gold": 90,
      "pred": 215,
-     "tp_pred": 90
+     "tp_pred": 90,
+     "extent": 86.52061649253027
     },
     "t4": {
      "explicit": {
@@ -2221,6 +2249,7 @@
      "precision": 0.2614,
      "recall": 0.6216,
      "f1": 0.368,
+     "extent": 0.9486,
      "gold": 37
     },
     "t4": {
@@ -2264,7 +2293,8 @@
      "gold": 37,
      "tp_gold": 23,
      "pred": 88,
-     "tp_pred": 23
+     "tp_pred": 23,
+     "extent": 21.81859147133076
     },
     "t4": {
      "explicit": {
@@ -2480,6 +2510,7 @@
      "precision": 0.4587,
      "recall": 0.8737,
      "f1": 0.6016,
+     "extent": 0.9673,
      "gold": 198
     },
     "t4": {
@@ -2523,7 +2554,8 @@
      "gold": 198,
      "tp_gold": 173,
      "pred": 375,
-     "tp_pred": 172
+     "tp_pred": 172,
+     "extent": 167.34802046979755
     },
     "t4": {
      "explicit": {
@@ -2731,7 +2763,7 @@
      "c351",
      "c352",
      "c353",
-     "c355",
+     "c354",
      "c356",
      "c357",
      "c358",
@@ -3164,6 +3196,7 @@
      "precision": 0.3966,
      "recall": 0.7603,
      "f1": 0.5212,
+     "extent": 0.9594,
      "gold": 121
     },
     "t4": {
@@ -3207,7 +3240,8 @@
      "gold": 121,
      "tp_gold": 92,
      "pred": 232,
-     "tp_pred": 92
+     "tp_pred": 92,
+     "extent": 88.2630110403121
     },
     "t4": {
      "explicit": {
@@ -3587,6 +3621,7 @@
      "precision": null,
      "recall": 0.6689,
      "f1": null,
+     "extent": 0.9662,
      "gold": 148
     },
     "t4": {
@@ -3631,6 +3666,7 @@
      "tp_gold": 99,
      "pred": 0,
      "tp_pred": 0,
+     "extent": 95.65484136212503,
      "partial": 1
     },
     "t4": {
@@ -4222,6 +4258,7 @@
      "precision": 0.2459,
      "recall": 0.6716,
      "f1": 0.36,
+     "extent": 0.9571,
      "gold": 67
     },
     "t4": {
@@ -4265,7 +4302,8 @@
      "gold": 67,
      "tp_gold": 45,
      "pred": 183,
-     "tp_pred": 45
+     "tp_pred": 45,
+     "extent": 43.069318936206976
     },
     "t4": {
      "explicit": {
@@ -4608,6 +4646,7 @@
      "precision": null,
      "recall": 1.0,
      "f1": null,
+     "extent": 0.8122,
      "gold": 43
     },
     "t4": {
@@ -4652,6 +4691,7 @@
      "tp_gold": 43,
      "pred": 0,
      "tp_pred": 0,
+     "extent": 34.925652952832756,
      "partial": 1
     },
     "t4": {
@@ -4761,6 +4801,7 @@
      "precision": 0.5806,
      "recall": 1.0,
      "f1": 0.7347,
+     "extent": 0.8585,
      "gold": 22
     },
     "t4": {
@@ -4804,7 +4845,8 @@
      "gold": 22,
      "tp_gold": 22,
      "pred": 31,
-     "tp_pred": 18
+     "tp_pred": 18,
+     "extent": 18.887751148481627
     },
     "t4": {
      "explicit": {
@@ -4957,6 +4999,7 @@
      "precision": 0.816,
      "recall": 1.0,
      "f1": 0.8987,
+     "extent": 0.8284,
      "gold": 128
     },
     "t4": {
@@ -5000,7 +5043,8 @@
      "gold": 128,
      "tp_gold": 128,
      "pred": 125,
-     "tp_pred": 102
+     "tp_pred": 102,
+     "extent": 106.03002224069476
     },
     "t4": {
      "explicit": {
@@ -5140,6 +5184,7 @@
      "precision": 0.9483,
      "recall": 1.0,
      "f1": 0.9735,
+     "extent": 0.8456,
      "gold": 75
     },
     "t4": {
@@ -5183,7 +5228,8 @@
      "gold": 75,
      "tp_gold": 75,
      "pred": 58,
-     "tp_pred": 55
+     "tp_pred": 55,
+     "extent": 63.42082955133906
     },
     "t4": {
      "explicit": {
@@ -5408,6 +5454,7 @@
      "precision": 0.8171,
      "recall": 1.0,
      "f1": 0.8993,
+     "extent": 0.8285,
      "gold": 82
     },
     "t4": {
@@ -5451,7 +5498,8 @@
      "gold": 82,
      "tp_gold": 82,
      "pred": 82,
-     "tp_pred": 67
+     "tp_pred": 67,
+     "extent": 67.9409852758061
     },
     "t4": {
      "explicit": {
@@ -5696,6 +5744,7 @@
      "precision": 0.3924,
      "recall": 1.0,
      "f1": 0.5636,
+     "extent": 0.8294,
      "gold": 45
     },
     "t4": {
@@ -5739,7 +5788,8 @@
      "gold": 45,
      "tp_gold": 45,
      "pred": 79,
-     "tp_pred": 31
+     "tp_pred": 31,
+     "extent": 37.323313208237266
     },
     "t4": {
      "explicit": {
@@ -5905,6 +5955,7 @@
      "precision": 0.1371,
      "recall": 1.0,
      "f1": 0.2411,
+     "extent": 0.752,
      "gold": 25
     },
     "t4": {
@@ -5948,7 +5999,8 @@
      "gold": 25,
      "tp_gold": 25,
      "pred": 124,
-     "tp_pred": 17
+     "tp_pred": 17,
+     "extent": 18.80069154651148
     },
     "t4": {
      "explicit": {
@@ -6350,6 +6402,7 @@
      "precision": 0.1015,
      "recall": 1.0,
      "f1": 0.1844,
+     "extent": 0.8017,
      "gold": 43
     },
     "t4": {
@@ -6393,7 +6446,8 @@
      "gold": 43,
      "tp_gold": 43,
      "pred": 325,
-     "tp_pred": 33
+     "tp_pred": 33,
+     "extent": 34.47394757832006
     },
     "t4": {
      "explicit": {
@@ -6796,6 +6850,7 @@
      "precision": 0.28,
      "recall": 0.6316,
      "f1": 0.388,
+     "extent": 0.7817,
      "gold": 57
     },
     "t4": {
@@ -6840,7 +6895,8 @@
      "gold": 57,
      "tp_gold": 36,
      "pred": 100,
-     "tp_pred": 28
+     "tp_pred": 28,
+     "extent": 28.14288890904662
     },
     "t4": {
      "explicit": {
@@ -7028,6 +7084,7 @@
      "precision": 0.3589,
      "recall": 1.0,
      "f1": 0.5282,
+     "extent": 0.7964,
      "gold": 101
     },
     "t4": {
@@ -7071,7 +7128,8 @@
      "gold": 101,
      "tp_gold": 101,
      "pred": 209,
-     "tp_pred": 75
+     "tp_pred": 75,
+     "extent": 80.43456859771852
     },
     "t4": {
      "explicit": {
@@ -7413,6 +7471,7 @@
      "precision": 0.3406,
      "recall": 0.8507,
      "f1": 0.4864,
+     "extent": 0.7589,
      "gold": 67
     },
     "t4": {
@@ -7456,7 +7515,8 @@
      "gold": 67,
      "tp_gold": 57,
      "pred": 138,
-     "tp_pred": 47
+     "tp_pred": 47,
+     "extent": 43.257553113286484
     },
     "t4": {
      "explicit": {
@@ -7686,6 +7746,7 @@
      "precision": 0.602,
      "recall": 1.0,
      "f1": 0.7516,
+     "extent": 0.9232,
      "gold": 59
     },
     "t4": {
@@ -7729,7 +7790,8 @@
      "gold": 59,
      "tp_gold": 59,
      "pred": 98,
-     "tp_pred": 59
+     "tp_pred": 59,
+     "extent": 54.46915272656384
     },
     "t4": {
      "explicit": {
@@ -7789,17 +7851,17 @@
      "c74",
      "c75",
      "c76",
-     "c78",
-     "c84",
+     "c77",
+     "c83",
      "c87",
      "c90",
-     "c92"
+     "c91"
     ],
     "fn": [],
     "identity": [
      {
       "gold": "c1",
-      "pred": "c77",
+      "pred": "c78",
       "want": [
        "r29"
       ],
@@ -7836,7 +7898,7 @@
      },
      {
       "gold": "c15",
-      "pred": "c83",
+      "pred": "c84",
       "want": [
        "r33"
       ],
@@ -8014,19 +8076,20 @@
      }
     },
     "t3": {
-     "precision": 0.4579,
-     "recall": 0.98,
-     "f1": 0.6242,
+     "precision": 0.4673,
+     "recall": 1.0,
+     "f1": 0.6369,
+     "extent": 0.8437,
      "gold": 50
     },
     "t4": {
      "explicit": {
       "n": 50,
-      "detected": 0.98,
-      "identity": 0.9796,
-      "identity_e2e": 0.96,
+      "detected": 1.0,
+      "identity": 0.98,
+      "identity_e2e": 0.98,
       "landing": 1.0,
-      "landing_e2e": 0.98
+      "landing_e2e": 1.0
      }
     },
     "t5": {
@@ -8058,18 +8121,19 @@
     },
     "t3": {
      "gold": 50,
-     "tp_gold": 49,
+     "tp_gold": 50,
      "pred": 107,
-     "tp_pred": 49
+     "tp_pred": 50,
+     "extent": 42.18679435379123
     },
     "t4": {
      "explicit": {
       "n": 50.0,
-      "matched": 49.0,
-      "identity_n": 49.0,
-      "identity": 48.0,
-      "landing_n": 49.0,
-      "landing": 49.0
+      "matched": 50.0,
+      "identity_n": 50.0,
+      "identity": 49.0,
+      "landing_n": 50.0,
+      "landing": 50.0
      },
      "contextual": {},
      "unlinked": {}
@@ -8128,7 +8192,6 @@
      "c51",
      "c56",
      "c57",
-     "c58",
      "c60",
      "c63",
      "c64",
@@ -8137,17 +8200,15 @@
      "c69",
      "c70",
      "c71",
-     "c79",
+     "c78",
      "c83",
-     "c88",
-     "c92",
+     "c87",
+     "c91",
      "c93",
-     "c104",
+     "c103",
      "c105"
     ],
-    "fn": [
-     "c42"
-    ],
+    "fn": [],
     "identity": [
      {
       "gold": "c43",
@@ -8188,6 +8249,7 @@
      "precision": 0.6543,
      "recall": 1.0,
      "f1": 0.791,
+     "extent": 0.9286,
      "gold": 53
     },
     "t4": {
@@ -8231,7 +8293,8 @@
      "gold": 53,
      "tp_gold": 53,
      "pred": 81,
-     "tp_pred": 53
+     "tp_pred": 53,
+     "extent": 49.21720782786315
     },
     "t4": {
      "explicit": {
@@ -8283,7 +8346,7 @@
      "c24",
      "c25",
      "c41",
-     "c71",
+     "c70",
      "c76"
     ],
     "fn": [],
@@ -8475,6 +8538,7 @@
      "precision": null,
      "recall": 0.7429,
      "f1": null,
+     "extent": 0.9104,
      "gold": 35
     },
     "t4": {
@@ -8519,6 +8583,7 @@
      "tp_gold": 26,
      "pred": 0,
      "tp_pred": 0,
+     "extent": 23.6713892428353,
      "partial": 1
     },
     "t4": {
@@ -8932,6 +8997,7 @@
      "precision": 0.3178,
      "recall": 0.8776,
      "f1": 0.4666,
+     "extent": 0.9407,
      "gold": 49
     },
     "t4": {
@@ -8976,7 +9042,8 @@
      "gold": 49,
      "tp_gold": 43,
      "pred": 107,
-     "tp_pred": 34
+     "tp_pred": 34,
+     "extent": 40.44818019003579
     },
     "t4": {
      "explicit": {
