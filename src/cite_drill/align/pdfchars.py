@@ -27,6 +27,7 @@ class PdfText:
     pages: list[tuple[float, float]] = field(default_factory=list)  # (w, h) as displayed
     page_start: list[int] = field(default_factory=list)
     n_link_annots: int = 0
+    n_internal_links: int = 0  # links that jump within the document (not URLs or DOIs)
 
     def __len__(self) -> int:
         return len(self.chars)
@@ -59,7 +60,9 @@ def load(path: Path) -> PdfText:
             cw, ch = crop[2] - crop[0], crop[3] - crop[1]
             out.pages.append((ch, cw) if rot in (90, 270) else (cw, ch))
             out.page_start.append(len(out.chars))
-            out.n_link_annots += _count_links(page)
+            n_all, n_internal = _count_links(doc, page)
+            out.n_link_annots += n_all
+            out.n_internal_links += n_internal
             tf = _transform(rot, crop)
             tp = page.get_textpage()
             n = tp.count_chars()
@@ -110,12 +113,20 @@ def _breaks_line(prev: Box, cur: Box) -> bool:
     return False
 
 
-def _count_links(page) -> int:
-    n = 0
+def _count_links(doc, page) -> tuple[int, int]:
+    """(link annotations, of which internal): an internal link has a destination in this
+    document or a GoTo action; URI links (web addresses, DOIs) are not internal."""
+    n = internal = 0
     for i in range(raw.FPDFPage_GetAnnotCount(page.raw)):
         a = raw.FPDFPage_GetAnnot(page.raw, i)
         if a:
             if raw.FPDFAnnot_GetSubtype(a) == raw.FPDF_ANNOT_LINK:
                 n += 1
+                link = raw.FPDFAnnot_GetLink(a)
+                if link:
+                    action = raw.FPDFLink_GetAction(link)
+                    if raw.FPDFLink_GetDest(doc.raw, link) or (
+                            action and raw.FPDFAction_GetType(action) == raw.PDFACTION_GOTO):
+                        internal += 1
             raw.FPDFPage_CloseAnnot(a)
-    return n
+    return n, internal

@@ -123,9 +123,11 @@
  "tags": {
   "style": "author-year",
   "link_annotations": true,
+  "internal_links": false,
   "groups": [
    "ssh",
-   "multiblock"
+   "multiblock",
+   "nolinks"
   ]
  },
  "blocks": [

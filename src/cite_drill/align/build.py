@@ -807,6 +807,7 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
         "units_aligned": len(unit_scores),
         "unit_score_median": round(statistics.median(unit_scores), 4) if unit_scores else None,
         "link_annotations": pdf.n_link_annots,
+        "internal_links": pdf.n_internal_links,
         "untagged_mentions": n_m,
         "untagged_share": round(n_m / (n_x + n_m), 4) if n_x + n_m else 0.0,
         "ambiguous_mentions": ambiguous_mentions,
@@ -986,6 +987,7 @@ def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report
         "tags": {
             "style": max(set(styles), key=styles.count) if styles else None,
             "link_annotations": m["link_annotations"] > 0,
+            "internal_links": m["internal_links"] > 0,
             "groups": (entry or {}).get("tags", []),
         },
         "blocks": blocks,

@@ -28,7 +28,7 @@ Papers are tagged by the failure mode they test, not by field, and a paper can c
 | `multilingual` | 31 (24 / 7) | papers in German, French, Spanish, Portuguese, Chinese and Korean, with their own headings, "et al." forms and full-width brackets |
 | `multiblock` | 21 (14 / 7) | more than one reference list (Primary / Secondary sources, Abbreviated works), or appendices after the references |
 | `layout` | 18 (14 / 4) | references set in a different number of columns from the body, reference text under 0.7 of body size, landscape pages, one-column front matter over a two-column body |
-| `nolinks` | 9 (7 / 2) | the PDF has no link annotations |
+| `nolinks` | 44 (32 / 12) | no citation in the PDF links to its reference, so an extractor gets no help from the PDF's own links. Measured as: the PDF has no internal links (links that jump within the document); web and DOI links may be present |
 
 Tags come from the paper itself. `layout` and `multiblock` are measured on the gold data, so a
 paper from a "layout-heavy" publisher whose pages turn out ordinary is not tagged `layout`.

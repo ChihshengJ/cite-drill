@@ -188,6 +188,9 @@
         "link_annotations": {
           "type": "boolean"
         },
+        "internal_links": {
+          "type": "boolean"
+        },
         "groups": {
           "type": "array",
           "items": {

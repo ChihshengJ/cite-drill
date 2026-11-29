@@ -135,7 +135,7 @@ async function showPaper(id) {
   G.outline.forEach((h, i) => h.id = "h" + (i + 1));
   citesOf = {}; G.citations.forEach(c => c.targets.forEach(t => (citesOf[t] = citesOf[t] || []).push(c)));
   $("#title").textContent = G.id;
-  $("#sub").textContent = [G.metadata.journal, G.metadata.lang, G.tags.style, G.tags.link_annotations ? "has links" : "no links"].filter(Boolean).join(" · ");
+  $("#sub").textContent = [G.metadata.journal, G.metadata.lang, G.tags.style, G.tags.internal_links ? "internal links" : "no internal links"].filter(Boolean).join(" · ");
   $("#verdict").innerHTML = P.report.passed ? '<span class="badge ok">passes §5.3</span>' : '<span class="badge no">fails §5.3</span>';
   const m = P.report.metrics, ck = P.report.checks;
   $("#checks").innerHTML = [["refs aligned", m.refs_aligned, ck.refs_aligned, m.refs], ["xrefs found", m.xrefs_found, ck.xrefs_found, m.xrefs],

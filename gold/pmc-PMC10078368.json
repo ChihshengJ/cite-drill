@@ -153,8 +153,10 @@
  "tags": {
   "style": "author-year",
   "link_annotations": true,
+  "internal_links": false,
   "groups": [
-   "multiblock"
+   "multiblock",
+   "nolinks"
   ]
  },
  "blocks": [
