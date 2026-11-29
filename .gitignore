@@ -10,9 +10,8 @@ dist/
 cache/
 runs/
 
-# PDFs live under pdfs/ (LFS, redistributable only); never commit stray ones elsewhere
+# PDFs are never committed: the manifest holds URL + sha256, files live in ~/.cache/cite-drill
 *.pdf
-!pdfs/**/*.pdf
 
 .DS_Store
 
