@@ -17,9 +17,11 @@ from . import __version__, manifest
 from .fetch import cached
 from .paths import GOLD_DIR, REPO, RUNS_DIR
 from .schema import check
+from .sources import bookmarks
 from .score import aggregate, score_paper, summarise
 
-ADAPTERS = {"native_links": "cite_drill.adapters.native_links", "hover": "cite_drill.adapters.hover"}
+ADAPTERS = {"native_links": "cite_drill.adapters.native_links", "native_outline": "cite_drill.adapters.native_outline",
+            "hover": "cite_drill.adapters.hover"}
 RESULTS_DIR = REPO / "results"
 # the numbers a regression is judged on: (task, path into the summary)
 HEADLINE = [
@@ -28,6 +30,8 @@ HEADLINE = [
     ("T4 identity", ("t4", "explicit", "identity_e2e")),
     ("T4 landing", ("t4", "explicit", "landing_e2e")),
     ("T5 outline F1", ("t5", "f1")),
+    ("T6 xrefs F1", ("t6", "f1")),
+    ("T6 landing", ("t6", "landing_e2e")),
 ]
 
 
@@ -46,6 +50,26 @@ def _split_name(tag: str | None, split: str | None) -> str:
     return "/".join([split or "all"] + ([f"tag:{tag}"] if tag else []))
 
 
+def _without_bookmarks(pdf: Path) -> Path:
+    """The cached copy of ``pdf`` with its bookmarks removed (made on first use)."""
+    bare = pdf.with_name(pdf.stem + ".nobookmarks.pdf")
+    if not bare.exists() or bare.stat().st_mtime < pdf.stat().st_mtime:
+        bookmarks.strip(pdf, bare)
+    return bare
+
+
+def _predict(mod, pdf: Path, pid: str) -> dict:
+    """The adapter's prediction. T5 tests heading detection, so unless the adapter is the
+    bookmark baseline, its outline comes from a second run on the PDF without bookmarks
+    (decided 2026-11-29); every other task uses the original PDF."""
+    pred = mod.predict(pdf, pid)
+    if "outline" in pred and not getattr(mod, "READS_BOOKMARKS", False):
+        if bookmarks.has_bookmarks(pdf):
+            pred["outline"] = mod.predict(_without_bookmarks(pdf), pid).get("outline", [])
+        pred["adapter"].setdefault("config", {})["outline_pdf"] = "bookmarks removed"
+    return pred
+
+
 def run(adapter: str, ids: list[str] | None, tag: str | None = None, split: str | None = None) -> int:
     mod = importlib.import_module(ADAPTERS[adapter])
     out = pred_dir(adapter)
@@ -54,14 +78,14 @@ def run(adapter: str, ids: list[str] | None, tag: str | None = None, split: str 
     failed = 0
     for pid in gold_ids(ids, tag, split):
         try:
-            pred = mod.predict(cached(by_id[pid]).pdf, pid)
+            pred = _predict(mod, cached(by_id[pid]).pdf, pid)
             check(pred, "prediction")
         except Exception as e:  # one broken paper must not stop the run
             print(f"FAIL {pid}: {type(e).__name__}: {str(e)[:300]}", file=sys.stderr)
             failed += 1
             continue
         (out / f"{pid}.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1))
-        n = {k: len(pred[k]) for k in ("references", "citations", "outline") if k in pred}
+        n = {k: len(pred[k]) for k in ("references", "citations", "outline", "crossrefs") if k in pred}
         print(f"ok   {pid}  " + "  ".join(f"{k} {v}" for k, v in n.items()))
     return 1 if failed else 0
 

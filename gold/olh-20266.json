@@ -55,7 +55,7 @@
   "references": "complete",
   "citations": "complete",
   "outline": "complete",
-  "crossrefs": "none",
+  "crossrefs": "complete",
   "metadata": "complete"
  },
  "provenance": {
@@ -88,6 +88,7 @@
   "style": "author-year",
   "link_annotations": true,
   "internal_links": false,
+  "bookmarks": false,
   "groups": [
    "ssh",
    "nolinks"
@@ -3255,5 +3256,41 @@
    "optional": true
   }
  ],
- "crossrefs": []
+ "crossrefs": [],
+ "targets": [
+  {
+   "id": "t1",
+   "xml_id": "_h0",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      84.99,
+      120.36,
+      172.75,
+      134.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "xml_id": "_h1",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      85.04,
+      170.7,
+      175.32,
+      184.55
+     ]
+    }
+   ]
+  }
+ ]
 }

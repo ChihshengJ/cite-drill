@@ -99,7 +99,7 @@
   "references": "complete",
   "citations": "complete",
   "outline": "complete",
-  "crossrefs": "none",
+  "crossrefs": "complete",
   "metadata": "complete"
  },
  "provenance": {
@@ -132,6 +132,7 @@
   "style": "author-year",
   "link_annotations": true,
   "internal_links": false,
+  "bookmarks": false,
   "groups": [
    "ssh",
    "multiblock",
@@ -5403,5 +5404,92 @@
    "optional": true
   }
  ],
- "crossrefs": []
+ "crossrefs": [],
+ "targets": [
+  {
+   "id": "t1",
+   "xml_id": "_h0",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      85.04,
+      119.77,
+      258.92,
+      136.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "xml_id": "_h1",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      85.04,
+      363.79,
+      278.11,
+      380.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "xml_id": "_h2",
+   "kind": "sec",
+   "label": "A",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      84.98,
+      168.96,
+      281.97,
+      185.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "xml_id": "_h3",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      85.04,
+      119.77,
+      242.52,
+      136.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "xml_id": "_h5",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      85.04,
+      421.71,
+      175.32,
+      435.56
+     ]
+    }
+   ]
+  }
+ ]
 }

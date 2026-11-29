@@ -1,0 +1,3676 @@
+{
+ "dataset": "cite-drill@0.1.0.dev0",
+ "gold_digest": "77b2925b8c20adb1",
+ "split": "all",
+ "adapter": {
+  "name": "native_outline",
+  "version": "0.1"
+ },
+ "groups": {
+  "all": {
+   "papers": 137,
+   "t5": {
+    "precision": 0.8119,
+    "recall": 0.5665,
+    "f1": 0.6673,
+    "level": 0.8416,
+    "landing": 0.9536,
+    "gold": 2196
+   }
+  },
+  "split:test": {
+   "papers": 39,
+   "t5": {
+    "precision": 0.8519,
+    "recall": 0.6206,
+    "f1": 0.7181,
+    "level": 0.7636,
+    "landing": 0.8989,
+    "gold": 593
+   }
+  },
+  "tag:easy": {
+   "papers": 32,
+   "t5": {
+    "precision": 0.8287,
+    "recall": 0.6264,
+    "f1": 0.7135,
+    "level": 1.0,
+    "landing": 0.9182,
+    "gold": 538
+   }
+  },
+  "lang:en": {
+   "papers": 96,
+   "t5": {
+    "precision": 0.836,
+    "recall": 0.6652,
+    "f1": 0.7409,
+    "level": 0.8198,
+    "landing": 0.9483,
+    "gold": 1643
+   }
+  },
+  "style:numeric-bracket": {
+   "papers": 51,
+   "t5": {
+    "precision": 0.7534,
+    "recall": 0.3982,
+    "f1": 0.521,
+    "level": 1.0,
+    "landing": 0.9775,
+    "gold": 781
+   }
+  },
+  "split:dev": {
+   "papers": 98,
+   "t5": {
+    "precision": 0.7945,
+    "recall": 0.5465,
+    "f1": 0.6476,
+    "level": 0.8744,
+    "landing": 0.9765,
+    "gold": 1603
+   }
+  },
+  "tag:layout": {
+   "papers": 18,
+   "t5": {
+    "precision": 0.6938,
+    "recall": 0.9307,
+    "f1": 0.795,
+    "level": 0.8195,
+    "landing": 0.9783,
+    "gold": 375
+   }
+  },
+  "style:superscript": {
+   "papers": 11,
+   "t5": {
+    "precision": null,
+    "recall": 0.6296,
+    "f1": null,
+    "level": 1.0,
+    "landing": 0.9394,
+    "gold": 162
+   }
+  },
+  "style:author-year": {
+   "papers": 72,
+   "t5": {
+    "precision": 0.8882,
+    "recall": 0.6463,
+    "f1": 0.7482,
+    "level": 0.8158,
+    "landing": 0.9341,
+    "gold": 1193
+   }
+  },
+  "tag:ssh": {
+   "papers": 51,
+   "t5": {
+    "precision": 0.9104,
+    "recall": 0.5639,
+    "f1": 0.6964,
+    "level": 0.6865,
+    "landing": 0.9413,
+    "gold": 775
+   }
+  },
+  "tag:multilingual": {
+   "papers": 41,
+   "t5": {
+    "precision": 0.6864,
+    "recall": 0.2731,
+    "f1": 0.3907,
+    "level": 1.0,
+    "landing": 0.9801,
+    "gold": 553
+   }
+  },
+  "lang:de": {
+   "papers": 10,
+   "t5": {
+    "precision": 0.8808,
+    "recall": 0.8693,
+    "f1": 0.875,
+    "level": 1.0,
+    "landing": 0.9774,
+    "gold": 153
+   }
+  },
+  "tag:nolinks": {
+   "papers": 54,
+   "t5": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "level": null,
+    "landing": null,
+    "gold": 666
+   }
+  },
+  "lang:pt": {
+   "papers": 4,
+   "t5": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "level": null,
+    "landing": null,
+    "gold": 38
+   }
+  },
+  "lang:es": {
+   "papers": 4,
+   "t5": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "level": null,
+    "landing": null,
+    "gold": 41
+   }
+  },
+  "tag:multiblock": {
+   "papers": 21,
+   "t5": {
+    "precision": 0.8973,
+    "recall": 0.4441,
+    "f1": 0.5941,
+    "level": 0.9618,
+    "landing": 1.0,
+    "gold": 295
+   }
+  },
+  "style:numeric": {
+   "papers": 3,
+   "t5": {
+    "precision": 0.4651,
+    "recall": 1.0,
+    "f1": 0.6349,
+    "level": 0.0833,
+    "landing": 1.0,
+    "gold": 60
+   }
+  },
+  "lang:fr": {
+   "papers": 6,
+   "t5": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "level": null,
+    "landing": null,
+    "gold": 60
+   }
+  },
+  "lang:zh": {
+   "papers": 5,
+   "t5": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "level": null,
+    "landing": null,
+    "gold": 87
+   }
+  },
+  "lang:ko": {
+   "papers": 2,
+   "t5": {
+    "precision": 0.6,
+    "recall": 0.3913,
+    "f1": 0.4737,
+    "level": 1.0,
+    "landing": 1.0,
+    "gold": 46
+   }
+  },
+  "lang:ru": {
+   "papers": 10,
+   "t5": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "level": null,
+    "landing": null,
+    "gold": 128
+   }
+  }
+ },
+ "papers": [
+  {
+   "id": "plos-pone.0270000",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 12,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC8692330",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 1.0,
+     "f1": null,
+     "level": 1.0,
+     "landing": null,
+     "gold": 39
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 39,
+     "tp_gold": 39,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 39,
+     "landing_n": 0,
+     "landing": 0,
+     "partial": 1
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC8716107",
+   "summary": {
+    "t5": {
+     "precision": 0.8611,
+     "recall": 1.0,
+     "f1": 0.9254,
+     "level": 1.0,
+     "landing": null,
+     "gold": 31
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 31,
+     "tp_gold": 31,
+     "pred": 36,
+     "tp_pred": 31,
+     "level": 31,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9377526",
+   "summary": {
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 14
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 14,
+     "tp_gold": 14,
+     "pred": 14,
+     "tp_pred": 14,
+     "level": 14,
+     "landing_n": 14,
+     "landing": 14
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9734790",
+   "summary": {
+    "t5": {
+     "precision": 0.8824,
+     "recall": 1.0,
+     "f1": 0.9375,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 15
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 15,
+     "tp_gold": 15,
+     "pred": 17,
+     "tp_pred": 15,
+     "level": 15,
+     "landing_n": 15,
+     "landing": 15
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "scielo-ha-dHX7Fxf7FCPvtJKScf9YfMw",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 6,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "scielo-csp-nMDKCSJjSmRnGcZLKNYzCGP",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 8
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 8,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "scielo-edur-vb8J5zZRFJHZmw3VtkPBDKh",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 13
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 13,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-28294",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 6,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-28610",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 6,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10756533",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 28
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 28,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10756522",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 10,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10756528",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 16,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10756530",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 12,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10734991",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 10,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0,
+     "partial": 1
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10763962",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 18
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 18,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10752532",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 14
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 14,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10727445",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 16,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10721191",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 22
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 22,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10796145",
+   "summary": {
+    "t5": {
+     "precision": 0.8148,
+     "recall": 1.0,
+     "f1": 0.898,
+     "level": 1.0,
+     "landing": null,
+     "gold": 22
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 22,
+     "tp_gold": 22,
+     "pred": 27,
+     "tp_pred": 22,
+     "level": 22,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10746137",
+   "summary": {
+    "t5": {
+     "precision": 0.6667,
+     "recall": 1.0,
+     "f1": 0.8,
+     "level": 1.0,
+     "landing": null,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 12,
+     "tp_gold": 12,
+     "pred": 18,
+     "tp_pred": 12,
+     "level": 12,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10752589",
+   "summary": {
+    "t5": {
+     "precision": 0.8077,
+     "recall": 1.0,
+     "f1": 0.8936,
+     "level": 1.0,
+     "landing": null,
+     "gold": 21
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 21,
+     "tp_gold": 21,
+     "pred": 26,
+     "tp_pred": 21,
+     "level": 21,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10754500",
+   "summary": {
+    "t5": {
+     "precision": 0.8214,
+     "recall": 1.0,
+     "f1": 0.902,
+     "level": 1.0,
+     "landing": null,
+     "gold": 23
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 23,
+     "tp_gold": 23,
+     "pred": 28,
+     "tp_pred": 23,
+     "level": 23,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10752588",
+   "summary": {
+    "t5": {
+     "precision": 0.8387,
+     "recall": 1.0,
+     "f1": 0.9123,
+     "level": 1.0,
+     "landing": null,
+     "gold": 26
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 26,
+     "tp_gold": 26,
+     "pred": 31,
+     "tp_pred": 26,
+     "level": 26,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10754495",
+   "summary": {
+    "t5": {
+     "precision": 0.7222,
+     "recall": 1.0,
+     "f1": 0.8387,
+     "level": 1.0,
+     "landing": null,
+     "gold": 13
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 13,
+     "tp_gold": 13,
+     "pred": 18,
+     "tp_pred": 13,
+     "level": 13,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10781351",
+   "summary": {
+    "t5": {
+     "precision": 0.7778,
+     "recall": 0.7778,
+     "f1": 0.7778,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 18
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 18,
+     "tp_gold": 14,
+     "pred": 18,
+     "tp_pred": 14,
+     "level": 14,
+     "landing_n": 14,
+     "landing": 14
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10781327",
+   "summary": {
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 9
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 9,
+     "tp_gold": 9,
+     "pred": 9,
+     "tp_pred": 9,
+     "level": 9,
+     "landing_n": 9,
+     "landing": 9
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10815717",
+   "summary": {
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 17
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 17,
+     "tp_gold": 17,
+     "pred": 17,
+     "tp_pred": 17,
+     "level": 17,
+     "landing_n": 17,
+     "landing": 17
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10815497",
+   "summary": {
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 10,
+     "tp_gold": 10,
+     "pred": 10,
+     "tp_pred": 10,
+     "level": 10,
+     "landing_n": 10,
+     "landing": 10
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10815882",
+   "summary": {
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 16,
+     "tp_gold": 16,
+     "pred": 16,
+     "tp_pred": 16,
+     "level": 16,
+     "landing_n": 16,
+     "landing": 16
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10780290",
+   "summary": {
+    "t5": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 14
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 14,
+     "tp_gold": 14,
+     "pred": 14,
+     "tp_pred": 14,
+     "level": 14,
+     "landing_n": 14,
+     "landing": 14
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10740263",
+   "summary": {
+    "t5": {
+     "precision": 0.5455,
+     "recall": 1.0,
+     "f1": 0.7059,
+     "level": 1.0,
+     "landing": 0.8333,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 6,
+     "tp_gold": 6,
+     "pred": 11,
+     "tp_pred": 6,
+     "level": 6,
+     "landing_n": 6,
+     "landing": 5
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10740247",
+   "summary": {
+    "t5": {
+     "precision": 0.8462,
+     "recall": 1.0,
+     "f1": 0.9167,
+     "level": 1.0,
+     "landing": 0.9545,
+     "gold": 22
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 22,
+     "tp_gold": 22,
+     "pred": 26,
+     "tp_pred": 22,
+     "level": 22,
+     "landing_n": 22,
+     "landing": 21
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10734155",
+   "summary": {
+    "t5": {
+     "precision": 0.625,
+     "recall": 1.0,
+     "f1": 0.7692,
+     "level": 1.0,
+     "landing": 0.9,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 10,
+     "tp_gold": 10,
+     "pred": 16,
+     "tp_pred": 10,
+     "level": 10,
+     "landing_n": 10,
+     "landing": 9
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10734129",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.9429,
+     "f1": null,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 35
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 35,
+     "tp_gold": 33,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 33,
+     "landing_n": 33,
+     "landing": 33,
+     "partial": 1
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10729427",
+   "summary": {
+    "t5": {
+     "precision": 0.8276,
+     "recall": 1.0,
+     "f1": 0.9057,
+     "level": 1.0,
+     "landing": 0.9583,
+     "gold": 24
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 24,
+     "tp_gold": 24,
+     "pred": 29,
+     "tp_pred": 24,
+     "level": 24,
+     "landing_n": 24,
+     "landing": 23
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10749086",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 12,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10749093",
+   "summary": {
+    "t5": {
+     "precision": 0.8571,
+     "recall": 0.2857,
+     "f1": 0.4286,
+     "level": 1.0,
+     "landing": 0.0,
+     "gold": 21
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 21,
+     "tp_gold": 6,
+     "pred": 7,
+     "tp_pred": 6,
+     "level": 6,
+     "landing_n": 6,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10749089",
+   "summary": {
+    "t5": {
+     "precision": 1.0,
+     "recall": 0.375,
+     "f1": 0.5455,
+     "level": 1.0,
+     "landing": 0.0,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 16,
+     "tp_gold": 6,
+     "pred": 6,
+     "tp_pred": 6,
+     "level": 6,
+     "landing_n": 6,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10756882",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 1.0,
+     "f1": null,
+     "level": 1.0,
+     "landing": 0.9333,
+     "gold": 15
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 15,
+     "tp_gold": 15,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 15,
+     "landing_n": 15,
+     "landing": 14,
+     "partial": 1
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10754936",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 1.0,
+     "f1": null,
+     "level": 1.0,
+     "landing": 0.9444,
+     "gold": 18
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 18,
+     "tp_gold": 18,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 18,
+     "landing_n": 18,
+     "landing": 17,
+     "partial": 1
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC12278842",
+   "summary": {
+    "t5": {
+     "precision": 0.9474,
+     "recall": 1.0,
+     "f1": 0.973,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 18
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 18,
+     "tp_gold": 18,
+     "pred": 19,
+     "tp_pred": 18,
+     "level": 18,
+     "landing_n": 18,
+     "landing": 18
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11865945",
+   "summary": {
+    "t5": {
+     "precision": 0.9474,
+     "recall": 1.0,
+     "f1": 0.973,
+     "level": 0.2222,
+     "landing": 1.0,
+     "gold": 18
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 18,
+     "tp_gold": 18,
+     "pred": 19,
+     "tp_pred": 18,
+     "level": 4,
+     "landing_n": 18,
+     "landing": 18
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11835513",
+   "summary": {
+    "t5": {
+     "precision": 0.9737,
+     "recall": 1.0,
+     "f1": 0.9867,
+     "level": 0.4054,
+     "landing": 1.0,
+     "gold": 37
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 37,
+     "tp_gold": 37,
+     "pred": 38,
+     "tp_pred": 37,
+     "level": 15,
+     "landing_n": 37,
+     "landing": 37
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC12016222",
+   "summary": {
+    "t5": {
+     "precision": 0.975,
+     "recall": 1.0,
+     "f1": 0.9873,
+     "level": 0.5385,
+     "landing": 1.0,
+     "gold": 39
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 39,
+     "tp_gold": 39,
+     "pred": 40,
+     "tp_pred": 39,
+     "level": 21,
+     "landing_n": 39,
+     "landing": 39
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11780406",
+   "summary": {
+    "t5": {
+     "precision": 0.9583,
+     "recall": 1.0,
+     "f1": 0.9787,
+     "level": 0.0435,
+     "landing": 1.0,
+     "gold": 23
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 23,
+     "tp_gold": 23,
+     "pred": 24,
+     "tp_pred": 23,
+     "level": 1,
+     "landing_n": 23,
+     "landing": 23
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11757294",
+   "summary": {
+    "t5": {
+     "precision": 0.9722,
+     "recall": 1.0,
+     "f1": 0.9859,
+     "level": 0.0286,
+     "landing": 1.0,
+     "gold": 35
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 35,
+     "tp_gold": 35,
+     "pred": 36,
+     "tp_pred": 35,
+     "level": 1,
+     "landing_n": 35,
+     "landing": 35
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11696280",
+   "summary": {
+    "t5": {
+     "precision": 0.9545,
+     "recall": 1.0,
+     "f1": 0.9767,
+     "level": 0.1429,
+     "landing": 1.0,
+     "gold": 21
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 21,
+     "tp_gold": 21,
+     "pred": 22,
+     "tp_pred": 21,
+     "level": 3,
+     "landing_n": 21,
+     "landing": 21
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10240474",
+   "summary": {
+    "t5": {
+     "precision": 0.9091,
+     "recall": 1.0,
+     "f1": 0.9524,
+     "level": 1.0,
+     "landing": null,
+     "gold": 20
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 20,
+     "tp_gold": 20,
+     "pred": 22,
+     "tp_pred": 20,
+     "level": 20,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10246543",
+   "summary": {
+    "t5": {
+     "precision": 0.6667,
+     "recall": 0.7097,
+     "f1": 0.6875,
+     "level": 0.6364,
+     "landing": null,
+     "gold": 31
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 31,
+     "tp_gold": 22,
+     "pred": 33,
+     "tp_pred": 22,
+     "level": 14,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10173913",
+   "summary": {
+    "t5": {
+     "precision": 0.8,
+     "recall": 1.0,
+     "f1": 0.8889,
+     "level": 1.0,
+     "landing": null,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 12,
+     "tp_gold": 12,
+     "pred": 15,
+     "tp_pred": 12,
+     "level": 12,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10169100",
+   "summary": {
+    "t5": {
+     "precision": 0.9259,
+     "recall": 0.9615,
+     "f1": 0.9434,
+     "level": 1.0,
+     "landing": null,
+     "gold": 26
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 26,
+     "tp_gold": 25,
+     "pred": 27,
+     "tp_pred": 25,
+     "level": 25,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11447102",
+   "summary": {
+    "t5": {
+     "precision": 0.9167,
+     "recall": 1.0,
+     "f1": 0.9565,
+     "level": 0.9091,
+     "landing": 1.0,
+     "gold": 11
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 11,
+     "tp_gold": 11,
+     "pred": 12,
+     "tp_pred": 11,
+     "level": 10,
+     "landing_n": 11,
+     "landing": 11
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10465374",
+   "summary": {
+    "t5": {
+     "precision": 0.9259,
+     "recall": 1.0,
+     "f1": 0.9615,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 25
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 25,
+     "tp_gold": 25,
+     "pred": 27,
+     "tp_pred": 25,
+     "level": 25,
+     "landing_n": 25,
+     "landing": 25
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10117242",
+   "summary": {
+    "t5": {
+     "precision": 0.9091,
+     "recall": 1.0,
+     "f1": 0.9524,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 10,
+     "tp_gold": 10,
+     "pred": 11,
+     "tp_pred": 10,
+     "level": 10,
+     "landing_n": 10,
+     "landing": 10
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11602776",
+   "summary": {
+    "t5": {
+     "precision": 0.9231,
+     "recall": 1.0,
+     "f1": 0.96,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 24
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 24,
+     "tp_gold": 24,
+     "pred": 26,
+     "tp_pred": 24,
+     "level": 24,
+     "landing_n": 24,
+     "landing": 24
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11383838",
+   "summary": {
+    "t5": {
+     "precision": 0.8,
+     "recall": 1.0,
+     "f1": 0.8889,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 8
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 8,
+     "tp_gold": 8,
+     "pred": 10,
+     "tp_pred": 8,
+     "level": 8,
+     "landing_n": 8,
+     "landing": 8
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11219384",
+   "summary": {
+    "t5": {
+     "precision": 0.8571,
+     "recall": 1.0,
+     "f1": 0.9231,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 6,
+     "tp_gold": 6,
+     "pred": 7,
+     "tp_pred": 6,
+     "level": 6,
+     "landing_n": 6,
+     "landing": 6
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10827816",
+   "summary": {
+    "t5": {
+     "precision": 0.7143,
+     "recall": 1.0,
+     "f1": 0.8333,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 5
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 5,
+     "tp_gold": 5,
+     "pred": 7,
+     "tp_pred": 5,
+     "level": 5,
+     "landing_n": 5,
+     "landing": 5
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11666073",
+   "summary": {
+    "t5": {
+     "precision": 0.913,
+     "recall": 0.6562,
+     "f1": 0.7636,
+     "level": 1.0,
+     "landing": 0.0,
+     "gold": 32
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 32,
+     "tp_gold": 21,
+     "pred": 23,
+     "tp_pred": 21,
+     "level": 21,
+     "landing_n": 21,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10078382",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 37
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 37,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9787020",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 30
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 30,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11561136",
+   "summary": {
+    "t5": {
+     "precision": 0.9286,
+     "recall": 1.0,
+     "f1": 0.963,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 13
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 13,
+     "tp_gold": 13,
+     "pred": 14,
+     "tp_pred": 13,
+     "level": 13,
+     "landing_n": 13,
+     "landing": 13
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11685264",
+   "summary": {
+    "t5": {
+     "precision": 0.8824,
+     "recall": 1.0,
+     "f1": 0.9375,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 15
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 15,
+     "tp_gold": 15,
+     "pred": 17,
+     "tp_pred": 15,
+     "level": 15,
+     "landing_n": 15,
+     "landing": 15
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-28617",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 12,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-28618",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 8
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 8,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-24386",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 18
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 18,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-24109",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 8
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 8,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-19789",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 12,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-20266",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": null,
+     "f1": null,
+     "level": null,
+     "landing": null,
+     "gold": 0
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 0,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-11618",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 6,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-15407",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 24
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 24,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "glossa-25127",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 13
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 13,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "glossa-27264",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 11
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 11,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "glossa-23696",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 8
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 8,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "glossa-23489",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 30
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 30,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11568221",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 1.0,
+     "f1": null,
+     "level": 1.0,
+     "landing": null,
+     "gold": 17
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 17,
+     "tp_gold": 17,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 17,
+     "landing_n": 0,
+     "landing": 0,
+     "partial": 1
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11616706",
+   "summary": {
+    "t5": {
+     "precision": 0.4222,
+     "recall": 1.0,
+     "f1": 0.5938,
+     "level": 0.0,
+     "landing": 1.0,
+     "gold": 19
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 19,
+     "tp_gold": 19,
+     "pred": 45,
+     "tp_pred": 19,
+     "level": 0,
+     "landing_n": 19,
+     "landing": 19
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11612456",
+   "summary": {
+    "t5": {
+     "precision": 0.9643,
+     "recall": 1.0,
+     "f1": 0.9818,
+     "level": 1.0,
+     "landing": null,
+     "gold": 27
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 27,
+     "tp_gold": 27,
+     "pred": 28,
+     "tp_pred": 27,
+     "level": 27,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11659412",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 1.0,
+     "f1": null,
+     "level": 1.0,
+     "landing": null,
+     "gold": 13
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 13,
+     "tp_gold": 13,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 13,
+     "landing_n": 0,
+     "landing": 0,
+     "partial": 1
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11654674",
+   "summary": {
+    "t5": {
+     "precision": 0.8333,
+     "recall": 1.0,
+     "f1": 0.9091,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 5
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 5,
+     "tp_gold": 5,
+     "pred": 6,
+     "tp_pred": 5,
+     "level": 5,
+     "landing_n": 5,
+     "landing": 5
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11839664",
+   "summary": {
+    "t5": {
+     "precision": 0.9412,
+     "recall": 1.0,
+     "f1": 0.9697,
+     "level": 1.0,
+     "landing": null,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 16,
+     "tp_gold": 16,
+     "pred": 17,
+     "tp_pred": 16,
+     "level": 16,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11633749",
+   "summary": {
+    "t5": {
+     "precision": 0.4615,
+     "recall": 1.0,
+     "f1": 0.6316,
+     "level": 0.0,
+     "landing": 1.0,
+     "gold": 36
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 36,
+     "tp_gold": 36,
+     "pred": 78,
+     "tp_pred": 36,
+     "level": 0,
+     "landing_n": 36,
+     "landing": 36
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11556312",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 15
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 15,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11664323",
+   "summary": {
+    "t5": {
+     "precision": 0.75,
+     "recall": 1.0,
+     "f1": 0.8571,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 15
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 15,
+     "tp_gold": 15,
+     "pred": 20,
+     "tp_pred": 15,
+     "level": 15,
+     "landing_n": 15,
+     "landing": 15
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-25991",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 6,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-24096",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 8
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 8,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-25329",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 11
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 11,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-17945",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 11
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 11,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-25999",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 6,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-11647",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 4
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 4,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-9012",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 4
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 4,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-9347",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 5
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 5,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "olh-9349",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 5
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 5,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11664319",
+   "summary": {
+    "t5": {
+     "precision": 0.7778,
+     "recall": 1.0,
+     "f1": 0.875,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 7
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 7,
+     "tp_gold": 7,
+     "pred": 9,
+     "tp_pred": 7,
+     "level": 7,
+     "landing_n": 7,
+     "landing": 7
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10087647",
+   "summary": {
+    "t5": {
+     "precision": 0.9091,
+     "recall": 1.0,
+     "f1": 0.9524,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 10,
+     "tp_gold": 10,
+     "pred": 11,
+     "tp_pred": 10,
+     "level": 10,
+     "landing_n": 10,
+     "landing": 10
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10078368",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 32
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 32,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9796538",
+   "summary": {
+    "t5": {
+     "precision": 0.9697,
+     "recall": 1.0,
+     "f1": 0.9846,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 32
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 32,
+     "tp_gold": 32,
+     "pred": 33,
+     "tp_pred": 32,
+     "level": 32,
+     "landing_n": 32,
+     "landing": 32
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11621998",
+   "summary": {
+    "t5": {
+     "precision": 0.8333,
+     "recall": 1.0,
+     "f1": 0.9091,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 20
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 20,
+     "tp_gold": 20,
+     "pred": 24,
+     "tp_pred": 20,
+     "level": 20,
+     "landing_n": 20,
+     "landing": 20
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9544794",
+   "summary": {
+    "t5": {
+     "precision": 0.9474,
+     "recall": 1.0,
+     "f1": 0.973,
+     "level": 0.8889,
+     "landing": 1.0,
+     "gold": 18
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 18,
+     "tp_gold": 18,
+     "pred": 19,
+     "tp_pred": 18,
+     "level": 16,
+     "landing_n": 18,
+     "landing": 18
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9303236",
+   "summary": {
+    "t5": {
+     "precision": 0.9667,
+     "recall": 1.0,
+     "f1": 0.9831,
+     "level": 0.8966,
+     "landing": 1.0,
+     "gold": 29
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 29,
+     "tp_gold": 29,
+     "pred": 30,
+     "tp_pred": 29,
+     "level": 26,
+     "landing_n": 29,
+     "landing": 29
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10850242",
+   "summary": {
+    "t5": {
+     "precision": 0.8182,
+     "recall": 1.0,
+     "f1": 0.9,
+     "level": 1.0,
+     "landing": 0.8889,
+     "gold": 9
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 9,
+     "tp_gold": 9,
+     "pred": 11,
+     "tp_pred": 9,
+     "level": 9,
+     "landing_n": 9,
+     "landing": 8
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10914871",
+   "summary": {
+    "t5": {
+     "precision": 0.8824,
+     "recall": 1.0,
+     "f1": 0.9375,
+     "level": 1.0,
+     "landing": 0.9333,
+     "gold": 15
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 15,
+     "tp_gold": 15,
+     "pred": 17,
+     "tp_pred": 15,
+     "level": 15,
+     "landing_n": 15,
+     "landing": 14
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11231003",
+   "summary": {
+    "t5": {
+     "precision": 0.8667,
+     "recall": 1.0,
+     "f1": 0.9286,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 13
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 13,
+     "tp_gold": 13,
+     "pred": 15,
+     "tp_pred": 13,
+     "level": 13,
+     "landing_n": 13,
+     "landing": 13
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11349858",
+   "summary": {
+    "t5": {
+     "precision": 0.8889,
+     "recall": 1.0,
+     "f1": 0.9412,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 16,
+     "tp_gold": 16,
+     "pred": 18,
+     "tp_pred": 16,
+     "level": 16,
+     "landing_n": 16,
+     "landing": 16
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11424693",
+   "summary": {
+    "t5": {
+     "precision": 0.8571,
+     "recall": 1.0,
+     "f1": 0.9231,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 12,
+     "tp_gold": 12,
+     "pred": 14,
+     "tp_pred": 12,
+     "level": 12,
+     "landing_n": 12,
+     "landing": 12
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11549185",
+   "summary": {
+    "t5": {
+     "precision": 0.9231,
+     "recall": 1.0,
+     "f1": 0.96,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 24
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 24,
+     "tp_gold": 24,
+     "pred": 26,
+     "tp_pred": 24,
+     "level": 24,
+     "landing_n": 24,
+     "landing": 24
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11611964",
+   "summary": {
+    "t5": {
+     "precision": 0.9091,
+     "recall": 1.0,
+     "f1": 0.9524,
+     "level": 1.0,
+     "landing": 0.95,
+     "gold": 20
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 20,
+     "tp_gold": 20,
+     "pred": 22,
+     "tp_pred": 20,
+     "level": 20,
+     "landing_n": 20,
+     "landing": 19
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11614973",
+   "summary": {
+    "t5": {
+     "precision": 0.8182,
+     "recall": 0.3913,
+     "f1": 0.5294,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 23
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 23,
+     "tp_gold": 9,
+     "pred": 11,
+     "tp_pred": 9,
+     "level": 9,
+     "landing_n": 9,
+     "landing": 9
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11292431",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 8
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 8,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11399456",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 7
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 7,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11892385",
+   "summary": {
+    "t5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 16,
+     "tp_gold": 0,
+     "pred": 1,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11892392",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 11
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 11,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11928306",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 7
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 7,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11822894",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 17
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 17,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11925737",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 6,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11925745",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 10
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 10,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11469674",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 6
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 6,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11654100",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 13
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 13,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11258643",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 17
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 17,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11839498",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 11
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 11,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11629006",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 21
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 21,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11626433",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 19
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 19,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11519765",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 19
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 19,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10085669",
+   "summary": {
+    "t5": {
+     "precision": 0.625,
+     "recall": 0.4545,
+     "f1": 0.5263,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 22
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 22,
+     "tp_gold": 10,
+     "pred": 16,
+     "tp_pred": 10,
+     "level": 10,
+     "landing_n": 10,
+     "landing": 10
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9619160",
+   "summary": {
+    "t5": {
+     "precision": 0.5714,
+     "recall": 0.3333,
+     "f1": 0.4211,
+     "level": 1.0,
+     "landing": 1.0,
+     "gold": 24
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 24,
+     "tp_gold": 8,
+     "pred": 14,
+     "tp_pred": 8,
+     "level": 8,
+     "landing_n": 8,
+     "landing": 8
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "glossa-15277",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 9
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 9,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11551795",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 25
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 25,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11610640",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 20
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 20,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11775680",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 16
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 16,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9761875",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 4
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 4,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9762447",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 5
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 5,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10926241",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 12
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 12,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9762455",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 11
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 11,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC11334237",
+   "summary": {
+    "t5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 17
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 17,
+     "tp_gold": 0,
+     "pred": 38,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC9939965",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 9
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 9,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "pmc-PMC10520909",
+   "summary": {
+    "t5": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "level": null,
+     "landing": null,
+     "gold": 9
+    }
+   },
+   "counts": {
+    "t5": {
+     "gold": 9,
+     "tp_gold": 0,
+     "pred": 0,
+     "tp_pred": 0,
+     "level": 0,
+     "landing_n": 0,
+     "landing": 0
+    }
+   },
+   "errors": {}
+  }
+ ]
+}

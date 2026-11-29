@@ -35,7 +35,7 @@
   "references": "complete",
   "citations": "complete",
   "outline": "complete",
-  "crossrefs": "none",
+  "crossrefs": "complete",
   "metadata": "complete"
  },
  "provenance": {
@@ -70,6 +70,7 @@
   "style": "numeric-bracket",
   "link_annotations": true,
   "internal_links": false,
+  "bookmarks": false,
   "groups": [
    "multilingual",
    "nolinks"
@@ -4294,5 +4295,160 @@
    "optional": false
   }
  ],
- "crossrefs": []
+ "crossrefs": [],
+ "targets": [
+  {
+   "id": "t1",
+   "xml_id": "_h0",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      56.78,
+      531.09,
+      102.34,
+      542.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "xml_id": "_h1",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.78,
+      219.1,
+      229.31,
+      242.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "xml_id": "_h2",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      56.69,
+      255.1,
+      150.73,
+      266.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "xml_id": "_h3",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      318.9,
+      219.1,
+      389.31,
+      230.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "xml_id": "_h4",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      56.69,
+      267.1,
+      91.8,
+      278.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "xml_id": "_h5",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      56.7,
+      51.1,
+      156.9,
+      62.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "xml_id": "_h6",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      56.78,
+      615.1,
+      245.46,
+      650.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "xml_id": "_h7",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      56.78,
+      255.1,
+      117.09,
+      266.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "xml_id": "_h8",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      318.99,
+      123.1,
+      470.29,
+      134.25
+     ]
+    }
+   ]
+  }
+ ]
 }

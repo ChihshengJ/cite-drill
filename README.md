@@ -11,13 +11,15 @@ papers that pass consistency checks are kept. A person spot-checks the result in
 can correct it; nobody labels from scratch.
 
 Any extractor can be scored through an adapter. The repo ships adapters for
-[hover](https://github.com/ChihshengJ/hover) and for the PDF's own link annotations
-(`native_links`).
+[hover](https://github.com/ChihshengJ/hover), for the PDF's own link annotations
+(`native_links`) and for its bookmarks (`native_outline`).
 
 ## Dataset
 
 137 papers with gold data, 98 in `dev` and 39 in `test`. Together they hold 7,339 references,
-11,661 in-text citations and 2,196 required headings on 2,373 pages.
+11,661 in-text citations, 2,196 required headings and 2,095 required cross-references on 2,373
+pages. The cross-references point at 447 figures, 257 tables, 63 numbered equations, 14
+appendices and 2,279 sections. 72 of the PDFs have bookmarks.
 
 Papers are tagged by the failure mode they test, not by field, and a paper can carry several tags:
 
@@ -123,8 +125,8 @@ Items you add are stored with `"source": "human"`.
 | T2 fields | first author, year and title, by GROBID's four rules, scored only for fields the extractor produces | strict, soft, Levenshtein ≥ 0.8, Ratcliff/Obershelp ≥ 0.95 |
 | T3 citations | it covers half of the citation's *key*, and at most 30% of it lies outside the full citation (+3 pt, plus the gap to neighbouring citations it also covers) | P / R / F1 over `explicit` citations; `extent`: the share of the full citation covered |
 | T4 linking | identity: its targets, mapped through T1, equal the gold targets; `candidates` score 1/\|C\|. landing: the jump resolves to a target entry | per tier, of matched citations and end to end |
-| T5 outline | same page, title similarity ≥ 0.8 (numbering stripped) | P / R / F1, level accuracy, landing (\|dy\| ≤ 20 pt) |
-| T6 cross-references | Fig., Table, Eq. and Sec. references, and where they land | not scored yet |
+| T5 outline | same page, title similarity ≥ 0.8 (numbering stripped), on the PDF without its bookmarks | P / R / F1, level accuracy, landing (\|dy\| ≤ 20 pt) |
+| T6 cross-references | detection as in T3, keyed on the number (`2` of `Figure 2b`). landing: the jump falls in the target's zone, from 20 pt above it to 3 pt below (x is not checked) | P / R / F1, kind accuracy, landing of matched cross-references and end to end, per kind |
 | T7 title and authors | exact and fuzzy title; author-list F1 | not scored yet |
 
 - **Coverage along the text line:** citation coverage is measured horizontally along the text
@@ -132,8 +134,13 @@ Items you add are stored with `"source": "human"`.
   glyph boxes other tools report.
 - **Multiple predictions per citation:** one prediction may cover several citations (`[1, 3]`),
   and several predictions together may cover one (PLOS links `1` and `4` of `[1–4]` separately).
-- **Don't-care items:** `contextual` and `unlinked` citations, and optional (back-matter)
-  headings, are don't-care. Matching them neither scores nor costs.
+- **Don't-care items:** `contextual` and `unlinked` citations, optional (back-matter)
+  headings, and cross-references to targets the PDF doesn't print (supplementary figures, eLife
+  figure supplements, online appendices) are don't-care. Matching them neither scores nor costs.
+- **Outline without bookmarks:** T5 tests heading detection, so the runner gives the adapter a
+  copy of the PDF with its bookmarks removed and takes the outline from that run; every other
+  task uses the original PDF. The `native_outline` adapter reads the bookmarks themselves, to show
+  how much of T5 they give for free.
 - **Partial gold:** where gold is partial (some XML items couldn't be placed), only recall counts.
 - **Error lists:** every result file lists, per paper, the false positives, the misses and the
   wrong links.
@@ -169,6 +176,22 @@ Items you add are stored with `"source": "human"`.
   every target.
 - **Translated abstracts.** Abstracts in a second language (SciELO prints them on the first pages)
   are included. Their citations count only if the abstract aligns as a whole.
+- **Cross-reference targets and zones.** T6 covers `<xref>`s to figures, tables, numbered
+  equations, sections and appendices; footnotes and supplementary material are out. Each target
+  has a *zone*, the place a jump to it must land:
+  - a figure or table: the whole float, meaning its caption plus the graphics and stray text
+    (axis labels, table cells) next to it, up to the nearest body text, heading, other caption or
+    running header. The float is taken above its caption if it has content there, else below,
+    else beside;
+  - a numbered equation: the lines between the text before and after it that hold its printed
+    label;
+  - a section or appendix: its heading.
+
+  A cross-reference's `key` is its number, and its full extent adds the label word before a bare
+  number (`Fig. ` + `2`) and panel letters after it. Mentions the publisher didn't tag
+  (`see Section 3.2`) are added as `inferred` when their number names a printed target of that
+  kind; mentions of supplementary items (`Figure S2`) or of items the paper doesn't have are
+  don't-care.
 - **Back-matter headings are optional.** Acknowledgements, funding, contributions, data and
   ethics statements, and supplementary material are often missing from JATS, named differently,
   or nested differently from the printed page. A prediction that matches one is neither rewarded
@@ -203,7 +226,12 @@ Items you add are stored with `"source": "human"`.
      Cyrillic print. An entry printed in Cyrillic and then in brackets in English
      (`1. Дедов И.И. … [Dedov II, … (In Russ.)]`) is placed from its label to its end;
    - reference-list order settles text that repeats across entries;
-   - headings are searched between the paragraphs around them.
+   - headings are searched between the paragraphs around them;
+   - `align/xrefs.py` places cross-references the way citations are placed, finds each float's
+     caption (its label must start the printed caption; where the XML has no caption, a line
+     outside the body text starting with the label, such as `Abb. 2`), and grows the zone from
+     the page's image, path and shading objects (inside form XObjects too) and the text lines
+     that belong to no paragraph.
 5. The quality filter keeps a paper only if all of these hold:
 
    | check | rule |
@@ -235,3 +263,10 @@ Items you add are stored with `"source": "human"`.
 - Only name+year mentions can be detected as untagged. A bare year the publisher didn't tag (for
   example `Venuti's … (1995)`) needs a human annotation.
 - Footnote citation styles (Chicago notes, Ibid., op. cit.) are not covered.
+- Cross-reference zones cover the page where the float starts: a table whose caption ends one
+  page and whose body fills the next has a zone on the first page only. 6 papers have partial
+  cross-reference gold (some markers could not be placed).
+- An equation's zone is sometimes only the line holding its label, when the formula's own lines
+  can't be told apart from the paragraph around it.
+- Untagged cross-reference mentions are found for English, German, Spanish, Portuguese, French
+  (`Fig.`, `Tab.`), Russian and Chinese label words only.

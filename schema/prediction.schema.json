@@ -265,18 +265,54 @@
       "type": "array",
       "items": {
         "type": "object",
+        "required": [
+          "regions"
+        ],
         "properties": {
+          "id": {
+            "type": "string"
+          },
           "text": {
             "type": "string"
           },
           "kind": {
-            "type": "string"
+            "enum": [
+              "fig",
+              "table",
+              "disp-formula",
+              "sec",
+              "app",
+              "other"
+            ],
+            "description": "What the cross-reference points at."
           },
           "regions": {
             "$ref": "#/$defs/regions"
           },
-          "target": {
-            "$ref": "#/$defs/region"
+          "landing": {
+            "type": "object",
+            "required": [
+              "page",
+              "x",
+              "y"
+            ],
+            "description": "Where a click on the cross-reference jumps to (gold coordinates).",
+            "properties": {
+              "page": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "x": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "description": "null when the destination gives no horizontal position"
+              },
+              "y": {
+                "type": "number"
+              }
+            }
           }
         }
       }

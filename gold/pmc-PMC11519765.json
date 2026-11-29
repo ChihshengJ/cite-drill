@@ -35,7 +35,7 @@
   "references": "complete",
   "citations": "complete",
   "outline": "complete",
-  "crossrefs": "none",
+  "crossrefs": "complete",
   "metadata": "complete"
  },
  "provenance": {
@@ -72,6 +72,7 @@
   "style": "numeric-bracket",
   "link_annotations": false,
   "internal_links": false,
+  "bookmarks": false,
   "groups": [
    "multilingual",
    "nolinks"
@@ -1334,5 +1335,1052 @@
    "optional": false
   }
  ],
- "crossrefs": []
+ "crossrefs": [
+  {
+   "id": "x1",
+   "kind": "fig",
+   "text": "图 １",
+   "key": {
+    "text": "１",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       274.27,
+       110.06,
+       279.41,
+       134.39
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.46,
+      110.06,
+      279.41,
+      134.39
+     ]
+    }
+   ],
+   "targets": [
+    "t7"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x2",
+   "kind": "fig",
+   "text": "图 ２",
+   "key": {
+    "text": "２",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       156.37,
+       459.77,
+       161.51,
+       484.11
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      143.17,
+      459.77,
+      161.51,
+      484.11
+     ]
+    }
+   ],
+   "targets": [
+    "t9"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x3",
+   "kind": "fig",
+   "text": "图 ３ａ",
+   "key": {
+    "text": "３",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       43.71,
+       47.18,
+       48.85,
+       71.51
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      30.9,
+      47.18,
+      54.43,
+      71.51
+     ]
+    }
+   ],
+   "targets": [
+    "t12"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x4",
+   "kind": "fig",
+   "text": "图 ３ｂ",
+   "key": {
+    "text": "３",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       229.14,
+       63.29,
+       234.29,
+       87.62
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      215.66,
+      63.29,
+      240.29,
+      87.62
+     ]
+    }
+   ],
+   "targets": [
+    "t12"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x5",
+   "kind": "fig",
+   "text": "图 ４",
+   "key": {
+    "text": "４",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       22.75,
+       127.72,
+       27.89,
+       152.05
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      9.94,
+      127.72,
+      27.89,
+      152.05
+     ]
+    }
+   ],
+   "targets": [
+    "t13"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x6",
+   "kind": "fig",
+   "text": "图 ５ａ",
+   "key": {
+    "text": "５",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       451.45,
+       94.14,
+       456.59,
+       118.48
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      438.16,
+      94.14,
+      462.17,
+      118.48
+     ]
+    }
+   ],
+   "targets": [
+    "t15"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x7",
+   "kind": "fig",
+   "text": "图 ５ｂ",
+   "key": {
+    "text": "５",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       336.85,
+       156.63,
+       342.0,
+       180.97
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      324.63,
+      156.63,
+      348.0,
+      180.97
+     ]
+    }
+   ],
+   "targets": [
+    "t15"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x8",
+   "kind": "fig",
+   "text": "图 ５ｃ",
+   "key": {
+    "text": "５",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       458.83,
+       234.84,
+       463.97,
+       259.18
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      445.82,
+      234.84,
+      469.4,
+      259.18
+     ]
+    }
+   ],
+   "targets": [
+    "t15"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x9",
+   "kind": "fig",
+   "text": "图 ５ｄ",
+   "key": {
+    "text": "５",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       33.23,
+       173.32,
+       38.37,
+       197.66
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      20.42,
+      173.32,
+      44.37,
+      197.66
+     ]
+    }
+   ],
+   "targets": [
+    "t15"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x10",
+   "kind": "fig",
+   "text": "图 ６ａ",
+   "key": {
+    "text": "６",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       337.53,
+       141.98,
+       342.68,
+       166.32
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      324.43,
+      141.98,
+      348.25,
+      166.32
+     ]
+    }
+   ],
+   "targets": [
+    "t19"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x11",
+   "kind": "fig",
+   "text": "ｃ",
+   "key": {
+    "text": "ｃ",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       357.33,
+       142.72,
+       362.47,
+       158.54
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      357.33,
+      142.72,
+      362.47,
+      158.54
+     ]
+    }
+   ],
+   "targets": [
+    "t19"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x12",
+   "kind": "table",
+   "text": "表 １",
+   "key": {
+    "text": "１",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       426.12,
+       47.18,
+       431.27,
+       71.51
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      413.32,
+      47.18,
+      431.27,
+      71.51
+     ]
+    }
+   ],
+   "targets": [
+    "t23"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x13",
+   "kind": "fig",
+   "text": "图 ７",
+   "key": {
+    "text": "７",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       423.12,
+       125.78,
+       428.26,
+       150.11
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      410.31,
+      125.78,
+      428.26,
+      150.11
+     ]
+    }
+   ],
+   "targets": [
+    "t24"
+   ],
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "targets": [
+  {
+   "id": "t1",
+   "xml_id": "s1",
+   "kind": "sec",
+   "label": "1",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      261.17,
+      451.41,
+      327.34,
+      469.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "xml_id": "s1.1",
+   "kind": "sec",
+   "label": "1.1",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      261.17,
+      476.44,
+      363.83,
+      492.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "xml_id": "s1.2",
+   "kind": "sec",
+   "label": "1.2",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.65,
+      189.41,
+      96.6,
+      205.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "xml_id": "s1.3",
+   "kind": "sec",
+   "label": "1.3",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.65,
+      252.28,
+      75.64,
+      268.28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "xml_id": "s1.3.1",
+   "kind": "sec",
+   "label": "1.3.1",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.65,
+      268.0,
+      104.94,
+      284.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "xml_id": "s1.3.2",
+   "kind": "sec",
+   "label": "1.3.2",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.17,
+      79.36,
+      445.53,
+      95.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "xml_id": "F1",
+   "kind": "fig",
+   "label": "图1",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.85,
+      338.75,
+      491.72,
+      424.0
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 2,
+     "box": [
+      205.66,
+      411.92,
+      296.1,
+      424.0
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t8",
+   "xml_id": "s1.3.3",
+   "kind": "sec",
+   "label": "1.3.3",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.65,
+      444.79,
+      93.2,
+      460.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "xml_id": "F2",
+   "kind": "fig",
+   "label": "图2",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      9.85,
+      562.71,
+      239.43,
+      697.83
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 2,
+     "box": [
+      89.8,
+      685.76,
+      160.35,
+      697.83
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t10",
+   "xml_id": "s2",
+   "kind": "sec",
+   "label": "2",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.17,
+      576.98,
+      339.38,
+      595.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "xml_id": "s2.1",
+   "kind": "sec",
+   "label": "2.1",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      261.17,
+      602.0,
+      327.15,
+      617.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "xml_id": "F3",
+   "kind": "fig",
+   "label": "图3",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      9.85,
+      248.7,
+      239.43,
+      518.74
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 3,
+     "box": [
+      34.2,
+      506.53,
+      216.04,
+      518.6
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t13",
+   "xml_id": "F4",
+   "kind": "fig",
+   "label": "图4",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      9.85,
+      518.74,
+      239.43,
+      708.7
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 3,
+     "box": [
+      77.38,
+      696.62,
+      172.77,
+      708.7
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t14",
+   "xml_id": "s2.2",
+   "kind": "sec",
+   "label": "2.2",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      261.17,
+      47.93,
+      380.71,
+      63.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "xml_id": "F5",
+   "kind": "fig",
+   "label": "图5",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      261.36,
+      259.18,
+      490.95,
+      676.03
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 3,
+     "box": [
+      276.69,
+      652.96,
+      476.58,
+      675.9
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t16",
+   "xml_id": "s2.3",
+   "kind": "sec",
+   "label": "2.3",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      9.65,
+      395.02,
+      96.6,
+      411.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "xml_id": "e1",
+   "kind": "disp-formula",
+   "label": "(1)",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      89.41,
+      505.51,
+      239.43,
+      538.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "xml_id": "e2",
+   "kind": "disp-formula",
+   "label": "(2)",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      328.51,
+      53.78,
+      490.95,
+      78.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "xml_id": "F6",
+   "kind": "fig",
+   "label": "图6",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      9.85,
+      545.24,
+      491.72,
+      697.96
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 4,
+     "box": [
+      32.84,
+      685.76,
+      468.82,
+      697.83
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t20",
+   "xml_id": "s2.4",
+   "kind": "sec",
+   "label": "2.4",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      261.17,
+      284.69,
+      337.63,
+      300.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t21",
+   "xml_id": "e3",
+   "kind": "disp-formula",
+   "label": "(3)",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      352.18,
+      488.59,
+      490.95,
+      513.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t22",
+   "xml_id": "s2.5",
+   "kind": "sec",
+   "label": "2.5",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      9.65,
+      79.37,
+      96.6,
+      95.36
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t23",
+   "xml_id": "T1",
+   "kind": "table",
+   "label": "表1",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      9.08,
+      147.02,
+      488.02,
+      233.0
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 5,
+     "box": [
+      107.95,
+      147.5,
+      389.06,
+      159.58
+     ]
+    }
+   ],
+   "zone": "below"
+  },
+  {
+   "id": "t24",
+   "xml_id": "F7",
+   "kind": "fig",
+   "label": "图7",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      9.08,
+      159.71,
+      488.02,
+      406.97
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 5,
+     "box": [
+      35.46,
+      384.17,
+      214.78,
+      406.97
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t25",
+   "xml_id": "s3",
+   "kind": "sec",
+   "label": "3",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      9.65,
+      442.68,
+      111.93,
+      461.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t26",
+   "xml_id": "s3.1",
+   "kind": "sec",
+   "label": "3.1",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      9.65,
+      467.7,
+      75.64,
+      483.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t27",
+   "xml_id": "s3.2",
+   "kind": "sec",
+   "label": "3.2",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      261.17,
+      597.44,
+      327.15,
+      613.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t28",
+   "xml_id": "s3.3",
+   "kind": "sec",
+   "label": "3.3",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.65,
+      173.69,
+      107.07,
+      189.68
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t29",
+   "xml_id": "s4",
+   "kind": "sec",
+   "label": "4",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      9.65,
+      525.94,
+      51.76,
+      544.35
+     ]
+    }
+   ]
+  }
+ ]
 }

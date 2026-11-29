@@ -16,8 +16,8 @@ from pathlib import Path
 from rapidfuzz import fuzz
 
 from .. import __version__
-from ..sources import jats
-from . import cites, pdfchars
+from ..sources import bookmarks, jats
+from . import cites, pdfchars, xrefs
 from .matcher import Matcher
 from .normalize import norm, normalize
 from .regions import Line, build_lines, char_regions, visible
@@ -87,8 +87,12 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
 
     # ------------------------------------------------------------ text units
     unit_align: dict[int, tuple[str, list[int], object]] = {}
+    formula_units = {t.unit for t in jp.targets.values() if t.unit is not None}
     for u in jp.units:
         need = bool(u.xrefs) or u.direct_in_sec or u.index in mentions
+        # cross-references (T6): their own units, the units around floats, untagged mentions
+        need = need or bool(u.crossrefs) or u.context != "float" or u.index in formula_units \
+            or bool(xrefs.MENTION.search(u.text))
         un, u2x = normalize(u.text)
         if not need or len(un) < 12:
             continue
@@ -187,10 +191,20 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
     # ------------------------------------------------------------ headings
     head_states = _align_headings(jp, pdf, N, n2p, M, lines, unit_align)
 
+    # ------------------------------------------------------------ cross-references
+    ref_chars = {c for s in states if s.ok for c in s.chars}
+    xb = xrefs.CrossrefBuilder(jp, pdf, pdf_path, n2p, M, lines, unit_align, head_states, ref_chars, th)
+    xr_targets = xb.place_targets()
+    xr_items = xb.place_crossrefs(xr_targets)
+
     # ------------------------------------------------------------ quality filter
     report = _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, unit_align, th,
                       mention_report, ambiguous_mentions)
-    gold = _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry, keys)
+    report["metrics"]["bookmarks"] = bookmarks.has_bookmarks(pdf_path)
+    report["metrics"].update(xrefs.summary(xr_items, xr_targets, xb.report))
+    report["crossrefs"] = xb.report
+    gold = _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry, keys,
+                     (xr_items, xr_targets))
     return gold, report
 
 
@@ -962,7 +976,31 @@ def _key(pdf, c: dict) -> dict:
     return {"text": _chars_text(pdf, idx), "regions": char_regions(pdf, idx, merge=False)}
 
 
-def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry, keys) -> dict:
+def _crossref_gold(items: list[dict], targets: dict[str, dict]) -> tuple[list[dict], list[dict]]:
+    tid = {}
+    out_t = []
+    for xml_id, t in targets.items():
+        if t["status"] != "ok":
+            continue
+        tid[xml_id] = f"t{len(out_t) + 1}"
+        rec = {"id": tid[xml_id], "xml_id": xml_id, "kind": t["kind"], "label": t["label"], "regions": t["regions"]}
+        if t.get("caption"):
+            rec["caption"] = t["caption"]
+        if t.get("zone"):
+            rec["zone"] = t["zone"]
+        out_t.append(rec)
+    out_x = []
+    for n, c in enumerate(items, 1):
+        rec = {"id": f"x{n}", **{k: v for k, v in c.items() if not k.startswith("_")}}
+        rec["targets"] = [tid[t] for t in c["targets"]]
+        if c.get("targets_unplaced"):
+            rec["targets_unplaced"] = c["targets_unplaced"]  # XML ids: they have no gold target
+        out_x.append(rec)
+    return out_x, out_t
+
+
+def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry, keys,
+              xr=([], {})) -> dict:
     ref_id = {s.ref.id: f"r{k + 1}" for k, s in enumerate(states)}
     blocks = []
     for rl in jp.ref_lists:
@@ -1029,6 +1067,17 @@ def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report
 
     m = report["metrics"]
     passed = report["passed"]
+    crossrefs, xr_targets = _crossref_gold(*xr)
+    if not m.get("crossrefs"):
+        xr_cov = "complete"  # nothing to point at: any prediction is a false positive
+    elif not crossrefs:
+        xr_cov = "none"
+    elif m["crossrefs_found"] == 1.0:
+        # every marker is placed; one whose target is not printed (an eLife figure supplement) or
+        # could not be placed is don't-care, so predictions can still be judged everywhere
+        xr_cov = "complete"
+    else:
+        xr_cov = "partial"
     styles = [c["style"] for c in cits]
     gold = {
         "schema": SCHEMA,
@@ -1038,7 +1087,7 @@ def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report
             "references": "complete" if report["checks"]["refs_aligned"] and m["refs_aligned"] == 1.0 else "partial",
             "citations": "complete" if report["checks"]["xrefs_found"] and m["xrefs_found"] == 1.0 else "partial",
             "outline": "complete" if report["checks"]["headings_found"] and m["headings_found"] == 1.0 else "partial",
-            "crossrefs": "none",
+            "crossrefs": xr_cov,
             "metadata": "complete",
         },
         "provenance": {
@@ -1056,12 +1105,14 @@ def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report
             "style": max(set(styles), key=styles.count) if styles else None,
             "link_annotations": m["link_annotations"] > 0,
             "internal_links": m["internal_links"] > 0,
+            "bookmarks": m["bookmarks"],
             "groups": (entry or {}).get("tags", []),
         },
         "blocks": blocks,
         "references": references,
         "citations": cits,
         "outline": outline,
-        "crossrefs": [],
+        "crossrefs": crossrefs,
+        "targets": xr_targets,
     }
     return gold

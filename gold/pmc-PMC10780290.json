@@ -99,7 +99,7 @@
   "references": "complete",
   "citations": "complete",
   "outline": "complete",
-  "crossrefs": "none",
+  "crossrefs": "complete",
   "metadata": "complete"
  },
  "provenance": {
@@ -134,6 +134,7 @@
   "style": "numeric-bracket",
   "link_annotations": true,
   "internal_links": true,
+  "bookmarks": true,
   "groups": [
    "easy"
   ]
@@ -3468,5 +3469,2797 @@
    "optional": false
   }
  ],
- "crossrefs": []
+ "crossrefs": [
+  {
+   "id": "x1",
+   "kind": "sec",
+   "text": "Section 3.2",
+   "key": {
+    "text": "3.2",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       544.22,
+       580.48,
+       556.89,
+       590.42
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      509.34,
+      580.48,
+      556.89,
+      590.42
+     ]
+    }
+   ],
+   "targets": [
+    "t10"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x2",
+   "kind": "fig",
+   "text": "Figure 1",
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       317.45,
+       680.9,
+       322.47,
+       690.85
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      286.26,
+      680.9,
+      322.47,
+      690.85
+     ]
+    }
+   ],
+   "targets": [
+    "t14"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x3",
+   "kind": "sec",
+   "text": "Section 3.3",
+   "key": {
+    "text": "3.3",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       415.74,
+       718.56,
+       428.19,
+       728.51
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      381.44,
+      718.56,
+      428.19,
+      728.51
+     ]
+    }
+   ],
+   "targets": [
+    "t11"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x4",
+   "kind": "fig",
+   "text": "Figure 1",
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       258.0,
+       560.33,
+       263.08,
+       570.27
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      225.17,
+      560.33,
+      263.08,
+      570.27
+     ]
+    }
+   ],
+   "targets": [
+    "t14"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x5",
+   "kind": "sec",
+   "text": "Section 3.3",
+   "key": {
+    "text": "3.3",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       545.78,
+       142.92,
+       558.48,
+       152.86
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      510.05,
+      142.92,
+      558.48,
+      152.86
+     ]
+    }
+   ],
+   "targets": [
+    "t11"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x6",
+   "kind": "fig",
+   "text": "Figure 2",
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       522.34,
+       368.87,
+       527.42,
+       378.82
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      489.96,
+      368.87,
+      527.42,
+      378.82
+     ]
+    }
+   ],
+   "targets": [
+    "t15"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x7",
+   "kind": "sec",
+   "text": "Section 3.3",
+   "key": {
+    "text": "3.3",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       477.88,
+       393.98,
+       490.58,
+       403.92
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      441.8,
+      393.98,
+      490.58,
+      403.92
+     ]
+    }
+   ],
+   "targets": [
+    "t11"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x8",
+   "kind": "fig",
+   "text": "Figure 2",
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       402.58,
+       444.19,
+       407.66,
+       454.13
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      370.71,
+      444.19,
+      407.66,
+      454.13
+     ]
+    }
+   ],
+   "targets": [
+    "t15"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x9",
+   "kind": "fig",
+   "text": "Figure 3",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       540.14,
+       481.85,
+       545.22,
+       491.79
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      508.43,
+      481.85,
+      545.22,
+      491.79
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "molecules-29-00232-f003"
+   ]
+  },
+  {
+   "id": "x10",
+   "kind": "fig",
+   "text": "Figure 3",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       514.64,
+       544.61,
+       519.72,
+       554.56
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      482.11,
+      544.61,
+      519.72,
+      554.56
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "molecules-29-00232-f003"
+   ]
+  },
+  {
+   "id": "x11",
+   "kind": "table",
+   "text": "Table 1",
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       484.87,
+       594.83,
+       489.95,
+       604.77
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      458.51,
+      594.73,
+      489.95,
+      604.77
+     ]
+    }
+   ],
+   "targets": [
+    "t20"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x12",
+   "kind": "fig",
+   "text": "Figure 4",
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       198.16,
+       853.79,
+       203.16,
+       863.96
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      166.52,
+      853.79,
+      203.16,
+      863.96
+     ]
+    }
+   ],
+   "targets": [
+    "t16"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x13",
+   "kind": "table",
+   "text": "Table 2",
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       283.72,
+       853.79,
+       288.73,
+       863.96
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      257.26,
+      853.79,
+      288.73,
+      863.96
+     ]
+    }
+   ],
+   "targets": [
+    "t21"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x14",
+   "kind": "fig",
+   "text": "Figure 5",
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       405.25,
+       372.78,
+       410.13,
+       382.73
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      375.35,
+      372.78,
+      410.13,
+      382.73
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "molecules-29-00232-f005"
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "fig",
+   "text": "Figure 5",
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       461.5,
+       448.1,
+       466.38,
+       458.04
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      431.14,
+      448.1,
+      466.38,
+      458.04
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "molecules-29-00232-f005"
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "fig",
+   "text": "Figure 6",
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       523.23,
+       460.65,
+       528.22,
+       470.6
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      492.23,
+      460.65,
+      528.22,
+      470.6
+     ]
+    }
+   ],
+   "targets": [
+    "t17"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x17",
+   "kind": "fig",
+   "text": "Figure 6a",
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       222.01,
+       523.42,
+       226.9,
+       533.36
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      191.54,
+      523.42,
+      231.8,
+      533.36
+     ]
+    }
+   ],
+   "targets": [
+    "t17"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x18",
+   "kind": "table",
+   "text": "Table 3",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       311.74,
+       548.53,
+       316.72,
+       558.47
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      285.9,
+      548.43,
+      316.72,
+      558.47
+     ]
+    }
+   ],
+   "targets": [
+    "t22"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x19",
+   "kind": "fig",
+   "text": "Figure 6b",
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       352.15,
+       583.89,
+       357.03,
+       593.84
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      321.84,
+      583.8,
+      362.43,
+      593.84
+     ]
+    }
+   ],
+   "targets": [
+    "t17"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x20",
+   "kind": "table",
+   "text": "Table 3",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       529.87,
+       609.0,
+       534.79,
+       618.94
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      504.31,
+      608.9,
+      534.79,
+      618.94
+     ]
+    }
+   ],
+   "targets": [
+    "t22"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x21",
+   "kind": "fig",
+   "text": "Figure 6c",
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       380.65,
+       646.66,
+       385.54,
+       656.6
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      350.69,
+      646.66,
+      389.87,
+      656.6
+     ]
+    }
+   ],
+   "targets": [
+    "t17"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x22",
+   "kind": "table",
+   "text": "Table 3",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       294.04,
+       709.42,
+       299.0,
+       719.37
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      268.33,
+      709.33,
+      299.0,
+      719.37
+     ]
+    }
+   ],
+   "targets": [
+    "t22"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x23",
+   "kind": "app",
+   "text": "Figure S1 (Supplementary Materials)",
+   "key": {
+    "text": "S1",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       209.47,
+       622.46,
+       219.73,
+       632.63
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      177.31,
+      622.46,
+      342.89,
+      632.63
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "app1-molecules-29-00232"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "app",
+   "text": "Table S1 (Supplementary Materials)",
+   "key": {
+    "text": "S1",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       424.78,
+       622.46,
+       435.05,
+       632.63
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      397.89,
+      622.46,
+      558.15,
+      632.63
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "app1-molecules-29-00232"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "app",
+   "text": "Table S1",
+   "key": {
+    "text": "S1",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       270.15,
+       139.93,
+       280.21,
+       149.87
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      244.66,
+      139.83,
+      280.21,
+      149.87
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "app1-molecules-29-00232"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "app",
+   "text": "Figure S2 (Supplementary Materials)",
+   "key": {
+    "text": "S2",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       329.49,
+       2.56,
+       339.49,
+       12.58
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      299.42,
+      2.56,
+      456.47,
+      12.58
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "app1-molecules-29-00232"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "fig",
+   "text": "Figure 7",
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       220.22,
+       428.65,
+       225.3,
+       438.59
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      187.65,
+      428.65,
+      225.3,
+      438.59
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "molecules-29-00232-f007"
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "app",
+   "text": "Figure S3 (Supplementary Materials)",
+   "key": {
+    "text": "S3",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       196.8,
+       453.75,
+       206.8,
+       463.7
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      166.39,
+      453.66,
+      325.37,
+      463.7
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "app1-molecules-29-00232"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "table",
+   "text": "Table 4",
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       416.02,
+       453.75,
+       420.9,
+       463.7
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      390.69,
+      453.66,
+      420.9,
+      463.7
+     ]
+    }
+   ],
+   "targets": [
+    "t23"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x30",
+   "kind": "table",
+   "text": "Table 4",
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       270.94,
+       450.58,
+       275.91,
+       460.52
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      245.19,
+      450.48,
+      275.91,
+      460.52
+     ]
+    }
+   ],
+   "targets": [
+    "t23"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x31",
+   "kind": "fig",
+   "text": "Figure 8",
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       509.98,
+       551.3,
+       515.06,
+       561.24
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      477.96,
+      551.3,
+      515.06,
+      561.24
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "molecules-29-00232-f008"
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "fig",
+   "text": "Figure 8",
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       550.4,
+       601.51,
+       555.31,
+       611.45
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      519.86,
+      601.51,
+      555.31,
+      611.45
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "molecules-29-00232-f008"
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "fig",
+   "text": "Figure 9",
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       553.6,
+       614.06,
+       558.54,
+       624.01
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      522.8,
+      614.06,
+      558.54,
+      624.01
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "molecules-29-00232-f009"
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "fig",
+   "text": "Figure 9",
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       232.41,
+       626.62,
+       237.3,
+       636.56
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      201.9,
+      626.62,
+      237.3,
+      636.56
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "molecules-29-00232-f009"
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "table",
+   "text": "Table 5",
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       434.72,
+       676.83,
+       439.7,
+       686.77
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      408.87,
+      676.73,
+      439.7,
+      686.77
+     ]
+    }
+   ],
+   "targets": [
+    "t24"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x36",
+   "kind": "app",
+   "text": "Figure S4 (Supplementary Materials)",
+   "key": {
+    "text": "S4",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       257.16,
+       728.02,
+       267.44,
+       737.96
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      225.97,
+      727.92,
+      389.15,
+      737.96
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "app1-molecules-29-00232"
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "app",
+   "text": "Table S2 (Supplementary Materials)",
+   "key": {
+    "text": "S2",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       475.13,
+       728.02,
+       485.41,
+       737.96
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      449.14,
+      727.92,
+      559.66,
+      737.96
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      166.39,
+      740.47,
+      210.18,
+      750.51
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "app1-molecules-29-00232"
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "app",
+   "text": "Table S2",
+   "key": {
+    "text": "S2",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       273.25,
+       575.56,
+       283.48,
+       585.73
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      246.49,
+      575.56,
+      283.48,
+      585.73
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "app1-molecules-29-00232"
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "app",
+   "text": "Figure S5 (Supplementary Materials)",
+   "key": {
+    "text": "S5",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       402.97,
+       665.26,
+       413.2,
+       675.43
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      371.67,
+      665.26,
+      534.54,
+      675.43
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "app1-molecules-29-00232"
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "fig",
+   "text": "Figure 10",
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       219.42,
+       585.1,
+       229.58,
+       595.04
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      187.65,
+      585.1,
+      229.58,
+      595.04
+     ]
+    }
+   ],
+   "targets": [
+    "t18"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x41",
+   "kind": "app",
+   "text": "Figure S6 (Supplementary Materials)",
+   "key": {
+    "text": "S6",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       362.9,
+       597.65,
+       373.24,
+       607.6
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      331.53,
+      597.55,
+      495.66,
+      607.6
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "app1-molecules-29-00232"
+   ]
+  },
+  {
+   "id": "x42",
+   "kind": "table",
+   "text": "Table 6",
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       193.43,
+       610.21,
+       198.51,
+       620.15
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      166.09,
+      610.11,
+      198.51,
+      620.15
+     ]
+    }
+   ],
+   "targets": [
+    "t25"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x43",
+   "kind": "table",
+   "text": "Table 6",
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       270.94,
+       647.86,
+       275.91,
+       657.81
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      245.19,
+      647.77,
+      275.91,
+      657.81
+     ]
+    }
+   ],
+   "targets": [
+    "t25"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x44",
+   "kind": "table",
+   "text": "Table 7",
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       294.37,
+       127.38,
+       299.3,
+       137.32
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      268.75,
+      127.28,
+      299.3,
+      137.32
+     ]
+    }
+   ],
+   "targets": [
+    "t26"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x45",
+   "kind": "fig",
+   "text": "Figure 11",
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       218.68,
+       392.5,
+       228.67,
+       402.67
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      185.93,
+      392.5,
+      228.67,
+      402.67
+     ]
+    }
+   ],
+   "targets": [
+    "t19"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x46",
+   "kind": "table",
+   "text": "Table 8",
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       527.89,
+       405.34,
+       532.9,
+       415.51
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      501.99,
+      405.34,
+      532.9,
+      415.51
+     ]
+    }
+   ],
+   "targets": [
+    "t27"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x47",
+   "kind": "table",
+   "text": "Table 8",
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       269.86,
+       177.8,
+       274.75,
+       187.74
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      244.46,
+      177.7,
+      274.75,
+      187.74
+     ]
+    }
+   ],
+   "targets": [
+    "t27"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x48",
+   "kind": "table",
+   "text": "Table 9",
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       271.01,
+       505.67,
+       275.99,
+       515.61
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      245.17,
+      505.57,
+      275.99,
+      515.61
+     ]
+    }
+   ],
+   "targets": [
+    "t28"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x49",
+   "kind": "table",
+   "text": "Table 10",
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       544.76,
+       105.26,
+       554.72,
+       115.2
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      518.94,
+      105.16,
+      554.72,
+      115.2
+     ]
+    }
+   ],
+   "targets": [
+    "t29"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x50",
+   "kind": "sec",
+   "text": "Section 2.5",
+   "key": {
+    "text": "2.5",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       318.42,
+       731.44,
+       330.88,
+       741.38
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      284.12,
+      731.44,
+      330.88,
+      741.38
+     ]
+    }
+   ],
+   "targets": [
+    "t7"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x51",
+   "kind": "sec",
+   "text": "Section 2.5",
+   "key": {
+    "text": "2.5",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       460.88,
+       732.91,
+       473.33,
+       742.85
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      426.58,
+      732.91,
+      473.33,
+      742.85
+     ]
+    }
+   ],
+   "targets": [
+    "t7"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x52",
+   "kind": "table",
+   "text": "Table S1",
+   "key": {
+    "text": "S1",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       416.2,
+       480.92,
+       425.58,
+       489.87
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      392.25,
+      480.83,
+      425.58,
+      489.87
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "inferred",
+   "context": "back",
+   "optional": true
+  },
+  {
+   "id": "x53",
+   "kind": "table",
+   "text": "Table S2",
+   "key": {
+    "text": "S2",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       417.21,
+       504.98,
+       426.58,
+       513.93
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      393.45,
+      504.89,
+      426.58,
+      513.93
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "inferred",
+   "context": "back",
+   "optional": true
+  },
+  {
+   "id": "x54",
+   "kind": "fig",
+   "text": "Figure S1",
+   "key": {
+    "text": "S1",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       352.91,
+       529.04,
+       362.25,
+       537.99
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      324.59,
+      529.04,
+      362.25,
+      537.99
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "inferred",
+   "context": "back",
+   "optional": true
+  },
+  {
+   "id": "x55",
+   "kind": "fig",
+   "text": "Figure S2",
+   "key": {
+    "text": "S2",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       461.34,
+       589.19,
+       470.41,
+       598.14
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      433.77,
+      589.19,
+      470.41,
+      598.14
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "inferred",
+   "context": "back",
+   "optional": true
+  },
+  {
+   "id": "x56",
+   "kind": "fig",
+   "text": "Figure S3",
+   "key": {
+    "text": "S3",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       195.21,
+       613.25,
+       204.59,
+       622.2
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      166.39,
+      613.25,
+      204.59,
+      622.2
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "inferred",
+   "context": "back",
+   "optional": true
+  },
+  {
+   "id": "x57",
+   "kind": "fig",
+   "text": "Figure S4",
+   "key": {
+    "text": "S4",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       445.01,
+       649.34,
+       454.19,
+       658.29
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      417.17,
+      649.34,
+      454.19,
+      658.29
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "inferred",
+   "context": "back",
+   "optional": true
+  },
+  {
+   "id": "x58",
+   "kind": "fig",
+   "text": "Figure S5",
+   "key": {
+    "text": "S5",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       313.24,
+       697.46,
+       322.25,
+       706.41
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      285.85,
+      697.46,
+      322.25,
+      706.41
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "inferred",
+   "context": "back",
+   "optional": true
+  },
+  {
+   "id": "x59",
+   "kind": "fig",
+   "text": "Figure S6",
+   "key": {
+    "text": "S6",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       357.28,
+       709.49,
+       366.41,
+       718.44
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      329.56,
+      709.49,
+      366.41,
+      718.44
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "inferred",
+   "context": "back",
+   "optional": true
+  }
+ ],
+ "targets": [
+  {
+   "id": "t1",
+   "xml_id": "sec1-molecules-29-00232",
+   "kind": "sec",
+   "label": "1",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      166.39,
+      657.45,
+      234.51,
+      667.27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "xml_id": "sec2-molecules-29-00232",
+   "kind": "sec",
+   "label": "2",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      166.39,
+      513.79,
+      210.7,
+      523.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "xml_id": "sec2dot1-molecules-29-00232",
+   "kind": "sec",
+   "label": "2.1",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      166.39,
+      527.11,
+      340.35,
+      537.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "xml_id": "sec2dot2-molecules-29-00232",
+   "kind": "sec",
+   "label": "2.2",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      166.39,
+      89.55,
+      466.22,
+      99.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "xml_id": "sec2dot3-molecules-29-00232",
+   "kind": "sec",
+   "label": "2.3",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      166.39,
+      331.47,
+      559.27,
+      341.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "xml_id": "sec2dot4-molecules-29-00232",
+   "kind": "sec",
+   "label": "2.4",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      166.39,
+      523.04,
+      503.04,
+      533.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "xml_id": "sec2dot5-molecules-29-00232",
+   "kind": "sec",
+   "label": "2.5",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      166.39,
+      637.71,
+      457.67,
+      647.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "xml_id": "sec3-molecules-29-00232",
+   "kind": "sec",
+   "label": "3",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      166.39,
+      262.94,
+      282.65,
+      272.76
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "xml_id": "sec3dot1-molecules-29-00232",
+   "kind": "sec",
+   "label": "3.1",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      166.39,
+      276.26,
+      283.69,
+      286.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "xml_id": "sec3dot2-molecules-29-00232",
+   "kind": "sec",
+   "label": "3.2",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      166.39,
+      377.08,
+      298.18,
+      386.88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "xml_id": "sec3dot3-molecules-29-00232",
+   "kind": "sec",
+   "label": "3.3",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      166.39,
+      89.55,
+      310.17,
+      99.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "xml_id": "sec3dot4-molecules-29-00232",
+   "kind": "sec",
+   "label": "3.4",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      166.39,
+      89.55,
+      242.26,
+      99.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "xml_id": "sec4-molecules-29-00232",
+   "kind": "sec",
+   "label": "4",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      166.39,
+      89.68,
+      233.39,
+      99.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "xml_id": "molecules-29-00232-f001",
+   "kind": "fig",
+   "label": "Figure 1",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      35.32,
+      61.02,
+      559.67,
+      544.46
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 3,
+     "box": [
+      165.86,
+      512.22,
+      558.88,
+      544.46
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t15",
+   "xml_id": "molecules-29-00232-f002",
+   "kind": "fig",
+   "label": "Figure 2",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      164.91,
+      87.13,
+      558.16,
+      612.7
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 5,
+     "box": [
+      165.21,
+      568.95,
+      558.16,
+      612.7
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t16",
+   "xml_id": "molecules-29-00232-f004",
+   "kind": "fig",
+   "label": "Figure 4",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      35.32,
+      52.97,
+      560.76,
+      608.53
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 7,
+     "box": [
+      166.27,
+      548.18,
+      559.63,
+      608.53
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t17",
+   "xml_id": "molecules-29-00232-f006",
+   "kind": "fig",
+   "label": "Figure 6",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      164.91,
+      85.95,
+      559.95,
+      569.35
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 10,
+     "box": [
+      165.21,
+      537.05,
+      555.87,
+      569.35
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t18",
+   "xml_id": "molecules-29-00232-f010",
+   "kind": "fig",
+   "label": "Figure 10",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      35.32,
+      65.68,
+      559.67,
+      286.98
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 15,
+     "box": [
+      165.74,
+      254.74,
+      558.75,
+      286.98
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t19",
+   "xml_id": "molecules-29-00232-f011",
+   "kind": "fig",
+   "label": "Figure 11",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      164.39,
+      428.29,
+      559.28,
+      639.17
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 16,
+     "box": [
+      166.39,
+      617.29,
+      559.28,
+      639.17
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t20",
+   "xml_id": "molecules-29-00232-t001",
+   "kind": "table",
+   "label": "Table 1",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      165.6,
+      628.15,
+      560.07,
+      748.78
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 5,
+     "box": [
+      166.1,
+      628.15,
+      559.28,
+      650.03
+     ]
+    }
+   ],
+   "zone": "below"
+  },
+  {
+   "id": "t21",
+   "xml_id": "molecules-29-00232-t002",
+   "kind": "table",
+   "label": "Table 2",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      34.92,
+      621.26,
+      559.79,
+      747.56
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 7,
+     "box": [
+      166.1,
+      621.26,
+      559.27,
+      643.14
+     ]
+    }
+   ],
+   "zone": "below"
+  },
+  {
+   "id": "t22",
+   "xml_id": "molecules-29-00232-t003",
+   "kind": "table",
+   "label": "Table 3",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      35.32,
+      66.15,
+      560.84,
+      750.16
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 9,
+     "box": [
+      165.23,
+      729.83,
+      547.3,
+      750.16
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t23",
+   "xml_id": "molecules-29-00232-t004",
+   "kind": "table",
+   "label": "Table 4",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      34.92,
+      504.2,
+      559.79,
+      744.63
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 11,
+     "box": [
+      166.02,
+      504.2,
+      559.28,
+      538.9
+     ]
+    }
+   ],
+   "zone": "below"
+  },
+  {
+   "id": "t24",
+   "xml_id": "molecules-29-00232-t005",
+   "kind": "table",
+   "label": "Table 5",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      164.91,
+      86.39,
+      560.84,
+      507.38
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 13,
+     "box": [
+      166.1,
+      485.5,
+      559.28,
+      507.38
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t25",
+   "xml_id": "molecules-29-00232-t006",
+   "kind": "table",
+   "label": "Table 6",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      34.92,
+      301.93,
+      559.79,
+      496.07
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 15,
+     "box": [
+      166.1,
+      301.93,
+      559.28,
+      336.63
+     ]
+    }
+   ],
+   "zone": "below"
+  },
+  {
+   "id": "t26",
+   "xml_id": "molecules-29-00232-t007",
+   "kind": "table",
+   "label": "Table 7",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      164.69,
+      201.97,
+      560.07,
+      378.74
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 16,
+     "box": [
+      166.1,
+      201.97,
+      559.46,
+      223.84
+     ]
+    }
+   ],
+   "zone": "below"
+  },
+  {
+   "id": "t27",
+   "xml_id": "molecules-29-00232-t008",
+   "kind": "table",
+   "label": "Table 8",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      164.69,
+      705.75,
+      560.07,
+      770.92
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 16,
+     "box": [
+      164.69,
+      705.75,
+      557.56,
+      726.56
+     ]
+    }
+   ],
+   "zone": "below"
+  },
+  {
+   "id": "t28",
+   "xml_id": "molecules-29-00232-t009",
+   "kind": "table",
+   "label": "Table 9",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      165.6,
+      531.03,
+      560.07,
+      635.37
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 17,
+     "box": [
+      166.1,
+      531.03,
+      308.75,
+      540.07
+     ]
+    }
+   ],
+   "zone": "below"
+  },
+  {
+   "id": "t29",
+   "xml_id": "molecules-29-00232-t010",
+   "kind": "table",
+   "label": "Table 10",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      34.92,
+      143.16,
+      559.79,
+      448.86
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 18,
+     "box": [
+      166.1,
+      143.16,
+      374.08,
+      152.21
+     ]
+    }
+   ],
+   "zone": "below"
+  }
+ ]
 }

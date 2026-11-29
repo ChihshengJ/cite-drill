@@ -47,7 +47,7 @@
   "references": "complete",
   "citations": "complete",
   "outline": "complete",
-  "crossrefs": "none",
+  "crossrefs": "complete",
   "metadata": "complete"
  },
  "provenance": {
@@ -87,6 +87,7 @@
   "style": "numeric-bracket",
   "link_annotations": true,
   "internal_links": false,
+  "bookmarks": false,
   "groups": [
    "multilingual",
    "nolinks"
@@ -3197,5 +3198,434 @@
    "optional": true
   }
  ],
- "crossrefs": []
+ "crossrefs": [
+  {
+   "id": "x1",
+   "kind": "fig",
+   "text": "Figure 1",
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       343.4,
+       496.24,
+       349.48,
+       508.24
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      310.28,
+      496.24,
+      349.48,
+      508.24
+     ]
+    }
+   ],
+   "targets": [
+    "t4"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x2",
+   "kind": "fig",
+   "text": "Figure 2",
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       403.61,
+       566.8,
+       409.7,
+       578.8
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      370.49,
+      566.8,
+      409.7,
+      578.8
+     ]
+    }
+   ],
+   "targets": [
+    "t5"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x3",
+   "kind": "fig",
+   "text": "Figure 3",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       343.4,
+       637.42,
+       349.48,
+       649.42
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      310.28,
+      637.42,
+      349.48,
+      649.42
+     ]
+    }
+   ],
+   "targets": [
+    "t6"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x4",
+   "kind": "table",
+   "text": "Tableau 1",
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       405.11,
+       678.7,
+       411.2,
+       690.7
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      361.13,
+      678.7,
+      411.2,
+      690.7
+     ]
+    }
+   ],
+   "targets": [
+    "t7"
+   ],
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "targets": [
+  {
+   "id": "t1",
+   "xml_id": "S1",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.64,
+      430.18,
+      400.31,
+      448.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "xml_id": "S2",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      306.64,
+      259.04,
+      382.92,
+      277.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "xml_id": "S3",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      306.64,
+      246.38,
+      375.67,
+      264.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "xml_id": "F1",
+   "kind": "fig",
+   "label": "Figure 1",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      304.46,
+      271.13,
+      360.38
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      304.46,
+      271.13,
+      360.38
+     ]
+    }
+   ],
+   "zone": "caption"
+  },
+  {
+   "id": "t5",
+   "xml_id": "F2",
+   "kind": "fig",
+   "label": "Figure 2",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      363.02,
+      271.19,
+      419.02
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      363.02,
+      271.19,
+      419.02
+     ]
+    }
+   ],
+   "zone": "caption"
+  },
+  {
+   "id": "t6",
+   "xml_id": "F3",
+   "kind": "fig",
+   "label": "Figure 3",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      421.66,
+      271.17,
+      511.48
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      421.66,
+      271.17,
+      477.58
+     ]
+    }
+   ],
+   "zone": "below"
+  },
+  {
+   "id": "t7",
+   "xml_id": "T1",
+   "kind": "table",
+   "label": "Tableau 1",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      227.78,
+      271.12,
+      301.82
+     ]
+    }
+   ],
+   "caption": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      260.48,
+      271.12,
+      301.82
+     ]
+    }
+   ],
+   "zone": "above"
+  },
+  {
+   "id": "t8",
+   "xml_id": "S4",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      22.5,
+      127.22,
+      100.76,
+      145.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "xml_id": "S5",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.64,
+      85.92,
+      388.09,
+      103.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "xml_id": "S5_1",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.64,
+      306.38,
+      476.98,
+      318.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "xml_id": "S5_2",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.64,
+      406.3,
+      535.02,
+      418.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "xml_id": "S6",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.64,
+      551.38,
+      439.68,
+      569.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "xml_id": "S7",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.64,
+      612.04,
+      500.18,
+      630.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "xml_id": "S8",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      22.5,
+      125.24,
+      139.63,
+      143.24
+     ]
+    }
+   ]
+  }
+ ]
 }

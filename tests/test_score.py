@@ -126,3 +126,41 @@ def test_year_is_enough_whatever_the_publisher_tagged():
     s = summarise(score_paper(g, year_only))["t3"]
     assert s["recall"] == 1.0 and s["precision"] == 1.0
     assert abs(s["extent"] - 25 / 60) < 0.01
+
+
+def xgold():
+    g = gold()
+    g["coverage"]["crossrefs"] = "complete"
+    g["targets"] = [
+        {"id": "t1", "kind": "fig", "label": "Figure 2", "regions": R(3, 50, 100, 500, 400)},  # the whole float
+        {"id": "t2", "kind": "sec", "label": "3", "regions": R(4, 50, 60, 300, 72)},
+    ]
+    g["crossrefs"] = [
+        # "Figure 2b": the number is the key
+        {"id": "x1", "kind": "fig", "text": "Figure 2b", "key": {"text": "2", "regions": R(0, 140, 300, 145, 310)},
+         "regions": R(0, 100, 300, 150, 310), "targets": ["t1"], "source": "xml"},
+        {"id": "x2", "kind": "sec", "text": "Section 3", "key": {"text": "3", "regions": R(1, 140, 300, 145, 310)},
+         "regions": R(1, 100, 300, 145, 310), "targets": ["t2"], "source": "inferred"},
+        # "Figure S1": supplementary, don't-care
+        {"id": "x3", "kind": "fig", "text": "Figure S1", "key": {"text": "S1", "regions": R(2, 140, 300, 150, 310)},
+         "regions": R(2, 100, 300, 150, 310), "targets": [], "source": "inferred", "optional": True},
+    ]
+    return g
+
+
+def test_crossrefs_detection_kind_and_landing():
+    pred = {"crossrefs": [
+        # lands 10 pt above the float: counts
+        {"id": "p1", "kind": "fig", "regions": R(0, 100, 300, 150, 310), "landing": {"page": 3, "x": None, "y": 90}},
+        # right marker, wrong kind, lands on the wrong page
+        {"id": "p2", "kind": "table", "regions": R(1, 138, 300, 146, 310), "landing": {"page": 2, "x": None, "y": 60}},
+        {"id": "p3", "kind": "fig", "regions": R(2, 100, 300, 150, 310)},  # don't-care
+        {"id": "p4", "kind": "fig", "regions": R(5, 100, 300, 150, 310)},  # false positive
+    ]}
+    s = summarise(score_paper(xgold(), pred))["t6"]
+    assert (s["precision"], s["recall"]) == (round(2 / 3, 4), 1.0)
+    assert s["kind"] == 0.5 and s["landing"] == 0.5 and s["landing_e2e"] == 0.5
+    assert s["by_kind"]["fig"] == {"n": 1, "detected": 1.0, "landing_e2e": 1.0}
+    g = xgold()
+    g["coverage"]["crossrefs"] = "none"
+    assert "t6" not in score_paper(g, pred)

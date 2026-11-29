@@ -19,6 +19,11 @@ T4 linking      identity (predicted reference ids mapped through T1; candidate s
                 1/|candidates|) and landing (the jump point resolves to a target entry), per tier.
 T5 outline      same page and title similarity >= 0.8; optional (back-matter) headings are
                 don't-care; level accuracy and landing (|dy| <= 20 pt) on matched headings.
+T6 crossrefs    detection as in T3 (cover half of the number, stay within the full extent);
+                kind accuracy; landing: the jump point falls in a target's zone (the whole
+                float, the equation's lines, the heading), from 20 pt above it to 3 pt below;
+                x is not checked.
+                Optional cross-references (unprinted or supplementary targets) are don't-care.
 """
 
 from __future__ import annotations
@@ -30,7 +35,7 @@ from collections import defaultdict
 
 from rapidfuzz.distance import Levenshtein
 
-from .geometry import area, expand, inter, line_hull, width, x_cover
+from .geometry import area, contains_point, expand, inter, line_hull, width, x_cover
 
 T1_LINE = 4.0  # pt. The right line's top/bottom is within 2.3 pt (p99, hover, 32 papers); the next line is 8.5+ away
 T3_CORE = 0.5  # share of the gold core a prediction must cover
@@ -38,6 +43,9 @@ T3_OUTSIDE = 0.3  # share of the prediction allowed outside the full extent
 T3_SLACK = 3.0
 T5_SIM = 0.8
 T5_DY = 20.0
+T6_ABOVE = 20.0  # a destination may sit this far above the top of the zone
+T6_BELOW = 3.0
+T6_KINDS = ("fig", "table", "disp-formula", "sec", "app")
 
 
 # ====================================================================== text rules (T2)
@@ -180,12 +188,12 @@ def _landing_ref(gold_refs, landing) -> str | None:
     return under[0] if under else None
 
 
-def score_citations(gold: dict, pred: dict, ref_map: dict[str, str] | None) -> dict:
-    gcs = gold["citations"]
-    pcs = [p for p in pred.get("citations", []) if p.get("regions")]
-    required = {g["id"] for g in gcs if g["tier"] == "explicit"}
+def _match_markers(gcs: list[dict], pcs: list[dict], required: set[str], names_target) -> tuple[dict, dict, list]:
+    """Match predicted markers to gold ones (T3, T6). Returns ``taken`` (gold index -> prediction
+    index), ``pred_of`` (prediction index -> gold indices it covers) and a status per prediction
+    ("tp", "dontcare", "fp"). ``names_target(p)``: among duplicates on one spot, prefer it."""
 
-    # which gold citations each prediction covers (measured along the text line)
+    # which gold markers each prediction covers (measured along the text line)
     def key(g):
         return (g.get("key") or g["core"])["regions"]
 
@@ -207,7 +215,7 @@ def score_citations(gold: dict, pred: dict, ref_map: dict[str, str] | None) -> d
     taken: dict[int, int] = {}  # gold index -> prediction index
     status = []
     # groups first; among duplicates on the same spot, the one that names targets
-    order = sorted(range(len(pcs)), key=lambda i: (-len(covers[i]), not (pcs[i].get("targets") or pcs[i].get("candidates"))))
+    order = sorted(range(len(pcs)), key=lambda i: (-len(covers[i]), not names_target(pcs[i])))
     pred_of: dict[int, list[int]] = {}
     for i in order:
         ks = [k for k in covers[i] if k not in taken]
@@ -237,13 +245,28 @@ def score_citations(gold: dict, pred: dict, ref_map: dict[str, str] | None) -> d
             status.append("dontcare")  # on a contextual citation without covering its core
         else:
             status.append("fp")
-    det = {"gold": len(required), "tp_gold": sum(1 for k in taken if gcs[k]["id"] in required),
-           "pred": sum(s != "dontcare" for s in status), "tp_pred": status.count("tp"), "extent": 0.0}
-    for k, i in taken.items():
+    return taken, pred_of, status
+
+
+def _extent(gcs, pcs, taken, pred_of, required) -> float:
+    total = 0.0
+    for k in taken:
         if gcs[k]["id"] in required:
             regs = [r for j, ks in pred_of.items() if k in ks for r in pcs[j]["regions"]]
             w = width(gcs[k]["regions"])
-            det["extent"] += min(1.0, x_cover(regs, gcs[k]["regions"]) / w) if w else 1.0
+            total += min(1.0, x_cover(regs, gcs[k]["regions"]) / w) if w else 1.0
+    return total
+
+
+def score_citations(gold: dict, pred: dict, ref_map: dict[str, str] | None) -> dict:
+    gcs = gold["citations"]
+    pcs = [p for p in pred.get("citations", []) if p.get("regions")]
+    required = {g["id"] for g in gcs if g["tier"] == "explicit"}
+    taken, pred_of, status = _match_markers(gcs, pcs, required,
+                                            lambda p: bool(p.get("targets") or p.get("candidates")))
+    det = {"gold": len(required), "tp_gold": sum(1 for k in taken if gcs[k]["id"] in required),
+           "pred": sum(s != "dontcare" for s in status), "tp_pred": status.count("tp"),
+           "extent": _extent(gcs, pcs, taken, pred_of, required)}
 
     # ---- T4
     link: dict = {t: defaultdict(float) for t in ("explicit", "contextual", "unlinked")}
@@ -290,6 +313,48 @@ def score_citations(gold: dict, pred: dict, ref_map: dict[str, str] | None) -> d
               "fn": [g["id"] for k, g in enumerate(gcs) if g["id"] in required and k not in taken],
               "identity": wrong_links}
     return {"detection": det, "linking": {t: dict(v) for t, v in link.items()}, "errors": errors}
+
+
+# ====================================================================== T6
+
+
+def score_crossrefs(gold: dict, pred: dict) -> dict:
+    gcs = gold.get("crossrefs", [])
+    pcs = [p for p in pred.get("crossrefs", []) if p.get("regions")]
+    required = {g["id"] for g in gcs if not g.get("optional")}
+    taken, pred_of, status = _match_markers(gcs, pcs, required, lambda p: bool(p.get("landing")))
+    zones = {t["id"]: t["regions"] for t in gold.get("targets", [])}
+    det = {"gold": len(required), "tp_gold": sum(1 for k in taken if gcs[k]["id"] in required),
+           "pred": sum(s != "dontcare" for s in status), "tp_pred": status.count("tp"),
+           "extent": _extent(gcs, pcs, taken, pred_of, required)}
+    by_kind: dict = {k: defaultdict(float) for k in T6_KINDS}
+    wrong = []
+    for k, g in enumerate(gcs):
+        if g["id"] not in required:
+            continue
+        K = by_kind[g["kind"]]
+        K["n"] += 1
+        i = taken.get(k)
+        if i is None:
+            continue
+        p = pcs[i]
+        K["matched"] += 1
+        K["kind"] += p.get("kind") == g["kind"]
+        lp = p.get("landing")
+        if lp and lp.get("page") is not None and lp.get("y") is not None:
+            K["landing_n"] += 1
+            allowed = {t for j in pred_of[i] for t in gcs[j]["targets"]}
+            # x is not checked: a jump scrolls to a height, and destinations give the column's left
+            # edge while an equation label or an indented heading starts further right
+            ok = any(contains_point(zones.get(t), lp["page"], None, lp["y"],
+                                    dy_above=T6_ABOVE, dy_below=T6_BELOW) for t in allowed)
+            K["landing"] += ok
+            if not ok:
+                wrong.append({"gold": g["id"], "pred": p.get("id"), "want": sorted(allowed), "landing": lp})
+    errors = {"fp": [p.get("id") for p, st in zip(pcs, status) if st == "fp"],
+              "fn": [g["id"] for k, g in enumerate(gcs) if g["id"] in required and k not in taken],
+              "landing": wrong}
+    return {"detection": det, "by_kind": {k: dict(v) for k, v in by_kind.items() if v}, "errors": errors}
 
 
 # ====================================================================== T5
@@ -356,6 +421,10 @@ def score_paper(gold: dict, pred: dict) -> dict:
         out["errors"] = c["errors"]
     if "outline" in pred:
         out["t5"] = score_outline(gold, pred)
+    if "crossrefs" in pred and cov.get("crossrefs", "none") != "none":
+        x = score_crossrefs(gold, pred)
+        out["t6"] = {**x["detection"], "by_kind": x["by_kind"]}
+        out.setdefault("errors", {})["t6"] = x["errors"]
     if cov.get("references") != "complete" and "t1" in out:
         out["t1"]["pred"] = out["t1"]["tp"]  # unmatched predictions may be entries gold lacks
         out["t1"]["partial"] = 1
@@ -363,6 +432,8 @@ def score_paper(gold: dict, pred: dict) -> dict:
         _recall_only(out["t3"])
     if cov.get("outline") != "complete" and "t5" in out:
         _recall_only(out["t5"])
+    if cov.get("crossrefs") != "complete" and "t6" in out:
+        _recall_only(out["t6"])
     return out
 
 
@@ -428,6 +499,21 @@ def summarise(counts: dict) -> dict:
         c = counts["t5"]
         out["t5"] = {**_prf(c["tp_gold"], c["gold"], c["tp_pred"], c["pred"]), "level": _ratio(c["level"], c["tp_gold"]),
                      "landing": _ratio(c["landing"], c["landing_n"]), "gold": c["gold"]}
+    if "t6" in counts:
+        c = counts["t6"]
+        kinds = c.get("by_kind", {})
+        tot = defaultdict(float)
+        for v in kinds.values():
+            for k2, n in v.items():
+                tot[k2] += n
+        row = {**_prf(c["tp_gold"], c["gold"], c["tp_pred"], c["pred"]),
+               "extent": _ratio(c.get("extent", 0), c["tp_gold"]), "gold": c["gold"],
+               "kind": _ratio(tot["kind"], tot["matched"]),
+               "landing": _ratio(tot["landing"], tot["landing_n"]), "landing_e2e": _ratio(tot["landing"], tot["n"])}
+        row["by_kind"] = {k2: {"n": int(v.get("n", 0)), "detected": _ratio(v.get("matched", 0), v.get("n", 0)),
+                               "landing_e2e": _ratio(v.get("landing", 0), v.get("n", 0))}
+                          for k2, v in kinds.items() if v.get("n")}
+        out["t6"] = row
     return out
 
 

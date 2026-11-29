@@ -55,7 +55,7 @@
   "references": "complete",
   "citations": "complete",
   "outline": "complete",
-  "crossrefs": "none",
+  "crossrefs": "complete",
   "metadata": "complete"
  },
  "provenance": {
@@ -90,6 +90,7 @@
   "style": "author-year",
   "link_annotations": true,
   "internal_links": true,
+  "bookmarks": true,
   "groups": [
    "ssh"
   ]
@@ -1652,5 +1653,1963 @@
    "optional": false
   }
  ],
- "crossrefs": []
+ "crossrefs": [
+  {
+   "id": "x1",
+   "kind": "sec",
+   "text": "2",
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       237.53,
+       82.84,
+       242.51,
+       91.96
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      237.53,
+      82.84,
+      242.51,
+      91.96
+     ]
+    }
+   ],
+   "targets": [
+    "t2"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x2",
+   "kind": "sec",
+   "text": "3",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       343.55,
+       94.79,
+       348.53,
+       103.92
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      343.55,
+      94.79,
+      348.53,
+      103.92
+     ]
+    }
+   ],
+   "targets": [
+    "t8"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x3",
+   "kind": "sec",
+   "text": "4",
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       256.3,
+       118.7,
+       261.28,
+       127.83
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      256.3,
+      118.7,
+      261.28,
+      127.83
+     ]
+    }
+   ],
+   "targets": [
+    "t14"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x4",
+   "kind": "disp-formula",
+   "text": "Eq. (3)",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       164.54,
+       427.19,
+       169.52,
+       436.31
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      144.96,
+      427.19,
+      172.83,
+      436.31
+     ]
+    }
+   ],
+   "targets": [
+    "t5"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x5",
+   "kind": "disp-formula",
+   "text": "Eq. (4)",
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       224.46,
+       507.24,
+       229.44,
+       516.37
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      204.02,
+      507.24,
+      232.75,
+      516.37
+     ]
+    }
+   ],
+   "targets": [
+    "t6"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x6",
+   "kind": "disp-formula",
+   "text": "Eq. (5)",
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       194.69,
+       225.1,
+       199.67,
+       234.23
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      175.34,
+      225.1,
+      202.98,
+      234.23
+     ]
+    }
+   ],
+   "targets": [
+    "t7"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x7",
+   "kind": "disp-formula",
+   "text": "Eq. (5)",
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       334.96,
+       368.56,
+       339.94,
+       377.69
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      316.01,
+      368.56,
+      343.26,
+      377.69
+     ]
+    }
+   ],
+   "targets": [
+    "t7"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x8",
+   "kind": "disp-formula",
+   "text": "Eq. (6c)",
+   "key": {
+    "text": "6c",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       82.29,
+       123.93,
+       91.69,
+       133.06
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      62.22,
+      123.93,
+      95.0,
+      133.06
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "Equ8"
+   ]
+  },
+  {
+   "id": "x9",
+   "kind": "disp-formula",
+   "text": "Eq. (7)",
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       365.11,
+       293.39,
+       370.09,
+       302.51
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      345.48,
+      293.39,
+      373.41,
+      302.51
+     ]
+    }
+   ],
+   "targets": [
+    "t9"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x10",
+   "kind": "disp-formula",
+   "text": "Eq. (9)",
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       189.51,
+       422.9,
+       194.49,
+       432.03
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      170.03,
+      422.9,
+      197.81,
+      432.03
+     ]
+    }
+   ],
+   "targets": [
+    "t11"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x11",
+   "kind": "disp-formula",
+   "text": "Eqs. (6)",
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       92.58,
+       434.86,
+       97.56,
+       443.98
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      69.3,
+      434.86,
+      100.88,
+      443.98
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "body",
+   "optional": true,
+   "targets_unplaced": [
+    "Equ6"
+   ]
+  },
+  {
+   "id": "x12",
+   "kind": "disp-formula",
+   "text": "7",
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       123.63,
+       434.86,
+       128.62,
+       443.98
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      123.63,
+      434.86,
+      128.62,
+      443.98
+     ]
+    }
+   ],
+   "targets": [
+    "t9"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x13",
+   "kind": "disp-formula",
+   "text": "Equation (7)",
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       93.44,
+       470.72,
+       98.42,
+       479.85
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      50.74,
+      470.72,
+      101.73,
+      479.85
+     ]
+    }
+   ],
+   "targets": [
+    "t9"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x14",
+   "kind": "disp-formula",
+   "text": "Eq. (7)",
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       285.99,
+       482.68,
+       290.97,
+       491.81
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      266.64,
+      482.68,
+      294.28,
+      491.81
+     ]
+    }
+   ],
+   "targets": [
+    "t9"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x15",
+   "kind": "disp-formula",
+   "text": "Eq. (7)",
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       119.11,
+       106.75,
+       124.09,
+       115.88
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      99.74,
+      106.75,
+      127.4,
+      115.88
+     ]
+    }
+   ],
+   "targets": [
+    "t9"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x16",
+   "kind": "disp-formula",
+   "text": "Eq. (10)",
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       167.26,
+       106.75,
+       177.22,
+       115.88
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      147.88,
+      106.75,
+      180.53,
+      115.88
+     ]
+    }
+   ],
+   "targets": [
+    "t12"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x17",
+   "kind": "disp-formula",
+   "text": "Eq. (9)",
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       330.01,
+       239.45,
+       334.99,
+       248.57
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      310.31,
+      239.45,
+      338.31,
+      248.57
+     ]
+    }
+   ],
+   "targets": [
+    "t11"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x18",
+   "kind": "disp-formula",
+   "text": "Eq. (10)",
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       146.39,
+       251.41,
+       156.34,
+       260.54
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      128.0,
+      251.41,
+      159.66,
+      260.54
+     ]
+    }
+   ],
+   "targets": [
+    "t12"
+   ],
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "x19",
+   "kind": "sec",
+   "text": "3",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       83.17,
+       532.38,
+       88.15,
+       541.51
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      83.17,
+      532.38,
+      88.15,
+      541.51
+     ]
+    }
+   ],
+   "targets": [
+    "t8"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x20",
+   "kind": "disp-formula",
+   "text": "Eq. (10)",
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       160.88,
+       568.25,
+       170.84,
+       577.37
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      142.34,
+      568.25,
+      174.16,
+      577.37
+     ]
+    }
+   ],
+   "targets": [
+    "t12"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x21",
+   "kind": "disp-formula",
+   "text": "Eq. (10)",
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       310.76,
+       130.66,
+       320.72,
+       139.78
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      290.51,
+      130.66,
+      324.04,
+      139.78
+     ]
+    }
+   ],
+   "targets": [
+    "t12"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x22",
+   "kind": "disp-formula",
+   "text": "Eq. (10)",
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       372.3,
+       142.62,
+       382.26,
+       151.74
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      351.54,
+      142.62,
+      385.57,
+      151.74
+     ]
+    }
+   ],
+   "targets": [
+    "t12"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x23",
+   "kind": "disp-formula",
+   "text": "Eq. (10)",
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       372.3,
+       166.52,
+       382.25,
+       175.65
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      353.19,
+      166.52,
+      385.57,
+      175.65
+     ]
+    }
+   ],
+   "targets": [
+    "t12"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x24",
+   "kind": "disp-formula",
+   "text": "Eq. (A15)",
+   "key": {
+    "text": "A15",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       312.55,
+       541.55,
+       329.7,
+       550.68
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      293.32,
+      541.55,
+      333.01,
+      550.68
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "back",
+   "optional": true,
+   "targets_unplaced": [
+    "Equ29"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "disp-formula",
+   "text": "Eq. (A15)",
+   "key": {
+    "text": "A15",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       303.92,
+       553.5,
+       321.07,
+       562.63
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      285.47,
+      553.5,
+      324.38,
+      562.63
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "back",
+   "optional": true,
+   "targets_unplaced": [
+    "Equ29"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "disp-formula",
+   "text": "Eq. (A16)",
+   "key": {
+    "text": "A16",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       220.86,
+       82.84,
+       238.01,
+       91.96
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      201.49,
+      82.84,
+      241.32,
+      91.96
+     ]
+    }
+   ],
+   "targets": [
+    "t16"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x27",
+   "kind": "disp-formula",
+   "text": "Eq. (10)",
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       144.54,
+       140.13,
+       154.5,
+       149.26
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      125.17,
+      140.13,
+      157.81,
+      149.26
+     ]
+    }
+   ],
+   "targets": [
+    "t12"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x28",
+   "kind": "disp-formula",
+   "text": "Eqs. (2)",
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       259.38,
+       232.28,
+       264.36,
+       241.4
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      236.46,
+      232.28,
+      267.68,
+      241.4
+     ]
+    }
+   ],
+   "targets": [
+    "t4"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x29",
+   "kind": "disp-formula",
+   "text": "3",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       289.73,
+       232.28,
+       294.71,
+       241.4
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      289.73,
+      232.28,
+      294.71,
+      241.4
+     ]
+    }
+   ],
+   "targets": [
+    "t5"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x30",
+   "kind": "disp-formula",
+   "text": "Eq. (9)",
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       107.74,
+       244.24,
+       112.72,
+       253.36
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      88.37,
+      244.24,
+      116.04,
+      253.36
+     ]
+    }
+   ],
+   "targets": [
+    "t11"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x31",
+   "kind": "disp-formula",
+   "text": "Eq. (3)",
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       179.4,
+       244.24,
+       184.38,
+       253.36
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      160.03,
+      244.24,
+      187.7,
+      253.36
+     ]
+    }
+   ],
+   "targets": [
+    "t5"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x32",
+   "kind": "disp-formula",
+   "text": "Eq. (A1)",
+   "key": {
+    "text": "A1",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       123.54,
+       304.42,
+       135.72,
+       313.54
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      104.16,
+      304.42,
+      139.03,
+      313.54
+     ]
+    }
+   ],
+   "targets": [
+    "t18"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x33",
+   "kind": "disp-formula",
+   "text": "Eqs. (1)",
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       208.71,
+       558.61,
+       213.69,
+       567.73
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      185.19,
+      558.61,
+      217.01,
+      567.73
+     ]
+    }
+   ],
+   "targets": [
+    "t3"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x34",
+   "kind": "disp-formula",
+   "text": "2",
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       240.24,
+       558.61,
+       245.22,
+       567.73
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      240.24,
+      558.61,
+      245.22,
+      567.73
+     ]
+    }
+   ],
+   "targets": [
+    "t4"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x35",
+   "kind": "disp-formula",
+   "text": "Eq. (A7)",
+   "key": {
+    "text": "A7",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       196.63,
+       108.44,
+       208.8,
+       117.57
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      176.31,
+      108.44,
+      212.12,
+      117.57
+     ]
+    }
+   ],
+   "targets": [
+    "t23"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x36",
+   "kind": "disp-formula",
+   "text": "Eq. (A8)",
+   "key": {
+    "text": "A8",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       340.37,
+       108.44,
+       352.54,
+       117.57
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      320.07,
+      108.44,
+      355.86,
+      117.57
+     ]
+    }
+   ],
+   "targets": [
+    "t24"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x37",
+   "kind": "disp-formula",
+   "text": "Eq. (A5)",
+   "key": {
+    "text": "A5",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       218.06,
+       352.42,
+       230.23,
+       361.55
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      198.81,
+      352.42,
+      233.55,
+      361.55
+     ]
+    }
+   ],
+   "targets": [],
+   "source": "xml",
+   "context": "back",
+   "optional": true,
+   "targets_unplaced": [
+    "Equ19"
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "disp-formula",
+   "text": "Eqs. (A4)",
+   "key": {
+    "text": "A4",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       141.76,
+       482.35,
+       153.93,
+       491.47
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      118.52,
+      482.35,
+      157.25,
+      491.47
+     ]
+    }
+   ],
+   "targets": [
+    "t21"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x39",
+   "kind": "disp-formula",
+   "text": "A10",
+   "key": {
+    "text": "A10",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       179.94,
+       482.35,
+       197.09,
+       491.47
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      179.94,
+      482.35,
+      197.09,
+      491.47
+     ]
+    }
+   ],
+   "targets": [
+    "t26"
+   ],
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "x40",
+   "kind": "disp-formula",
+   "text": "Eq. (7)",
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       123.98,
+       601.89,
+       127.97,
+       609.19
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      108.5,
+      601.89,
+      130.62,
+      609.19
+     ]
+    }
+   ],
+   "targets": [
+    "t9"
+   ],
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "x41",
+   "kind": "sec",
+   "text": "4",
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       354.91,
+       342.14,
+       358.89,
+       349.44
+      ]
+     }
+    ]
+   },
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      354.91,
+      342.14,
+      358.89,
+      349.44
+     ]
+    }
+   ],
+   "targets": [
+    "t14"
+   ],
+   "source": "xml",
+   "context": "back"
+  }
+ ],
+ "targets": [
+  {
+   "id": "t1",
+   "xml_id": "Sec1",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      60.14,
+      377.24,
+      121.85,
+      387.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "xml_id": "Sec2",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      60.14,
+      176.33,
+      262.72,
+      186.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "xml_id": "Equ1",
+   "kind": "disp-formula",
+   "label": "1",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      191.07,
+      178.6,
+      376.73,
+      197.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "xml_id": "Equ2",
+   "kind": "disp-formula",
+   "label": "2",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      365.06,
+      238.59,
+      376.73,
+      247.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "xml_id": "Equ3",
+   "kind": "disp-formula",
+   "label": "3",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      365.11,
+      296.58,
+      376.73,
+      305.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "xml_id": "Equ4",
+   "kind": "disp-formula",
+   "label": "4",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      376.42,
+      492.05,
+      388.06,
+      501.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "xml_id": "Equ5",
+   "kind": "disp-formula",
+   "label": "5",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      376.44,
+      526.13,
+      388.06,
+      535.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "xml_id": "Sec3",
+   "kind": "sec",
+   "label": "A",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      60.14,
+      164.37,
+      163.59,
+      174.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "xml_id": "Equ10",
+   "kind": "disp-formula",
+   "label": "7",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      277.14,
+      96.5,
+      388.06,
+      105.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "xml_id": "Equ11",
+   "kind": "disp-formula",
+   "label": "8",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      153.2,
+      180.52,
+      388.06,
+      216.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "xml_id": "Equ12",
+   "kind": "disp-formula",
+   "label": "9",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      365.11,
+      340.21,
+      376.73,
+      349.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "xml_id": "Equ13",
+   "kind": "disp-formula",
+   "label": "10",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      282.88,
+      522.15,
+      388.06,
+      531.27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "xml_id": "Equ14",
+   "kind": "disp-formula",
+   "label": "11",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      371.47,
+      137.24,
+      388.06,
+      146.36
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "xml_id": "Sec4",
+   "kind": "sec",
+   "label": null,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      60.14,
+      309.03,
+      114.27,
+      319.28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "xml_id": "Sec5",
+   "kind": "sec",
+   "label": "Appendix A",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      50.74,
+      507.51,
+      261.75,
+      517.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "xml_id": "Equ30",
+   "kind": "disp-formula",
+   "label": "A16",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      364.28,
+      593.09,
+      388.06,
+      602.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "xml_id": "Equ31",
+   "kind": "disp-formula",
+   "label": "A17",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      282.88,
+      111.78,
+      388.06,
+      120.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "xml_id": "Equ15",
+   "kind": "disp-formula",
+   "label": "A1",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      218.0,
+      275.36,
+      376.72,
+      291.44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "xml_id": "Equ16",
+   "kind": "disp-formula",
+   "label": "A2",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      287.73,
+      335.79,
+      376.75,
+      344.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t20",
+   "xml_id": "Equ17",
+   "kind": "disp-formula",
+   "label": "A3",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      357.91,
+      392.93,
+      376.72,
+      402.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t21",
+   "xml_id": "Equ18",
+   "kind": "disp-formula",
+   "label": "A4",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      357.9,
+      445.63,
+      376.73,
+      454.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t22",
+   "xml_id": "Equ20",
+   "kind": "disp-formula",
+   "label": "A6",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      178.42,
+      503.18,
+      376.71,
+      552.27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t23",
+   "xml_id": "Equ21",
+   "kind": "disp-formula",
+   "label": "A7",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      357.91,
+      596.91,
+      376.72,
+      606.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t24",
+   "xml_id": "Equ22",
+   "kind": "disp-formula",
+   "label": "A8",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      357.91,
+      83.69,
+      376.72,
+      92.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t25",
+   "xml_id": "Equ23",
+   "kind": "disp-formula",
+   "label": "A9",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      276.89,
+      148.02,
+      376.72,
+      157.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t26",
+   "xml_id": "Equ24",
+   "kind": "disp-formula",
+   "label": "A10",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      253.39,
+      207.16,
+      376.71,
+      216.29
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t27",
+   "xml_id": "Equ25",
+   "kind": "disp-formula",
+   "label": "A11",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      266.8,
+      266.15,
+      376.72,
+      275.28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t28",
+   "xml_id": "Equ26",
+   "kind": "disp-formula",
+   "label": "A12",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      352.88,
+      322.98,
+      376.72,
+      332.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t29",
+   "xml_id": "Equ27",
+   "kind": "disp-formula",
+   "label": "A13",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      352.94,
+      394.17,
+      376.72,
+      403.29
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t30",
+   "xml_id": "Equ28",
+   "kind": "disp-formula",
+   "label": "A14",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      352.92,
+      453.15,
+      376.72,
+      462.28
+     ]
+    }
+   ]
+  }
+ ]
 }

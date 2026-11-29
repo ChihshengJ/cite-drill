@@ -15,7 +15,8 @@
     "references",
     "citations",
     "outline",
-    "crossrefs"
+    "crossrefs",
+    "targets"
   ],
   "additionalProperties": false,
   "properties": {
@@ -190,6 +191,10 @@
         },
         "internal_links": {
           "type": "boolean"
+        },
+        "bookmarks": {
+          "type": "boolean",
+          "description": "The PDF has bookmarks that point at pages. T5 is scored on a copy without them."
         },
         "groups": {
           "type": "array",
@@ -461,17 +466,22 @@
       }
     },
     "crossrefs": {
+      "description": "Cross-references (T6) to figures, tables, numbered equations, sections and appendices.",
       "type": "array",
       "items": {
         "type": "object",
         "required": [
-          "text",
+          "id",
           "kind",
+          "text",
+          "key",
           "regions",
-          "target"
+          "targets",
+          "source"
         ],
+        "additionalProperties": false,
         "properties": {
-          "text": {
+          "id": {
             "type": "string"
           },
           "kind": {
@@ -480,15 +490,110 @@
               "table",
               "disp-formula",
               "sec",
-              "supplementary-material",
-              "other"
+              "app"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "description": "The full extent: label word, number, panel letters."
+          },
+          "key": {
+            "type": "object",
+            "required": [
+              "text",
+              "regions"
+            ],
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "regions": {
+                "$ref": "#/$defs/regions"
+              }
+            },
+            "description": "The part a prediction must cover: the number."
+          },
+          "regions": {
+            "$ref": "#/$defs/regions"
+          },
+          "targets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Ids into targets."
+          },
+          "targets_unplaced": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "XML ids of targets that could not be placed."
+          },
+          "source": {
+            "enum": [
+              "xml",
+              "inferred",
+              "human"
+            ]
+          },
+          "context": {
+            "type": "string"
+          },
+          "optional": {
+            "type": "boolean",
+            "description": "Don't-care: the target is not printed, is supplementary, or does not exist."
+          }
+        }
+      }
+    },
+    "targets": {
+      "description": "What cross-references point at. regions is the zone a jump must land in.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "regions"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "xml_id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "fig",
+              "table",
+              "disp-formula",
+              "sec",
+              "app"
+            ]
+          },
+          "label": {
+            "type": [
+              "string",
+              "null"
             ]
           },
           "regions": {
             "$ref": "#/$defs/regions"
           },
-          "target": {
-            "$ref": "#/$defs/region"
+          "caption": {
+            "$ref": "#/$defs/regions"
+          },
+          "zone": {
+            "enum": [
+              "above",
+              "below",
+              "beside",
+              "caption"
+            ],
+            "description": "Figures and tables: where the float sits relative to its caption."
           }
         }
       }

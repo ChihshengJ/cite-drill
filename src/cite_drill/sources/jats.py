@@ -8,7 +8,10 @@ Produces the answer key that ``align`` then places on the page:
 * ``units``: every text block (``p``, ``td``, ``th``) in reading order with the
   offsets of the bibliography ``<xref>``s it contains; numeric ranges written as
   ``<xref>3</xref>–<xref>5</xref>`` become one citation with every target in between;
-* ``headings``: ``sec/title`` (with nesting level) plus titled back-matter sections.
+* ``headings``: ``sec/title`` (with nesting level) plus titled back-matter sections;
+* ``targets``: what cross-references point at (figures, tables, numbered equations,
+  sections, appendices), with each unit's cross-reference ``<xref>``s kept apart from its
+  citations.
 
 Nothing here looks at the PDF.
 """
@@ -35,6 +38,8 @@ SKIP_TAGS = {
 NESTED_BLOCK_TAGS = UNIT_TAGS | {"sec", "fig", "table-wrap", "list", "disp-quote", "boxed-text", "def-list", "table"}
 UNPRINTED_PUB_IDS = {"pmid", "pmcid", "pmc", "publisher-id", "medline", "pii", "arxiv-hidden"}
 DASHES = {"-", "–", "—", "‒", "−"}
+# <xref ref-type> values that are cross-references (T6) rather than citations
+CROSSREF_KINDS = {"fig", "table", "disp-formula", "sec", "app"}
 
 # Back matter (acknowledgements, funding, contributions, data statements, supplements…).
 # Their headings are optional in the outline gold (decided 2026-11-29): JATS often omits
@@ -91,6 +96,7 @@ class XrefRun:
     rids: list[str]
     xml_text: str
     merged: int = 1  # number of <xref> elements combined into this citation
+    kind: str = "bibr"  # the ref-type; cross-references carry theirs (CROSSREF_KINDS)
 
 
 @dataclass
@@ -105,6 +111,7 @@ class Unit:
     # translated abstracts (<trans-abstract>, a translation <sub-article>'s abstract): the PDF
     # may or may not print them, so their citations count only when they are found
     optional: bool = False
+    crossrefs: list[XrefRun] = field(default_factory=list)  # T6 <xref>s, in text order
 
 
 @dataclass
@@ -116,6 +123,20 @@ class Heading:
     context: str
     next_unit: int  # index of the first unit after the heading
     optional: bool = False  # back matter: optional in the outline gold
+
+
+@dataclass
+class Target:
+    """What a cross-reference points at."""
+
+    id: str
+    kind: str  # "fig" | "table" | "disp-formula" | "sec" | "app" (the xref ref-type)
+    label: str | None  # "Figure 2", "(3)", "Appendix A"
+    caption: str = ""  # fig / table: label, caption title and caption paragraphs
+    heading: int | None = None  # sec / app: its heading
+    unit: int | None = None  # disp-formula inside a paragraph: that unit, and its offsets there
+    span: tuple[int, int] | None = None
+    next_unit: int = 0  # the first unit after the target starts
 
 
 @dataclass
@@ -138,6 +159,7 @@ class JatsPaper:
     headings: list[Heading]
     empty_xrefs: int  # bibr xrefs with no text (cannot be placed)
     dangling_xrefs: int  # bibr xrefs pointing at no <ref>
+    targets: dict[str, Target] = field(default_factory=dict)  # by XML id
 
     def ref_by_id(self) -> dict[str, Reference]:
         return {r.id: r for r in self.references}
@@ -327,6 +349,7 @@ class _Walker:
         self.empty_xrefs = 0
         self.dangling_xrefs = 0
         self.optional = False  # units being walked are optional (see Unit.optional)
+        self.targets: dict[str, Target] = {}
 
     # -- headings
     def heading(self, el, context: str, level: int, tag: str = "sec") -> bool:
@@ -344,7 +367,35 @@ class _Walker:
             or (el.get("sec-type") or "") in BACK_SEC_TYPES or bool(BACK_TITLE.match(title)))
         self.headings.append(Heading(len(self.headings), title, label or None, level, context, len(self.units),
                                      optional))
+        if tag in ("sec", "app"):  # untagged mentions ("see Section 3") need sections without an id too
+            if not label:  # numbered in the title itself: "3.1.2 Familiarity pretest", "Appendix A: Stimuli"
+                m = re.match(r"^(\d{1,2}(?:\.\d{1,2})*|[A-Z](?:\.\d{1,2})*|[IVX]{1,4})\.?\s+\S", title) \
+                    or re.match(r"^((?i:appendix|anhang|ap[eé]ndice|anexo)\s+[A-Z\d]{1,2})(?![\w])", title)
+                label = m.group(1) if m else None
+            tid = el.get("id") or f"_h{len(self.headings) - 1}"
+            self.targets[tid] = Target(tid, tag, label or None, heading=len(self.headings) - 1,
+                                       next_unit=len(self.units))
         return True
+
+    def float_target(self, el) -> None:
+        """A fig / table-wrap / disp-formula outside a paragraph."""
+        tag, tid = local(el.tag), el.get("id")
+        if not tid or tid in self.targets:
+            return
+        label_el = next((c for c in el if local(c.tag) == "label"), None)
+        label = clean_ws("".join(_printed_text(label_el))) if label_el is not None else None
+        caption = ""
+        cap = next((c for c in el if local(c.tag) == "caption"), None)
+        if cap is not None:
+            caption = clean_ws(" ".join(clean_ws("".join(_printed_text(c))) for c in cap
+                                        if local(c.tag) in ("title", "p")))
+        kind = {"fig": "fig", "table-wrap": "table", "disp-formula": "disp-formula"}[tag]
+        if kind != "disp-formula":
+            caption = clean_ws(f"{label or ''} {caption}")
+            if not label:  # Ubiquity journals put the label inside the caption: "<bold>Figure 1:</bold> …"
+                m = re.match(r"^\W*([^\W\d_]{2,}\.?\s*[A-Z]?\d+(?:\.\d+)*[a-z]?)(?![\w])", caption)
+                label = m.group(1) if m else None
+        self.targets[tid] = Target(tid, kind, label or None, caption, next_unit=len(self.units))
 
     # -- containers
     def container(self, el, context: str, level: int = 0) -> None:
@@ -357,6 +408,10 @@ class _Walker:
         if tag in UNIT_TAGS:
             self.unit(el, context)
             return
+        if tag in ("fig", "table-wrap", "disp-formula"):
+            self.float_target(el)
+            if tag == "disp-formula":
+                return
         pushed = False
         if tag in ("sec", "ack", "app", "glossary", "notes") or (tag == "fn-group" and context == "back"):
             lvl = level + 1 if tag == "sec" else 1
@@ -378,6 +433,7 @@ class _Walker:
         direct = local(el.tag) == "p" and parent is not None and local(parent.tag) == "sec"
         b = _TextBuilder()
         xrefs: list[XrefRun] = []
+        crossrefs: list[XrefRun] = []
         idx = len(self.units)
         self.units.append(None)  # type: ignore[arg-type]  # reserve slot for document order
         nested: list = []
@@ -406,15 +462,29 @@ class _Walker:
                         xrefs.append(XrefRun(start, b.n, [r for r in rids if r in self.ref_order], txt))
                     b.add(ch.tail)
                     continue
+                if tag == "xref" and ch.get("ref-type") in CROSSREF_KINDS:
+                    txt = "".join(_printed_text(ch))
+                    rids = [r for r in (ch.get("rid") or "").split() if r]
+                    start = b.n
+                    b.add(txt)
+                    if txt.strip() and rids:
+                        crossrefs.append(XrefRun(start, b.n, rids, txt, kind=ch.get("ref-type")))
+                    b.add(ch.tail)
+                    continue
+                start = b.n
                 b.add(ch.text)
                 walk(ch)
+                if tag == "disp-formula" and ch.get("id") and ch.get("id") not in self.targets:
+                    self.float_target(ch)
+                    t = self.targets[ch.get("id")]
+                    t.unit, t.span, t.next_unit = idx, (start, b.n), idx + 1
                 b.add(ch.tail)
 
         b.add(el.text)
         walk(el)
         text = b.text()
         self.units[idx] = Unit(idx, local(el.tag), text, self._merge_ranges(text, xrefs), context,
-                               tuple(self.sec_stack), direct, self.optional)
+                               tuple(self.sec_stack), direct, self.optional, crossrefs)
         for n in nested:
             self.container(n, "float" if local(n.tag) in ("fig", "table-wrap", "boxed-text", "table") else context)
 
@@ -545,4 +615,5 @@ def parse(path: Path) -> JatsPaper:
         headings=w.headings,
         empty_xrefs=w.empty_xrefs,
         dangling_xrefs=w.dangling_xrefs,
+        targets=w.targets,
     )

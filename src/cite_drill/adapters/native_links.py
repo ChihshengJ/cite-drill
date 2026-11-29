@@ -2,8 +2,10 @@
 
 Every internal link whose anchor text looks like a citation marker (a number or range, or
 something holding a year) becomes a predicted citation with a ``landing`` (where the link
-jumps). There is no reference list, so T1, T2, T5 and T4-identity are not scored; T3 and
-T4-landing show how much of a hyperref paper is solved for free.
+jumps). Links on "Fig. 2", "Table 1", "Eq. (3)", "Section 4" or "Appendix A" (in the anchor
+or just before it) become cross-references instead. There is no reference list, so T1, T2,
+T5 and T4-identity are not scored; T3, T4-landing and T6 show how much of a hyperref paper
+is solved for free.
 """
 
 from __future__ import annotations
@@ -16,9 +18,20 @@ import pypdfium2 as pdfium
 import pypdfium2.raw as raw
 
 from ..align.pdfchars import _transform
+from ..align.xrefs import WORDS
 
 NAME = "native_links"
-VERSION = "0.1"
+VERSION = "0.2"
+KIND_WORD = [(k, re.compile(rf"(?<!\w)(?:{w})(?!\w)", re.I)) for k, w in WORDS.items()]
+
+
+def _crossref_kind(text: str, before: str) -> str | None:
+    """The kind named in the anchor text, else in the words just before it."""
+    for s in (text, before[-25:]):
+        hits = [(m.start(), k) for k, rx in KIND_WORD for m in rx.finditer(s)]
+        if hits:
+            return max(hits)[1] if s is before[-25:] else min(hits)[1]
+    return None
 
 CITE_LIKE = re.compile(r"^\W*\d{1,4}(\s*[–—-]\s*\d{1,4})?\W*$|(1[5-9]\d\d|20\d\d)[a-z]?|n\.\s?d\.")
 # the words just before a linked number: "Fig. 1", "Supplementary Table 2", "Eq. (3)"
@@ -44,7 +57,7 @@ def _dest_location(doc, dest, transforms):
 
 def predict(pdf_path: Path, paper_id: str) -> dict:
     doc = pdfium.PdfDocument(str(pdf_path))
-    citations = []
+    citations, crossrefs = [], []
     try:
         transforms = []
         for pno in range(len(doc)):
@@ -72,13 +85,24 @@ def predict(pdf_path: Path, paper_id: str) -> dict:
                     prev_key = None
                     continue
                 landing = _dest_location(doc, dest, transforms)
-                if landing is None or landing["page"] < pno:  # back-links (e.g. from the reference list)
+                if landing is None:
                     prev_key = None
                     continue
                 text = tp.get_text_bounded(rect.left, rect.bottom, rect.right, rect.top).strip()
                 x0, y0 = tf(rect.left, rect.top)
                 x1, y1 = tf(rect.right, rect.bottom)
                 box = [round(min(x0, x1), 2), round(min(y0, y1), 2), round(max(x0, x1), 2), round(max(y0, y1), 2)]
+                before = tp.get_text_bounded(rect.left - 60, rect.bottom, rect.left, rect.top)
+                if text and (NOT_CITE.match(text) or NOT_CITE_BEFORE.search(before)):
+                    kind = _crossref_kind(text, before)
+                    if kind:
+                        crossrefs.append({"id": f"x{len(crossrefs) + 1}", "text": text, "kind": kind,
+                                          "regions": [{"page": pno, "box": box}], "landing": landing})
+                    prev_key = None
+                    continue
+                if landing["page"] < pno:  # back-links (e.g. from the reference list)
+                    prev_key = None
+                    continue
                 key = (landing["page"], landing["x"], landing["y"])
                 last = citations[-1] if citations else None
                 open_marker = last is not None and (
@@ -90,8 +114,7 @@ def predict(pdf_path: Path, paper_id: str) -> dict:
                     citations[-1]["text"] += " " + text
                     continue
                 prev_key = key
-                before = tp.get_text_bounded(rect.left - 60, rect.bottom, rect.left, rect.top)
-                if not text or NOT_CITE.match(text) or not CITE_LIKE.search(text) or NOT_CITE_BEFORE.search(before):
+                if not text or not CITE_LIKE.search(text):
                     prev_key = None
                     continue
                 citations.append({"id": f"c{len(citations) + 1}", "text": text,
@@ -101,4 +124,4 @@ def predict(pdf_path: Path, paper_id: str) -> dict:
     finally:
         doc.close()
     return {"schema": "cite-drill/prediction@0.2", "id": paper_id,
-            "adapter": {"name": NAME, "version": VERSION}, "citations": citations}
+            "adapter": {"name": NAME, "version": VERSION}, "citations": citations, "crossrefs": crossrefs}
