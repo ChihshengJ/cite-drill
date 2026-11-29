@@ -1,0 +1,2419 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "olh-15407",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "1225f141d9ff442b250de104b36f5e8ebfe9b163eb22a72aa67506ed8c518585",
+   "pdf": "797cc211109e1b75314f15b2f121ca3ffb459ad25e3c6deaf654559dfd3c1a0c"
+  }
+ },
+ "metadata": {
+  "title": "Implementing Linked Art in a Multi-Modal Database for Cross-Collection Discovery",
+  "authors": [
+   "Robert Sanderson"
+  ],
+  "doi": "10.16995/olh.15407",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Open Library of Humanities"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "ssh"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": null,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      84.72,
+      236.38,
+      510.61,
+      713.76
+     ]
+    },
+    {
+     "page": 24,
+     "box": [
+      84.98,
+      120.36,
+      510.46,
+      445.06
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "B1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Amazon",
+    "year": "2024",
+    "title": "Cloud Computing Services"
+   },
+   "text": "Amazon 2024 Cloud Computing Services. https://aws.amazon.com/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      84.99,
+      236.38,
+      510.23,
+      250.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "B2",
+   "block": "b1",
+   "fields": {
+    "first_author": "American Art Collaborative (AAC)",
+    "year": "2017",
+    "title": "The American Art Collaborative"
+   },
+   "text": "American Art Collaborative (AAC) 2017 The American Art Collaborative. https://americanart.si.edu/ about/american-art-collaborative [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      84.99,
+      255.05,
+      510.21,
+      281.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "B3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Apache Foundation",
+    "year": "2024",
+    "title": "Welcome to Apache Solr"
+   },
+   "text": "Apache Foundation 2024 Welcome to Apache Solr https://solr.apache.org/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      84.99,
+      286.72,
+      510.23,
+      313.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "B4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bellinger",
+    "year": "2011",
+    "title": "‘Model for Campus-Wide Content Strategy’"
+   },
+   "text": "Bellinger, M 2011 ‘Model for Campus-Wide Content Strategy’, paper presented at Coalition for Networked Information Fall Forum 2009, Washington DC, USA. https://www.cni.org/wp-content/ uploads/2011/08/cni_yale_bellinger.pdf [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      318.39,
+      510.56,
+      358.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "B5",
+   "block": "b1",
+   "fields": {
+    "first_author": "CIDOC",
+    "year": "2024",
+    "title": "The CIDOC Conceptual Reference Model"
+   },
+   "text": "CIDOC 2024 The CIDOC Conceptual Reference Model. https://cidoc-crm.org/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      363.06,
+      510.22,
+      389.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "B6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Farallon Geographics",
+    "year": "2024",
+    "title": "Arches Project"
+   },
+   "text": "Farallon Geographics 2024 Arches Project. https://www.archesproject.org/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      394.73,
+      510.22,
+      421.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "B7",
+   "block": "b1",
+   "fields": {
+    "first_author": "International Federation of Library Associations and Institutions (IFLA)",
+    "year": "2018",
+    "title": "IFLA Library Reference Model: A Conceptual Model for Bibliographic Information"
+   },
+   "text": "International Federation of Library Associations and Institutions (IFLA) 2018 IFLA Library Reference Model: A Conceptual Model for Bibliographic Information https://repository.ifla.org/ handle/123456789/40 [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      426.4,
+      510.61,
+      466.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "B8",
+   "block": "b1",
+   "fields": {
+    "first_author": "International Image Interoperability Framework Consortium (IIIF)",
+    "year": "2021",
+    "title": "IIIF Change Discovery API 1.0"
+   },
+   "text": "International Image Interoperability Framework Consortium (IIIF) 2021 IIIF Change Discovery API 1.0 https://iiif.io/api/discovery/1.0/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      471.07,
+      510.21,
+      497.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "B9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kelly",
+    "year": "2023",
+    "title": "JSON Hypertext Application Language"
+   },
+   "text": "Kelly, M 2023 JSON Hypertext Application Language. https://datatracker.ietf.org/doc/html/draft\u0002kelly-json-hal-11 [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      502.74,
+      510.15,
+      529.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "B10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Library of Congress (LOC)",
+    "year": "2024",
+    "title": "Bibliographic Framework Initiative"
+   },
+   "text": "Library of Congress (LOC) 2024 Bibliographic Framework Initiative. https://www.loc.gov/bibframe/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      534.4,
+      510.2,
+      561.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "B11",
+   "block": "b1",
+   "fields": {
+    "first_author": "LUX",
+    "year": "2024",
+    "title": "The Artist’s Garden in Giverny by Claude Monet"
+   },
+   "text": "LUX 2024 The Artist’s Garden in Giverny by Claude Monet. https://lux.collections.yale.edu/view/ object/e6fa0e33-1575-42f5-b00f-d1494bc0e9d9 [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      566.07,
+      510.19,
+      592.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "B12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Open Archives Initiative (OAI)",
+    "year": "2015",
+    "title": "The Open Archives Initiative Protocol for Metadata Harvesting"
+   },
+   "text": "Open Archives Initiative (OAI) 2015 The Open Archives Initiative Protocol for Metadata Harvesting. https://www.openarchives.org/OAI/openarchivesprotocol.html [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      597.74,
+      510.24,
+      624.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "B13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Progress",
+    "year": "2024",
+    "title": "Database Platform to Simplify Complex Data: Marklogic"
+   },
+   "text": "Progress 2024 Database Platform to Simplify Complex Data: Marklogic. https://www.progress.com/ marklogic [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      629.41,
+      510.2,
+      656.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "B14",
+   "block": "b1",
+   "fields": {
+    "first_author": "Raemy",
+    "year": "2024",
+    "title": "Analysis of the Usability of Automatically Enriched Cultural Heritage Data"
+   },
+   "text": "Raemy, J and Sanderson, R 2024 Analysis of the Usability of Automatically Enriched Cultural Heritage Data. In: Moral-Andrés, F. Merino-Gómez, E. Reviriego, R. (eds.) Decoding Cultural Heritage: A Critical Dissection and Taxonomy of Human Creativity through Digital Tools, Springer, forthcoming. https://arxiv.org/abs/2309.16635 [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      84.72,
+      661.08,
+      510.21,
+      713.76
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "B15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sanderson",
+    "year": "2018",
+    "title": "‘Shout It Out: LOUD’"
+   },
+   "text": "Sanderson, R 2018 ‘Shout It Out: LOUD’, keynote presented at Europeana Tech. Rotterdam, 15 May 2018. https://www.youtube.com/watch?v=r4afi8mGVAY [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      120.36,
+      510.46,
+      147.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "B16",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sanderson",
+    "year": "2024",
+    "title": "Linked Art"
+   },
+   "text": "Sanderson, R, Anderson, E, Beaudet, D, Bruseker, G, Dang, T, Isaac, A, McQuaid, J, Lill, J, Midavaine, B, Norling, S, Page, K, Palmer, R, Raemy, J, Sissman, D. 2024 Linked Art. https://linked.art/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      152.03,
+      510.23,
+      191.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "B17",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tennant",
+    "year": "2001",
+    "title": "Cross-Database Search: One-Stop Shopping"
+   },
+   "text": "Tennant, R 2001 Cross-Database Search: One-Stop Shopping. https://www.libraryjournal.com/ story/cross-database-search-one-stop-shopping [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      196.7,
+      510.2,
+      223.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "B18",
+   "block": "b1",
+   "fields": {
+    "first_author": "World Wide Web Consortium (W3C)",
+    "year": "2008",
+    "title": "Extensible Markup Language (XML) 1.0 (Fifth Edition)"
+   },
+   "text": "World Wide Web Consortium (W3C) 2008 Extensible Markup Language (XML) 1.0 (Fifth Edition). https://www.w3.org/TR/xml/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      228.37,
+      510.24,
+      255.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "B19",
+   "block": "b1",
+   "fields": {
+    "first_author": "World Wide Web Consortium (W3C)",
+    "year": "2013",
+    "title": "SPARQL 1.1 Query Language"
+   },
+   "text": "World Wide Web Consortium (W3C) 2013 SPARQL 1.1 Query Language. https://www.w3.org/TR/ sparql11-query/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      260.03,
+      510.19,
+      286.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "B20",
+   "block": "b1",
+   "fields": {
+    "first_author": "World Wide Web Consortium (W3C)",
+    "year": "2017",
+    "title": "Activity Streams 2.0"
+   },
+   "text": "World Wide Web Consortium (W3C) 2017 Activity Streams 2.0. https://www.w3.org/TR/ activitystreams-core/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      291.7,
+      510.19,
+      318.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "B21",
+   "block": "b1",
+   "fields": {
+    "first_author": "World Wide Web Consortium (W3C)",
+    "year": "2020",
+    "title": "JSON-LD 1.1 A JSON-based Serialization for Linked Data"
+   },
+   "text": "World Wide Web Consortium (W3C) 2020 JSON-LD 1.1 A JSON-based Serialization for Linked Data. https://www.w3.org/TR/json-ld11/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      323.37,
+      510.24,
+      350.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "B22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yale Center for British Art (YCBA)",
+    "year": "2024",
+    "title": "Collections Overview"
+   },
+   "text": "Yale Center for British Art (YCBA) 2024 Collections Overview. https://britishart.yale.edu/collections\u0002overview [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      84.98,
+      355.04,
+      510.2,
+      381.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "B23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yale Peabody Museum (YPM)",
+    "year": "2024",
+    "title": "The Collections"
+   },
+   "text": "Yale Peabody Museum (YPM) 2024 The Collections. https://peabody.yale.edu/explore/collections [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      84.98,
+      386.71,
+      510.19,
+      413.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "B24",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yale University Library (YUL)",
+    "year": "2024",
+    "title": "Yale Library Homepage"
+   },
+   "text": "Yale University Library (YUL) 2024 Yale Library Homepage. https://library.yale.edu/ [Last Accessed 26 March 2024].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      84.98,
+      418.38,
+      510.23,
+      445.06
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(Raemy, 2024",
+   "core": {
+    "text": "Raemy, 2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       128.24,
+       205.25,
+       191.94,
+       218.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       167.11,
+       205.25,
+       191.94,
+       218.52
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      123.94,
+      205.25,
+      191.94,
+      218.52
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "Sanderson, 2018",
+   "core": {
+    "text": "Sanderson, 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       197.14,
+       205.25,
+       277.58,
+       218.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       254.44,
+       205.25,
+       277.58,
+       218.52
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      197.14,
+      205.25,
+      277.58,
+      218.52
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(Sanderson, et al. 2024)",
+   "core": {
+    "text": "Sanderson, et al. 2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       343.41,
+       563.93,
+       448.63,
+       577.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       424.28,
+       563.93,
+       448.63,
+       577.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      339.27,
+      563.93,
+      452.77,
+      577.2
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(Bellinger, 2011)",
+   "core": {
+    "text": "Bellinger, 2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       461.91,
+       615.77,
+       510.27,
+       629.04
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       85.04,
+       631.77,
+       106.25,
+       645.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       85.04,
+       631.77,
+       106.25,
+       645.04
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      457.61,
+      615.77,
+      510.27,
+      629.04
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      85.04,
+      631.77,
+      110.55,
+      645.04
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(Apache, 2024)",
+   "core": {
+    "text": "Apache, 2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       89.22,
+       647.77,
+       155.91,
+       661.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       131.08,
+       647.77,
+       155.91,
+       661.04
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      85.04,
+      647.77,
+      160.21,
+      661.04
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(W3C, 2008)",
+   "core": {
+    "text": "W3C, 2008",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       195.88,
+       647.77,
+       249.13,
+       661.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2008",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       223.96,
+       647.77,
+       249.13,
+       661.04
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      191.76,
+      647.77,
+      253.43,
+      661.04
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(OAI, 2015)",
+   "core": {
+    "text": "OAI, 2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       332.57,
+       647.77,
+       379.26,
+       661.04
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       356.51,
+       647.77,
+       379.26,
+       661.04
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      328.27,
+      647.77,
+      383.56,
+      661.04
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "(YCBA, 2024)",
+   "core": {
+    "text": "YCBA, 2024",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       151.48,
+       205.43,
+       211.82,
+       218.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       186.99,
+       205.43,
+       211.82,
+       218.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      147.29,
+      205.43,
+      216.12,
+      218.7
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "(Farallon, 2024)",
+   "core": {
+    "text": "Farallon, 2024",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       427.74,
+       205.43,
+       502.6,
+       218.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       477.77,
+       205.43,
+       502.6,
+       218.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      423.44,
+      205.43,
+      506.9,
+      218.7
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(AAC, 2017)",
+   "core": {
+    "text": "AAC, 2017",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       157.68,
+       305.27,
+       206.94,
+       318.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       184.25,
+       305.27,
+       206.94,
+       318.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      153.5,
+      305.27,
+      211.24,
+      318.54
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "(CIDOC, 2024)",
+   "core": {
+    "text": "CIDOC, 2024",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       163.04,
+       388.11,
+       226.57,
+       401.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       201.74,
+       388.11,
+       226.57,
+       401.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      158.74,
+      388.11,
+      230.87,
+      401.38
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "(LOC, 2024)",
+   "core": {
+    "text": "LOC, 2024",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       254.99,
+       301.43,
+       307.52,
+       314.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       282.69,
+       301.43,
+       307.52,
+       314.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      250.69,
+      301.43,
+      311.82,
+      314.7
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(IFLA, 2018)",
+   "core": {
+    "text": "IFLA, 2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       449.07,
+       301.43,
+       503.3,
+       314.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       480.16,
+       301.43,
+       503.3,
+       314.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      444.77,
+      301.43,
+      507.6,
+      314.7
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "(LUX, 2024)",
+   "core": {
+    "text": "LUX, 2024",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       425.83,
+       613.94,
+       480.55,
+       627.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       455.72,
+       613.94,
+       480.55,
+       627.21
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      421.53,
+      613.94,
+      484.85,
+      627.21
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "(YPM, 2024)",
+   "core": {
+    "text": "YPM, 2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       89.23,
+       611.95,
+       143.89,
+       625.22
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       119.06,
+       611.95,
+       143.89,
+       625.22
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      85.04,
+      611.95,
+      148.19,
+      625.22
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "(YUL, 2024)",
+   "core": {
+    "text": "YUL, 2024",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       89.23,
+       595.1,
+       141.69,
+       608.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       116.86,
+       595.1,
+       141.69,
+       608.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      85.04,
+      595.1,
+      145.99,
+      608.37
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "(W3C, 2020)",
+   "core": {
+    "text": "W3C, 2020",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       136.54,
+       384.27,
+       189.24,
+       397.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       164.42,
+       384.27,
+       189.24,
+       397.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      132.42,
+      384.27,
+      193.54,
+      397.54
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "(Amazon, 2024)",
+   "core": {
+    "text": "Amazon, 2024",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       89.22,
+       138.6,
+       160.88,
+       151.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       136.05,
+       138.6,
+       160.88,
+       151.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      85.04,
+      138.6,
+      165.18,
+      151.87
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "(Progress, 2024)",
+   "core": {
+    "text": "Progress, 2024",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       419.49,
+       397.43,
+       492.86,
+       410.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       468.15,
+       397.43,
+       492.86,
+       410.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      415.23,
+      397.43,
+      497.12,
+      410.7
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "(IIIF, 2021)",
+   "core": {
+    "text": "IIIF, 2021",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       453.03,
+       516.11,
+       502.55,
+       529.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       479.76,
+       516.11,
+       502.55,
+       529.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      448.73,
+      516.11,
+      506.85,
+      529.38
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "(W3C, 2017)",
+   "core": {
+    "text": "W3C, 2017",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       451.65,
+       532.11,
+       503.3,
+       545.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       480.61,
+       532.11,
+       503.3,
+       545.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      447.53,
+      532.11,
+      507.6,
+      545.38
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "(W3C, 2013)",
+   "core": {
+    "text": "W3C, 2013",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       373.0,
+       500.95,
+       425.58,
+       514.22
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       403.17,
+       500.95,
+       425.58,
+       514.22
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      368.88,
+      500.95,
+      429.88,
+      514.22
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "(Tennant 2001)",
+   "core": {
+    "text": "Tennant 2001",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       181.73,
+       450.28,
+       250.89,
+       463.55
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2001",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       227.65,
+       450.28,
+       250.89,
+       463.55
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      177.43,
+      450.28,
+      255.19,
+      463.55
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "(Kelly, 2023)",
+   "core": {
+    "text": "Kelly, 2023",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       290.71,
+       189.43,
+       347.21,
+       202.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       323.22,
+       189.43,
+       347.21,
+       202.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      286.41,
+      189.43,
+      351.51,
+      202.7
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 119.77,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      85.04,
+      119.77,
+      151.57,
+      136.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Linked Art Data",
+   "level": 1,
+   "page": 1,
+   "y": 446.44,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      85.04,
+      446.44,
+      168.62,
+      463.06
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Background",
+   "level": 2,
+   "page": 1,
+   "y": 595.41,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      85.04,
+      595.41,
+      140.82,
+      610.6
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Requirements",
+   "level": 2,
+   "page": 2,
+   "y": 298.08,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      85.04,
+      298.08,
+      148.58,
+      313.27
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Linked Art Data Model",
+   "level": 2,
+   "page": 3,
+   "y": 268.91,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      85.04,
+      268.91,
+      189.69,
+      284.1
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Classes",
+   "level": 3,
+   "page": 3,
+   "y": 532.88,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      85.04,
+      532.88,
+      117.32,
+      546.35
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Relationships",
+   "level": 3,
+   "page": 5,
+   "y": 238.2,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      85.04,
+      238.2,
+      143.17,
+      251.67
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Data patterns",
+   "level": 3,
+   "page": 6,
+   "y": 377.32,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      85.04,
+      377.32,
+      144.66,
+      390.79
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Evaluation",
+   "level": 2,
+   "page": 7,
+   "y": 264.91,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      85.04,
+      264.91,
+      134.25,
+      280.1
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Cross domain modeling and data",
+   "level": 3,
+   "page": 7,
+   "y": 382.04,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      85.04,
+      382.04,
+      227.65,
+      395.51
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Usability",
+   "level": 3,
+   "page": 9,
+   "y": 334.2,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      85.04,
+      334.2,
+      122.94,
+      347.67
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Reconciliation and Enrichment",
+   "level": 3,
+   "page": 10,
+   "y": 511.75,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      85.04,
+      511.75,
+      225.93,
+      526.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Linked Data Technology",
+   "level": 1,
+   "page": 11,
+   "y": 296.96,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      85.04,
+      296.96,
+      212.25,
+      313.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Requirements",
+   "level": 2,
+   "page": 11,
+   "y": 544.75,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      85.04,
+      544.75,
+      148.58,
+      559.95
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Multi-modal Solution vs System Integration",
+   "level": 2,
+   "page": 12,
+   "y": 316.91,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      85.04,
+      316.91,
+      284.36,
+      332.1
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Solution Architecture",
+   "level": 2,
+   "page": 13,
+   "y": 428.91,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      85.03,
+      428.91,
+      183.31,
+      444.1
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "System Optimization",
+   "level": 2,
+   "page": 15,
+   "y": 120.08,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      85.03,
+      120.08,
+      181.39,
+      135.28
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Evaluation",
+   "level": 2,
+   "page": 15,
+   "y": 660.43,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      85.04,
+      660.43,
+      134.25,
+      675.62
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Cross-Collection Discovery",
+   "level": 1,
+   "page": 16,
+   "y": 232.96,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      85.04,
+      232.96,
+      229.39,
+      249.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "User Experience Paradigm",
+   "level": 2,
+   "page": 16,
+   "y": 397.92,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      85.04,
+      397.92,
+      205.42,
+      413.11
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Building an Application on Linked Data",
+   "level": 2,
+   "page": 17,
+   "y": 572.64,
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      85.04,
+      572.64,
+      265.0,
+      587.83
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Hypermedia API",
+   "level": 2,
+   "page": 19,
+   "y": 346.08,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      85.04,
+      346.08,
+      160.58,
+      361.27
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Evaluation",
+   "level": 2,
+   "page": 21,
+   "y": 120.08,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      120.08,
+      134.25,
+      135.28
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusions",
+   "level": 1,
+   "page": 21,
+   "y": 496.47,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      496.47,
+      149.28,
+      513.09
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 23,
+   "y": 120.36,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      84.99,
+      120.36,
+      172.75,
+      134.21
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing Interests",
+   "level": 1,
+   "page": 23,
+   "y": 163.37,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      163.37,
+      175.32,
+      177.22
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  }
+ ],
+ "crossrefs": []
+}

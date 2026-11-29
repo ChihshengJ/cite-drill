@@ -71,7 +71,8 @@ def _print_row(r: dict) -> None:
           f"({m['refs']:>3})  xrefs {m['xrefs_found']:.3f}{mark('xrefs_found'):<2}({m['xrefs']:>3})  "
           f"labels {lab}{mark('labels_ok'):<2} heads {m['headings_found']:.2f}{mark('headings_found'):<1}/"
           f"{m['headings_in_order']:.2f}{mark('headings_in_order'):<2} untagged {m['untagged_share']:.3f}{mark('untagged'):<2}"
-          f"unicode {m['unicode_map_errors'] + m['bad_glyphs']}{mark('unicode')}")
+          f"unicode {m['unicode_map_errors'] + m['bad_glyphs']}{mark('unicode')}"
+          + (f"  off-page {m['offpage_chars']}✗" if not c.get("on_page", True) else ""))
     if r.get("annotations"):
         counts: dict[str, int] = {}
         for a in r["annotations"]:

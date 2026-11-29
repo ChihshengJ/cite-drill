@@ -768,6 +768,13 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
     page_bad = sum(1 for i in range(len(pdf)) if pdf.page[i] in pages and _bad_glyph(pdf, i))
     map_errors = sum(1 for i in gold_text if pdf.map_error[i])
     bad_glyphs = sum(1 for i in gold_text if _bad_glyph(pdf, i) and not pdf.map_error[i])
+    # text the gold is read from that lies off the page (a text layer that overflows the
+    # CropBox): a reader can't see it, so gold placed there would be wrong
+    def _off(i):
+        x0, y0, x1, y1 = pdf.box[i]
+        w, h = pdf.pages[pdf.page[i]]
+        return x0 < -2 or y0 < -2 or x1 > w + 2 or y1 > h + 2
+    offpage = sum(1 for i in gold_text if _off(i))
     unit_scores = [al.score for (_, _, al) in unit_align.values()]
     metrics = {
         "refs": n_refs,
@@ -784,6 +791,7 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
         "unicode_map_errors": map_errors,
         "bad_glyphs": bad_glyphs,
         "bad_glyphs_on_pages": page_bad,
+        "offpage_chars": offpage,
         "units_aligned": len(unit_scores),
         "unit_score_median": round(statistics.median(unit_scores), 4) if unit_scores else None,
         "link_annotations": pdf.n_link_annots,
@@ -800,6 +808,7 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
         "headings_in_order": in_order >= th.headings_in_order,
         "untagged": metrics["untagged_share"] <= th.untagged_max,
         "unicode": (page_bad == 0) if th.unicode_scope == "page" else (map_errors == 0 and bad_glyphs == 0),
+        "on_page": offpage == 0,
     }
     return {
         "id": paper_id,

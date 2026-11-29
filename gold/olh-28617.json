@@ -1,0 +1,6156 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "olh-28617",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "2aca5229017e6e0b57544aaec6cea8459a8dfce2425d7529752d209e3741bd13",
+   "pdf": "8413920cd2998f58e99179aa71e0424973440b8aeba4c11bbb6fc3b4c09b46b4"
+  }
+ },
+ "metadata": {
+  "title": "Necessity for a New Narrative",
+  "authors": [
+   "David Jhave Johnston"
+  ],
+  "doi": "10.16995/olh.28617",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Open Library of Humanities"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "ssh"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": null,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      84.99,
+      381.39,
+      510.24,
+      702.08
+     ]
+    },
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      120.36,
+      510.4,
+      705.75
+     ]
+    },
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      120.36,
+      510.52,
+      720.41
+     ]
+    },
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      120.36,
+      510.24,
+      709.07
+     ]
+    },
+    {
+     "page": 25,
+     "box": [
+      84.99,
+      120.36,
+      510.43,
+      714.74
+     ]
+    },
+    {
+     "page": 26,
+     "box": [
+      84.98,
+      120.38,
+      510.23,
+      415.05
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "B1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Abramson",
+    "year": "2024",
+    "title": "Accurate Structure Prediction of Biomolecular Interactions with AlphaFold 3"
+   },
+   "text": "Abramson, J, Adler, J, Dunger, J, Evans, R, Green, T, Pritzel, A, Ronneberger, O, Willmore, L, Ballard, A J, Bambrick, J, Bodenstein, S W, Evans, D A, Hung, C, O’Neill, M, Reiman, D, Tunyasuvunakool, K, Wu, Z, Žemgulytė, A, Arvaniti, E, Beattie, C, Bertolli, O, Bridgland, A, Cherepanov, A, Congreve, M, Cowen-Rivers, A I, Cowie, A, Figurnov, M, Fuchs, F B, Gladman, H, Jain, R, Khan, Y A, Low, C M R, Perlin, K, Potapenko, A, Savy, P, Singh, S, Stecula, A, Thillaisundaram, A, Tong, C, Yakneen, S, Zhong, E D, Zielinski, M, Žídek, A, Bapst, V, Kohli, P, Jaderberg, M, Hassabis, D and Jumper, J M 2024 Accurate Structure Prediction of Biomolecular Interactions with AlphaFold 3. Nature 630 (8016): 493–500. https://doi.org/10.1038/s41586-024-07487-w.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      84.99,
+      381.39,
+      510.24,
+      486.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "B2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Akomolafe",
+    "title": "Bayo Akomolafe, Website Home"
+   },
+   "text": "Akomolafe, B, n.d. Bayo Akomolafe, Website Home. https://www.bayoakomolafe.net/.[Last Accessed November 5, 2025].",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      84.99,
+      491.06,
+      510.18,
+      517.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "B3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Akten",
+    "year": "2024a",
+    "title": "Superradiance"
+   },
+   "text": "Akten, M and Hofstadter, K P 2024a Superradiance. https://superradiance.net. [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      84.99,
+      522.73,
+      510.22,
+      549.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "B4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Akten",
+    "year": "2024b",
+    "title": "Superradiance | Chapter 2: Embodying Earth"
+   },
+   "text": "Akten, M and Hofstadter, K P 2024b Superradiance | Chapter 2: Embodying Earth [video]. https:// vimeo.com/1018838953. [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      84.99,
+      554.4,
+      510.23,
+      581.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "B5",
+   "block": "b1",
+   "fields": {
+    "first_author": "Almeida",
+    "year": "2024",
+    "title": "Satellite-Based Machine Learning Modelling of Ecosystem Services Indicators: A Review and Meta-Analysis"
+   },
+   "text": "Almeida, B, David, J, S Campos, F, and Cabral, P 2024 Satellite-Based Machine Learning Modelling of Ecosystem Services Indicators: A Review and Meta-Analysis. Applied Geography 165 (April): 103249. https://doi.org/10.1016/j.apgeog.2024.103249.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      84.99,
+      586.07,
+      510.23,
+      625.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "B6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bach",
+    "year": "2024",
+    "title": "Machine Learning Street Talk"
+   },
+   "text": "Bach, J 2024 We Are All Software [video]. Machine Learning Street Talk, YouTube. https://www. youtube.com/watch?v=34VOI_oo-qM. [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      630.74,
+      510.22,
+      657.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "B7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Baldassano",
+    "year": "2017",
+    "title": "Discovering Event Structure in Continuous Narrative Perception and Memory"
+   },
+   "text": "Baldassano, C, Chen, J, Zadbood, A, W Pillow, J, Hasson, U, and Norman, KA 2017. Discovering Event Structure in Continuous Narrative Perception and Memory. Neuron 95 (3): 709–721.e5. https://doi.org/10.1016/j.neuron.2017.06.041.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      662.4,
+      510.23,
+      702.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "B8",
+   "block": "b1",
+   "fields": {
+    "first_author": "Beliy",
+    "year": "2025",
+    "title": "Brain-IT: Image Reconstruction from fMRI via Brain-Interaction Transformer"
+   },
+   "text": "Beliy, R, Zalcher, A, Kogman, J, Wasserman, N, and Irani, M 2025 Brain-IT: Image Reconstruction from fMRI via Brain-Interaction Transformer. In: The Fourteenth International Conference on Learning Representations (ICLR 2026). Available at https://openreview.net/forum?id=9KjXqkfbPw.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      120.36,
+      510.27,
+      160.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "B9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bengio",
+    "year": "2017",
+    "title": "The Consciousness Prior"
+   },
+   "text": "Bengio, Y 2017 The Consciousness Prior. arXiv:1709.08568. Preprint, arXiv, 25 September. https:// doi.org/10.48550/arXiv.1709.08568.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      165.03,
+      510.23,
+      191.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "B10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bostrom",
+    "year": "2024",
+    "title": "Deep Utopia: Life and Meaning in a Solved World"
+   },
+   "text": "Bostrom N, 2024 Deep Utopia: Life and Meaning in a Solved World. Ideapress Publishing.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      196.7,
+      463.04,
+      210.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "B11",
+   "block": "b1",
+   "fields": {
+    "first_author": "Catanzaro",
+    "title": "2025, NVIDIA Launches Open Models and Data to Accelerate AI Innovation Across Language, Biology and Robotics"
+   },
+   "text": "Catanzaro, B 2025, NVIDIA Launches Open Models and Data to Accelerate AI Innovation Across Language, Biology and Robotics. NVIDIA Blog. https://blogs.nvidia.com/blog/open-models-data-ai/.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      215.37,
+      510.24,
+      242.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "B12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chang",
+    "year": "2024",
+    "title": "Gut Microbiome Wellness Index 2 enhances health status prediction from gut microbiome taxonomic profiles"
+   },
+   "text": "Chang, D, Gupta, V K, Hur, B, Cobo-López, S, Cunningham, K Y, Han, N S, Lee, I, Kronzer, V L, Teigen, L M, Karnatovskaia, L V, Longbrake, E E, Davis, J M, Nelson, H and Sung, J 2024 Gut Microbiome Wellness Index 2 enhances health status prediction from gut microbiome taxonomic profiles. Nature Communications, 15(1): 7447. https://doi.org/10.1038/s41467-024-51651-9.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      247.03,
+      510.23,
+      299.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "B13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chiang",
+    "year": "2024",
+    "title": "Why A.I. Isn’t Going to Make Art - The Weekend Essay"
+   },
+   "text": "Chiang, T 2024 Why A.I. Isn’t Going to Make Art - The Weekend Essay. The New Yorker, https:// www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art. [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      304.7,
+      510.23,
+      344.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "B14",
+   "block": "b1",
+   "fields": {
+    "first_author": "Daly",
+    "year": "2023",
+    "title": "Neural Decoding of Music from the EEG"
+   },
+   "text": "Daly, I, 2023 Neural Decoding of Music from the EEG. Scientific Reports, 13 (1): 624. https://doi. org/10.1038/s41598-022-27361-x.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      349.37,
+      510.23,
+      376.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "B15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Defossez",
+    "year": "2023",
+    "title": "Decoding speech perception from non-invasive brain recordings"
+   },
+   "text": "Defossez, A, Caucheteux, C, Rapin, J, Kabeli, O and King, J-R 2023 Decoding speech perception from non-invasive brain recordings. Nature Machine Intelligence, 5(10): 1097–1107. https://doi.org/10.1038/ s42256-023-00714-5.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      381.04,
+      510.22,
+      420.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "B16",
+   "block": "b1",
+   "fields": {
+    "first_author": "De Haan",
+    "year": "2013",
+    "title": "Robust Pulse-Rate from Chrominance-Based rPPG"
+   },
+   "text": "De Haan, G and Jeanne V 2013 Robust Pulse-Rate from Chrominance-Based rPPG. IEEE Transactions on Biomedical Engineering 60 (10): 2878–86. https://doi.org/10.1109/TBME.2013.2266196.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      425.71,
+      510.23,
+      452.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "B17",
+   "block": "b1",
+   "fields": {
+    "first_author": "Diamandis",
+    "year": "2025",
+    "title": "Human Life After Artificial Superintelligence | EP #206"
+   },
+   "text": "Diamandis, H P 2025 Eric Schmidt and Fei-Fei Li: Human Life After Artificial Superintelligence | EP #206 [video]. https://www.youtube.com/watch?v=rFomaqO2SD4 [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      457.38,
+      510.15,
+      484.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "B18",
+   "block": "b1",
+   "fields": {
+    "first_author": "Edelman",
+    "year": "1987",
+    "title": "Neural Darwinism: The Theory Of Neuronal Group Selection"
+   },
+   "text": "Edelman, G 1987 Neural Darwinism: The Theory Of Neuronal Group Selection. Basic Books.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      489.05,
+      469.77,
+      502.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "B19",
+   "block": "b1",
+   "fields": {
+    "first_author": "EMBL’s European Bioinformatics Institute",
+    "title": "Services"
+   },
+   "text": "EMBL’s European Bioinformatics Institute n.d. Services. https://www.ebi.ac.uk/services/. [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      507.72,
+      510.23,
+      534.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "B20",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fieldhouse",
+    "year": "2025",
+    "title": "AI Is Helping to Decode Animals’ Speech. Will It Also Let Us Talk with Them?"
+   },
+   "text": "Fieldhouse, R 2025 AI Is Helping to Decode Animals’ Speech. Will It Also Let Us Talk with Them?. Nature 645 (8081): 574–76. https://doi.org/10.1038/d41586-025-02917-9.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      539.39,
+      510.17,
+      566.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "B21",
+   "block": "b1",
+   "fields": {
+    "first_author": "Friend Global Inc",
+    "title": "Friend"
+   },
+   "text": "Friend Global Inc, n.d, Friend. https://friend.com. [Last Accessed: November 6, 2025].",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      571.06,
+      456.49,
+      584.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "B22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fuller",
+    "year": "1969/2019",
+    "title": "Utopia or Oblivion: The Prospects for Humanity"
+   },
+   "text": "Fuller, R B 1969/2019 Utopia or Oblivion: The Prospects for Humanity. J, Snyder (ed). Lars Müller Publishers.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      589.73,
+      510.4,
+      616.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "B23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gamez",
+    "year": "2024",
+    "title": "A New Type of Foundation Model Based on Recordings of People’s Emotions and Physiology"
+   },
+   "text": "Gamez, D, Barcari, D, and Grig, A 2024 A New Type of Foundation Model Based on Recordings of People’s Emotions and Physiology. arXiv:2408.00030 Preprint, arXiv, July 31. https://doi. org/10.48550/arXiv.2408.00030.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      621.4,
+      510.23,
+      661.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "B24",
+   "block": "b1",
+   "fields": {
+    "first_author": "Google DeepMind",
+    "year": "2024a",
+    "title": "A Generalist AI Agent for 3D Virtual Environments"
+   },
+   "text": "Google DeepMind 2024a A Generalist AI Agent for 3D Virtual Environments. March 13. https:// deepmind.google/blog/sima-generalist-ai-agent-for-3d-virtual-environments/. [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      666.07,
+      510.24,
+      705.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "B25",
+   "block": "b1",
+   "fields": {
+    "first_author": "Google DeepMind",
+    "year": "2024b",
+    "title": "AlphaProteo Generates Novel Proteins for Biology and Health Research"
+   },
+   "text": "Google DeepMind 2024b AlphaProteo Generates Novel Proteins for Biology and Health Research. September 5. https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology\u0002and-health-research/.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      120.36,
+      510.21,
+      160.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "B26",
+   "block": "b1",
+   "fields": {
+    "first_author": "Google DeepMind",
+    "year": "2025",
+    "title": "SIMA 2: A Gemini-Powered AI Agent for 3D Virtual Worlds"
+   },
+   "text": "Google DeepMind 2025 SIMA 2: A Gemini-Powered AI Agent for 3D Virtual Worlds. November 13. https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in\u0002virtual-3d-worlds/. [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      165.03,
+      510.4,
+      204.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "B27",
+   "block": "b1",
+   "fields": {
+    "first_author": "Griggs",
+    "year": "2024",
+    "title": "Decoding motor plans using a closed-loop ultrasonic brain–machine interface"
+   },
+   "text": "Griggs, W S, Norman, S L, Deffieux, T, Segura, F, Osmanski, B F, Chau, G, Christopoulos, V, Liu, C Y, Tanter, M, Shapiro, M G and Andersen, R A 2024 Decoding motor plans using a closed-loop ultrasonic brain–machine interface. Nature Neuroscience, 27(1): 196–207. https://doi.org/10.1038/ s41593-023-01500-7.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      209.7,
+      510.22,
+      262.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "B28",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hachette Book Group, Inc. v. Internet Archive",
+    "title": "664 F. Supp. 3d 370 (S.D.N.Y. 2023), aff’d 115 F.4th 163 (2d Cir. 2024)"
+   },
+   "text": "Hachette Book Group, Inc. v. Internet Archive, 664 F. Supp. 3d 370 (S.D.N.Y. 2023), aff’d 115 F.4th 163 (2d Cir. 2024).",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      267.58,
+      510.14,
+      294.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "B29",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hammerstein",
+    "year": "2012",
+    "title": "Evolution and the Mechanisms of Decision Making"
+   },
+   "text": "Hammerstein, P, and Stevens, R J 2012 Evolution and the Mechanisms of Decision Making. The MIT Press. https://doi.org/10.7551/mitpress/9780262018081.001.0001.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      299.03,
+      510.52,
+      325.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "B30",
+   "block": "b1",
+   "fields": {
+    "first_author": "Heinemann",
+    "year": "2024",
+    "title": "ALIEN: artificial life environment"
+   },
+   "text": "Heinemann, C 2024 ALIEN: artificial life environment. http://www.alien-project.org/index.html.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      330.7,
+      500.96,
+      344.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "B31",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hofstadter",
+    "year": "1999",
+    "title": "Gödel, Escher, Bach: An Eternal Golden Braid"
+   },
+   "text": "Hofstadter, R D 1999 Gödel, Escher, Bach: An Eternal Golden Braid. Basic Books.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      349.37,
+      427.59,
+      363.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "B32",
+   "block": "b1",
+   "fields": {
+    "first_author": "Horwath",
+    "year": "2024",
+    "title": "AI-NERD: Elucidation of relaxation dynamics beyond equilibrium through AI-informed X-ray photon correlation spectroscopy"
+   },
+   "text": "Horwath, J P, Lin, X M, He, H, Zhang, Q, Dufresne, E M, Chu, M, Sankaranarayanan, S K R S, Chen, W, Narayanan, S and Cherukara, M J 2024 AI-NERD: Elucidation of relaxation dynamics beyond equilibrium through AI-informed X-ray photon correlation spectroscopy. Nature Communications, 15(1): 5945. https://doi.org/10.1038/s41467-024-49381-z.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      368.04,
+      510.24,
+      420.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "B33",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hwang",
+    "year": "2024",
+    "title": "Genomic Language Model Predicts Protein Co-Regulation and Function"
+   },
+   "text": "Hwang, Y, Cornman, L A, Kellogg, H E, Ovchinnikov, S and Girguis, R P 2024 Genomic Language Model Predicts Protein Co-Regulation and Function. Nature Communications 15 (1): 2880. https:// doi.org/10.1038/s41467-024-46947-9.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      425.71,
+      510.23,
+      465.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "B34",
+   "block": "b1",
+   "fields": {
+    "first_author": "Jhave Johnston",
+    "year": "2023",
+    "title": "Embodied AI: An Extended Data Definition"
+   },
+   "text": "Jhave Johnston, D 2023 Embodied AI: An Extended Data Definition. Electronic Book Review. https://electronicbookreview.com/publications/embodied-ai-an-extended-data-definition/. [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      470.38,
+      510.21,
+      510.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "B35",
+   "block": "b1",
+   "fields": {
+    "first_author": "Jhave Johnston",
+    "year": "2024",
+    "title": "Hallucinations Are (Almost) All You Need"
+   },
+   "text": "Jhave Johnston, D 2024 Hallucinations Are (Almost) All You Need. June 5. https://glia.ca/2024/ Hallucinations/. [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      515.05,
+      510.19,
+      541.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "B36",
+   "block": "b1",
+   "fields": {
+    "first_author": "Jhave Johnston",
+    "year": "2025",
+    "title": "Liferature (Part 1 & 2)"
+   },
+   "text": "Jhave Johnston, D 2025 Liferature (Part 1 & 2). 21 September. https://glia.ca/2025/liferature-2/. [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      546.72,
+      510.21,
+      573.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "B37",
+   "block": "b1",
+   "fields": {
+    "first_author": "Jiang",
+    "year": "2025",
+    "title": "AI4Materials: Transforming the landscape of materials science and engineering"
+   },
+   "text": "Jiang, X, Xue, D, Bai, Y, Wang, W Y, Liu, J, Yang, M and Su, Y 2025 AI4Materials: Transforming the landscape of materials science and engineering. Systems Science & Control Engineering, 13(1). https://doi.org/10.1016/j.ssce.2025.100010.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      578.39,
+      510.24,
+      618.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "B38",
+   "block": "b1",
+   "fields": {
+    "first_author": "Keller",
+    "year": "2024",
+    "title": "OSC Perform Mode: Transforming Brainwaves into Art, Neurosity"
+   },
+   "text": "Keller, AJ 2024 OSC Perform Mode: Transforming Brainwaves into Art, Neurosity. https://neurosity. co/blog/introducing-osc-perform-mode. [Last Accessed 13 November 2025].",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      623.06,
+      510.21,
+      649.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "B39",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kim",
+    "year": "2024",
+    "title": "Highest fusion performance without harmful edge energy bursts in tokamak"
+   },
+   "text": "Kim, S K, Shousha, R, Yang, S M, Hu, Q, Hahn, S H, Jalalvand, A, Park, J K, Logan, N C, Nelson, A O, Na, Y S, Nazikian, R, Wilcox, R, Hong, R, Rhodes, T, Paz-Soldan, C, Jeon, Y M, Kim, M W, Ko, W H, Lee, J H, Battey, A, Yu, G, Bortolon, A, Snipes, J and Kolemen, E 2024 Highest fusion performance without harmful edge energy bursts in tokamak. Nature Communications, 15(1): 4460. https://doi. org/10.1038/s41467-024-48415-w.",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      85.04,
+      654.73,
+      510.25,
+      720.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "B40",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kochkov",
+    "year": "2024",
+    "title": "Neural general circulation models for weather and climate"
+   },
+   "text": "Kochkov, D, Yuval, J, Langmore, I, Norgaard, P, Smith, J, Mooers, G, Klöwer, M, Lottes, J, Rasp, S, Düben, P, Hatfield, S, Battaglia, P, Sanchez-Gonzalez, A, Willson, M, Brenner, M P and Hoyer, S 2024 Neural general circulation models for weather and climate. Nature, 632(8027): 1060–1066. https://doi.org/10.1038/s41586-024-07744-y.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      120.36,
+      510.24,
+      173.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "B41",
+   "block": "b1",
+   "fields": {
+    "first_author": "Koylan",
+    "year": "2025",
+    "title": "Read Wren"
+   },
+   "text": "Koylan, M 2025 Read Wren. Python. November 8, released November 10. https://github.com/ muratcankoylan/readwren. [Last Accessed November 8, 2025].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      178.03,
+      510.21,
+      204.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "B42",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lewis",
+    "year": "2023",
+    "title": "Abundant Intelligences: An Indigenous-Led Research Program That Conceptualizes, Designs, Develops, and Deploys Artificial Intelligence Based on Indigenous Knowledge Systems"
+   },
+   "text": "Lewis, J E and Whaanga, H 2023 Abundant Intelligences: An Indigenous-Led Research Program That Conceptualizes, Designs, Develops, and Deploys Artificial Intelligence Based on Indigenous Knowledge Systems. https://abundant-intelligences.net/ [Last Accessed November 7, 2025].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      209.7,
+      510.19,
+      249.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "B43",
+   "block": "b1",
+   "fields": {
+    "first_author": "Li",
+    "year": "2025",
+    "title": "From Words to Worlds: Spatial Intelligence Is AI’s Next Frontier"
+   },
+   "text": "Li, F F 2025 From Words to Worlds: Spatial Intelligence Is AI’s Next Frontier. 10 November. https:// drfeifei.substack.com/p/from-words-to-worlds-spatial-intelligence. [Last Accessed November 17, 2025].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      254.37,
+      510.23,
+      294.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "B44",
+   "block": "b1",
+   "fields": {
+    "first_author": "Merchant",
+    "year": "2023",
+    "title": "Scaling deep learning for materials discovery"
+   },
+   "text": "Merchant, A, Batzner, S, Schoenholz, S S, Aykol, M, Cheon, G and Cubuk, E D 2023 Scaling deep learning for materials discovery. Nature, 624(7990): 80–85. https://doi.org/10.1038/s41586-023- 06735-9.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      299.03,
+      510.23,
+      338.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "B45",
+   "block": "b1",
+   "fields": {
+    "first_author": "Metzinger",
+    "year": "2004",
+    "title": "Being No One: The Self-Model Theory of Subjectivity"
+   },
+   "text": "Metzinger, T 2004 Being No One: The Self-Model Theory of Subjectivity. A Bradford Book",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      343.7,
+      462.53,
+      357.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "B46",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mishra",
+    "year": "2024",
+    "title": "Sensorimotor Control of Robots Mediated by Electrophysiological Measurements of Fungal Mycelia"
+   },
+   "text": "Mishra, K A, Jaeseok, K, Baghdadi, H, Johnson, R B, Hodge, T K, and Shepherd, F R 2024 Sensorimotor Control of Robots Mediated by Electrophysiological Measurements of Fungal Mycelia. Science Robotics 9 (93). https://doi.org/10.1126/scirobotics.adk8019.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      362.37,
+      510.24,
+      402.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "B47",
+   "block": "b1",
+   "fields": {
+    "first_author": "Musunuru",
+    "year": "2025",
+    "title": "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease"
+   },
+   "text": "Musunuru, K, Grandinette, S A, Wang, X, Hudson, T R, Briseno, K, Berry, A M, Hacker, J L, Hsu, A, Silverstein, R A, Hille, L T, Ogul, A N, Robinson-Garvin, N A, Small, J C, McCague, S, Burke, S M, Wright, C M, Bick, S, Indurthi, V, Sharma, S, Jepperson, M, Vakulskas, C A, Collingwood, M, Keogh, K, Jacobi, A, Sturgeon, M, Brommel, C, Schmaljohn, E, Kurgan, G, Osborne, T, Zhang, H, Kinney, K, Rettig, G, Barbosa, C J, Semple, S C, Tam, Y K, Lutz, C, George, L A, Kleinstiver, B P, Liu, D R, Ng, K, Kassim, S H, Giannikopoulos, P, Alameh, M and Urnov, F D 2025 Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease. New England Journal of Medicine, 392(22): 2235–2243. https://doi.org/10.1056/NEJMoa2504747.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      407.04,
+      510.2,
+      511.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "B48",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nobel Prize Org.",
+    "year": "2014",
+    "title": "The Nobel Prize in Chemistry 2014"
+   },
+   "text": "Nobel Prize Org. 2014 The Nobel Prize in Chemistry 2014. Press release, 8 October. https://www. nobelprize.org/prizes/chemistry/2014/press-release/. [Last Accessed November 6, 2025].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      516.71,
+      510.23,
+      543.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "B49",
+   "block": "b1",
+   "fields": {
+    "first_author": "O’Keefe",
+    "year": "1978",
+    "title": "The Hippocampus as a Cognitive Map"
+   },
+   "text": "O’Keefe, J, and Nadel, L 1978 The Hippocampus as a Cognitive Map. In Oxford University Press: Oxford, UK. (1978). Oxford University Press. http://www.cognitivemap.net/.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      548.38,
+      510.22,
+      575.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "B50",
+   "block": "b1",
+   "fields": {
+    "first_author": "OpenAI",
+    "year": "2025",
+    "title": "Sora 2 Is Here"
+   },
+   "text": "OpenAI 2025 Sora 2 Is Here. September 30. https://openai.com/index/sora-2/. [Last Accessed December 31, 2025].",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      580.05,
+      510.22,
+      606.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "B51",
+   "block": "b1",
+   "fields": {
+    "first_author": "Oren",
+    "year": "2024",
+    "title": "Vocal labeling of others by nonhuman primates"
+   },
+   "text": "Oren, G, Shapira, A, Lifshitz, R, Vinepinsky, E, Cohen, R, Fried, T, Hadad, G P and Omer, D 2024 Vocal labeling of others by nonhuman primates. Science, 385(6712): 996–1003. https://doi. org/10.1126/science.adp3757.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      611.72,
+      510.24,
+      651.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "B52",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ortega Caro",
+    "year": "2024",
+    "title": "BrainLM: A Foundation Model for Brain Activity Recordings"
+   },
+   "text": "Ortega Caro, J, Fonseca, A H de O, Rizvi, S A, Rosati, M, Averill, C, Cross, J L, Mittal, P, Zappala, E, Dhodapkar, R M, Abdallah, C G, and Van Dijk, D 2024 BrainLM: A Foundation Model for Brain Activity Recordings. In: The Twelfth International Conference on Learning Representations (ICLR 2024). Available at https://openreview.net/forum?id=RwI7ZEfR27.",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      85.04,
+      656.39,
+      510.24,
+      709.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "B53",
+   "block": "b1",
+   "fields": {
+    "first_author": "Parker-Holder",
+    "year": "2025",
+    "title": "Genie 3: A New Frontier for World Models"
+   },
+   "text": "Parker-Holder, J, and Fruchter, S 2025 Genie 3: A New Frontier for World Models. Google DeepMind, August 5. https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/. [Last Accessed December 31, 2025].",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      120.36,
+      510.24,
+      160.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "B54",
+   "block": "b1",
+   "fields": {
+    "first_author": "Potts",
+    "year": "2024",
+    "title": "Sweating the Details: Emotion Recognition and the Influence of Physical Exertion in Virtual Reality Exergaming"
+   },
+   "text": "Potts, D, Broad, Z, Sehgal, T, Hartley, J, O’Neill, E, Jicol, C, Clarke, C and Lutteroth, C 2024 Sweating the Details: Emotion Recognition and the Influence of Physical Exertion in Virtual Reality Exergaming. In: Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems. New York: ACM. https://doi.org/10.1145/3613904.3642611.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      165.03,
+      510.43,
+      217.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "B55",
+   "block": "b1",
+   "fields": {
+    "first_author": "Radmacher",
+    "year": "2024",
+    "title": "Doubling the resolution of fluorescence-lifetime single-molecule localization microscopy with image scanning microscopy"
+   },
+   "text": "Radmacher, N, Nevskyi, O, Gallea, J I, Thiele, J C, Gregor, I, Rizzoli, S O and Enderlein, J 2024 Doubling the resolution of fluorescence-lifetime single-molecule localization microscopy with image scanning microscopy. Nature Photonics, 18(10): 1059–1066. https://doi.org/10.1038/ s41566-024-01481-4.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      222.7,
+      510.23,
+      275.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "B56",
+   "block": "b1",
+   "fields": {
+    "first_author": "Real",
+    "year": "1991",
+    "title": "Animal Choice Behavior and the Evolution of Cognitive Architecture"
+   },
+   "text": "Real, A L 1991 Animal Choice Behavior and the Evolution of Cognitive Architecture. Science 253 (5023): 980–86. https://doi.org/10.1126/science.1887231.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      280.37,
+      510.23,
+      307.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "B57",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sakana AI",
+    "year": "2024",
+    "title": "Evolving New Foundation Models: Unleashing the Power of Automating Model Development"
+   },
+   "text": "Sakana AI 2024 Evolving New Foundation Models: Unleashing the Power of Automating Model Development. March 21. https://sakana.ai/evolutionary-model-merge/. [Last Accessed December 31, 2025].",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      312.03,
+      510.41,
+      351.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "B58",
+   "block": "b1",
+   "fields": {
+    "first_author": "Salim",
+    "year": "2024",
+    "title": "A Comprehensive Review of rPPG Methods for Heart Rate Estimation"
+   },
+   "text": "Salim, A S and Khidhir, A S M 2024 A Comprehensive Review of rPPG Methods for Heart Rate Estimation. Open Access Library Journal, 11: 1–18. https://doi.org/10.4236/oalib.1112482",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      356.7,
+      510.22,
+      383.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "B59",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sanabria",
+    "year": "2024",
+    "title": "DNA Language Model GROVER Learns Sequence Context in the Human Genome"
+   },
+   "text": "Sanabria, M, Hirsch, J, Joubert, P M and Poetsch, A R 2024 DNA Language Model GROVER Learns Sequence Context in the Human Genome. Nature Machine Intelligence 6 (8): 911–23. https://doi. org/10.1038/s42256-024-00872-0.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      388.37,
+      510.25,
+      428.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "B60",
+   "block": "b1",
+   "fields": {
+    "first_author": "Seo",
+    "year": "2024",
+    "title": "Avoiding fusion plasma tearing instability with deep reinforcement learning"
+   },
+   "text": "Seo, J, Kim, S, Jalalvand, A, Conlin, R, Rothstein, A, Abbate, J, Erickson, K, Wai, J, Shousha, R and Kolemen, E 2024 Avoiding fusion plasma tearing instability with deep reinforcement learning. Nature, 626(8000): 746–751. https://doi.org/10.1038/s41586-024-07024-9",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      433.04,
+      510.22,
+      472.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "B61",
+   "block": "b1",
+   "fields": {
+    "first_author": "Seth",
+    "year": "2014",
+    "title": "Darwin’s Neuroscientist: Gerald M. Edelman, 1929–2014"
+   },
+   "text": "Seth, A K 2014 Darwin’s Neuroscientist: Gerald M. Edelman, 1929–2014. Frontiers in Psychology 5 (August). https://doi.org/10.3389/fpsyg.2014.00896.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      477.71,
+      510.24,
+      504.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "B62",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sgouralis",
+    "year": "2024",
+    "title": "BNP-Track: A Framework for Superresolved Tracking"
+   },
+   "text": "Sgouralis, I, Xu, L W Q, Jalihal, A P, Kilic, Z, Walter, N G and Pressé, S 2024 BNP-Track: A Framework for Superresolved Tracking. Nature Methods 21 (9): 1716–24. https://doi.org/10.1038/s41592- 024-02349-9.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      509.38,
+      510.21,
+      549.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "B63",
+   "block": "b1",
+   "fields": {
+    "first_author": "Skliris",
+    "year": "2024",
+    "title": "Real-Time Detection of Unmodelled Gravitational-Wave Transients Using Convolutional Neural Networks"
+   },
+   "text": "Skliris, V, Norman, M R K and Sutton P J 2024 Real-Time Detection of Unmodelled Gravitational\u0002Wave Transients Using Convolutional Neural Networks. arXiv:2009.14611. Preprint, arXiv, June 18. https://doi.org/10.48550/arXiv.2009.14611.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      554.05,
+      510.21,
+      593.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r64",
+   "xml_id": "B64",
+   "block": "b1",
+   "fields": {
+    "first_author": "Song",
+    "year": "2024",
+    "title": "College Students Used Meta’s Smart Glasses to Dox People in Real Time"
+   },
+   "text": "Song, V 2024 College Students Used Meta’s Smart Glasses to Dox People in Real Time. The Verge, October 2. https://www.theverge.com/2024/10/2/24260262/ray-ban-meta-smart-glasses\u0002doxxing-privacy. [Last Accessed December 31, 2025].",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      598.72,
+      510.24,
+      638.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r65",
+   "xml_id": "B65",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tan",
+    "year": "2025",
+    "title": "Lumine: An Open Recipe for Building Generalist Agents in 3D Open Worlds"
+   },
+   "text": "Tan, W, Li, X, Fang, Y, Yao, H, Yan, S, Luo, H, Ao, T, Li, H, Ren, H, Yi, B, Qin, Y, An, B, Liu, L and Shi, G 2025 Lumine: An Open Recipe for Building Generalist Agents in 3D Open Worlds. arXiv:2511.08892. https://doi.org/10.48550/arXiv.2511.08892",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      85.04,
+      643.39,
+      510.24,
+      683.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r66",
+   "xml_id": "B66",
+   "block": "b1",
+   "fields": {
+    "first_author": "Valevski",
+    "year": "2025",
+    "title": "Diffusion Models Are Real-Time Game Engines.”"
+   },
+   "text": "Valevski, D, Leviathan, Y, Arar, M and Fruchter, S 2025 Diffusion Models Are Real-Time Game Engines.” arXiv:2408.14837. Preprint, arXiv, April 24. https://doi.org/10.48550/arXiv.2408.14837.",
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      84.99,
+      688.06,
+      510.24,
+      714.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r67",
+   "xml_id": "B67",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wikipedia",
+    "year": "2025a",
+    "title": "Josh Harris (entrepreneur)"
+   },
+   "text": "Wikipedia 2025a Josh Harris (entrepreneur). October 22. https://en.wikipedia.org/w/index. php?title=Josh_Harris_(entrepreneur)&oldid=1318277700. [Last Accessed December 31, 2025].",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      85.04,
+      120.38,
+      510.19,
+      147.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r68",
+   "xml_id": "B68",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wikipedia",
+    "year": "2025b",
+    "title": "Sousveillance"
+   },
+   "text": "Wikipedia 2025b Sousveillance. November 2. https://en.wikipedia.org/w/index. php?title=Sousveillance&oldid=1320122354. [Last Accessed December 31, 2025].",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      85.04,
+      152.05,
+      510.19,
+      178.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r69",
+   "xml_id": "B69",
+   "block": "b1",
+   "fields": {
+    "first_author": "World Labs",
+    "title": "Marble"
+   },
+   "text": "World Labs n.d. Marble. https://marble.worldlabs.ai. [Last Accessed November 14, 2025].",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      85.04,
+      183.7,
+      473.39,
+      197.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r70",
+   "xml_id": "B70",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wu",
+    "year": "2012",
+    "title": "Eulerian Video Magnification for Revealing Subtle Changes in the World"
+   },
+   "text": "Wu, H Y, Rubinstein, M, Shih, E, Guttag, J, Durand, F and Freeman, W 2012 Eulerian Video Magnification for Revealing Subtle Changes in the World. ACM Trans. Graph. 31 (4): 65:1-65:8. https://doi.org/10.1145/2185520.2185561.",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      85.04,
+      202.37,
+      510.23,
+      242.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r71",
+   "xml_id": "B71",
+   "block": "b1",
+   "fields": {
+    "first_author": "Xie",
+    "year": "2025",
+    "title": "A movable long-term implantable soft microfibre for dynamic bioelectronics"
+   },
+   "text": "Xie, R, Han, F, Yu, Q, Li, D, Han, X, Xu, X, Yu, H, Huang, J, Zhou, X, Zhao, H, Deng, X, Tian, Q, Li, Q, Li, H, Zhao, Y, Ma, G, Li, G, Zheng, H, Zhu, M, Yan, W, Xu, T and Liu, Z 2025 A movable long-term implantable soft microfibre for dynamic bioelectronics. Nature, 645(8081): 648–655. https://doi. org/10.1038/s41586-025-09344-w",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      85.04,
+      247.03,
+      510.23,
+      299.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r72",
+   "xml_id": "B72",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ye",
+    "year": "2025",
+    "title": "Ultra-high-density Neuropixels probes improve detection and identification in neuronal recordings"
+   },
+   "text": "Ye, Z, Shelton, A M, Shaker, J R, Boussard, J, Colonell, J, Birman, D, Manavi, S, Chen, S, Windolf, C, Hurwitz, C, Namima, T, Pedraja, F, Weiss, S, Raducanu, B, Ness, T V, Jia, X, Mastroberardino, G, Rossi, L F, Carandini, M, Häusser, M, Einevoll, G T, Laurent, G, Sawtell, N B, Bair, W, Pasupathy, A and Steinmetz, N 2025 Ultra-high-density Neuropixels probes improve detection and identification in neuronal recordings. Neuron, 113(23): 3966–3982. https://doi.org/10.1016/j.neuron.2025.08.030",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      84.98,
+      304.7,
+      510.23,
+      370.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r73",
+   "xml_id": "B73",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zuboff",
+    "year": "2019",
+    "title": "The Age of Surveillance Capitalism"
+   },
+   "text": "Zuboff, S 2019 The Age of Surveillance Capitalism. PublicAffairs https://www.hachettebookgroup. com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395694/?lens=publicaf fairs. [Last Accessed December 31, 2025].",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      85.04,
+      375.37,
+      510.19,
+      415.05
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "Lewis (2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       230.46,
+       138.6,
+       254.45,
+       151.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       230.46,
+       138.6,
+       254.45,
+       151.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      192.27,
+      138.6,
+      258.75,
+      151.87
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "(n.d.)",
+   "core": {
+    "text": "n.d.",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       89.34,
+       154.6,
+       107.49,
+       167.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "n.d.",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       89.34,
+       154.6,
+       107.49,
+       167.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      85.04,
+      154.6,
+      111.79,
+      167.87
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(1969)",
+   "core": {
+    "text": "1969",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       176.38,
+       628.11,
+       200.62,
+       641.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1969",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       176.38,
+       628.11,
+       200.62,
+       641.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      172.08,
+      628.11,
+      204.92,
+      641.38
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(Musunuru et al., 2025)",
+   "core": {
+    "text": "Musunuru et al., 2025",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       444.74,
+       317.43,
+       510.26,
+       330.7
+      ]
+     },
+     {
+      "page": 3,
+      "box": [
+       85.04,
+       333.43,
+       127.6,
+       346.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       103.27,
+       333.43,
+       127.6,
+       346.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      440.44,
+      317.43,
+      510.26,
+      330.7
+     ]
+    },
+    {
+     "page": 3,
+     "box": [
+      85.04,
+      333.43,
+      131.9,
+      346.7
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(Merchant et al., 2023)",
+   "core": {
+    "text": "Merchant et al., 2023",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       89.34,
+       349.43,
+       194.83,
+       362.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       170.84,
+       349.43,
+       194.83,
+       362.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      85.04,
+      349.43,
+      199.13,
+      362.7
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(Diamandis, 2025)",
+   "core": {
+    "text": "Diamandis, 2025",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       246.45,
+       429.43,
+       330.96,
+       442.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       306.63,
+       429.43,
+       330.96,
+       442.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      242.15,
+      429.43,
+      335.26,
+      442.7
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(2024)",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       327.91,
+       528.27,
+       352.74,
+       541.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       327.91,
+       528.27,
+       352.74,
+       541.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      323.61,
+      528.27,
+      357.04,
+      541.54
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "(Akten and Hofstadter, 2024a)",
+   "core": {
+    "text": "Akten and Hofstadter, 2024a",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       296.49,
+       544.27,
+       440.14,
+       557.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024a",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       409.7,
+       544.27,
+       440.14,
+       557.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      292.31,
+      544.27,
+      444.44,
+      557.54
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "Whaanga (2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       89.34,
+       624.27,
+       113.33,
+       637.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       89.34,
+       624.27,
+       113.33,
+       637.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      463.95,
+      608.27,
+      510.26,
+      621.54
+     ]
+    },
+    {
+     "page": 3,
+     "box": [
+      85.04,
+      624.27,
+      117.63,
+      637.54
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(Real, 1991",
+   "core": {
+    "text": "Real, 1991",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       362.38,
+       430.44,
+       412.8,
+       443.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1991",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       390.59,
+       430.44,
+       412.8,
+       443.71
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      358.01,
+      430.44,
+      412.8,
+      443.71
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "Hammerstein and Stevens, 2012",
+   "core": {
+    "text": "Hammerstein and Stevens, 2012",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       419.47,
+       430.44,
+       510.27,
+       443.71
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       85.04,
+       446.44,
+       152.65,
+       459.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       129.65,
+       446.44,
+       152.65,
+       459.71
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      419.47,
+      430.44,
+      510.27,
+      443.71
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      85.04,
+      446.44,
+      152.65,
+      459.71
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "(Horwath et al., 2024)",
+   "core": {
+    "text": "Horwath et al., 2024",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       356.29,
+       234.6,
+       458.11,
+       247.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       433.28,
+       234.6,
+       458.11,
+       247.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      351.99,
+      234.6,
+      462.41,
+      247.87
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(Seo et al., 2024)",
+   "core": {
+    "text": "Seo et al., 2024",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       282.74,
+       381.43,
+       367.51,
+       394.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       342.68,
+       381.43,
+       367.51,
+       394.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      278.44,
+      381.43,
+      371.81,
+      394.7
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "(Jiang et al., 2025)",
+   "core": {
+    "text": "Jiang et al., 2025",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       202.54,
+       677.94,
+       282.32,
+       691.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       257.99,
+       677.94,
+       282.32,
+       691.21
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      198.29,
+      677.94,
+      286.62,
+      691.21
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "(Google DeepMind, 2024b)",
+   "core": {
+    "text": "Google DeepMind, 2024b",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       475.86,
+       385.27,
+       510.26,
+       398.54
+      ]
+     },
+     {
+      "page": 6,
+      "box": [
+       85.04,
+       401.27,
+       173.3,
+       414.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024b",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       142.4,
+       401.27,
+       173.3,
+       414.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      471.56,
+      385.27,
+      510.26,
+      398.54
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      85.04,
+      401.27,
+      177.6,
+      414.54
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "(Kochkov et al., 2024)",
+   "core": {
+    "text": "Kochkov et al., 2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       217.21,
+       170.6,
+       322.15,
+       183.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       297.32,
+       170.6,
+       322.15,
+       183.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      212.91,
+      170.6,
+      326.45,
+      183.87
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "(Almeida et al., 2024)",
+   "core": {
+    "text": "Almeida et al., 2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       399.52,
+       170.6,
+       502.55,
+       183.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       477.72,
+       170.6,
+       502.55,
+       183.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      395.34,
+      170.6,
+      506.85,
+      183.87
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "(Abramson et al., 2024)",
+   "core": {
+    "text": "Abramson et al., 2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       132.79,
+       186.6,
+       239.39,
+       199.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       214.56,
+       186.6,
+       239.39,
+       199.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      128.61,
+      186.6,
+      243.69,
+      199.87
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "(Sanabria et al., 2024)",
+   "core": {
+    "text": "Sanabria et al., 2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       278.03,
+       186.6,
+       377.0,
+       199.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       352.17,
+       186.6,
+       377.0,
+       199.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      273.73,
+      186.6,
+      381.3,
+      199.87
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "(Hwang et al., 2024)",
+   "core": {
+    "text": "Hwang et al., 2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       475.27,
+       186.6,
+       510.26,
+       199.87
+      ]
+     },
+     {
+      "page": 7,
+      "box": [
+       85.04,
+       202.6,
+       139.06,
+       215.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       114.23,
+       202.6,
+       139.06,
+       215.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      470.97,
+      186.6,
+      510.26,
+      199.87
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      85.04,
+      202.6,
+      143.36,
+      215.87
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "(Kim et al., 2024)",
+   "core": {
+    "text": "Kim et al., 2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       272.07,
+       202.6,
+       349.0,
+       215.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       324.17,
+       202.6,
+       349.0,
+       215.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      267.77,
+      202.6,
+      353.3,
+      215.87
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "(Skliris, Norman and Sutton, 2024)",
+   "core": {
+    "text": "Skliris, Norman and Sutton, 2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       475.27,
+       202.6,
+       510.18,
+       215.87
+      ]
+     },
+     {
+      "page": 7,
+      "box": [
+       85.04,
+       218.6,
+       212.76,
+       231.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       187.93,
+       218.6,
+       212.76,
+       231.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      470.97,
+      202.6,
+      510.18,
+      215.87
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      85.04,
+      218.6,
+      217.06,
+      231.87
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "(Jhave Johnston, 2023)",
+   "core": {
+    "text": "Jhave Johnston, 2023",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       483.01,
+       317.43,
+       510.19,
+       330.7
+      ]
+     },
+     {
+      "page": 7,
+      "box": [
+       84.99,
+       333.43,
+       159.91,
+       346.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       135.92,
+       333.43,
+       159.91,
+       346.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      478.76,
+      317.43,
+      510.19,
+      330.7
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      84.99,
+      333.43,
+      164.21,
+      346.7
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "(Gamez, Barcari and Grig, 2024)",
+   "core": {
+    "text": "Gamez, Barcari and Grig, 2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       308.15,
+       707.49,
+       450.84,
+       720.1
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       427.28,
+       707.49,
+       450.84,
+       720.1
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      304.07,
+      707.49,
+      454.92,
+      720.1
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "(Wikipedia, 2025a)",
+   "core": {
+    "text": "Wikipedia, 2025a",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       135.32,
+       138.6,
+       222.4,
+       151.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025a",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       192.46,
+       138.6,
+       222.4,
+       151.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      131.2,
+      138.6,
+      226.7,
+      151.87
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "(Wikipedia, 2025b)",
+   "core": {
+    "text": "Wikipedia, 2025b",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       457.16,
+       138.6,
+       510.22,
+       151.87
+      ]
+     },
+     {
+      "page": 8,
+      "box": [
+       85.04,
+       154.6,
+       115.44,
+       167.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025b",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       85.04,
+       154.6,
+       115.44,
+       167.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      453.04,
+      138.6,
+      510.22,
+      151.87
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      85.04,
+      154.6,
+      119.74,
+      167.87
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "(Friend Global Inc, n.d.)",
+   "core": {
+    "text": "Friend Global Inc, n.d.",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       161.87,
+       349.43,
+       269.77,
+       362.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "n.d.",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       251.62,
+       349.43,
+       269.77,
+       362.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      157.57,
+      349.43,
+      274.07,
+      362.7
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "(Song, 2024)",
+   "core": {
+    "text": "Song, 2024",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       214.76,
+       445.43,
+       270.04,
+       458.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       245.21,
+       445.43,
+       270.04,
+       458.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      210.46,
+      445.43,
+      274.34,
+      458.7
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "(Caro et al., 2024)",
+   "core": {
+    "text": "Caro et al., 2024",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       338.86,
+       528.27,
+       421.91,
+       541.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       397.08,
+       528.27,
+       421.91,
+       541.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      334.56,
+      528.27,
+      426.21,
+      541.54
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "(Jhave Johnston, 2024)",
+   "core": {
+    "text": "Jhave Johnston, 2024",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       122.22,
+       576.27,
+       230.62,
+       589.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       205.79,
+       576.27,
+       230.62,
+       589.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      117.97,
+      576.27,
+      234.92,
+      589.54
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "(Daly, 2023)",
+   "core": {
+    "text": "Daly, 2023",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       201.26,
+       592.27,
+       255.14,
+       605.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       231.15,
+       592.27,
+       255.14,
+       605.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      196.96,
+      592.27,
+      259.44,
+      605.54
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "(Défossez et al., 2023)",
+   "core": {
+    "text": "Défossez et al., 2023",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       217.81,
+       608.27,
+       314.99,
+       621.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       291.0,
+       608.27,
+       314.99,
+       621.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      213.51,
+      608.27,
+      319.29,
+      621.54
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "(Griggs et al., 2024)",
+   "core": {
+    "text": "Griggs et al., 2024",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       296.8,
+       624.27,
+       386.41,
+       637.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       361.58,
+       624.27,
+       386.41,
+       637.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      292.5,
+      624.27,
+      390.71,
+      637.54
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "(Xie et al., 2025)",
+   "core": {
+    "text": "Xie et al., 2025",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       392.85,
+       656.27,
+       464.96,
+       669.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       440.63,
+       656.27,
+       464.96,
+       669.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      388.55,
+      656.27,
+      469.26,
+      669.54
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "(Ye et al., 2025)",
+   "core": {
+    "text": "Ye et al., 2025",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       149.81,
+       688.27,
+       221.56,
+       701.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       197.23,
+       688.27,
+       221.56,
+       701.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      145.62,
+      688.27,
+      225.86,
+      701.54
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "(Beliy et al., 2025)",
+   "core": {
+    "text": "Beliy et al., 2025",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       330.29,
+       122.6,
+       416.1,
+       135.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       391.77,
+       122.6,
+       416.1,
+       135.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      325.99,
+      122.6,
+      420.4,
+      135.87
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "(Radmacher et al., 2024)",
+   "core": {
+    "text": "Radmacher et al., 2024",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       89.34,
+       356.11,
+       207.71,
+       369.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       182.88,
+       356.11,
+       207.71,
+       369.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      85.04,
+      356.11,
+      212.01,
+      369.38
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "(Sgouralis et al., 2024)",
+   "core": {
+    "text": "Sgouralis et al., 2024",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       138.64,
+       569.78,
+       246.41,
+       583.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       221.58,
+       569.78,
+       246.41,
+       583.05
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      134.34,
+      569.78,
+      250.71,
+      583.05
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "(Nobel Prize Org., 2014)",
+   "core": {
+    "text": "Nobel Prize Org., 2014",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       364.28,
+       154.6,
+       472.8,
+       167.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       449.55,
+       154.6,
+       472.8,
+       167.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      359.98,
+      154.6,
+      477.1,
+      167.87
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "(Heinemann, 2024)",
+   "core": {
+    "text": "Heinemann, 2024",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       288.83,
+       436.11,
+       377.5,
+       449.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       352.67,
+       436.11,
+       377.5,
+       449.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      284.53,
+      436.11,
+      381.8,
+      449.38
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "(Abramson et al., 2024)",
+   "core": {
+    "text": "Abramson et al., 2024",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       159.22,
+       468.11,
+       268.88,
+       481.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       244.05,
+       468.11,
+       268.88,
+       481.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      155.04,
+      468.11,
+      273.18,
+      481.38
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "(2024)",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       263.71,
+       614.94,
+       288.54,
+       628.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       263.71,
+       614.94,
+       288.54,
+       628.21
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      259.41,
+      614.94,
+      292.84,
+      628.21
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "(1987)",
+   "core": {
+    "text": "1987",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       448.56,
+       710.94,
+       471.77,
+       724.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1987",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       448.56,
+       710.94,
+       471.77,
+       724.21
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      444.26,
+      710.94,
+      476.07,
+      724.21
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "Seth, 2014",
+   "core": {
+    "text": "Seth, 2014",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       145.52,
+       154.6,
+       196.53,
+       167.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       173.28,
+       154.6,
+       196.53,
+       167.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      145.52,
+      154.6,
+      196.53,
+      167.87
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "(2024)",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       201.23,
+       277.47,
+       226.06,
+       290.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       201.23,
+       277.47,
+       226.06,
+       290.74
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      196.93,
+      277.47,
+      230.36,
+      290.74
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "(Bach, 2024)",
+   "core": {
+    "text": "Bach, 2024",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       89.34,
+       341.47,
+       143.09,
+       354.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       118.26,
+       341.47,
+       143.09,
+       354.74
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      85.04,
+      341.47,
+      147.39,
+      354.74
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "(2004)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       168.11,
+       421.47,
+       193.39,
+       434.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       168.11,
+       421.47,
+       193.39,
+       434.74
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      163.81,
+      421.47,
+      197.69,
+      434.74
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "(2017)",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       449.23,
+       421.47,
+       471.92,
+       434.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       449.23,
+       421.47,
+       471.92,
+       434.74
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      444.93,
+      421.47,
+      476.22,
+      434.74
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "(Bengio, 2017)",
+   "core": {
+    "text": "Bengio, 2017",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       361.6,
+       469.47,
+       424.44,
+       482.74
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       401.75,
+       469.47,
+       424.44,
+       482.74
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      357.3,
+      469.47,
+      428.74,
+      482.74
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "(Hofstadter, 1999)",
+   "core": {
+    "text": "Hofstadter, 1999",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       213.4,
+       568.3,
+       298.73,
+       581.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1999",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       274.53,
+       568.3,
+       298.73,
+       581.57
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      209.1,
+      568.3,
+      303.03,
+      581.57
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "(Chang et al., 2024)",
+   "core": {
+    "text": "Chang et al., 2024",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       415.34,
+       320.09,
+       502.57,
+       333.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       477.74,
+       320.09,
+       502.57,
+       333.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      411.04,
+      320.09,
+      506.87,
+      333.36
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "(EMBL’s European Bioinformatics Institute, n.d.)",
+   "core": {
+    "text": "EMBL’s European Bioinformatics Institute, n.d.",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       89.34,
+       384.09,
+       329.49,
+       397.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "n.d.",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       311.34,
+       384.09,
+       329.49,
+       397.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      85.04,
+      384.09,
+      333.79,
+      397.36
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "(Hachette v. Internet Archive, 2023)",
+   "core": {
+    "text": "Hachette v. Internet Archive, 2023",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       214.09,
+       416.09,
+       381.05,
+       429.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       357.06,
+       416.09,
+       381.05,
+       429.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      209.79,
+      416.09,
+      385.35,
+      429.36
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "(Potts et al., 2024)",
+   "core": {
+    "text": "Potts et al., 2024",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       89.34,
+       674.92,
+       171.97,
+       688.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       147.14,
+       674.92,
+       171.97,
+       688.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      85.04,
+      674.92,
+      176.27,
+      688.19
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "(Keller, 2024)",
+   "core": {
+    "text": "Keller, 2024",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       301.05,
+       138.6,
+       360.98,
+       151.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       336.15,
+       138.6,
+       360.98,
+       151.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      296.75,
+      138.6,
+      365.28,
+      151.87
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "(Wu et al., 2012)",
+   "core": {
+    "text": "Wu et al., 2012",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       427.09,
+       205.43,
+       503.25,
+       218.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       480.46,
+       205.43,
+       503.25,
+       218.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      422.97,
+      205.43,
+      507.55,
+      218.7
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "(De Haan and Jeanne, 2013)",
+   "core": {
+    "text": "De Haan and Jeanne, 2013",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       271.12,
+       237.43,
+       394.4,
+       250.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       371.99,
+       237.43,
+       394.4,
+       250.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      266.82,
+      237.43,
+      398.7,
+      250.7
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "(Salim and Khidhir, 2024)",
+   "core": {
+    "text": "Salim and Khidhir, 2024",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       415.37,
+       333.43,
+       510.17,
+       346.7
+      ]
+     },
+     {
+      "page": 14,
+      "box": [
+       85.04,
+       349.43,
+       109.87,
+       362.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       85.04,
+       349.43,
+       109.87,
+       362.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      411.07,
+      333.43,
+      510.17,
+      346.7
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      85.04,
+      349.43,
+      114.17,
+      362.7
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "(Zuboff, 2019)",
+   "core": {
+    "text": "Zuboff, 2019",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       215.56,
+       365.43,
+       277.7,
+       378.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       254.29,
+       365.43,
+       277.7,
+       378.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      211.26,
+      365.43,
+      282.0,
+      378.7
+     ]
+    }
+   ],
+   "targets": [
+    "r73"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "(Koylan, 2025)",
+   "core": {
+    "text": "Koylan, 2025",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       89.34,
+       627.1,
+       156.88,
+       640.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       132.55,
+       627.1,
+       156.88,
+       640.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      85.04,
+      627.1,
+      161.18,
+      640.37
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "(2024)",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       275.92,
+       170.6,
+       300.75,
+       183.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       275.92,
+       170.6,
+       300.75,
+       183.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      271.62,
+      170.6,
+      305.05,
+      183.87
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "Oren et al. (2024)",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       105.31,
+       286.44,
+       130.14,
+       299.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       105.31,
+       286.44,
+       130.14,
+       299.71
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      473.0,
+      270.44,
+      510.3,
+      283.72
+     ]
+    },
+    {
+     "page": 15,
+     "box": [
+      85.04,
+      286.44,
+      134.44,
+      299.72
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "(O’Keefe and Nadel, 1978)",
+   "core": {
+    "text": "O’Keefe and Nadel, 1978",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       449.74,
+       436.11,
+       510.26,
+       449.38
+      ]
+     },
+     {
+      "page": 15,
+      "box": [
+       85.04,
+       452.11,
+       144.39,
+       465.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1978",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       121.18,
+       452.11,
+       144.39,
+       465.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      445.44,
+      436.11,
+      510.26,
+      449.38
+     ]
+    },
+    {
+     "page": 15,
+     "box": [
+      85.04,
+      452.11,
+      148.69,
+      465.38
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "(Baldassano, 2017)",
+   "core": {
+    "text": "Baldassano, 2017",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       164.06,
+       484.11,
+       249.01,
+       497.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       226.32,
+       484.11,
+       249.01,
+       497.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      159.76,
+      484.11,
+      253.31,
+      497.38
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "(Fieldhouse, 2025)",
+   "core": {
+    "text": "Fieldhouse, 2025",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       165.72,
+       548.11,
+       249.75,
+       561.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       225.42,
+       548.11,
+       249.75,
+       561.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      161.42,
+      548.11,
+      254.05,
+      561.38
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "(Mishra et al., 2024)",
+   "core": {
+    "text": "Mishra et al., 2024",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       177.01,
+       713.78,
+       268.46,
+       727.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       243.63,
+       713.78,
+       268.46,
+       727.05
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      172.71,
+      713.78,
+      272.76,
+      727.05
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "(Valevski et al., 2025)",
+   "core": {
+    "text": "Valevski et al., 2025",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       468.98,
+       170.6,
+       510.27,
+       183.87
+      ]
+     },
+     {
+      "page": 16,
+      "box": [
+       85.04,
+       186.6,
+       141.28,
+       199.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       116.95,
+       186.6,
+       141.28,
+       199.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      464.83,
+      170.6,
+      510.27,
+      183.87
+     ]
+    },
+    {
+     "page": 16,
+     "box": [
+      85.04,
+      186.6,
+      145.58,
+      199.87
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "(Google DeepMind, 2024a)",
+   "core": {
+    "text": "Google DeepMind, 2024a",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       374.08,
+       202.6,
+       497.83,
+       215.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024a",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       467.39,
+       202.6,
+       497.83,
+       215.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      369.78,
+      202.6,
+      502.13,
+      215.87
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "(Parker-Holder and Fruchter, 2025)",
+   "core": {
+    "text": "Parker-Holder and Fruchter, 2025",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       89.34,
+       580.11,
+       258.36,
+       593.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       234.03,
+       580.11,
+       258.36,
+       593.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      85.04,
+      580.11,
+      262.66,
+      593.38
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "(OpenAI, 2025)",
+   "core": {
+    "text": "OpenAI, 2025",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       370.62,
+       660.11,
+       437.2,
+       673.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       412.87,
+       660.11,
+       437.2,
+       673.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      366.32,
+      660.11,
+      441.5,
+      673.38
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "(Catanzaro, 2025)",
+   "core": {
+    "text": "Catanzaro, 2025",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       264.74,
+       202.6,
+       345.06,
+       215.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       320.73,
+       202.6,
+       345.06,
+       215.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      260.44,
+      202.6,
+      349.36,
+      215.87
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "(Li, 2025)",
+   "core": {
+    "text": "Li, 2025",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       316.82,
+       333.43,
+       357.01,
+       346.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       332.68,
+       333.43,
+       357.01,
+       346.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      312.52,
+      333.43,
+      361.31,
+      346.7
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "(World Labs, n.d.)",
+   "core": {
+    "text": "World Labs, n.d.",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       196.85,
+       365.43,
+       276.54,
+       378.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "n.d.",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       258.39,
+       365.43,
+       276.54,
+       378.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      192.73,
+      365.43,
+      280.84,
+      378.7
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "(Tan et al., 2025)",
+   "core": {
+    "text": "Tan et al., 2025",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       364.31,
+       591.65,
+       435.62,
+       604.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       412.51,
+       591.65,
+       435.62,
+       604.25
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      360.23,
+      591.65,
+      439.71,
+      604.25
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "(Google DeepMind, 2025)",
+   "core": {
+    "text": "Google DeepMind, 2025",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       336.89,
+       715.14,
+       454.53,
+       728.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       430.2,
+       715.14,
+       454.53,
+       728.41
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      332.59,
+      715.14,
+      458.83,
+      728.41
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "(Lewis and Whaanga, 2023)",
+   "core": {
+    "text": "Lewis and Whaanga, 2023",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       375.62,
+       531.1,
+       505.91,
+       544.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       481.92,
+       531.1,
+       505.91,
+       544.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      371.32,
+      531.1,
+      510.21,
+      544.37
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "(Jhave Johnston, 2025)",
+   "core": {
+    "text": "Jhave Johnston, 2025",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       315.95,
+       696.64,
+       392.09,
+       707.42
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       373.53,
+       696.64,
+       392.09,
+       707.42
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      313.81,
+      696.64,
+      394.23,
+      707.42
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Preface",
+   "level": 1,
+   "page": 1,
+   "y": 119.77,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      85.04,
+      119.77,
+      125.43,
+      136.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 414.44,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      85.04,
+      414.44,
+      151.57,
+      431.06
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The Necessity for a New Narrative",
+   "level": 1,
+   "page": 2,
+   "y": 427.79,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      85.04,
+      427.79,
+      267.96,
+      444.41
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "1. Humans as Patterns: mathematically predicable non-equilibrium dynamic materials",
+   "level": 1,
+   "page": 4,
+   "y": 216.96,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      85.04,
+      216.96,
+      510.18,
+      249.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "2. Language is not all you need: biochemistry informs plotlines",
+   "level": 1,
+   "page": 6,
+   "y": 168.96,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      85.04,
+      168.96,
+      414.46,
+      185.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "3. Beingness data (biometrics as the birthplace of AI literature)",
+   "level": 1,
+   "page": 7,
+   "y": 526.62,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      85.04,
+      526.62,
+      412.06,
+      543.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "4. Nanoscopic Insight into Characters by Seeing inside the Synaptic Cleft",
+   "level": 1,
+   "page": 10,
+   "y": 168.96,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      85.04,
+      168.96,
+      469.63,
+      185.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "5. Life: The Evolutionary Self as a simulation the brain tells itself",
+   "level": 1,
+   "page": 11,
+   "y": 283.79,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      85.04,
+      283.79,
+      423.44,
+      300.41
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "6. Personalized Narratives require Cultural Biometric Data at Scale",
+   "level": 1,
+   "page": 13,
+   "y": 119.77,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      85.04,
+      119.77,
+      437.52,
+      136.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "7. What does a Narrative Require?",
+   "level": 1,
+   "page": 15,
+   "y": 232.96,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      85.04,
+      232.96,
+      261.94,
+      249.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "8. World Models and AI Agents as Data for AI Narrators",
+   "level": 1,
+   "page": 16,
+   "y": 347.79,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      85.04,
+      347.79,
+      379.33,
+      364.41
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "[+] AI-Aided Conclusion",
+   "level": 1,
+   "page": 18,
+   "y": 574.62,
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      101.97,
+      574.62,
+      211.68,
+      591.24
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "AI Declaration Statement",
+   "level": 1,
+   "page": 21,
+   "y": 120.36,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      84.99,
+      120.36,
+      197.56,
+      134.21
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Funding",
+   "level": 1,
+   "page": 21,
+   "y": 221.7,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      221.7,
+      120.76,
+      235.55
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing interests",
+   "level": 1,
+   "page": 21,
+   "y": 291.36,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      291.36,
+      174.97,
+      305.21
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  }
+ ],
+ "crossrefs": []
+}

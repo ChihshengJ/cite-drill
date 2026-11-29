@@ -1,0 +1,1655 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10827816",
+ "pages": [
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  },
+  {
+   "w": 439.37,
+   "h": 666.14
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "91dd5354e5f69fed824dbab46bad2b5c8136d037801d9156e7c8a60ac700be3a",
+   "pdf": "9ece681460b133f79213b56812759d777f8b0289347ea9971b17d496c0258d0b"
+  }
+ },
+ "metadata": {
+  "title": "A Bayesian View on the Dr. Evil Scenario",
+  "authors": [
+   "Feraz Azhar",
+   "Alan H. Guth",
+   "Mohammad Hossein Namjoo"
+  ],
+  "doi": "10.1007/s10670-022-00536-8",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Erkenntnis"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "ssh"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      197.61,
+      388.08,
+      460.45
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Birch",
+    "title": "On the ‘Simulation Argument’ and Selective Scepticism",
+    "year": "2013"
+   },
+   "text": "Birch, J. (2013). On the ‘Simulation Argument’ and Selective Scepticism. Erkenntnis, 78, 95–107. https:// doi.org/10.1007/s10670-012-9400-9",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      197.61,
+      387.82,
+      214.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bostrom",
+    "title": "Are We Living in a Computer Simulation?",
+    "year": "2003"
+   },
+   "text": "Bostrom, N. (2003). Are We Living in a Computer Simulation? Philosophical Quarterly, 53, 243–255. https://doi.org/10.1111/1467-9213.00309",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      216.54,
+      388.07,
+      233.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "fields": {},
+   "text": "Bradley, D. (2007). Bayesianism and Self-Locating Beliefs or Tom Bayes meets John Perry. Doctoral Dissertation (Stanford University, CA, USA).",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      235.48,
+      388.06,
+      252.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bradley",
+    "title": "Confirmation in a Branching World: The Everett Interpretation and Sleeping Beauty",
+    "year": "2011"
+   },
+   "text": "Bradley, D. (2011). Confirmation in a Branching World: The Everett Interpretation and Sleeping Beauty. British Journal for the Philosophy of Science, 62, 323–342. https://doi.org/10.1093/bjps/axq013",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      254.4,
+      388.06,
+      271.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "fields": {},
+   "text": "Carroll, S. M. & Sebens, C. T. (2015). Many Worlds, the Born Rule, and Self-Locating Uncertainty. Updated version of a paper in: Quantum Theory: A Two-Time Success Story. Yakir Aharonov Festschrift. D. C. Struppa and J. M. Tollaksen (eds.) Milan: Springer, (2014), pp. 157–169. https://doi.org/10.1007/ 978-88-470-5217-8",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      273.33,
+      388.06,
+      309.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "fields": {},
+   "text": "Dorr, C. & Arntzenius, F. (2017). Self-Locating Priors and Cosmological Measures. In: The Philosophy of Cosmology. K. Chamcham, J. Silk, J. D. Barrow, and S. Saunders (eds.) Cambridge: Cambridge University Press, pp. 396–428. https://doi.org/10.1017/9781316535783",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.55,
+      311.19,
+      388.07,
+      337.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Elga",
+    "title": "Defeating Dr. Evil with Self-Locating Belief",
+    "year": "2004"
+   },
+   "text": "Elga, A. (2004). Defeating Dr. Evil with Self-Locating Belief. Philosophy and Phenomenological Research, LXIX(2), 383–396. https://doi.org/10.1111/j.1933-1592.2004.tb00400.x",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.55,
+      339.58,
+      388.06,
+      356.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "fields": {},
+   "text": "Isaacs, Y., Hawthorne, J., & Russell, J. S. (forthcoming). Multiple Universes and Self-Locating Evidence. Philosophical Review. PhilArchive. https://philarchive.org/rec/ISAMUA-2",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      358.51,
+      388.07,
+      375.27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Meacham",
+    "title": "Ur-Priors, Conditionalization, and Ur-Prior Conditionalization",
+    "year": "2016"
+   },
+   "text": "Meacham, C. J. G. (2016). Ur-Priors, Conditionalization, and Ur-Prior Conditionalization. Ergo, 3(17), 444–492. https://doi.org/10.3998/ergo.12405314.0003.017",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      377.44,
+      388.08,
+      394.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sebens",
+    "title": "Self-locating Uncertainty and the Origin of Probability in Everettian Quantum Mechanics",
+    "year": "2018"
+   },
+   "text": "Sebens, C. T., & Carroll, S. M. (2018). Self-locating Uncertainty and the Origin of Probability in Everettian Quantum Mechanics. British Journal for the Philosophy of Science, 69, 25–74. https://doi.org/10. 1093/bjps/axw004",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      396.37,
+      388.07,
+      422.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "fields": {},
+   "text": "Weatherson, B. (2005). Should we Respond to Evil with Indifference? Philosophy and Phenomenological Research LXX(3), 613–635. https://doi.org/10.1111/j.1933-1592.2005.tb00417.x",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      424.76,
+      388.07,
+      441.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wilson",
+    "title": "The Quantum Doomsday Argument",
+    "year": "2017"
+   },
+   "text": "Wilson, A. (2017). The Quantum Doomsday Argument. British Journal for the Philosophy of Science, 68, 597–615. https://doi.org/10.1093/bjps/axv035",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.54,
+      443.69,
+      388.07,
+      460.45
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "[Bradley (2007)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       118.88,
+       94.79,
+       138.79,
+       103.92
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       118.88,
+       94.79,
+       138.79,
+       103.92
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      77.14,
+      94.79,
+      142.11,
+      103.92
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "Elga (2004)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       276.63,
+       118.7,
+       296.55,
+       127.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       276.63,
+       118.7,
+       296.55,
+       127.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      252.56,
+      118.7,
+      299.86,
+      127.83
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "Elga (2004)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       134.54,
+       286.08,
+       154.45,
+       295.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       134.54,
+       286.08,
+       154.45,
+       295.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      110.52,
+      286.08,
+      157.77,
+      295.2
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(Elga, 2004, p. 387)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       354.31,
+       184.46,
+       374.23,
+       193.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       354.31,
+       184.46,
+       374.23,
+       193.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      326.45,
+      184.46,
+      376.71,
+      193.58
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      62.08,
+      196.41,
+      90.29,
+      205.54
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(Elga, 2004, p. 388)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       234.04,
+       254.99,
+       253.95,
+       264.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       234.04,
+       254.99,
+       253.95,
+       264.12
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      207.52,
+      254.99,
+      287.16,
+      264.12
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(Elga, 2004, p. 388)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       183.79,
+       374.55,
+       203.7,
+       383.67
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       183.79,
+       374.55,
+       203.7,
+       383.67
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      157.28,
+      374.55,
+      236.92,
+      383.67
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(Elga, 2004, pp. 388–389)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       296.3,
+       482.14,
+       316.21,
+       491.27
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       296.3,
+       482.14,
+       316.21,
+       491.27
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      269.84,
+      482.14,
+      374.21,
+      491.27
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "Elga (2004)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       233.18,
+       523.98,
+       253.09,
+       533.11
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       233.18,
+       523.98,
+       253.09,
+       533.11
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      208.78,
+      523.98,
+      256.41,
+      533.11
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "Weatherson (2005)",
+   "core": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       329.49,
+       523.98,
+       349.4,
+       533.11
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       329.49,
+       523.98,
+       349.4,
+       533.11
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      276.53,
+      523.98,
+      352.72,
+      533.11
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(Elga, 2004, pp. 390–391)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       153.33,
+       397.3,
+       173.25,
+       406.42
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       153.33,
+       397.3,
+       173.25,
+       406.42
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      126.84,
+      397.3,
+      231.34,
+      406.42
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "(Elga, 2004, p. 389)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       104.29,
+       296.83,
+       124.2,
+       305.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       104.29,
+       296.83,
+       124.2,
+       305.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      77.25,
+      296.83,
+      158.47,
+      305.96
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "Elga (2004)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       74.29,
+       333.89,
+       94.21,
+       343.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       74.29,
+       333.89,
+       94.21,
+       343.02
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      50.74,
+      333.89,
+      97.52,
+      343.02
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "[Bradley (2007)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       299.91,
+       478.75,
+       315.85,
+       486.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       299.91,
+       478.75,
+       315.85,
+       486.05
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      267.68,
+      478.75,
+      318.51,
+      486.05
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c14",
+   "text": "[Bradley (2011)",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       114.27,
+       488.21,
+       130.22,
+       495.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       114.27,
+       488.21,
+       130.22,
+       495.52
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      82.54,
+      488.21,
+      132.88,
+      495.52
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c15",
+   "text": "Weatherson (2005)",
+   "core": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       53.4,
+       497.68,
+       69.34,
+       504.98
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       53.4,
+       497.68,
+       69.34,
+       504.98
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      350.62,
+      488.21,
+      388.04,
+      495.52
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      50.74,
+      497.68,
+      72.0,
+      504.98
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c16",
+   "text": "Birch (2013)",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       98.06,
+       497.68,
+       114.01,
+       504.98
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       98.06,
+       497.68,
+       114.01,
+       504.98
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      75.84,
+      497.68,
+      116.67,
+      504.98
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c17",
+   "text": "(2003)",
+   "core": {
+    "text": "2003",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       222.49,
+       497.68,
+       238.43,
+       504.98
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2003",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       222.49,
+       497.68,
+       238.43,
+       504.98
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      219.84,
+      497.68,
+      241.09,
+      504.98
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c18",
+   "text": "Wilson (2017)",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       120.02,
+       516.61,
+       135.96,
+       523.91
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       120.02,
+       516.61,
+       135.96,
+       523.91
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      93.39,
+      516.61,
+      138.62,
+      523.91
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c19",
+   "text": "Sebens and Carroll (2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       283.13,
+       526.08,
+       299.08,
+       533.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       283.13,
+       526.08,
+       299.08,
+       533.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      220.47,
+      526.08,
+      301.73,
+      533.38
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c20",
+   "text": "Carroll and Sebens (2015, p. 4)",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       277.09,
+       554.46,
+       293.04,
+       561.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       277.09,
+       554.46,
+       293.04,
+       561.76
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      211.78,
+      554.46,
+      311.62,
+      561.76
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c21",
+   "text": "Meacham (2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       311.38,
+       560.45,
+       327.33,
+       567.75
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       311.38,
+       560.45,
+       327.33,
+       567.75
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      275.55,
+      560.45,
+      329.98,
+      567.75
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c22",
+   "text": "Dorr and Arntzenius (2017)",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       68.53,
+       569.91,
+       84.47,
+       577.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       68.53,
+       569.91,
+       84.47,
+       577.21
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      333.7,
+      560.45,
+      388.06,
+      567.75
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      50.74,
+      569.91,
+      87.13,
+      577.21
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c23",
+   "text": "Weatherson (2005)",
+   "core": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       130.8,
+       522.68,
+       146.74,
+       529.99
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       130.8,
+       522.68,
+       146.74,
+       529.99
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      88.87,
+      522.68,
+      149.4,
+      529.99
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 0,
+   "y": 377.24,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      60.14,
+      377.24,
+      121.85,
+      387.49
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Reanalysis of Elga’s Thought Experiments",
+   "level": 1,
+   "page": 2,
+   "y": 176.33,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      60.14,
+      176.33,
+      262.72,
+      186.66
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "A Bayesian Approach",
+   "level": 1,
+   "page": 5,
+   "y": 164.37,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      60.14,
+      164.37,
+      163.59,
+      174.71
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusion",
+   "level": 1,
+   "page": 7,
+   "y": 309.03,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      60.14,
+      309.03,
+      114.27,
+      319.28
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Appendix A: Generalizing Elga’s Footnote 8",
+   "level": 2,
+   "page": 8,
+   "y": 507.51,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      50.74,
+      507.51,
+      261.75,
+      517.75
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 11,
+   "y": 173.84,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      50.74,
+      173.84,
+      104.42,
+      184.09
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}
