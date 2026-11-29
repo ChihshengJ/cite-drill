@@ -1,0 +1,9485 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11664323",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "9c66670fe5b636bddbb77079945e0eebafad2cf0657f4f7bc96e7c13a7d0d968",
+   "pdf": "a65a31d2faff078e5b6f23b96fc553d8284fcfa5ee8436f244629118b755e7b6"
+  }
+ },
+ "metadata": {
+  "title": "Cameras or Camus? Comparing Snow Track Surveys and Camera Traps to Estimate Densities of Unmarked Wildlife Populations",
+  "authors": [
+   "Scott J. Waller",
+   "Mark Hebblewhite",
+   "Jedediah F. Brodie",
+   "Svetlana V. Soutyrina",
+   "Dale G. Miquelle"
+  ],
+  "doi": "10.1002/ece3.70747",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Ecology and Evolution"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "multiblock"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.06,
+      645.41,
+      549.95,
+      731.77
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      44.87,
+      30.9,
+      551.11,
+      733.46
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      45.17,
+      30.9,
+      550.52,
+      733.84
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "ece370747-bib-0001",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ahlswede",
+    "year": "2019",
+    "title": "Using the Formozov–Malyshev–Pereleshin Formula to Convert Mammal Spoor Counts Into Density Estimates for Long‐Term Community‐Level Monitoring"
+   },
+   "text": "Ahlswede, S., E. C. Fabiano, D. Keeping, and K. Birkhofer. 2019. “Using the Formozov–Malyshev–Pereleshin Formula to Convert Mammal Spoor Counts Into Density Estimates for Long-Term Community-Level Monitoring.” African Journal of Ecology 57: 177–189.",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.15,
+      645.41,
+      549.93,
+      686.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "ece370747-bib-0002",
+   "block": "b1",
+   "fields": {
+    "first_author": "Brodie",
+    "year": "2015",
+    "title": "Correlation and Persistence of Hunting and Logging Impacts on Tropical Rainforest Mammals"
+   },
+   "text": "Brodie, J. F., A. J. Giordano, E. F. Zipkin, H. Bernard, J. Mohd-Azlan, and L. Ambu. 2015. “Correlation and Persistence of Hunting and Logging Impacts on Tropical Rainforest Mammals.” Conservation Biology 29: 110–121.",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.06,
+      690.41,
+      549.95,
+      731.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "ece370747-bib-0080",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bromley",
+    "year": "1983",
+    "title": "Ungulates of the Southern Far East USSR"
+   },
+   "text": "Bromley, G. F., and S. P. Kucherenko. 1983. Ungulates of the Southern Far East USSR. Moscow, Russia: Nauka Press.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.26,
+      30.9,
+      289.15,
+      52.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "ece370747-bib-0003",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cappelle",
+    "year": "2021",
+    "title": "Estimating Animal Abundance and Effort–Precision Relationship With Camera Trap Distance Sampling"
+   },
+   "text": "Cappelle, N., E. J. Howe, C. Boesch, and H. S. Kühl. 2021. “Estimating Animal Abundance and Effort–Precision Relationship With Camera Trap Distance Sampling.” Ecosphere 12: e03299.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.35,
+      56.2,
+      289.14,
+      87.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "ece370747-bib-0004",
+   "block": "b1",
+   "fields": {
+    "first_author": "Carpio",
+    "year": "2021",
+    "title": "Wild Ungulate Overabundance in Europe: Contexts, Causes, Monitoring, and Management Recommendations"
+   },
+   "text": "Carpio, A. J., M. Apollonio, and P. Acevedo. 2021. “Wild Ungulate Overabundance in Europe: Contexts, Causes, Monitoring, and Management Recommendations.” Mammal Review 51: 95–108.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.35,
+      91.5,
+      289.16,
+      122.86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "ece370747-bib-0005",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chauvenet",
+    "year": "2017",
+    "title": "Quantifying the Bias in Density Estimated From Distance Sampling and Camera Trapping of Unmarked Individuals"
+   },
+   "text": "Chauvenet, A. L. M., R. M. A. Gill, G. C. Smith, A. I. Ward, and G. Massei. 2017. “Quantifying the Bias in Density Estimated From Distance Sampling and Camera Trapping of Unmarked Individuals.” Ecological Modelling 350: 79–86.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.26,
+      126.8,
+      289.17,
+      168.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "ece370747-bib-0006",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cusack",
+    "year": "2015",
+    "title": "Applying a Random Encounter Model to Estimate Lion Density From Camera Traps in Serengeti National Park, Tanzania"
+   },
+   "text": "Cusack, J. J., A. Swanson, T. Coulson, et al. 2015. “Applying a Random Encounter Model to Estimate Lion Density From Camera Traps in Serengeti National Park, Tanzania.” Journal of Wildlife Management 79: 1014–1021.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.35,
+      172.1,
+      289.15,
+      213.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "ece370747-bib-0007",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dou",
+    "year": "2019",
+    "title": "Prey Selection of Amur Tigers in Relation to the Spatiotemporal Overlap With Prey Across the Sino–Russian Border"
+   },
+   "text": "Dou, H., H. Yang, J. L. D. Smith, L. Feng, T. Wang, and J. Ge. 2019. “Prey Selection of Amur Tigers in Relation to the Spatiotemporal Overlap With Prey Across the Sino–Russian Border.” Wildlife Biology 2019: 1–11.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.28,
+      217.41,
+      289.26,
+      248.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "ece370747-bib-0008",
+   "block": "b1",
+   "fields": {
+    "first_author": "Efford",
+    "year": "2009",
+    "title": "Modeling Demographic Processes in Marked Populations"
+   },
+   "text": "Efford, M. G., D. L. Borchers, and A. E. Byrom. 2009. “Density Estimation by Spatially Explicit Capture-Recapture: Likelihood-Based Methods.” In Modeling Demographic Processes in Marked Populations, 255–269. Berlin, Germany: Springer Science & Business Media.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.35,
+      252.71,
+      289.22,
+      294.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "ece370747-bib-0009",
+   "block": "b1",
+   "fields": {
+    "first_author": "Efron",
+    "year": "1993",
+    "title": "An Introduction to the Bootstrap"
+   },
+   "text": "Efron, B., and R. J. Tibshirani. 1993. An Introduction to the Bootstrap. New York: Chapman & Hall.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.35,
+      298.02,
+      289.13,
+      319.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "ece370747-bib-0010",
+   "block": "b1",
+   "fields": {
+    "first_author": "Formozov",
+    "year": "1932",
+    "title": "Formula for Quantitative Censusing of Mammals by Tracks"
+   },
+   "text": "Formozov, A. N. 1932. “Formula for Quantitative Censusing of Mammals by Tracks.” Russian Journal of Zoology 11: 66–69.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.35,
+      323.32,
+      289.73,
+      344.68
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "ece370747-bib-0011",
+   "block": "b1",
+   "fields": {
+    "first_author": "Garshelis",
+    "year": "2020",
+    "title": "Population Reduction by Hunting Helps Control Human‐Wildlife Conflicts for a Species That Is a Conservation Success Story"
+   },
+   "text": "Garshelis, D. L., K. V. Noyce, and V. St-Louis. 2020. “Population Reduction by Hunting Helps Control Human-Wildlife Conflicts for a Species That Is a Conservation Success Story.” PLoS One 15: e0237274.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.35,
+      348.62,
+      289.13,
+      379.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "ece370747-bib-0012",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gilbert",
+    "year": "2020",
+    "title": "Abundance estimation of unmarked animals based on camera‐trap data"
+   },
+   "text": "Gilbert, N. A., J. D. J. Clare, J. L. Stenglein, and B. Zuckerberg. 2020. Abundance estimation of unmarked animals based on camera-trap data. Hoboken, NJ: Blackwell Publishing Inc.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      44.87,
+      383.93,
+      289.14,
+      415.29
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "ece370747-bib-0014",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gray",
+    "year": "2023",
+    "title": "Restoring Asia's Roar: Opportunities for Tiger Recovery Across the Historic Range"
+   },
+   "text": "Gray, T. N. E., R. Rosenbaum, G. Jiang, et al. 2023. “Restoring Asia's Roar: Opportunities for Tiger Recovery Across the Historic Range.” Frontiers in Conservation Science 4: 1124340.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.27,
+      419.23,
+      289.15,
+      450.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "ece370747-bib-0015",
+   "block": "b1",
+   "fields": {
+    "first_author": "Harihar",
+    "year": "2014",
+    "title": "Identifying Realistic Recovery Targets and Conservation Actions for Tigers in a Human‐Dominated Landscape Using Spatially Explicit Densities of Wild Prey and Their Determinants"
+   },
+   "text": "Harihar, A., B. Pandav, and D. C. Macmillan. 2014. “Identifying Realistic Recovery Targets and Conservation Actions for Tigers in a Human\u0002Dominated Landscape Using Spatially Explicit Densities of Wild Prey and Their Determinants.” Diversity and Distributions 20: 567–578.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.36,
+      454.54,
+      289.14,
+      495.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "ece370747-bib-0016",
+   "block": "b1",
+   "fields": {
+    "first_author": "Haucke",
+    "year": "2021",
+    "title": "Overcoming the Distance Estimation Bottleneck in Estimating Animal Abundance with Camera Traps"
+   },
+   "text": "Haucke, T., H. S. Kühl, J. Hoyer, and V. Steinhage. 2021. “Overcoming the Distance Estimation Bottleneck in Estimating Animal Abundance with Camera Traps.” Ecological Informatics 68: 101536.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.23,
+      499.84,
+      289.14,
+      531.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "ece370747-bib-0017",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hayashi",
+    "year": "2022",
+    "title": "Density Estimation of Non‐independent Unmarked Animals From Camera Traps"
+   },
+   "text": "Hayashi, K., and H. Iijima. 2022. “Density Estimation of Non\u0002independent Unmarked Animals From Camera Traps.” Ecological Modelling 472: 110100.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.19,
+      535.14,
+      289.14,
+      566.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "ece370747-bib-0018",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hayward",
+    "year": "2012",
+    "title": "Prey Preferences of the Tiger P Anthera Tigris"
+   },
+   "text": "Hayward, M. W., W. Jedrzejewski, and B. Jedrzewska. 2012. “Prey Preferences of the Tiger P Anthera Tigris.” Journal of Zoology 286: 221–231.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.36,
+      570.45,
+      289.24,
+      601.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "ece370747-bib-0020",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hebblewhite",
+    "year": "2014",
+    "title": "Including Biotic Interactions With Ungulate Prey and Humans Improves Habitat Conservation Modeling for Endangered Amur Tigers in the Russian Far East"
+   },
+   "text": "Hebblewhite, M., D. G. Miquelle, H. Robinson, et al. 2014. “Including Biotic Interactions With Ungulate Prey and Humans Improves Habitat Conservation Modeling for Endangered Amur Tigers in the Russian Far East.” Biological Conservation 178: 50–64.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.36,
+      605.75,
+      289.16,
+      647.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "ece370747-bib-0021",
+   "block": "b1",
+   "fields": {
+    "first_author": "Helle",
+    "year": "2016",
+    "title": "Wildlife Monitoring in Finland: Online Information for Game Administration, Hunters, and the Wider Public"
+   },
+   "text": "Helle, P., K. Ikonen, and A. Kantola. 2016. “Wildlife Monitoring in Finland: Online Information for Game Administration, Hunters, and the Wider Public.” Canadian Journal of Forest Research 46: 1491–1496.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.36,
+      651.05,
+      289.17,
+      682.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "ece370747-bib-0022",
+   "block": "b1",
+   "fields": {
+    "first_author": "Heptner",
+    "year": "1988",
+    "title": "Mammals of the Soviet Union: Volume 1"
+   },
+   "text": "Heptner, V. G., A. A. Nasimovich, and A. G. Bannikov. 1988. Mammals of the Soviet Union: Volume 1. Washington, DC: Smithsonian Institution.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.36,
+      686.35,
+      289.14,
+      707.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "ece370747-bib-0082",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hofmeester",
+    "year": "2017",
+    "title": "A Simple Method for Estimating the Effective Detection Distance of Camera Traps"
+   },
+   "text": "Hofmeester, T. R., J. M. Rowcliffe, and P. A. Jansen. 2017. “A Simple Method for Estimating the Effective Detection Distance of Camera Traps.” Remote Sensing in Ecology and Conservation 3, no. 2: 81–89. https://doi.org/10.1002/rse2.25.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      45.36,
+      711.99,
+      289.17,
+      733.35
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      306.15,
+      30.95,
+      549.93,
+      52.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "ece370747-bib-0023",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hofmeester",
+    "year": "2019",
+    "title": "Framing Pictures: A Conceptual Framework to Identify and Correct for Biases in Detection Probability of Camera Traps Enabling Multi‐Species Comparison"
+   },
+   "text": "Hofmeester, T. R., J. P. G. M. Cromsigt, J. Odden, H. Andrén, J. Kindberg, and J. D. C. Linnell. 2019. Framing Pictures: A Conceptual Framework to Identify and Correct for Biases in Detection Probability of Camera Traps Enabling Multi-Species Comparison. Hoboken, NJ: John Wiley and Sons Ltd.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.05,
+      55.95,
+      551.11,
+      107.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "ece370747-bib-0024",
+   "block": "b1",
+   "fields": {
+    "first_author": "Howe",
+    "year": "2017",
+    "title": "Distance Sampling With Camera Traps"
+   },
+   "text": "Howe, E. J., S. T. Buckland, M. L. Després-Einspenner, and H. S. Kühl. 2017. “Distance Sampling With Camera Traps.” Methods in Ecology and Evolution 8: 1558–1565.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.05,
+      111.34,
+      549.94,
+      142.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "ece370747-bib-0025",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hutchinson",
+    "year": "2007",
+    "title": "Use, misuse and extensions of “ideal gas” models of animal encounter"
+   },
+   "text": "Hutchinson, J. M. C., and P. M. Waser. 2007. “Use, misuse and exten\u0002sions of “ideal gas” models of animal encounter.” Biological Reviews 82: 335–359.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.15,
+      146.72,
+      549.93,
+      178.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "ece370747-bib-0079",
+   "block": "b1",
+   "fields": {
+    "first_author": "Intergovernmental Panel on Climate Change (IPCC)",
+    "year": "2022",
+    "title": "Contribution of Working Group II to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change"
+   },
+   "text": "Intergovernmental Panel on Climate Change (IPCC). 2022. “Climate Change 2022: Impacts, Adaptation, and Vulnerability.” In Contribution of Working Group II to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change, edited by H.-O. Pörtner. Cambridge: Cambridge University Press.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.05,
+      182.1,
+      549.93,
+      233.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "ece370747-bib-0026",
+   "block": "b1",
+   "fields": {
+    "first_author": "Karanth",
+    "year": "1995",
+    "title": "Estimating Tiger Panthera tigris Populations From Camera‐Trap Data Using Capture‐Recapture Models"
+   },
+   "text": "Karanth, K. U. 1995. “Estimating Tiger Panthera tigris Populations From Camera-Trap Data Using Capture-Recapture Models.” Biological Conservation 71: 333–338.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      237.49,
+      549.93,
+      268.85
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "ece370747-bib-0027",
+   "block": "b1",
+   "fields": {
+    "first_author": "Karanth",
+    "year": "2002",
+    "title": "Monitoring Tigers and Their Prey: A Manual for Wildlife Researchers, Managers and Conservationists in Tropical Asia"
+   },
+   "text": "Karanth, K. U., and J. D. Nichols. 2002. Monitoring Tigers and Their Prey: A Manual for Wildlife Researchers, Managers and Conservationists in Tropical Asia. Bangalore, India: Centre for Wildlife Studies.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.07,
+      272.87,
+      550.18,
+      304.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "ece370747-bib-0028",
+   "block": "b1",
+   "fields": {
+    "first_author": "Karanth",
+    "year": "2020",
+    "title": "Tigers Against the Odds: Applying Macro‐Ecology to Species Recovery in India"
+   },
+   "text": "Karanth, K. U., N. S. Kumar, and K. K. Karanth. 2020. “Tigers Against the Odds: Applying Macro-Ecology to Species Recovery in India.” Biological Conservation 252: 108846.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.04,
+      308.26,
+      549.92,
+      339.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "ece370747-bib-0029",
+   "block": "b1",
+   "fields": {
+    "first_author": "Karanth",
+    "year": "1992",
+    "title": "Population Structure, Density and Biomass of Large Herbivores in the Tropical Forests of Nagarahole, India"
+   },
+   "text": "Karanth, K. U., and M. E. Sunquist. 1992. “Population Structure, Density and Biomass of Large Herbivores in the Tropical Forests of Nagarahole, India.” Page Source: Journal of Tropical Ecology 8: 21–35.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      343.64,
+      550.47,
+      375.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "ece370747-bib-0030",
+   "block": "b1",
+   "fields": {
+    "first_author": "Karanth",
+    "year": "2017",
+    "title": "Methods for Monitoring Tiger and Prey Populations"
+   },
+   "text": "Karanth, U. K., J. D. Nichols, J. M. Goodrich, et al. 2017. “Role of Monitoring in Global Tiger Conservation.” In Methods for Monitoring Tiger and Prey Populations, edited by K. Karanth and J. Nichols, 1–13. Singapore: Springer.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      379.02,
+      550.48,
+      420.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "ece370747-bib-0031",
+   "block": "b1",
+   "fields": {
+    "first_author": "Keeping",
+    "year": "2018",
+    "title": "Can Trackers Count Free‐Ranging Wildlife as Effectively and Efficiently as Conventional Aerial Survey and Distance Sampling? Implications for Citizen Science in the Kalahari, Botswana"
+   },
+   "text": "Keeping, D., J. H. Burger, A. O. Keitsile, et al. 2018. “Can Trackers Count Free-Ranging Wildlife as Effectively and Efficiently as Conventional Aerial Survey and Distance Sampling? Implications for Citizen Science in the Kalahari, Botswana.” Biological Conservation 223: 156–169.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      424.41,
+      549.93,
+      465.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "ece370747-bib-0032",
+   "block": "b1",
+   "fields": {
+    "first_author": "Keeping",
+    "year": "2014",
+    "title": "Animal Density and Track Counts: Understanding the Nature of Observations Based on Animal Movements"
+   },
+   "text": "Keeping, D., and R. Pelletier. 2014. “Animal Density and Track Counts: Understanding the Nature of Observations Based on Animal Movements.” PLoS One 9: 1–11.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      469.79,
+      549.92,
+      501.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "ece370747-bib-0033",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kerley",
+    "year": "2015",
+    "title": "A Comparison of Food Habits and Prey Preference of Amur Tiger ( Panthera tigris altaica ) at Three Sites in the Russian Far East"
+   },
+   "text": "Kerley, L. L., A. S. Mukhacheva, D. S. Matyukhina, E. Salmanova, G. P. Salkina, and D. G. Miquelle. 2015. “A Comparison of Food Habits and Prey Preference of Amur Tiger (Panthera tigris altaica) at Three Sites in the Russian Far East.” Integrative Zoology 10: 354–364.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      505.18,
+      549.95,
+      546.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "ece370747-bib-0034",
+   "block": "b1",
+   "fields": {
+    "first_author": "Loonam",
+    "year": "2021",
+    "title": "Assessing the Robustness of Time‐To‐Event Abundance Assessing the Robustness of Time‐To‐Event Abundance Estimation"
+   },
+   "text": "Loonam, K. E., P. E. Lukacs, D. E. Ausband, M. S. Mitchell, and H. S. Robinson. 2021. “Assessing the Robustness of Time-To-Event Abundance Assessing the Robustness of Time-To-Event Abundance Estimation.” Ecological Applications 31: e02388.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      550.56,
+      549.94,
+      591.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "ece370747-bib-0035",
+   "block": "b1",
+   "fields": {
+    "first_author": "Loonam",
+    "year": "2021",
+    "title": "Estimating Abundance of an Unmarked, Low‐Density Species Using Cameras"
+   },
+   "text": "Loonam, K. E., D. E. Ausband, P. M. Lukacs, M. S. Mitchell, and H. S. Robinson. 2021. “Estimating Abundance of an Unmarked, Low-Density Species Using Cameras.” Journal of Wildlife Management 85: 87–96.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      595.94,
+      550.0,
+      627.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "ece370747-bib-0036",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lyet",
+    "year": "2023",
+    "title": "Estimating Animal Density Using the Space‐To‐Event Model and Bootstrap Resampling With Motion‐Triggered Camera‐Trap Data"
+   },
+   "text": "Lyet, A., S. Waller, T. Chambert, et al. 2023. “Estimating Animal Density Using the Space-To-Event Model and Bootstrap Resampling With Motion-Triggered Camera-Trap Data.” Remote Sensing in Ecology and Conservation 10: 141–155.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.07,
+      631.33,
+      549.94,
+      672.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "ece370747-bib-0037",
+   "block": "b1",
+   "fields": {
+    "first_author": "Miquelle",
+    "year": "2010",
+    "title": "“Amur Tiger: A Case Study of Living on the Edge.”"
+   },
+   "text": "Miquelle, D. G., J. M. Goodrich, E. N. Smirnov, et al. 2010. “Amur Tiger: A Case Study of Living on the Edge.”",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.15,
+      676.71,
+      549.96,
+      698.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "ece370747-bib-0038",
+   "block": "b1",
+   "fields": {
+    "first_author": "Miquelle",
+    "year": "2024",
+    "title": "Rehabilitating Tigers for Range Expansion: Lessons From the Russian Far East"
+   },
+   "text": "Miquelle, D. G., A. S. Mukhacheva, E. V. Bragina, et al. 2024. “Rehabilitating Tigers for Range Expansion: Lessons From the Russian Far East.” Journal of Wildlife Management: e22691.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.15,
+      702.1,
+      549.93,
+      733.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "ece370747-bib-0039",
+   "block": "b1",
+   "fields": {
+    "first_author": "Miquelle",
+    "year": "1996",
+    "title": "Food Habits of Amur Tigers in Sikhote‐Alin Zapovednik and the Russian Far East, and Implications for Conservation"
+   },
+   "text": "Miquelle, D. G., E. N. Smirnov, H. B. Quigley, M. G. Hornocker, I. G. Nikolaev, and E. N. Matyushkin. 1996. “Food Habits of Amur Tigers in Sikhote-Alin Zapovednik and the Russian Far East, and Implications for Conservation.” Journal of Wildlife Research 1: 138–147.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      30.9,
+      289.17,
+      72.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "ece370747-bib-0040",
+   "block": "b1",
+   "fields": {
+    "first_author": "Moeller",
+    "year": "2021",
+    "title": "spaceNtime: An R Package for Estimating Abundance of Unmarked Animals Using Camera‐Trap Photographs"
+   },
+   "text": "Moeller, A. K., and P. M. Lukacs. 2021. “spaceNtime: An R Package for Estimating Abundance of Unmarked Animals Using Camera-Trap Photographs.” Mammalian Biology 102: 581–590.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      75.98,
+      289.14,
+      107.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "ece370747-bib-0041",
+   "block": "b1",
+   "fields": {
+    "first_author": "Moeller",
+    "year": "2018",
+    "title": "Three Novel Methods to Estimate Abundance of Unmarked Animals Using Remote Cameras"
+   },
+   "text": "Moeller, A. K., P. M. Lukacs, and J. S. Horne. 2018. “Three Novel Methods to Estimate Abundance of Unmarked Animals Using Remote Cameras.” Ecosphere 9: e02331.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      111.07,
+      289.14,
+      142.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "ece370747-bib-0042",
+   "block": "b1",
+   "fields": {
+    "first_author": "Moeller",
+    "year": "2023",
+    "title": "Best Practices to Account for Capture Probability and Viewable Area In Camera‐Based Abundance Estimation"
+   },
+   "text": "Moeller, A. K., S. J. Waller, N. J. DeCesare, M. C. Chitwood, and P. M. Lukacs. 2023. “Best Practices to Account for Capture Probability and Viewable Area In Camera-Based Abundance Estimation.” Remote Sensing in Ecology and Conservation 9: 152–164.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.28,
+      146.16,
+      289.16,
+      187.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "ece370747-bib-0043",
+   "block": "b1",
+   "fields": {
+    "first_author": "Montalvo",
+    "year": "2023",
+    "title": "Effects of Camera Trap Placement on Photo Rates of Jaguars, Their Prey, and Competitors in Northwestern Costa Rica"
+   },
+   "text": "Montalvo, V. H., C. Sáenz-Bolaños, J. C. Cruz-Díaz, J. M. Kamilar, E. Carrillo, and T. K. Fuller. 2023. “Effects of Camera Trap Placement on Photo Rates of Jaguars, Their Prey, and Competitors in Northwestern Costa Rica.” Wildlife Society Bulletin 47: e1428.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      191.25,
+      289.14,
+      232.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "ece370747-bib-0044",
+   "block": "b1",
+   "fields": {
+    "first_author": "Morelle",
+    "year": "2020",
+    "title": "Disease‐Induced Mortality Outweighs Hunting in Causing Wild Boar Population Crash After African Swine Fever Outbreak. Frontiers in Veterinary"
+   },
+   "text": "Morelle, K., J. Bubnicki, M. Churski, J. Gryz, T. Podgórski, and D. P. J. Kuijper. 2020. “Disease-Induced Mortality Outweighs Hunting in Causing Wild Boar Population Crash After African Swine Fever Outbreak. Frontiers in Veterinary.” Science 7: 378.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      236.34,
+      289.15,
+      277.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "ece370747-bib-0045",
+   "block": "b1",
+   "fields": {
+    "first_author": "Morin",
+    "year": "2022",
+    "title": "Comparison of Methods for Estimating Density and Population Trends for Low‐Density Asian Bears"
+   },
+   "text": "Morin, D. J., J. Boulanger, R. Bischof, et al. 2022. “Comparison of Methods for Estimating Density and Population Trends for Low-Density Asian Bears.” Global Ecology and Conservation 35: 1–21.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      281.42,
+      289.71,
+      312.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "ece370747-bib-0046",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nakashima",
+    "year": "2018",
+    "title": "Estimating Animal Density Without Individual Recognition Using Information Derivable Exclusively From Camera Traps"
+   },
+   "text": "Nakashima, Y., K. Fukasawa, and H. Samejima. 2018. “Estimating Animal Density Without Individual Recognition Using Information Derivable Exclusively From Camera Traps.” Journal of Applied Ecology 55: 735–744.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      316.51,
+      289.13,
+      347.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "ece370747-bib-0047",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nasi",
+    "year": "2011",
+    "title": "Empty forests, empty stomachs? Bushmeat and livelihoods in the Congo and Amazon Basins"
+   },
+   "text": "Nasi, R., A. Taber, and N. Van Vliet. 2011. “Empty forests, empty stom\u0002achs? Bushmeat and livelihoods in the Congo and Amazon Basins.” International Forestry Review 13, no. 3: 355–368.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.25,
+      351.6,
+      289.15,
+      382.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "ece370747-bib-0048",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nichols",
+    "year": "2006",
+    "title": "Monitoring for Conservation"
+   },
+   "text": "Nichols, J. D., and B. K. Williams. 2006. “Monitoring for Conservation.” Trends in Ecology & Evolution 21: 668–673.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      386.69,
+      289.1,
+      408.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "ece370747-bib-0049",
+   "block": "b1",
+   "fields": {
+    "first_author": "Niedballa",
+    "year": "2016",
+    "title": "camtrapR: An R Package for Efficient Camera Trap Data Management"
+   },
+   "text": "Niedballa, J., R. Sollmann, A. Courtiol, and A. Wilting. 2016. “cam\u0002trapR: An R Package for Efficient Camera Trap Data Management.” Methods in Ecology and Evolution 7: 1457–1462.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.17,
+      411.78,
+      289.14,
+      443.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "ece370747-bib-0050",
+   "block": "b1",
+   "fields": {
+    "first_author": "Palencia",
+    "year": "2022",
+    "title": "Random Encounter Model Is a Reliable Method for Estimating Population Density of Multiple Species Using Camera Traps"
+   },
+   "text": "Palencia, P., P. Barroso, J. Vicente, T. R. Hofmeester, J. Ferreres, and P. Acevedo. 2022. “Random Encounter Model Is a Reliable Method for Estimating Population Density of Multiple Species Using Camera Traps.” Remote Sensing in Ecology and Conservation 8: 670–682.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      446.86,
+      289.14,
+      488.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "ece370747-bib-0051",
+   "block": "b1",
+   "fields": {
+    "first_author": "Palencia",
+    "year": "2021",
+    "title": "Assessing the Camera Trap Methodologies Used to Estimate Density of Unmarked Populations"
+   },
+   "text": "Palencia, P., J. M. Rowcliffe, J. Vicente, and P. Acevedo. 2021. “Assessing the Camera Trap Methodologies Used to Estimate Density of Unmarked Populations.” Journal of Applied Ecology 58: 1583–1592.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      491.95,
+      289.13,
+      523.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "ece370747-bib-0052",
+   "block": "b1",
+   "fields": {
+    "first_author": "Palencia",
+    "year": "2019",
+    "title": "Estimating Day Range From Camera‐Trap Data: The animals' Behaviour as a Key Parameter"
+   },
+   "text": "Palencia, P., J. Vicente, P. Barroso, J. Barasona, R. C. Soriguer, and P. Acevedo. 2019. “Estimating Day Range From Camera-Trap Data: The an\u0002imals' Behaviour as a Key Parameter.” Journal of Zoology 309: 182–190.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      527.04,
+      289.12,
+      558.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "ece370747-bib-0053",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pascual‐Rico",
+    "year": "2021",
+    "title": "Usually Hated, Sometimes Loved: A Review of Wild ungulates' Contributions to People"
+   },
+   "text": "Pascual-Rico, R., Z. Morales-Reyes, N. Aguilera-Alcalá, et al. 2021. “Usually Hated, Sometimes Loved: A Review of Wild ungulates' Contributions to People.” Science of the Total Environment 801: 149652.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      562.13,
+      289.13,
+      593.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "ece370747-bib-0054",
+   "block": "b1",
+   "fields": {
+    "first_author": "Qi",
+    "year": "2021",
+    "title": "Integrated Assessments Call for Establishing a Sustainable Meta‐Population of Amur Tigers in Northeast Asia"
+   },
+   "text": "Qi, J., J. Gu, Y. Ning, et al. 2021. “Integrated Assessments Call for Establishing a Sustainable Meta-Population of Amur Tigers in Northeast Asia.” Biological Conservation 261: 109250.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      597.22,
+      289.13,
+      628.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "ece370747-bib-0081",
+   "block": "b1",
+   "fields": {
+    "first_author": "R Core Team",
+    "year": "2023",
+    "title": "R: A Language and Environemnt for Statistical Computing"
+   },
+   "text": "R Core Team. 2023. R: A Language and Environemnt for Statistical Computing. Vienna, Austria: R Foundation for Statistical Computing. https://www.R-project.org/.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.35,
+      632.3,
+      289.14,
+      663.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "ece370747-bib-0055",
+   "block": "b1",
+   "fields": {
+    "first_author": "Razenkova",
+    "year": "2023",
+    "title": "Abundance Patterns of Mammals Across Russia Explained by Remotely Sensed Vegetation Productivity and Snow Indices"
+   },
+   "text": "Razenkova, E., M. Dubinin, A. M. Pidgeon, et al. 2023. “Abundance Patterns of Mammals Across Russia Explained by Remotely Sensed Vegetation Productivity and Snow Indices.” Journal of Biogeography 50: 932–946.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.27,
+      667.39,
+      289.14,
+      708.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "ece370747-bib-0057",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ripple",
+    "year": "2015",
+    "title": "Collapse of the World's Largest Herbivores"
+   },
+   "text": "Ripple, W. J., T. M. Newsome, C. Wolf, et al. 2015. “Collapse of the World's Largest Herbivores.” Science Advances 1, no. 4: e1400103.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      45.27,
+      712.48,
+      289.15,
+      733.84
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "ece370747-bib-0058",
+   "block": "b1",
+   "fields": {
+    "first_author": "Robinson",
+    "year": "2004",
+    "title": "Having your wildlife and eating it too: An analysis of hunting sustainability across tropical ecosystems"
+   },
+   "text": "Robinson, J. G., and E. L. Bennett. 2004. “Having your wildlife and eat\u0002ing it too: An analysis of hunting sustainability across tropical ecosys\u0002tems.” Animal Conservation Forum 7: 397–408.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.12,
+      30.96,
+      549.9,
+      62.32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "ece370747-bib-0059",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rowcliffe",
+    "year": "2008",
+    "title": "Estimating Animal Density Using Camera Traps Without the Need for Individual Recognition"
+   },
+   "text": "Rowcliffe, J. M., J. Field, S. T. Turvey, and C. Carbone. 2008. “Estimating Animal Density Using Camera Traps Without the Need for Individual Recognition.” Journal of Applied Ecology 45: 1228–1236.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.12,
+      65.35,
+      549.93,
+      96.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "ece370747-bib-0060",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rowcliffe",
+    "year": "2014",
+    "title": "Quantifying Levels of Animal Activity Using Camera Trap Data"
+   },
+   "text": "Rowcliffe, J. M., R. Kays, B. Kranstauber, C. Carbone, and P. A. Jansen. 2014. “Quantifying Levels of Animal Activity Using Camera Trap Data.” Methods in Ecology and Evolution 5: 1170–1179.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.12,
+      99.74,
+      549.89,
+      131.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "ece370747-bib-0061",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rowcliffe",
+    "year": "2011",
+    "title": "Quantifying the Sensitivity of Camera Traps: An Adapted Distance Sampling Approach"
+   },
+   "text": "Rowcliffe, M. J., C. Carbone, P. A. Jansen, R. Kays, and B. Kranstauber. 2011. “Quantifying the Sensitivity of Camera Traps: An Adapted Distance Sampling Approach.” Methods in Ecology and Evolution 2: 464–476.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.12,
+      134.14,
+      549.9,
+      165.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "ece370747-bib-0062",
+   "block": "b1",
+   "fields": {
+    "first_author": "Royle",
+    "year": "2009",
+    "title": "A Hierarchical Model for Estimating Density In Camera‐Trap Studies"
+   },
+   "text": "Royle, J. A., J. D. Nichols, K. U. Karanth, and A. M. Gopalaswamy. 2009. “A Hierarchical Model for Estimating Density In Camera-Trap Studies.” Journal of Applied Ecology 46: 118–127.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      305.88,
+      168.53,
+      549.94,
+      199.89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r64",
+   "xml_id": "ece370747-bib-0063",
+   "block": "b1",
+   "fields": {
+    "first_author": "Saisamorn",
+    "year": "2024",
+    "title": "Recovery of Globally Threatened Ungulate Species in Huai Kha Khaeng Wildlife Sanctuary, Thailand"
+   },
+   "text": "Saisamorn, A., S. Duangchantrasiri, M. Sornsa, W. Suksavate, A. Pattanavibool, and P. Duengkae. 2024. “Recovery of Globally Threatened Ungulate Species in Huai Kha Khaeng Wildlife Sanctuary, Thailand.” Global Ecology and Conservation 53: e03012.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.12,
+      202.92,
+      550.0,
+      244.28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r65",
+   "xml_id": "ece370747-bib-0064",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sanderson",
+    "year": "2023",
+    "title": "Range‐Wide Trends in Tiger Conservation Landscapes, 2001–2020"
+   },
+   "text": "Sanderson, E. W., D. G. Miquelle, K. Fisher, et al. 2023. “Range-Wide Trends in Tiger Conservation Landscapes, 2001–2020.” Frontiers in Conservation Science 4: 1191280.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.12,
+      247.31,
+      549.9,
+      278.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r66",
+   "xml_id": "ece370747-bib-0065",
+   "block": "b1",
+   "fields": {
+    "first_author": "Schaller",
+    "year": "1967",
+    "title": "The Deer and the Tiger"
+   },
+   "text": "Schaller, G. B. 1967. The Deer and the Tiger. Chicago and London: University of Chicago Press.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.12,
+      281.7,
+      549.91,
+      303.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r67",
+   "xml_id": "ece370747-bib-0066",
+   "block": "b1",
+   "fields": {
+    "first_author": "Simcharoen",
+    "year": "2014",
+    "title": "Female Tiger Panthera tigris Home Range Size and Prey Abundance: Important Metrics for Management"
+   },
+   "text": "Simcharoen, A., T. Savini, G. A. Gale, et al. 2014. “Female Tiger Panthera tigris Home Range Size and Prey Abundance: Important Metrics for Management.” Oryx 48: 370–377.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.12,
+      306.1,
+      549.93,
+      337.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r68",
+   "xml_id": "ece370747-bib-0067",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stephens",
+    "year": "2006",
+    "title": "“Analysis of the Long‐Term Dynamics of Ungulates in Sikhote‐Alin Zapovednik, Russian Far East.”"
+   },
+   "text": "Stephens, P. A., O. Y. Zaumyslova, G. D. Hayward, and D. G. Miquelle. 2006. “Analysis of the Long-Term Dynamics of Ungulates in Sikhote\u0002Alin Zapovednik, Russian Far East.”",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.12,
+      340.49,
+      549.94,
+      371.85
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r69",
+   "xml_id": "ece370747-bib-0068",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stephens",
+    "year": "2006",
+    "title": "Estimating Population Density From Indirect Sign: Track Counts and the Formozov‐Malyshev‐Pereleshin Formula"
+   },
+   "text": "Stephens, P. A., O. Y. Zaumyslova, D. G. Miquelle, A. I. Myslenkov, and G. D. Hayward. 2006. “Estimating Population Density From Indirect Sign: Track Counts and the Formozov-Malyshev-Pereleshin Formula.” Animal Conservation 9: 339–348.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      305.64,
+      374.88,
+      549.91,
+      416.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r70",
+   "xml_id": "ece370747-bib-0069",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tanwar",
+    "year": "2021",
+    "title": "Camera Trap Placement for Evaluating Species Richness, Abundance, and Activity"
+   },
+   "text": "Tanwar, K. S., A. Sadhu, and Y. V. Jhala. 2021. “Camera Trap Placement for Evaluating Species Richness, Abundance, and Activity.” Scientific Reports 11: 1–11.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.07,
+      419.27,
+      549.92,
+      450.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r71",
+   "xml_id": "ece370747-bib-0070",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tiger Conservation Coalition",
+    "year": "2021",
+    "title": "“Securing a viable future for the tiger.”"
+   },
+   "text": "Tiger Conservation Coalition. 2021. “Securing a viable future for the tiger.”",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.13,
+      453.66,
+      549.93,
+      475.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r72",
+   "xml_id": "ece370747-bib-0071",
+   "block": "b1",
+   "fields": {
+    "first_author": "Upadhyay",
+    "year": "2019",
+    "title": "A Viable Tiger Population in Similipal Tiger Reserve, India? Calculating if the Ungulate Prey Base Is Limiting"
+   },
+   "text": "Upadhyay, H. S., S. Behera, S. K. Dutta, H. K. Sahu, and J. Sethy. 2019. “A Viable Tiger Population in Similipal Tiger Reserve, India? Calculating if the Ungulate Prey Base Is Limiting.” Wildlife Biology 1: 1–7.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.06,
+      478.06,
+      550.52,
+      509.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r73",
+   "xml_id": "ece370747-bib-0072",
+   "block": "b1",
+   "fields": {
+    "first_author": "Waller",
+    "year": "2024",
+    "title": "Resource‐Driven Changes in Wild Boar Movement and Their Consequences for the Spread of African Swine Fever in the Russian Far East"
+   },
+   "text": "Waller, S. J., K. Morelle, I. V. Seryodkin, et al. 2024. “Resource-Driven Changes in Wild Boar Movement and Their Consequences for the Spread of African Swine Fever in the Russian Far East.” Wildlife Biology: e01276.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.06,
+      512.45,
+      549.91,
+      543.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r74",
+   "xml_id": "ece370747-bib-0073",
+   "block": "b1",
+   "fields": {
+    "first_author": "Walston",
+    "year": "2010",
+    "title": "Bringing the Tiger Back From the Brink‐The 6 % Solution"
+   },
+   "text": "Walston, J., J. G. Robinson, E. L. Bennett, et al. 2010. “Bringing the Tiger Back From the Brink-The 6 % Solution.” PLoS Biology 8: e1000485.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.06,
+      546.84,
+      549.91,
+      568.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r75",
+   "xml_id": "ece370747-bib-0075",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wilkie",
+    "year": "2019",
+    "title": "Unsustainable vs. Sustainable Hunting for Food in Gabon: Modeling Short‐and Long‐Term Gains and Losses"
+   },
+   "text": "Wilkie, D. S., M. Wieland, and J. R. Poulsen. 2019. “Unsustainable vs. Sustainable Hunting for Food in Gabon: Modeling Short-and Long\u0002Term Gains and Losses.” Frontiers in Ecology and Evolution 7: 357.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.06,
+      571.23,
+      549.91,
+      602.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r76",
+   "xml_id": "ece370747-bib-0076",
+   "block": "b1",
+   "fields": {
+    "first_author": "Williams",
+    "year": "2002",
+    "title": "Analysis and Management of Wildlife Populations"
+   },
+   "text": "Williams, B. K., J. D. Nichols, and M. J. Conroy. 2002. Analysis and Management of Wildlife Populations. New York, NY: Academic Press.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      305.95,
+      605.62,
+      549.92,
+      626.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r77",
+   "xml_id": "ece370747-bib-0077",
+   "block": "b1",
+   "fields": {
+    "first_author": "WWF, Panthera, WCS, and UNDP",
+    "year": "2018",
+    "title": "“Jaguar 2030 Roadmap.”"
+   },
+   "text": "WWF, Panthera, WCS, and UNDP. 2018. “Jaguar 2030 Roadmap.”",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.06,
+      630.02,
+      532.03,
+      641.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r78",
+   "xml_id": "ece370747-bib-0078",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2013",
+    "title": "Does Prey Density Limit Amur Tiger Panthera tigris altaica Recovery in Northeastern China?"
+   },
+   "text": "Zhang, C., M. Zhang, and P. Stott. 2013. “Does Prey Density Limit Amur Tiger Panthera tigris altaica Recovery in Northeastern China?” Wildlife Biology 19: 452–461.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.03,
+      644.41,
+      549.94,
+      675.77
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(Nasi, Taber, and Van Vliet 2011",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       128.19,
+       392.51,
+       145.82,
+       405.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       128.19,
+       392.51,
+       145.82,
+       405.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      266.85,
+      381.01,
+      289.11,
+      393.79
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      45.35,
+      392.51,
+      145.82,
+      405.29
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "Pascual-Rico et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       224.73,
+       392.51,
+       242.66,
+       405.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       224.73,
+       392.51,
+       242.66,
+       405.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      150.75,
+      392.51,
+      242.66,
+      405.29
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(Garshelis, Noyce, and St-Louis 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       239.17,
+       427.02,
+       257.38,
+       439.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       239.17,
+       427.02,
+       257.38,
+       439.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      121.1,
+      427.02,
+      257.38,
+      439.8
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "Carpio, Apollonio, and Acevedo 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       139.86,
+       438.52,
+       157.79,
+       451.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       139.86,
+       438.52,
+       157.79,
+       451.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      261.23,
+      427.02,
+      289.13,
+      439.8
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      45.35,
+      438.52,
+      157.79,
+      451.3
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(Robinson and Bennett 2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       132.91,
+       461.52,
+       151.45,
+       474.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       132.91,
+       461.52,
+       151.45,
+       474.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      45.35,
+      461.52,
+      151.45,
+      474.3
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "Wilkie, Wieland, and Poulsen 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       266.78,
+       461.52,
+       284.4,
+       474.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       266.78,
+       461.52,
+       284.4,
+       474.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      154.94,
+      461.52,
+      284.4,
+      474.3
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(Nasi, Taber, and Van Vliet 2011",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       200.04,
+       496.03,
+       217.66,
+       508.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       200.04,
+       496.03,
+       217.66,
+       508.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      95.95,
+      496.03,
+      217.66,
+      508.81
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "Brodie et al. 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       269.36,
+       496.03,
+       287.08,
+       508.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       269.36,
+       496.03,
+       287.08,
+       508.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.79,
+      496.03,
+      287.08,
+      508.81
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "Ripple et al. 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       91.88,
+       507.53,
+       109.6,
+       520.31
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       91.88,
+       507.53,
+       109.6,
+       520.31
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      45.35,
+      507.53,
+      109.6,
+      520.31
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(Saisamorn et al. 2024)",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       172.34,
+       530.54,
+       190.66,
+       543.32
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       172.34,
+       530.54,
+       190.66,
+       543.32
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      106.73,
+      530.54,
+      193.26,
+      543.32
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "WWF et al. 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       110.15,
+       565.04,
+       127.74,
+       577.82
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       110.15,
+       565.04,
+       127.74,
+       577.82
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      64.67,
+      565.04,
+      127.74,
+      577.82
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "Tiger Conservation Coalition 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       243.19,
+       565.04,
+       261.11,
+       577.82
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       243.19,
+       565.04,
+       261.11,
+       577.82
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      131.84,
+      565.04,
+      261.11,
+      577.82
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(Walston et al. 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       208.25,
+       611.05,
+       225.67,
+       623.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       208.25,
+       611.05,
+       225.67,
+       623.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      153.1,
+      611.05,
+      225.67,
+      623.83
+     ]
+    }
+   ],
+   "targets": [
+    "r74"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "Gray et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       269.63,
+       611.05,
+       287.04,
+       623.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       269.63,
+       611.05,
+       287.04,
+       623.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      229.74,
+      611.05,
+      287.04,
+      623.83
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "Sanderson et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       108.14,
+       622.55,
+       125.55,
+       635.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       108.14,
+       622.55,
+       125.55,
+       635.33
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      45.33,
+      622.55,
+      125.55,
+      635.33
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "(Miquelle et al. 2024)",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       102.69,
+       645.56,
+       120.11,
+       658.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       102.69,
+       645.56,
+       120.11,
+       658.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      45.33,
+      645.56,
+      123.06,
+      658.34
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "Upadhyay et al. 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       123.77,
+       680.06,
+       141.19,
+       692.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       123.77,
+       680.06,
+       141.19,
+       692.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      64.64,
+      680.06,
+      141.19,
+      692.84
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "Qi et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       175.76,
+       680.06,
+       193.17,
+       692.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       175.76,
+       680.06,
+       193.17,
+       692.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      145.1,
+      680.06,
+      193.17,
+      692.84
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "Saisamorn et al. 2024",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       257.79,
+       680.06,
+       275.21,
+       692.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       257.79,
+       680.06,
+       275.21,
+       692.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      197.09,
+      680.06,
+      275.21,
+      692.84
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "Miquelle et al. 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       529.84,
+       335.06,
+       547.57,
+       347.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       529.84,
+       335.06,
+       547.57,
+       347.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      471.22,
+      335.06,
+      547.57,
+      347.84
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "Zhang, Zhang, and Stott 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       402.06,
+       346.57,
+       420.02,
+       359.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       402.06,
+       346.57,
+       420.02,
+       359.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.11,
+      346.57,
+      420.02,
+      359.35
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "Simcharoen et al. 2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       493.86,
+       346.57,
+       511.56,
+       359.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       493.86,
+       346.57,
+       511.56,
+       359.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      424.42,
+      346.57,
+      511.56,
+      359.35
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "(Schaller 1967",
+   "core": {
+    "text": "1967",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       476.09,
+       369.57,
+       493.82,
+       382.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1967",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       476.09,
+       369.57,
+       493.82,
+       382.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      438.38,
+      369.57,
+      493.82,
+      382.35
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "Karanth and Sunquist 1992",
+   "core": {
+    "text": "1992",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       343.87,
+       381.07,
+       361.86,
+       393.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1992",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       343.87,
+       381.07,
+       361.86,
+       393.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      499.55,
+      369.57,
+      549.91,
+      382.35
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      306.12,
+      381.07,
+      361.86,
+      393.85
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "(Hayward, Jedrzejewski, and Jedrzewska 2012)",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       353.67,
+       427.08,
+       371.72,
+       439.86
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       353.67,
+       427.08,
+       371.72,
+       439.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      436.39,
+      415.58,
+      549.88,
+      428.36
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      306.11,
+      427.08,
+      374.44,
+      439.86
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "(Karanth 1995",
+   "core": {
+    "text": "1995",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       460.54,
+       450.08,
+       478.36,
+       462.86
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1995",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       460.54,
+       450.08,
+       478.36,
+       462.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      421.88,
+      450.08,
+      478.36,
+      462.86
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "Efford, Borchers, and Byrom 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       350.83,
+       461.59,
+       369.5,
+       474.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       350.83,
+       461.59,
+       369.5,
+       474.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      483.59,
+      450.08,
+      549.89,
+      462.86
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      306.11,
+      461.59,
+      369.5,
+      474.37
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "Royle et al. 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       418.03,
+       461.59,
+       436.7,
+       474.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       418.03,
+       461.59,
+       436.7,
+       474.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      373.75,
+      461.59,
+      436.7,
+      474.37
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "(Karanth and Nichols 2002",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       445.29,
+       496.09,
+       463.86,
+       508.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       445.29,
+       496.09,
+       463.86,
+       508.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      360.22,
+      496.09,
+      463.86,
+      508.87
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "Harihar, Pandav, and Macmillan 2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       352.5,
+       507.59,
+       370.19,
+       520.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       352.5,
+       507.59,
+       370.19,
+       520.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      468.19,
+      496.09,
+      549.9,
+      508.87
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      306.12,
+      507.59,
+      370.19,
+      520.37
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "Karanth, Kumar, and Karanth 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       503.34,
+       507.59,
+       521.79,
+       520.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       503.34,
+       507.59,
+       521.79,
+       520.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      376.46,
+      507.59,
+      521.79,
+      520.37
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "(Formozov 1932",
+   "core": {
+    "text": "1932",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       351.48,
+       588.11,
+       369.4,
+       600.89
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1932",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       351.48,
+       588.11,
+       369.4,
+       600.89
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.11,
+      588.11,
+      369.4,
+      600.89
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "Stephens, Zaumyslova, Hayward et al. 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       528.02,
+       588.11,
+       546.93,
+       600.89
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       528.02,
+       588.11,
+       546.93,
+       600.89
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      374.4,
+      588.11,
+      546.93,
+      600.89
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "(Helle, Ikonen, and Kantola 2016",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       396.12,
+       611.11,
+       414.06,
+       623.89
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       396.12,
+       611.11,
+       414.06,
+       623.89
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      523.7,
+      599.61,
+      549.89,
+      612.39
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      306.1,
+      611.11,
+      414.06,
+      623.89
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "Razenkova et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       495.69,
+       611.11,
+       514.22,
+       623.89
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       495.69,
+       611.11,
+       514.22,
+       623.89
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      421.14,
+      611.11,
+      514.22,
+      623.89
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "Stephens, Zaumyslova, Hayward et al. 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       473.98,
+       657.12,
+       492.89,
+       669.9
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       473.98,
+       657.12,
+       492.89,
+       669.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.09,
+      657.12,
+      492.89,
+      669.9
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "(Keeping et al. 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       529.49,
+       680.12,
+       547.57,
+       692.9
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       529.49,
+       680.12,
+       547.57,
+       692.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      466.35,
+      680.12,
+      547.57,
+      692.9
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "Ahlswede et al. 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       371.58,
+       691.63,
+       389.68,
+       704.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       371.58,
+       691.63,
+       389.68,
+       704.41
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.09,
+      691.63,
+      389.68,
+      704.41
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "(Stephens, Zaumyslova, Hayward et al. 2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       367.14,
+       714.63,
+       386.05,
+       727.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       367.14,
+       714.63,
+       386.05,
+       727.41
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      456.78,
+      703.13,
+      549.89,
+      715.91
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      306.09,
+      714.63,
+      389.02,
+      727.41
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "(Stephens, Zaumyslova, Hayward et al. 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       105.24,
+       134.03,
+       124.16,
+       146.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       105.24,
+       134.03,
+       124.16,
+       146.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      195.78,
+      122.52,
+      289.13,
+      135.3
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      45.35,
+      134.03,
+      124.16,
+      146.81
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "IPCC 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       151.89,
+       134.03,
+       170.48,
+       146.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       151.89,
+       134.03,
+       170.48,
+       146.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      128.66,
+      134.03,
+      170.48,
+      146.81
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "Gilbert et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       137.92,
+       295.05,
+       156.37,
+       307.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       137.92,
+       295.05,
+       156.37,
+       307.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      86.8,
+      295.05,
+      156.37,
+      307.83
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "(Rowcliffe et al. 2008)",
+   "core": {
+    "text": "2008",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       68.93,
+       318.06,
+       87.6,
+       330.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2008",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       68.93,
+       318.06,
+       87.6,
+       330.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      249.24,
+      306.56,
+      289.15,
+      319.34
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      45.35,
+      318.06,
+      90.26,
+      330.84
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "(Nakashima, Fukasawa, and Samejima 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       233.21,
+       329.56,
+       251.05,
+       342.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       233.21,
+       329.56,
+       251.05,
+       342.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      77.01,
+      329.56,
+      253.71,
+      342.34
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "(Howe et al. 2017)",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       232.38,
+       341.06,
+       249.93,
+       353.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       232.38,
+       341.06,
+       249.93,
+       353.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      179.21,
+      341.06,
+      252.93,
+      353.84
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "(Moeller, Lukacs, and Horne 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       160.23,
+       364.07,
+       178.07,
+       376.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       160.23,
+       364.07,
+       178.07,
+       376.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      45.35,
+      364.07,
+      180.72,
+      376.85
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "Moeller et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       225.18,
+       375.57,
+       243.47,
+       388.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       225.18,
+       375.57,
+       243.47,
+       388.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      169.23,
+      375.57,
+      243.47,
+      388.35
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "(Cusack et al. 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       269.05,
+       387.07,
+       287.01,
+       399.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       269.05,
+       387.07,
+       287.01,
+       399.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      214.62,
+      387.07,
+      287.01,
+      399.85
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "Loonam, Ausband, et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       145.49,
+       398.57,
+       163.66,
+       411.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       145.49,
+       398.57,
+       163.66,
+       411.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      45.36,
+      398.57,
+      163.66,
+      411.35
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "(Morelle et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       67.3,
+       410.07,
+       85.75,
+       422.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       67.3,
+       410.07,
+       85.75,
+       422.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      256.6,
+      398.57,
+      289.13,
+      411.35
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      45.35,
+      410.07,
+      85.75,
+      422.85
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "Palencia et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       147.64,
+       410.07,
+       165.81,
+       422.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       147.64,
+       410.07,
+       165.81,
+       422.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      90.71,
+      410.07,
+      165.81,
+      422.85
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "Lyet et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       211.57,
+       410.07,
+       229.85,
+       422.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       211.57,
+       410.07,
+       229.85,
+       422.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      170.6,
+      410.07,
+      229.85,
+      422.85
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "(Cappelle et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       241.38,
+       479.09,
+       259.55,
+       491.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       241.38,
+       479.09,
+       259.55,
+       491.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      178.25,
+      479.09,
+      259.55,
+      491.87
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "Morin et al. 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       66.02,
+       490.59,
+       84.37,
+       503.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       66.02,
+       490.59,
+       84.37,
+       503.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      265.11,
+      479.09,
+      289.13,
+      491.87
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      45.35,
+      490.59,
+      84.37,
+      503.37
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "(Miquelle et al. 1996",
+   "core": {
+    "text": "1996",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       216.29,
+       559.6,
+       234.32,
+       572.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1996",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       216.29,
+       559.6,
+       234.32,
+       572.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      151.42,
+      559.6,
+      234.32,
+      572.38
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       240.47,
+       559.6,
+       258.19,
+       572.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       240.47,
+       559.6,
+       258.19,
+       572.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      240.47,
+      559.6,
+      258.19,
+      572.38
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "Kerley et al. 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       69.32,
+       571.1,
+       87.28,
+       583.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       69.32,
+       571.1,
+       87.28,
+       583.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      264.28,
+      559.6,
+      289.22,
+      572.38
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      45.35,
+      571.1,
+      87.28,
+      583.88
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "(Miquelle et al. 2010)",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       384.45,
+       146.17,
+       402.18,
+       158.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       384.45,
+       146.17,
+       402.18,
+       158.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      322.22,
+      146.17,
+      404.96,
+      158.95
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "(Heptner, Nasimovich, and Bannikov 1988",
+   "core": {
+    "text": "1988",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       346.44,
+       226.69,
+       364.4,
+       239.47
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1988",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       346.44,
+       226.69,
+       364.4,
+       239.47
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      446.18,
+      215.19,
+      549.93,
+      227.97
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      306.15,
+      226.69,
+      364.4,
+      239.47
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "Waller et al. 2024",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       419.52,
+       226.69,
+       438.07,
+       239.47
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       419.52,
+       226.69,
+       438.07,
+       239.47
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      369.27,
+      226.69,
+      438.07,
+      239.47
+     ]
+    }
+   ],
+   "targets": [
+    "r73"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "(Dou et al. 2019)",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       374.29,
+       433.67,
+       391.82,
+       446.45
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       374.29,
+       433.67,
+       391.82,
+       446.45
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      330.35,
+      433.67,
+      394.38,
+      446.45
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "(Hofmeester et al. 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       434.16,
+       652.21,
+       451.69,
+       664.99
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       434.16,
+       652.21,
+       451.69,
+       664.99
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      363.03,
+      652.21,
+      451.69,
+      664.99
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "Moeller et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       509.82,
+       652.21,
+       527.78,
+       664.99
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       509.82,
+       652.21,
+       527.78,
+       664.99
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      456.54,
+      652.21,
+      527.78,
+      664.99
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "Rowcliffe et al. (2011)",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       442.26,
+       686.72,
+       459.8,
+       699.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       442.26,
+       686.72,
+       459.8,
+       699.5
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      381.04,
+      686.72,
+      462.26,
+      699.5
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "Haucke et al. (2021)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       206.31,
+       445.32,
+       224.16,
+       458.1
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       206.31,
+       445.32,
+       224.16,
+       458.1
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      147.41,
+      445.32,
+      226.61,
+      458.1
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "Rowcliffe et al. (2011)",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       175.87,
+       479.83,
+       193.42,
+       492.61
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       175.87,
+       479.83,
+       193.42,
+       492.61
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      111.58,
+      479.83,
+      195.88,
+      492.61
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "Howe et al. (2017)",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       266.88,
+       479.83,
+       284.11,
+       492.61
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       266.88,
+       479.83,
+       284.11,
+       492.61
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      216.35,
+      479.83,
+      287.0,
+      492.61
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "(Moeller et al. 2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       102.98,
+       525.84,
+       120.94,
+       538.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       102.98,
+       525.84,
+       120.94,
+       538.62
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      45.35,
+      525.84,
+      123.47,
+      538.62
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "(Stephens, Zaumyslova, Miquelle et al. 2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       456.21,
+       492.49,
+       474.89,
+       505.27
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       456.21,
+       492.49,
+       474.89,
+       505.27
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      306.14,
+      492.49,
+      477.77,
+      505.27
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "(Stephens, Zaumyslova, Miquelle et al. 2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       456.33,
+       596.0,
+       474.6,
+       608.78
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       456.33,
+       596.0,
+       474.6,
+       608.78
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      306.15,
+      596.0,
+      477.35,
+      608.78
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "(Hebblewhite et al. 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       518.61,
+       711.02,
+       535.9,
+       723.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       518.61,
+       711.02,
+       535.9,
+       723.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      443.34,
+      711.02,
+      538.45,
+      723.8
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "(Keeping and Pelletier 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       154.95,
+       99.52,
+       172.24,
+       112.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       154.95,
+       99.52,
+       172.24,
+       112.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      70.63,
+      99.52,
+      174.78,
+      112.3
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "Stephens, Zaumyslova, Hayward et al. (2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       201.87,
+       122.52,
+       220.14,
+       135.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       201.87,
+       122.52,
+       220.14,
+       135.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      55.0,
+      122.52,
+      222.89,
+      135.3
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "(Efron and Tibshirani 1993)",
+   "core": {
+    "text": "1993",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       103.09,
+       157.03,
+       120.58,
+       169.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1993",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       103.09,
+       157.03,
+       120.58,
+       169.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      264.66,
+      145.53,
+      289.1,
+      158.31
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      45.36,
+      157.03,
+      123.08,
+      169.81
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "Stephens, Zaumyslova, Hayward et al. (2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       104.74,
+       203.01,
+       123.01,
+       215.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       104.74,
+       203.01,
+       123.01,
+       215.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      203.25,
+      191.51,
+      289.15,
+      204.29
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      45.35,
+      203.01,
+      125.76,
+      215.79
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "(Hutchinson and Waser 2007)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       89.92,
+       295.01,
+       108.52,
+       307.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       89.92,
+       295.01,
+       108.52,
+       307.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      240.58,
+      283.51,
+      289.12,
+      296.29
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      45.35,
+      295.01,
+      111.52,
+      307.79
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "(Stephens, Zaumyslova, Miquelle et al. 2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       256.79,
+       306.51,
+       275.46,
+       319.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       256.79,
+       306.51,
+       275.46,
+       319.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      101.48,
+      306.51,
+      278.35,
+      319.29
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "Rowcliffe et al. (2008)",
+   "core": {
+    "text": "2008",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       142.68,
+       329.51,
+       161.34,
+       342.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2008",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       142.68,
+       329.51,
+       161.34,
+       342.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      80.77,
+      329.51,
+      164.0,
+      342.29
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "(Moeller et al. 2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       213.43,
+       442.89,
+       231.71,
+       455.67
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       213.43,
+       442.89,
+       231.71,
+       455.67
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      156.67,
+      442.89,
+      234.35,
+      455.67
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "Hutchinson and Waser 2007",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       212.67,
+       488.89,
+       231.27,
+       501.67
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       212.67,
+       488.89,
+       231.27,
+       501.67
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      122.94,
+      488.89,
+      231.27,
+      501.67
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "(Rowcliffe et al. 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       107.16,
+       580.91,
+       124.86,
+       593.69
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       107.16,
+       580.91,
+       124.86,
+       593.69
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      45.34,
+      580.91,
+      127.54,
+      593.69
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "Moeller, Lukacs, and Horne (2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       224.18,
+       695.88,
+       242.02,
+       708.66
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       224.18,
+       695.88,
+       242.02,
+       708.66
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      109.53,
+      695.88,
+      244.67,
+      708.66
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "(Moeller, Lukacs, and Horne 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       425.17,
+       340.21,
+       443.01,
+       352.99
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       425.17,
+       340.21,
+       443.01,
+       352.99
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.15,
+      340.21,
+      445.66,
+      352.99
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "Lyet et al. (2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       400.84,
+       386.21,
+       419.13,
+       398.99
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       400.84,
+       386.21,
+       419.13,
+       398.99
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      356.32,
+      386.21,
+      421.77,
+      398.99
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "(Lyet et al. 2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       476.7,
+       489.73,
+       494.99,
+       502.51
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       476.7,
+       489.73,
+       494.99,
+       502.51
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      431.08,
+      489.73,
+      497.63,
+      502.51
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "Rowcliffe et al. (2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       329.28,
+       535.74,
+       346.97,
+       548.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       329.28,
+       535.74,
+       346.97,
+       548.52
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      513.09,
+      524.24,
+      549.9,
+      537.02
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      535.74,
+      349.65,
+      548.52
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "(Moeller, Lukacs, and Horne 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       418.2,
+       685.18,
+       436.04,
+       697.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       418.2,
+       685.18,
+       436.04,
+       697.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      685.18,
+      438.69,
+      697.96
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "Moeller, Lukacs, and Horne (2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       161.64,
+       191.53,
+       179.48,
+       204.31
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       161.64,
+       191.53,
+       179.48,
+       204.31
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      191.53,
+      182.14,
+      204.31
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "Loonam, Ausband, et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       140.47,
+       318.01,
+       158.64,
+       330.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       140.47,
+       318.01,
+       158.64,
+       330.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      318.01,
+      158.64,
+      330.79
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "Lyet et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       201.09,
+       318.01,
+       219.38,
+       330.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       201.09,
+       318.01,
+       219.38,
+       330.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      162.6,
+      318.01,
+      219.38,
+      330.79
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "(Palencia et al. 2021)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       158.97,
+       329.51,
+       177.14,
+       342.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       158.97,
+       329.51,
+       177.14,
+       342.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      102.39,
+      329.51,
+      179.71,
+      342.29
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "(Miquelle et al. 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       108.53,
+       421.53,
+       126.26,
+       434.31
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       108.53,
+       421.53,
+       126.26,
+       434.31
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      421.53,
+      126.26,
+      434.31
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "Zhang, Zhang, and Stott 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       231.52,
+       421.53,
+       249.48,
+       434.31
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       231.52,
+       421.53,
+       249.48,
+       434.31
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      131.79,
+      421.53,
+      249.48,
+      434.31
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c94",
+   "text": "(Bromley and Kucherenko 1983)",
+   "core": {
+    "text": "1983",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       164.76,
+       467.51,
+       182.58,
+       480.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1983",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       164.76,
+       467.51,
+       182.58,
+       480.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      62.93,
+      467.51,
+      185.22,
+      480.29
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c95",
+   "text": "Karanth and Sunquist 1992",
+   "core": {
+    "text": "1992",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       266.16,
+       502.02,
+       284.16,
+       514.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1992",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       266.16,
+       502.02,
+       284.16,
+       514.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      178.92,
+      502.02,
+      284.16,
+      514.8
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c96",
+   "text": "Core Team 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       103.21,
+       605.51,
+       121.25,
+       618.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       103.21,
+       605.51,
+       121.25,
+       618.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      57.41,
+      605.51,
+      121.25,
+      618.29
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c97",
+   "text": "(Niedballa et al. 2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       65.53,
+       663.02,
+       82.99,
+       675.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       65.53,
+       663.02,
+       82.99,
+       675.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      249.7,
+      651.52,
+      289.14,
+      664.3
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      663.02,
+      85.79,
+      675.8
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c98",
+   "text": "Lyet et al. (2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       356.69,
+       42.03,
+       374.73,
+       54.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       356.69,
+       42.03,
+       374.73,
+       54.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      316.76,
+      42.03,
+      377.29,
+      54.81
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c99",
+   "text": "(Rowcliffe et al. 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       403.12,
+       53.53,
+       420.58,
+       66.31
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       403.12,
+       53.53,
+       420.58,
+       66.31
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      339.54,
+      53.53,
+      423.17,
+      66.31
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c100",
+   "text": "(Moeller and Lukacs 2021)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       467.18,
+       65.03,
+       485.11,
+       77.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       467.18,
+       65.03,
+       485.11,
+       77.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      385.32,
+      65.03,
+      487.6,
+      77.81
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c101",
+   "text": "(Bromley and Kucherenko 1983)",
+   "core": {
+    "text": "1983",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       529.59,
+       354.91,
+       545.54,
+       366.27
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1983",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       529.59,
+       354.91,
+       545.54,
+       366.27
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      436.45,
+      354.91,
+      547.88,
+      366.27
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c102",
+   "text": "(Williams, Nichols, and Conroy 2002",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       529.61,
+       30.5,
+       547.78,
+       43.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       529.61,
+       30.5,
+       547.78,
+       43.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      393.49,
+      30.5,
+      547.78,
+      43.28
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c103",
+   "text": "Nichols and Williams 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       388.68,
+       42.01,
+       406.94,
+       54.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       388.68,
+       42.01,
+       406.94,
+       54.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      306.14,
+      42.01,
+      406.94,
+      54.79
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c104",
+   "text": "Karanth et al. 2017",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       464.59,
+       42.01,
+       481.74,
+       54.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       464.59,
+       42.01,
+       481.74,
+       54.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      410.99,
+      42.01,
+      481.74,
+      54.79
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c105",
+   "text": "Palencia et al. (2022)",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       329.55,
+       283.55,
+       348.31,
+       296.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       329.55,
+       283.55,
+       348.31,
+       296.33
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      516.64,
+      272.05,
+      549.92,
+      284.83
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      306.15,
+      283.55,
+      351.17,
+      296.33
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c106",
+   "text": "Tanwar, Sadhu, and Jhala 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       375.63,
+       329.56,
+       394.2,
+       342.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       375.63,
+       329.56,
+       394.2,
+       342.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      517.36,
+      318.05,
+      549.89,
+      330.83
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      306.15,
+      329.56,
+      394.2,
+      342.34
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c107",
+   "text": "Montalvo et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       459.53,
+       329.56,
+       478.22,
+       342.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       459.53,
+       329.56,
+       478.22,
+       342.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      398.6,
+      329.56,
+      478.22,
+      342.34
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c108",
+   "text": "Lyet et al. (2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       528.47,
+       329.56,
+       547.17,
+       342.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       528.47,
+       329.56,
+       547.17,
+       342.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      485.46,
+      329.56,
+      549.94,
+      342.34
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c109",
+   "text": "Chauvenet et al. (2017)",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       218.49,
+       560.35,
+       236.04,
+       573.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       218.49,
+       560.35,
+       236.04,
+       573.13
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      152.03,
+      560.35,
+      239.04,
+      573.13
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c110",
+   "text": "Hayashi and Iijima (2022)",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       89.92,
+       571.85,
+       108.28,
+       584.63
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       89.92,
+       571.85,
+       108.28,
+       584.63
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      257.28,
+      560.35,
+      289.14,
+      573.13
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      45.35,
+      571.85,
+      111.0,
+      584.63
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c111",
+   "text": "Palencia et al. (2022)",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       226.69,
+       663.87,
+       245.04,
+       676.65
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       226.69,
+       663.87,
+       245.04,
+       676.65
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      165.47,
+      663.87,
+      247.76,
+      676.65
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c112",
+   "text": "Cusack et al. (2015)",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       99.27,
+       686.87,
+       117.23,
+       699.65
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       99.27,
+       686.87,
+       117.23,
+       699.65
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      45.35,
+      686.87,
+      120.11,
+      699.65
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c113",
+   "text": "Lyet et al. (2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       87.08,
+       721.38,
+       105.36,
+       734.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       87.08,
+       721.38,
+       105.36,
+       734.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      45.35,
+      721.38,
+      108.0,
+      734.16
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c114",
+   "text": "(Stephens, Zaumyslova, Miquelle et al. 2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       485.8,
+       456.89,
+       504.47,
+       469.67
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       485.8,
+       456.89,
+       504.47,
+       469.67
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      325.11,
+      456.89,
+      507.35,
+      469.67
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c115",
+   "text": "(Stephens, Zaumyslova, Miquelle et al. 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       529.02,
+       491.39,
+       547.69,
+       504.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       529.02,
+       491.39,
+       547.69,
+       504.17
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      370.85,
+      491.39,
+      547.69,
+      504.17
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c116",
+   "text": "Keeping et al. 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       362.58,
+       502.89,
+       380.42,
+       515.67
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       362.58,
+       502.89,
+       380.42,
+       515.67
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.13,
+      502.89,
+      380.42,
+      515.67
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c117",
+   "text": "(Loonam, Lukacs, et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       529.57,
+       583.41,
+       547.74,
+       596.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       529.57,
+       583.41,
+       547.74,
+       596.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      430.74,
+      583.41,
+      547.74,
+      596.19
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c118",
+   "text": "Keeping and Pelletier 2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       395.54,
+       594.91,
+       413.24,
+       607.69
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       395.54,
+       594.91,
+       413.24,
+       607.69
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.11,
+      594.91,
+      413.24,
+      607.69
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c119",
+   "text": "Palencia et al. 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       479.78,
+       594.91,
+       498.13,
+       607.69
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       479.78,
+       594.91,
+       498.13,
+       607.69
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      419.28,
+      594.91,
+      498.13,
+      607.69
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c120",
+   "text": "(Stephens, Zaumyslova, Hayward et al. 2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       370.07,
+       640.92,
+       388.74,
+       653.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       370.07,
+       640.92,
+       388.74,
+       653.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      456.91,
+      629.42,
+      549.89,
+      642.2
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      306.1,
+      640.92,
+      391.62,
+      653.7
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c121",
+   "text": "(Waller et al. 2024)",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       490.76,
+       640.92,
+       509.32,
+       653.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       490.76,
+       640.92,
+       509.32,
+       653.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      434.04,
+      640.92,
+      512.0,
+      653.7
+     ]
+    }
+   ],
+   "targets": [
+    "r73"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c122",
+   "text": "Palencia et al. (2022)",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       331.59,
+       663.92,
+       349.94,
+       676.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       331.59,
+       663.92,
+       349.94,
+       676.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      517.54,
+      652.42,
+      549.88,
+      665.2
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      306.11,
+      663.92,
+      352.67,
+      676.7
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c123",
+   "text": "(Palencia et al. 2019)",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       379.7,
+       698.43,
+       397.56,
+       711.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       379.7,
+       698.43,
+       397.56,
+       711.21
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      321.42,
+      698.43,
+      400.22,
+      711.21
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c124",
+   "text": "(Moeller, Lukacs, and Horne 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       203.15,
+       42.01,
+       220.99,
+       54.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       203.15,
+       42.01,
+       220.99,
+       54.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      89.83,
+      42.01,
+      220.99,
+      54.79
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c125",
+   "text": "Lyet et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       265.98,
+       42.01,
+       284.27,
+       54.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       265.98,
+       42.01,
+       284.27,
+       54.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      225.64,
+      42.01,
+      284.27,
+      54.79
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c126",
+   "text": "Lyet et al. (2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       144.76,
+       145.53,
+       163.05,
+       158.31
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       144.76,
+       145.53,
+       163.05,
+       158.31
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      102.45,
+      145.53,
+      165.68,
+      158.31
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c127",
+   "text": "(Moeller, Lukacs, and Horne 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       237.08,
+       180.03,
+       254.92,
+       192.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       237.08,
+       180.03,
+       254.92,
+       192.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      123.32,
+      180.03,
+      254.92,
+      192.81
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c128",
+   "text": "Moeller et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       66.25,
+       191.53,
+       84.53,
+       204.31
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       66.25,
+       191.53,
+       84.53,
+       204.31
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      259.68,
+      180.03,
+      289.13,
+      192.81
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      45.35,
+      191.53,
+      84.53,
+      204.31
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c129",
+   "text": "Karanth and Sunquist (1992)",
+   "core": {
+    "text": "1992",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       85.03,
+       341.06,
+       103.02,
+       353.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1992",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       85.03,
+       341.06,
+       103.02,
+       353.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      238.45,
+      329.56,
+      289.12,
+      342.34
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      45.35,
+      341.06,
+      105.74,
+      353.84
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c130",
+   "text": "Miquelle et al. 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       193.76,
+       364.06,
+       211.48,
+       376.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       193.76,
+       364.06,
+       211.48,
+       376.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      136.95,
+      364.06,
+      211.48,
+      376.84
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c131",
+   "text": "Zhang, Zhang, and Stott 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       65.38,
+       375.57,
+       83.34,
+       388.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       65.38,
+       375.57,
+       83.34,
+       388.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      215.94,
+      364.06,
+      289.14,
+      376.84
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      45.35,
+      375.57,
+      83.34,
+      388.35
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c132",
+   "text": "Upadhyay et al. 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       149.43,
+       375.57,
+       167.29,
+       388.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       149.43,
+       375.57,
+       167.29,
+       388.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      87.52,
+      375.57,
+      167.29,
+      388.35
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c133",
+   "text": "(Keeping et al. 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       121.58,
+       663.12,
+       139.42,
+       675.9
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       121.58,
+       663.12,
+       139.42,
+       675.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      64.03,
+      663.12,
+      142.07,
+      675.9
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c134",
+   "text": "Lyet et al. (2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       496.96,
+       598.84,
+       513.31,
+       610.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       496.96,
+       598.84,
+       513.31,
+       610.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      459.28,
+      598.84,
+      515.7,
+      610.2
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "c135",
+   "text": "(Haucke et al. 2021)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       253.26,
+       347.46,
+       269.8,
+       358.82
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       253.26,
+       347.46,
+       269.8,
+       358.82
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      197.05,
+      347.46,
+      272.23,
+      358.82
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "c136",
+   "text": "Haucke et al. (2021)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       148.87,
+       437.46,
+       165.42,
+       448.82
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       148.87,
+       437.46,
+       165.42,
+       448.82
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      93.56,
+      437.46,
+      167.84,
+      448.82
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "c137",
+   "text": "Hofmeester et al. (2017)",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       481.16,
+       397.46,
+       496.88,
+       408.82
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       481.16,
+       397.46,
+       496.88,
+       408.82
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      412.75,
+      397.46,
+      499.59,
+      408.82
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "back"
+  },
+  {
+   "id": "c138",
+   "text": "Moeller et al. 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       533.58,
+       501.77,
+       549.94,
+       513.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       533.58,
+       501.77,
+       549.94,
+       513.13
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      485.79,
+      501.77,
+      549.94,
+      513.13
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "back"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 333.96,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      45.35,
+      333.96,
+      128.3,
+      348.77
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methods",
+   "level": 1,
+   "page": 2,
+   "y": 30.12,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      306.14,
+      30.12,
+      369.79,
+      44.93
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Study Area",
+   "level": 2,
+   "page": 2,
+   "y": 53.12,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      306.14,
+      53.12,
+      387.78,
+      67.93
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Camera Trap Study Design and Effective Detection Distance",
+   "level": 2,
+   "page": 2,
+   "y": 340.62,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      306.14,
+      340.62,
+      524.08,
+      366.93
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Formozov‐Malyushev‐Pereleshin Model",
+   "level": 2,
+   "page": 3,
+   "y": 573.77,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      45.35,
+      573.77,
+      261.26,
+      588.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Random Encounter Model",
+   "level": 2,
+   "page": 4,
+   "y": 259.46,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      75.58,
+      259.46,
+      199.64,
+      274.27
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Bootstrap Application of the Space‐To‐Event Model",
+   "level": 2,
+   "page": 4,
+   "y": 660.34,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      45.35,
+      660.34,
+      178.18,
+      686.65
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Time‐To‐Event Model",
+   "level": 2,
+   "page": 4,
+   "y": 580.62,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      336.17,
+      580.62,
+      437.31,
+      595.43
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Comparing Estimates of Prey Density and Biomass",
+   "level": 2,
+   "page": 5,
+   "y": 259.46,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      75.56,
+      259.46,
+      250.86,
+      274.27
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      270.96,
+      104.41,
+      285.77
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Data Processing and Analysis",
+   "level": 2,
+   "page": 5,
+   "y": 569.96,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      569.96,
+      212.52,
+      584.77
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 5,
+   "y": 109.96,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      328.66,
+      109.96,
+      363.15,
+      124.77
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Survey Effort",
+   "level": 2,
+   "page": 5,
+   "y": 132.96,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      336.37,
+      132.96,
+      398.14,
+      147.77
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Estimates of Prey Density and Biomass",
+   "level": 2,
+   "page": 5,
+   "y": 351.46,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      336.37,
+      351.46,
+      518.02,
+      366.27
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 6,
+   "y": 328.46,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      45.35,
+      328.46,
+      118.51,
+      343.27
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Author Contributions",
+   "level": 1,
+   "page": 9,
+   "y": 220.63,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      220.63,
+      387.74,
+      232.47
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "Conflicts of Interest",
+   "level": 1,
+   "page": 9,
+   "y": 502.77,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.15,
+      502.77,
+      381.05,
+      514.62
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "Supporting information",
+   "level": 1,
+   "page": 11,
+   "y": 697.41,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.13,
+      697.41,
+      396.07,
+      709.26
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "Acknowledgments",
+   "level": 1,
+   "page": 9,
+   "y": 381.7,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.15,
+      381.7,
+      376.41,
+      393.55
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data Availability Statement",
+   "level": 1,
+   "page": 9,
+   "y": 543.84,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.15,
+      543.84,
+      409.27,
+      555.69
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 9,
+   "y": 629.91,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.15,
+      629.91,
+      347.4,
+      641.76
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  },
+  {
+   "title": "Camera Model Specifications",
+   "level": 1,
+   "page": 12,
+   "y": 30.9,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      45.35,
+      30.9,
+      156.75,
+      57.74
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Method to Estimate Effective Detection Distance",
+   "level": 1,
+   "page": 12,
+   "y": 317.46,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      45.35,
+      317.46,
+      232.4,
+      344.31
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Map of Camera and Survey Locations in 2021–2022",
+   "level": 1,
+   "page": 13,
+   "y": 30.9,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      45.35,
+      30.9,
+      235.96,
+      57.74
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Density Estimates by Year, Species, and Model",
+   "level": 1,
+   "page": 13,
+   "y": 445.62,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      45.35,
+      445.62,
+      221.25,
+      472.47
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  }
+ ],
+ "crossrefs": []
+}

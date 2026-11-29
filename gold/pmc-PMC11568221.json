@@ -1,0 +1,7186 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11568221",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "partial",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 0.9412,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "f2dd86473248bb19ed868d3322f3802e682ddb9cbd429b0b2a27d1fa3a4607b5",
+   "pdf": "bfe2e1e1c51615bba4d49dfc3d81dc450538560b1e3988c5ee15ed60470cbc28"
+  }
+ },
+ "metadata": {
+  "title": "Mapping cellular stress and lipid dysregulation in Alzheimer-related progressive neurodegeneration using label-free Raman microscopy",
+  "authors": [
+   "Annika Haessler",
+   "Michael Candlish",
+   "Jasmin K. Hefendehl",
+   "Nathalie Jung",
+   "Maike Windbergs"
+  ],
+  "doi": "10.1038/s42003-024-07182-6",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Communications Biology"
+ },
+ "tags": {
+  "style": "superscript",
+  "link_annotations": true,
+  "groups": [
+   "layout"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      210.29,
+      561.33,
+      731.87
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      49.68,
+      561.32,
+      721.16
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      49.68,
+      294.92,
+      624.78
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "label": "1.",
+   "fields": {
+    "first_author": "Rahman",
+    "title": "Extracellular protein components of amyloid plaques and their roles in Alzheimer’s disease pathology",
+    "year": "2021"
+   },
+   "text": "1. Rahman, M. M. & Lendel, C. Extracellular protein components of amyloid plaques and their roles in Alzheimer’s disease pathology. Mol. Neurodegener. 16, 59 (2021).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      210.29,
+      561.29,
+      239.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "label": "2.",
+   "fields": {
+    "first_author": "Qiu",
+    "title": "Definition of the contribution of an Osteopontin-producing CD11c+ microglial subset to Alzheimer’s disease",
+    "year": "2023"
+   },
+   "text": "2. Qiu, Y. et al. Definition of the contribution of an Osteopontin\u0002producing CD11c+ microglial subset to Alzheimer’s disease. Proc. Natl. Acad. Sci. USA 120, e2218915120 (2023).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      242.43,
+      555.99,
+      271.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "label": "3.",
+   "fields": {
+    "first_author": "Li",
+    "title": "Endothelial leakiness elicited by amyloid protein aggregation",
+    "year": "2024"
+   },
+   "text": "3. Li, Y. et al. Endothelial leakiness elicited by amyloid protein aggregation. Nat. Commun. 15, 613 (2024).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      274.71,
+      528.63,
+      292.79
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "label": "4.",
+   "fields": {
+    "first_author": "Greene",
+    "title": "Novel molecular mechanisms in Alzheimer’s disease: the potential role of DEK in disease pathogenesis",
+    "year": "2022"
+   },
+   "text": "4. Greene, A. N., Solomon, M. B. & Privette Vinnedge, L. M. Novel molecular mechanisms in Alzheimer’s disease: the potential role of DEK in disease pathogenesis. Front. Aging Neurosci. 14, 1018180 (2022).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      296.01,
+      555.37,
+      335.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "label": "5.",
+   "fields": {
+    "first_author": "Calvo-Rodriguez",
+    "title": "Increased mitochondrial calcium levels associated with neuronal death in a mouse model of Alzheimer’s disease",
+    "year": "2020"
+   },
+   "text": "5. Calvo-Rodriguez, M. et al. Increased mitochondrial calcium levels associated with neuronal death in a mouse model of Alzheimer’s disease. Nat. Commun. 11, 2146 (2020).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      338.81,
+      551.63,
+      367.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "label": "6.",
+   "fields": {
+    "first_author": "Chen",
+    "title": "Amyloid beta: structure, biology and structure-based therapeutic development",
+    "year": "2017"
+   },
+   "text": "6. Chen, G. et al. Amyloid beta: structure, biology and structure-based therapeutic development. Acta Pharmacol. Sin. 38, 1205–1235 (2017).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      370.96,
+      561.32,
+      389.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "label": "7.",
+   "fields": {
+    "first_author": "Hampel",
+    "title": "The amyloid-β pathway in Alzheimer’s disease",
+    "year": "2021"
+   },
+   "text": "7. Hampel, H. et al. The amyloid-β pathway in Alzheimer’s disease. Mol. Psychiatry 26, 5481–5503 (2021).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      391.82,
+      561.29,
+      410.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "label": "8.",
+   "fields": {
+    "first_author": "Chew",
+    "title": "Involvement of lipids in Alzheimer’s disease pathology and potential therapies",
+    "year": "2020"
+   },
+   "text": "8. Chew, H., Solomon, V. A. & Fonteh, A. N. Involvement of lipids in Alzheimer’s disease pathology and potential therapies. Front. Physiol. 11, 598 (2020).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      413.82,
+      561.29,
+      442.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "label": "9.",
+   "fields": {
+    "first_author": "Butterfield",
+    "title": "Oxidative stress, dysfunctional glucose metabolism and Alzheimer disease",
+    "year": "2019"
+   },
+   "text": "9. Butterfield, D. A. & Halliwell, B. Oxidative stress, dysfunctional glucose metabolism and Alzheimer disease. Nat. Rev. Neurosci. 20, 148–160 (2019).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      445.91,
+      558.82,
+      474.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "label": "10.",
+   "fields": {
+    "first_author": "Misrani",
+    "title": "Mitochondrial dysfunction and oxidative stress in Alzheimer’s disease",
+    "year": "2021"
+   },
+   "text": "10. Misrani, A., Tabassum, S. & Yang, L. Mitochondrial dysfunction and oxidative stress in Alzheimer’s disease. Front. Aging Neurosci. 13, 617588 (2021).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      478.05,
+      558.61,
+      506.97
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "label": "11.",
+   "fields": {
+    "first_author": "Chen",
+    "title": "A possible mechanism for the enhanced toxicity of beta-amyloid protofibrils in Alzheimer’s disease",
+    "year": "2023"
+   },
+   "text": "11. Chen, Z.-L., Singh, P. K., Calvano, M., Norris, E. H. & Strickland, S. A possible mechanism for the enhanced toxicity of beta-amyloid protofibrils in Alzheimer’s disease. PNAS 120, e2309389120 (2023).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      510.2,
+      561.33,
+      539.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "label": "12.",
+   "fields": {
+    "first_author": "Wang",
+    "title": "Mitochondria dysfunction in the pathogenesis of Alzheimer’s disease: recent advances",
+    "year": "2020"
+   },
+   "text": "12. Wang, W., Zhao, F., Ma, X., Perry, G. & Zhu, X. Mitochondria dysfunction in the pathogenesis of Alzheimer’s disease: recent advances. Mol. Neurodegener. 15, 30 (2020).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      542.34,
+      541.45,
+      571.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "label": "13.",
+   "fields": {
+    "first_author": "Monzio Compagnoni",
+    "title": "The role of mitochondria in neurodegenerative diseases: the lesson from Alzheimer’s disease and Parkinson’s disease",
+    "year": "2020"
+   },
+   "text": "13. Monzio Compagnoni, G. et al. The role of mitochondria in neurodegenerative diseases: the lesson from Alzheimer’s disease and Parkinson’s disease. Mol. Neurobiol. 57, 2959–2980 (2020).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      574.43,
+      561.27,
+      603.34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "label": "14.",
+   "fields": {
+    "first_author": "Tamagno",
+    "title": "Oxidative stress and beta amyloid in Alzheimer’s Disease. Which comes first: the chicken or the egg?",
+    "year": "2021"
+   },
+   "text": "14. Tamagno, E., Guglielmotto, M., Vasciaveo, V. & Tabaton, M. Oxidative stress and beta amyloid in Alzheimer’s Disease. Which comes first: the chicken or the egg? Antioxidants 10, 1479 (2021).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      606.57,
+      561.31,
+      635.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "label": "15.",
+   "fields": {
+    "first_author": "Yin",
+    "title": "Lipid metabolism and Alzheimer’s disease: clinical evidence, mechanistic link and therapeutic promise",
+    "year": "2023"
+   },
+   "text": "15. Yin, F. Lipid metabolism and Alzheimer’s disease: clinical evidence, mechanistic link and therapeutic promise. FEBS J. 290, 1420–1453 (2023).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      638.82,
+      558.14,
+      667.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "label": "16.",
+   "fields": {
+    "first_author": "Kao",
+    "title": "Lipids and Alzheimer’s disease",
+    "year": "2020"
+   },
+   "text": "16. Kao, Y.-C., Ho, P.-C., Tu, Y.-K., Jou, I.-M. & Tsai, K.-J. Lipids and Alzheimer’s disease. Int. J. Mol. Sci. 21, 1505 (2020).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      670.86,
+      551.46,
+      689.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "label": "17.",
+   "fields": {
+    "first_author": "Di Paolo",
+    "title": "Linking lipids to Alzheimer’s disease: cholesterol and beyond",
+    "year": "2011"
+   },
+   "text": "17. Di Paolo, G. & Kim, T.-W. Linking lipids to Alzheimer’s disease: cholesterol and beyond. Nat. Rev. Neurosci. 12, 284–296 (2011).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      692.24,
+      547.75,
+      710.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "label": "18.",
+   "fields": {
+    "first_author": "Raulin",
+    "title": "ApoE in Alzheimer’s disease: pathophysiology and therapeutic strategies",
+    "year": "2022"
+   },
+   "text": "18. Raulin, A.-C. et al. ApoE in Alzheimer’s disease: pathophysiology and therapeutic strategies. Mol. Neurodegener. 17, 72 (2022).",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      713.67,
+      561.27,
+      731.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "label": "19.",
+   "fields": {
+    "first_author": "Suzuki",
+    "title": "Recent advances in fluorescent labeling techniques for fluorescence microscopy",
+    "year": "2007"
+   },
+   "text": "19. Suzuki, T., Matsuzaki, T., Hagiwara, H., Aoki, T. & Takata, K. Recent advances in fluorescent labeling techniques for fluorescence microscopy. Acta Histochem. Cytochem. 40, 131–137 (2007).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.69,
+      49.68,
+      292.85,
+      78.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "label": "20.",
+   "fields": {
+    "first_author": "Jensen",
+    "title": "Types of imaging, Part 2: an overview of fluorescence microscopy",
+    "year": "2012"
+   },
+   "text": "20. Jensen, E. C. Types of imaging, Part 2: an overview of fluorescence microscopy. Anat. Rec. 295, 1621–1627 (2012).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      81.82,
+      291.77,
+      99.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "label": "21.",
+   "fields": {
+    "first_author": "Hong",
+    "title": "Global changes of phospholipids identified by MALDI imaging mass spectrometry in a mouse model of Alzheimer’s disease",
+    "year": "2016"
+   },
+   "text": "21. Hong, J. H. et al. Global changes of phospholipids identified by MALDI imaging mass spectrometry in a mouse model of Alzheimer’s disease. J. Lipid Res. 57, 36–45 (2016).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      103.2,
+      294.86,
+      132.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "label": "22.",
+   "fields": {
+    "first_author": "Kakuda",
+    "title": "Distinct deposition of amyloid-β species in brains with Alzheimer’s disease pathology visualized with MALDI imaging mass spectrometry",
+    "year": "2017"
+   },
+   "text": "22. Kakuda, N. et al. Distinct deposition of amyloid-β species in brains with Alzheimer’s disease pathology visualized with MALDI imaging mass spectrometry. Acta Neuropathol. Commun. 5, 73 (2017).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      134.77,
+      288.73,
+      164.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "label": "23.",
+   "fields": {
+    "first_author": "Tuck",
+    "title": "MALDI-MSI towards multimodal imaging: challenges and perspectives",
+    "year": "2022"
+   },
+   "text": "23. Tuck, M., Grélard, F., Blanc, L. & Desbenoit, N. MALDI-MSI towards multimodal imaging: challenges and perspectives. Front. Chem. 10, 904688 (2022).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      167.49,
+      292.81,
+      196.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "label": "24.",
+   "fields": {
+    "first_author": "Jung",
+    "title": "Non-invasive analysis of pancreas organoids in synthetic hydrogels defines material-cell interactions and luminal composition",
+    "year": "2021"
+   },
+   "text": "24. Jung, N., Moreth, T., Stelzer, E. H. K., Pampaloni, F. & Windbergs, M. Non-invasive analysis of pancreas organoids in synthetic hydrogels defines material-cell interactions and luminal composition. Biomater. Sci. 9, 5415–5426 (2021).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      199.63,
+      294.87,
+      239.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "label": "25.",
+   "fields": {
+    "first_author": "Devitt",
+    "title": "Raman spectroscopy: an emerging tool in neurodegenerative disease research and diagnosis",
+    "year": "2018"
+   },
+   "text": "25. Devitt, G., Howard, K., Mudher, A. & Mahajan, S. Raman spectroscopy: an emerging tool in neurodegenerative disease research and diagnosis. ACS Chem. Neurosci. 9, 404–420 (2018).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      242.44,
+      285.37,
+      271.36
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "label": "26.",
+   "fields": {
+    "first_author": "Ranasinghe",
+    "title": "Raman spectroscopy on brain disorders: transition from fundamental research to clinical applications",
+    "year": "2022"
+   },
+   "text": "26. Ranasinghe, J. C., Wang, Z. & Huang, S. Raman spectroscopy on brain disorders: transition from fundamental research to clinical applications. Biosensors 13, 27 (2022).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      274.58,
+      285.51,
+      303.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "label": "27.",
+   "fields": {
+    "first_author": "Rzhevskii",
+    "title": "Basic aspects of experimental design in Raman microscopy",
+    "year": "2016"
+   },
+   "text": "27. Rzhevskii, A. Basic aspects of experimental design in Raman microscopy. Spectroscopy 31, 40–45 (2016).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      306.8,
+      269.21,
+      324.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "label": "28.",
+   "fields": {
+    "first_author": "Paraskevaidi",
+    "title": "Vibrational spectroscopy: a promising approach to discriminate neurodegenerative disorders",
+    "year": "2018"
+   },
+   "text": "28. Paraskevaidi, M., Martin-Hirsch, P. L. & Martin, F. L. Vibrational spectroscopy: a promising approach to discriminate neurodegenerative disorders. Mol. Neurodegener. 13, 20 (2018).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      328.24,
+      280.32,
+      357.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "label": "29.",
+   "fields": {
+    "first_author": "Oh",
+    "title": "Protein and lipid mass concentration measurement in tissues by stimulated Raman scattering microscopy",
+    "year": "2022"
+   },
+   "text": "29. Oh, S. et al. Protein and lipid mass concentration measurement in tissues by stimulated Raman scattering microscopy.Proc. Natl. Acad. Sci. USA 119, e2117938119 (2022).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      360.25,
+      294.85,
+      389.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "label": "30.",
+   "fields": {
+    "first_author": "Butler",
+    "title": "Using Raman spectroscopy to characterize biological materials",
+    "year": "2016"
+   },
+   "text": "30. Butler, H. J. et al. Using Raman spectroscopy to characterize biological materials. Nat. Protoc. 11, 664–687 (2016).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      392.53,
+      269.68,
+      410.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "CR31",
+   "block": "b1",
+   "label": "31.",
+   "fields": {
+    "first_author": "Movasaghi",
+    "title": "Raman spectroscopy of biological tissues",
+    "year": "2007"
+   },
+   "text": "31. Movasaghi, Z., Rehman, S. & Rehman, I. U. Raman spectroscopy of biological tissues. Appl. Spectrosc. Rev. 42, 493–541 (2007).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      413.82,
+      293.34,
+      432.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "CR32",
+   "block": "b1",
+   "label": "32.",
+   "fields": {
+    "first_author": "Kuhar",
+    "title": "Challenges in application of Raman spectroscopy to biology and materials",
+    "year": "2018"
+   },
+   "text": "32. Kuhar, N., Sil, S., Verma, T. & Umapathy, S. Challenges in application of Raman spectroscopy to biology and materials. RSC Adv. 8, 25888–25908 (2018).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      435.24,
+      294.8,
+      464.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "CR33",
+   "block": "b1",
+   "label": "33.",
+   "fields": {
+    "first_author": "Fonseca",
+    "title": "Micro-Raman spectroscopy of lipid halo and dense-core amyloid plaques: aging process characterization in the Alzheimer’s disease APPswePS1ΔE9 mouse model",
+    "year": "2021"
+   },
+   "text": "33. Fonseca, E. A. et al. Micro-Raman spectroscopy of lipid halo and dense-core amyloid plaques: aging process characterization in the Alzheimer’s disease APPswePS1ΔE9 mouse model. Analyst 146, 6014–6025 (2021).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.69,
+      467.41,
+      289.03,
+      506.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "CR34",
+   "block": "b1",
+   "label": "34.",
+   "fields": {
+    "first_author": "Ji",
+    "title": "Label-free imaging of amyloid plaques in Alzheimer’s disease with stimulated Raman scattering microscopy",
+    "year": "2018"
+   },
+   "text": "34. Ji, M. et al. Label-free imaging of amyloid plaques in Alzheimer’s disease with stimulated Raman scattering microscopy. Sci. Adv. 4, eaat7715 (2018).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      510.27,
+      289.47,
+      539.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "CR35",
+   "block": "b1",
+   "label": "35.",
+   "fields": {
+    "first_author": "Mrđenović",
+    "title": "Probing chemical complexity of amyloid plaques in Alzheimer’s disease mice using hyperspectral Raman imaging",
+    "year": "2024"
+   },
+   "text": "35. Mrđenović, D., Combes, B. F., Ni, R., Zenobi, R. & Kumar, N. Probing chemical complexity of amyloid plaques in Alzheimer’s disease mice using hyperspectral Raman imaging. ACS Chem. Neurosci. 15, 78–85 (2024).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.69,
+      541.28,
+      294.86,
+      581.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "CR36",
+   "block": "b1",
+   "label": "36.",
+   "fields": {
+    "first_author": "Michael",
+    "title": "Hyperspectral Raman imaging of neuritic plaques and neurofibrillary tangles in brain tissue from Alzheimer’s disease patients",
+    "year": "2017"
+   },
+   "text": "36. Michael, R. et al. Hyperspectral Raman imaging of neuritic plaques and neurofibrillary tangles in brain tissue from Alzheimer’s disease patients. Sci. Rep. 7, 15603 (2017).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.69,
+      585.22,
+      288.95,
+      614.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "CR37",
+   "block": "b1",
+   "label": "37.",
+   "fields": {
+    "first_author": "Lochocki",
+    "title": "Multimodal, label-free fluorescence and Raman imaging of amyloid deposits in snap-frozen Alzheimer’s disease human brain tissue",
+    "year": "2021"
+   },
+   "text": "37. Lochocki, B. et al. Multimodal, label-free fluorescence and Raman imaging of amyloid deposits in snap-frozen Alzheimer’s disease human brain tissue. Commun. Biol. 4, 474 (2021).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.69,
+      617.36,
+      286.62,
+      646.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "CR38",
+   "block": "b1",
+   "label": "38.",
+   "fields": {
+    "first_author": "Ettema",
+    "title": "Label-free Raman and fluorescence imaging of amyloid plaques in human Alzheimer’s disease brain tissue reveal carotenoid accumulations",
+    "year": "2022"
+   },
+   "text": "38. Ettema, L., Lochocki, B., Hoozemans, J. J. M., Boer, J. Fde & Ariese, F. Label-free Raman and fluorescence imaging of amyloid plaques in human Alzheimer’s disease brain tissue reveal carotenoid accumulations. J. Opt. 24, 54005 (2022).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      649.57,
+      294.82,
+      689.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "CR39",
+   "block": "b1",
+   "label": "39.",
+   "fields": {
+    "first_author": "Fonseca",
+    "title": "A fingerprint of amyloid plaques in a bitransgenic animal model of Alzheimer’s disease obtained by statistical unmixing analysis of hyperspectral Raman data",
+    "year": "2019"
+   },
+   "text": "39. Fonseca, E. A. et al. A fingerprint of amyloid plaques in a bitransgenic animal model of Alzheimer’s disease obtained by statistical unmixing analysis of hyperspectral Raman data. Analyst 144, 7049–7056 (2019).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      39.68,
+      692.31,
+      294.87,
+      721.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "CR40",
+   "block": "b1",
+   "label": "40.",
+   "fields": {
+    "first_author": "Cunha",
+    "title": "Nonlinear and vibrational microscopy for label-free characterization of amyloid-β plaques in Alzheimer’s disease model",
+    "year": "2021"
+   },
+   "text": "40. Cunha, R. et al. Nonlinear and vibrational microscopy for label-free characterization of amyloid-β plaques in Alzheimer’s disease model. Analyst 146, 2945–2954 (2021).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      49.68,
+      560.59,
+      78.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "CR41",
+   "block": "b1",
+   "label": "41.",
+   "fields": {
+    "first_author": "Radde",
+    "title": "Abeta42-driven cerebral amyloidosis in transgenic mice reveals early and robust pathology",
+    "year": "2006"
+   },
+   "text": "41. Radde, R. et al. Abeta42-driven cerebral amyloidosis in transgenic mice reveals early and robust pathology. EMBO Rep. 7, 940–946 (2006).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      81.96,
+      553.82,
+      110.68
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "CR42",
+   "block": "b1",
+   "label": "42.",
+   "fields": {
+    "first_author": "Nascimento",
+    "title": "Vertex component analysis: a fast algorithm to unmix hyperspectral data",
+    "year": "2005"
+   },
+   "text": "42. Nascimento, J. M. P. & Dias, J. M. B. Vertex component analysis: a fast algorithm to unmix hyperspectral data. IEEE Trans. Geosci. Remote Sens. 43, 898–910 (2005).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      113.98,
+      561.3,
+      142.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "CR43",
+   "block": "b1",
+   "label": "43.",
+   "fields": {
+    "first_author": "Jolliffe",
+    "title": "Principal component analysis: a review and recent developments",
+    "year": "2016"
+   },
+   "text": "43. Jolliffe, I. T. & Cadima, J. Principal component analysis: a review and recent developments. Philos. Transact. A Math. Phys. Eng. Sci. 374, 20150202 (2016).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      146.06,
+      561.27,
+      174.97
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "CR44",
+   "block": "b1",
+   "label": "44.",
+   "fields": {
+    "first_author": "Abramczyk",
+    "title": "Double face of cytochrome c in cancers by Raman imaging",
+    "year": "2022"
+   },
+   "text": "44. Abramczyk, H., Brozek-Pluska, B. & Kopeć, M. Double face of cytochrome c in cancers by Raman imaging. Sci. Rep. 12, 2120 (2022).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      177.14,
+      544.79,
+      207.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "CR45",
+   "block": "b1",
+   "label": "45.",
+   "fields": {
+    "first_author": "Dworkowski",
+    "title": "Challenges and solutions for the analysis of in situ, in crystallo micro-spectrophotometric data",
+    "year": "2015"
+   },
+   "text": "45. Dworkowski, F. S. N., Hough, M. A., Pompidor, G. & Fuchs, M. R. Challenges and solutions for the analysis of in situ, in crystallo micro\u0002spectrophotometric data. Acta Crystallogr. D Biol. Crystallogr. 71, 27–35 (2015).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      210.29,
+      561.3,
+      249.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "CR46",
+   "block": "b1",
+   "label": "46.",
+   "fields": {
+    "first_author": "Reinert",
+    "title": "Deposition of C-terminally truncated Aβ species Aβ37 and Aβ39 in Alzheimer’s disease and transgenic mouse models",
+    "year": "2016"
+   },
+   "text": "46. Reinert, J. et al. Deposition of C-terminally truncated Aβ species Aβ37 and Aβ39 in Alzheimer’s disease and transgenic mouse models. Acta Neuropathol. Commun. 4, 24 (2016).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      252.58,
+      561.31,
+      282.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "CR47",
+   "block": "b1",
+   "label": "47.",
+   "fields": {
+    "first_author": "Kummer",
+    "title": "Truncated and modified amyloid-beta species",
+    "year": "2014"
+   },
+   "text": "47. Kummer, M. P. & Heneka, M. T. Truncated and modified amyloid-beta species. Alzheimer’s Res. Ther. 6, 28 (2014).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      285.37,
+      561.24,
+      303.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "CR48",
+   "block": "b1",
+   "label": "48.",
+   "fields": {
+    "first_author": "Dunys",
+    "title": "Are N- and C-terminally truncated Aβ species key pathological triggers in Alzheimer’s disease?",
+    "year": "2018"
+   },
+   "text": "48. Dunys, J., Valverde, A. & Checler, F. Are N- and C-terminally truncated Aβ species key pathological triggers in Alzheimer’s disease? J. Biol. Chem. 293, 15419–15428 (2018).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      306.73,
+      561.32,
+      335.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "CR49",
+   "block": "b1",
+   "label": "49.",
+   "fields": {
+    "first_author": "Kumar",
+    "title": "Phosphorylation of amyloid beta (Aβ) peptides—a trigger for formation of toxic aggregates in Alzheimer’s disease",
+    "year": "2011"
+   },
+   "text": "49. Kumar, S. & Walter, J. Phosphorylation of amyloid beta (Aβ) peptides —a trigger for formation of toxic aggregates in Alzheimer’s disease. Aging 3, 803–812 (2011).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      338.25,
+      561.31,
+      367.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "CR50",
+   "block": "b1",
+   "label": "50.",
+   "fields": {
+    "first_author": "Kummer",
+    "title": "Nitration of tyrosine 10 critically enhances amyloid β aggregation and plaque formation",
+    "year": "2011"
+   },
+   "text": "50. Kummer, M. P. et al. Nitration of tyrosine 10 critically enhances amyloid β aggregation and plaque formation. Neuron 71, 833–844 (2011).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      371.03,
+      552.86,
+      399.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "CR51",
+   "block": "b1",
+   "label": "51.",
+   "fields": {
+    "first_author": "Yan",
+    "title": "Characterizing the appearance and growth of amyloid plaques in APP/PS1 mice",
+    "year": "2009"
+   },
+   "text": "51. Yan, P. et al. Characterizing the appearance and growth of amyloid plaques in APP/PS1 mice. J. Neurosci. 29, 10706–10714 (2009).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      403.11,
+      556.73,
+      421.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "CR52",
+   "block": "b1",
+   "label": "52.",
+   "fields": {
+    "first_author": "Liu",
+    "title": "Quantitative comparison of dense-core amyloid plaque accumulation in amyloid-β protein precursor transgenic mice",
+    "year": "2017"
+   },
+   "text": "52. Liu, P. et al. Quantitative comparison of dense-core amyloid plaque accumulation in amyloid-β protein precursor transgenic mice. J. Alzheimer’s Dis. 56, 743–761 (2017).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      424.54,
+      558.05,
+      453.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "CR53",
+   "block": "b1",
+   "label": "53.",
+   "fields": {
+    "first_author": "Sanchez-Varo",
+    "title": "Plaque-associated oligomeric amyloid-beta drives early synaptotoxicity in APP/PS1 mice hippocampus: ultrastructural pathology analysis",
+    "year": "2021"
+   },
+   "text": "53. Sanchez-Varo, R. et al. Plaque-associated oligomeric amyloid-beta drives early synaptotoxicity in APP/PS1 mice hippocampus: ultrastructural pathology analysis. Front. Neurosci. 15, 752594 (2021).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      456.62,
+      561.3,
+      485.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "CR54",
+   "block": "b1",
+   "label": "54.",
+   "fields": {
+    "first_author": "Bell",
+    "title": "Mitochondrial dysfunction in Alzheimer’s disease: a biomarker of the future?",
+    "year": "2021"
+   },
+   "text": "54. Bell, S. M. et al. Mitochondrial dysfunction in Alzheimer’s disease: a biomarker of the future? Biomedicines 9, 63 (2021).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      488.76,
+      558.63,
+      506.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "CR55",
+   "block": "b1",
+   "label": "55.",
+   "fields": {
+    "first_author": "Reddy",
+    "title": "Amyloid beta, mitochondrial dysfunction and synaptic damage: implications for cognitive decline in aging and Alzheimer’s disease",
+    "year": "2008"
+   },
+   "text": "55. Reddy, P. H. & Beal, M. F. Amyloid beta, mitochondrial dysfunction and synaptic damage: implications for cognitive decline in aging and Alzheimer’s disease. Trends. Mol. Med. 14, 45–53 (2008).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      510.27,
+      561.27,
+      539.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "CR56",
+   "block": "b1",
+   "label": "56.",
+   "fields": {
+    "first_author": "Chen",
+    "title": "Amyloid-beta-induced mitochondrial dysfunction",
+    "year": "2007"
+   },
+   "text": "56. Chen, J. X. & Du Yan, S. Amyloid-beta-induced mitochondrial dysfunction. J. Alzheimer’s Dis. 12, 177–184 (2007).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      542.34,
+      537.43,
+      560.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "CR57",
+   "block": "b1",
+   "label": "57.",
+   "fields": {
+    "first_author": "Brauchle",
+    "title": "Cell death stages in single apoptotic and necrotic cells monitored by Raman microspectroscopy",
+    "year": "2014"
+   },
+   "text": "57. Brauchle, E., Thude, S., Brucker, S. Y. & Schenke-Layland, K. Cell death stages in single apoptotic and necrotic cells monitored by Raman microspectroscopy. Sci. Rep. 4, 4698 (2014).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      563.71,
+      552.52,
+      592.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "CR58",
+   "block": "b1",
+   "label": "58.",
+   "fields": {
+    "first_author": "Ong",
+    "title": "Comparison of principal component analysis and biochemical component analysis in Raman spectroscopy for the discrimination of apoptosis and necrosis in K562 leukemia cells",
+    "year": "2012"
+   },
+   "text": "58. Ong, Y. H., Lim, M. & Liu, Q. Comparison of principal component analysis and biochemical component analysis in Raman spectroscopy for the discrimination of apoptosis and necrosis in K562 leukemia cells. Opt. Express 20, 22158–22171 (2012).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      595.86,
+      561.29,
+      635.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "CR59",
+   "block": "b1",
+   "label": "59.",
+   "fields": {
+    "first_author": "Kunapareddy",
+    "title": "Raman spectroscopic characterization of necrotic cell death",
+    "year": "2008"
+   },
+   "text": "59. Kunapareddy, N., Freyer, J. P. & Mourant, J. R. Raman spectroscopic characterization of necrotic cell death. J. Biomed. Opt. 13, 54002 (2008).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      638.85,
+      561.27,
+      667.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "CR60",
+   "block": "b1",
+   "label": "60.",
+   "fields": {
+    "first_author": "Kiskis",
+    "title": "Plaque-associated lipids in Alzheimer’s diseased brain tissue visualized by nonlinear microscopy",
+    "year": "2015"
+   },
+   "text": "60. Kiskis, J. et al. Plaque-associated lipids in Alzheimer’s diseased brain tissue visualized by nonlinear microscopy. Sci. Rep. 5, 13489 (2015).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      670.97,
+      561.3,
+      689.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "CR61",
+   "block": "b1",
+   "label": "61.",
+   "fields": {
+    "first_author": "Chandra",
+    "title": "Early mitochondrial activation and cytochrome c up-regulation during apoptosis",
+    "year": "2002"
+   },
+   "text": "61. Chandra, D., Liu, J.-W. & Tang, D. G. Early mitochondrial activation and cytochrome c up-regulation during apoptosis. J. Biol. Chem. 277, 50842–50854 (2002).",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      692.24,
+      561.26,
+      721.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "CR62",
+   "block": "b1",
+   "label": "62.",
+   "fields": {
+    "first_author": "Li",
+    "title": "Cytochrome c oxidase subunit IV is essential for assembly and respiratory function of the enzyme complex",
+    "year": "2006"
+   },
+   "text": "62. Li, Y., Park, J.-S., Deng, J.-H. & Bai, Y. Cytochrome c oxidase subunit IV is essential for assembly and respiratory function of the enzyme complex. J. Bioenerg. Biomembr. 38, 283–291 (2006).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.69,
+      49.68,
+      294.84,
+      78.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "CR63",
+   "block": "b1",
+   "label": "63.",
+   "fields": {
+    "first_author": "Gleason",
+    "title": "Iron and ferroptosis as therapeutic targets in Alzheimer’s disease",
+    "year": "2021"
+   },
+   "text": "63. Gleason, A. & Bush, A. I. Iron and ferroptosis as therapeutic targets in Alzheimer’s disease. Neurotherapeutics 18, 252–264 (2021).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      81.82,
+      294.82,
+      99.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r64",
+   "xml_id": "CR64",
+   "block": "b1",
+   "label": "64.",
+   "fields": {
+    "first_author": "Russo",
+    "title": "Key role of cytochrome C for apoptosis detection using Raman microimaging in an animal model of brain ischemia with insulin treatment",
+    "year": "2019"
+   },
+   "text": "64. Russo, V. et al. Key role of cytochrome C for apoptosis detection using Raman microimaging in an animal model of brain ischemia with insulin treatment. Appl. Spectrosc. 73, 1208–1217 (2019).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      103.2,
+      294.86,
+      132.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r65",
+   "xml_id": "CR65",
+   "block": "b1",
+   "label": "65.",
+   "fields": {
+    "first_author": "Abramczyk",
+    "title": "Revision of commonly accepted Warburg mechanism of cancer development: redox-sensitive mitochondrial cytochromes in breast and brain cancers by Raman imaging",
+    "year": "2021"
+   },
+   "text": "65. Abramczyk, H., Surmacki, J. M., Brozek-Pluska, B. & Kopec, M. Revision of commonly accepted Warburg mechanism of cancer development: redox-sensitive mitochondrial cytochromes in breast and brain cancers by Raman imaging. Cancers 13, 2599 (2021).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      135.34,
+      290.36,
+      174.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r66",
+   "xml_id": "CR66",
+   "block": "b1",
+   "label": "66.",
+   "fields": {
+    "first_author": "Cardoso",
+    "title": "Cytochrome c oxidase is decreased in Alzheimer’s disease platelets",
+    "year": "2004"
+   },
+   "text": "66. Cardoso, S. M., Proença, M. T., Santos, S., Santana, I. & Oliveira, C. R. Cytochrome c oxidase is decreased in Alzheimer’s disease platelets. Neurobio. Aging 25, 105–110 (2004).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      178.2,
+      294.87,
+      207.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r67",
+   "xml_id": "CR67",
+   "block": "b1",
+   "label": "67.",
+   "fields": {
+    "first_author": "Itoh",
+    "title": "Defects of cytochrome c oxidase in the substantia nigra of Parkinson’s disease: and immunohistochemical and morphometric study",
+    "year": "1997"
+   },
+   "text": "67. Itoh, K., Weis, S., Mehraein, P. & Müller-Höcker, J. Defects of cytochrome c oxidase in the substantia nigra of Parkinson’s disease: and immunohistochemical and morphometric study. Mov. Disord. 12, 9–16 (1997).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      210.29,
+      294.86,
+      249.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r68",
+   "xml_id": "CR68",
+   "block": "b1",
+   "label": "68.",
+   "fields": {
+    "first_author": "Goure",
+    "title": "Targeting the proper amyloid-beta neuronal toxins: a path forward for Alzheimer’s disease immunotherapeutics",
+    "year": "2014"
+   },
+   "text": "68. Goure, W. F., Krafft, G. A., Jerecic, J. & Hefti, F. Targeting the proper amyloid-beta neuronal toxins: a path forward for Alzheimer’s disease immunotherapeutics. Alzheimer’s Res. Ther. 6, 42 (2014).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      253.15,
+      294.92,
+      282.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r69",
+   "xml_id": "CR69",
+   "block": "b1",
+   "label": "69.",
+   "fields": {
+    "first_author": "Koffie",
+    "title": "Oligomeric amyloid beta associates with postsynaptic densities and correlates with excitatory synapse loss near senile plaques",
+    "year": "2009"
+   },
+   "text": "69. Koffie, R. M. et al. Oligomeric amyloid beta associates with postsynaptic densities and correlates with excitatory synapse loss near senile plaques. Proc. Natl. Acad.Sci. USA 106, 4012–4017 (2009).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      285.3,
+      287.97,
+      324.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r70",
+   "xml_id": "CR70",
+   "block": "b1",
+   "label": "70.",
+   "fields": {
+    "first_author": "Luna-Viramontes",
+    "title": "PHF-Core Tau as the potential initiating event for Tau Pathology in Alzheimer’s disease",
+    "year": "2020"
+   },
+   "text": "70. Luna-Viramontes, N. I. et al. PHF-Core Tau as the potential initiating event for Tau Pathology in Alzheimer’s disease. Front. Cell. Neurosci. 14, 247 (2020).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      328.1,
+      294.77,
+      357.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r71",
+   "xml_id": "CR71",
+   "block": "b1",
+   "label": "71.",
+   "fields": {
+    "first_author": "Checcucci",
+    "title": "Deep learning-based localization algorithms on fluorescence human brain 3D reconstruction: a comparative study using stereology as a reference",
+    "year": "2024"
+   },
+   "text": "71. Checcucci, C. et al. Deep learning-based localization algorithms on fluorescence human brain 3D reconstruction: a comparative study using stereology as a reference. Sci. Rep. 14, 14629 (2024).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      360.25,
+      291.23,
+      389.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r72",
+   "xml_id": "CR72",
+   "block": "b1",
+   "label": "72.",
+   "fields": {
+    "first_author": "Fabelo",
+    "title": "Evidence for premature lipid raft aging in APP/PS1 double-transgenic mice, a model of familial Alzheimer disease",
+    "year": "2012"
+   },
+   "text": "72. Fabelo, N. et al. Evidence for premature lipid raft aging in APP/PS1 double-transgenic mice, a model of familial Alzheimer disease. J. Neuropathol. Exp. Neurol. 71, 868–881 (2012).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      392.39,
+      289.26,
+      421.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r73",
+   "xml_id": "CR73",
+   "block": "b1",
+   "label": "73.",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Amyloid β-based therapy for Alzheimer’s disease: challenges, successes and future",
+    "year": "2023"
+   },
+   "text": "73. Zhang, Y., Chen, H., Li, R., Sterling, K. & Song, W. Amyloid β-based therapy for Alzheimer’s disease: challenges, successes and future. Sig. Transduct. Target. Ther. 8, 248 (2023).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      423.97,
+      292.56,
+      453.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r74",
+   "xml_id": "CR74",
+   "block": "b1",
+   "label": "74.",
+   "fields": {
+    "first_author": "Rudajev",
+    "title": "Cholesterol as a key player in amyloid β-mediated toxicity in Alzheimer’s disease",
+    "year": "2022"
+   },
+   "text": "74. Rudajev, V. & Novotny, J. Cholesterol as a key player in amyloid β\u0002mediated toxicity in Alzheimer’s disease. Front. Mol. Neurosci. 15, 937056 (2022).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      456.06,
+      288.46,
+      485.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r75",
+   "xml_id": "CR75",
+   "block": "b1",
+   "label": "75.",
+   "fields": {
+    "first_author": "Loving",
+    "title": "Lipid and lipoprotein metabolism in microglia",
+    "year": "2020"
+   },
+   "text": "75. Loving, B. A. & Bruce, K. D. Lipid and lipoprotein metabolism in microglia. Front. Physiol. 11, 393 (2020).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.69,
+      488.9,
+      276.9,
+      506.97
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r76",
+   "xml_id": "CR76",
+   "block": "b1",
+   "label": "76.",
+   "fields": {
+    "first_author": "Button",
+    "title": "Microglial cell activation increases saturated and decreases monounsaturated fatty acid content, but both lipid species are proinflammatory",
+    "year": "2014"
+   },
+   "text": "76. Button, E. B. et al. Microglial cell activation increases saturated and decreases monounsaturated fatty acid content, but both lipid species are proinflammatory. Lipids 49, 305–316 (2014).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      510.33,
+      294.87,
+      539.11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r77",
+   "xml_id": "CR77",
+   "block": "b1",
+   "label": "77.",
+   "fields": {
+    "first_author": "Vijayan",
+    "title": "Stroke, vascular dementia, and Alzheimer’s disease: molecular links",
+    "year": "2016"
+   },
+   "text": "77. Vijayan, M. & Reddy, P. H. Stroke, vascular dementia, and Alzheimer’s disease: molecular links. J. Alzheimer’s Dis. 54, 427–443 (2016).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      542.34,
+      294.82,
+      560.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r78",
+   "xml_id": "CR78",
+   "block": "b1",
+   "label": "78.",
+   "fields": {
+    "first_author": "Calvagna",
+    "title": "Novel probe for thermally controlled Raman spectroscopy using online IR sensing and emissivity measurements",
+    "year": "2022"
+   },
+   "text": "78. Calvagna, C., Mencaglia, A. A., Osticioli, I., Ciofini, D. & Siano, S. Novel probe for thermally controlled Raman spectroscopy using online IR sensing and emissivity measurements. Sensors 22, 2680 (2022).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      563.71,
+      294.86,
+      592.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r79",
+   "xml_id": "CR79",
+   "block": "b1",
+   "label": "79.",
+   "fields": {
+    "first_author": "Schmidt",
+    "title": "RamanLIGHT—a graphical user-friendly tool for pre-processing and unmixing hyperspectral Raman spectroscopy images",
+    "year": "2022"
+   },
+   "text": "79. Schmidt, R. W., Woutersen, S. & Ariese, F. RamanLIGHT—a graphical user-friendly tool for pre-processing and unmixing hyperspectral Raman spectroscopy images. J. Opt. 24, 64011 (2022).",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.68,
+      595.86,
+      294.83,
+      624.78
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "1–3",
+   "core": {
+    "text": "1–3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       71.66,
+       507.8,
+       79.34,
+       513.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1–3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       71.66,
+       507.8,
+       79.34,
+       513.62
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      71.66,
+      507.8,
+      79.34,
+      513.62
+     ]
+    }
+   ],
+   "targets": [
+    "r1",
+    "r2",
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       263.06,
+       519.11,
+       265.63,
+       524.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       263.06,
+       519.11,
+       265.63,
+       524.28
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      263.06,
+      519.11,
+      265.63,
+      524.28
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "5",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       266.63,
+       519.11,
+       269.2,
+       524.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       266.63,
+       519.11,
+       269.2,
+       524.28
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      266.63,
+      519.11,
+      269.2,
+      524.28
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "6–11",
+   "core": {
+    "text": "6–11",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       107.49,
+       572.03,
+       117.8,
+       577.86
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6–11",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       107.49,
+       572.03,
+       117.8,
+       577.86
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      107.49,
+      572.03,
+      117.8,
+      577.86
+     ]
+    }
+   ],
+   "targets": [
+    "r6",
+    "r7",
+    "r8",
+    "r9",
+    "r10",
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       287.89,
+       583.39,
+       293.04,
+       588.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       287.89,
+       583.39,
+       293.04,
+       588.57
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      287.89,
+      583.39,
+      293.04,
+      588.57
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       240.26,
+       615.54,
+       245.42,
+       620.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       240.26,
+       615.54,
+       245.42,
+       620.71
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      240.26,
+      615.54,
+      245.42,
+      620.71
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       246.27,
+       615.54,
+       251.43,
+       620.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       246.27,
+       615.54,
+       251.43,
+       620.71
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      246.27,
+      615.54,
+      251.43,
+      620.71
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       252.34,
+       615.54,
+       257.49,
+       620.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       252.34,
+       615.54,
+       257.49,
+       620.71
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      252.34,
+      615.54,
+      257.49,
+      620.71
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "14",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       276.49,
+       636.91,
+       281.64,
+       642.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       276.49,
+       636.91,
+       281.64,
+       642.09
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      276.49,
+      636.91,
+      281.64,
+      642.09
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       76.99,
+       669.06,
+       82.0,
+       674.23
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       76.99,
+       669.06,
+       82.0,
+       674.23
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      76.99,
+      669.06,
+      82.0,
+      674.23
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       83.0,
+       669.06,
+       88.15,
+       674.23
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       83.0,
+       669.06,
+       88.15,
+       674.23
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      83.0,
+      669.06,
+      88.15,
+      674.23
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       425.48,
+       487.02,
+       430.5,
+       492.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       425.48,
+       487.02,
+       430.5,
+       492.19
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      425.48,
+      487.02,
+      430.5,
+      492.19
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       431.49,
+       487.02,
+       436.64,
+       492.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       431.49,
+       487.02,
+       436.64,
+       492.19
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      431.49,
+      487.02,
+      436.64,
+      492.19
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       357.17,
+       594.11,
+       362.32,
+       599.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       357.17,
+       594.11,
+       362.32,
+       599.29
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      357.17,
+      594.11,
+      362.32,
+      599.29
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       363.23,
+       594.11,
+       368.25,
+       599.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       363.23,
+       594.11,
+       368.25,
+       599.29
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      363.23,
+      594.11,
+      368.25,
+      599.29
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "21",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       548.28,
+       658.34,
+       553.43,
+       663.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       548.28,
+       658.34,
+       553.43,
+       663.52
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      548.28,
+      658.34,
+      553.43,
+      663.52
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "22",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       554.34,
+       658.34,
+       559.5,
+       663.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       554.34,
+       658.34,
+       559.5,
+       663.52
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      554.34,
+      658.34,
+      559.5,
+      663.52
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       456.77,
+       679.77,
+       461.79,
+       684.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       456.77,
+       679.77,
+       461.79,
+       684.95
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      456.77,
+      679.77,
+      461.79,
+      684.95
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       131.7,
+       90.73,
+       136.85,
+       95.91
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       131.7,
+       90.73,
+       136.85,
+       95.91
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      131.7,
+      90.73,
+      136.85,
+      95.91
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "25",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       76.71,
+       122.88,
+       81.86,
+       128.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       76.71,
+       122.88,
+       81.86,
+       128.05
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      76.71,
+      122.88,
+      81.86,
+      128.05
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "26",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       82.77,
+       122.88,
+       87.93,
+       128.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       82.77,
+       122.88,
+       87.93,
+       128.05
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      82.77,
+      122.88,
+      87.93,
+      128.05
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       159.99,
+       176.4,
+       165.14,
+       181.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       159.99,
+       176.4,
+       165.14,
+       181.57
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      159.99,
+      176.4,
+      165.14,
+      181.57
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "25",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       86.63,
+       208.54,
+       91.78,
+       213.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       86.63,
+       208.54,
+       91.78,
+       213.72
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      86.63,
+      208.54,
+      91.78,
+      213.72
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "26",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       92.69,
+       208.54,
+       97.71,
+       213.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       92.69,
+       208.54,
+       97.71,
+       213.72
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      92.69,
+      208.54,
+      97.71,
+      213.72
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       98.7,
+       208.54,
+       103.86,
+       213.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       98.7,
+       208.54,
+       103.86,
+       213.72
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      98.7,
+      208.54,
+      103.86,
+      213.72
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       104.77,
+       208.54,
+       109.78,
+       213.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       104.77,
+       208.54,
+       109.78,
+       213.72
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      104.77,
+      208.54,
+      109.78,
+      213.72
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "30",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       287.89,
+       229.97,
+       293.04,
+       235.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       287.89,
+       229.97,
+       293.04,
+       235.15
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      287.89,
+      229.97,
+      293.04,
+      235.15
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "31",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       141.39,
+       272.83,
+       146.55,
+       278.01
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       141.39,
+       272.83,
+       146.55,
+       278.01
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      141.39,
+      272.83,
+      146.55,
+      278.01
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       147.4,
+       272.83,
+       152.56,
+       278.01
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       147.4,
+       272.83,
+       152.56,
+       278.01
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      147.4,
+      272.83,
+      152.56,
+      278.01
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "30",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       131.98,
+       326.35,
+       137.13,
+       331.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       131.98,
+       326.35,
+       137.13,
+       331.52
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      131.98,
+      326.35,
+      137.13,
+      331.52
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       138.05,
+       326.35,
+       143.06,
+       331.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       138.05,
+       326.35,
+       143.06,
+       331.52
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      138.05,
+      326.35,
+      143.06,
+      331.52
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       264.42,
+       347.78,
+       269.57,
+       352.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       264.42,
+       347.78,
+       269.57,
+       352.95
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      264.42,
+      347.78,
+      269.57,
+      352.95
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "34",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       270.43,
+       347.78,
+       275.58,
+       352.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       270.43,
+       347.78,
+       275.58,
+       352.95
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      270.43,
+      347.78,
+      275.58,
+      352.95
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "33–40",
+   "core": {
+    "text": "33–40",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       205.51,
+       389.99,
+       218.26,
+       395.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33–40",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       205.51,
+       389.99,
+       218.26,
+       395.81
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      205.51,
+      389.99,
+      218.26,
+      395.81
+     ]
+    }
+   ],
+   "targets": [
+    "r33",
+    "r34",
+    "r35",
+    "r36",
+    "r37",
+    "r38",
+    "r39",
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       176.54,
+       433.44,
+       179.12,
+       438.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       176.54,
+       433.44,
+       179.12,
+       438.62
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      176.54,
+      433.44,
+      179.12,
+      438.62
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "41",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       176.94,
+       476.3,
+       182.09,
+       481.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       176.94,
+       476.3,
+       182.09,
+       481.48
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      176.94,
+      476.3,
+      182.09,
+      481.48
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "42",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       54.88,
+       508.45,
+       59.89,
+       513.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       54.88,
+       508.45,
+       59.89,
+       513.62
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      54.88,
+      508.45,
+      59.89,
+      513.62
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "43",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       63.95,
+       583.39,
+       68.96,
+       588.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       63.95,
+       583.39,
+       68.96,
+       588.57
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      63.95,
+      583.39,
+      68.96,
+      588.57
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "31",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       331.37,
+       251.4,
+       336.52,
+       256.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       331.37,
+       251.4,
+       336.52,
+       256.58
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      331.37,
+      251.4,
+      336.52,
+      256.58
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       337.44,
+       251.4,
+       342.59,
+       256.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       337.44,
+       251.4,
+       342.59,
+       256.58
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      337.44,
+      251.4,
+      342.59,
+      256.58
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "31",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       287.89,
+       636.91,
+       293.04,
+       642.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       287.89,
+       636.91,
+       293.04,
+       642.09
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      287.89,
+      636.91,
+      293.04,
+      642.09
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       160.27,
+       679.77,
+       165.29,
+       684.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       160.27,
+       679.77,
+       165.29,
+       684.95
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      160.27,
+      679.77,
+      165.29,
+      684.95
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "31",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       477.86,
+       647.63,
+       482.88,
+       652.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       477.86,
+       647.63,
+       482.88,
+       652.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      477.86,
+      647.63,
+      482.88,
+      652.8
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       483.87,
+       647.63,
+       489.03,
+       652.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       483.87,
+       647.63,
+       489.03,
+       652.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      483.87,
+      647.63,
+      489.03,
+      652.8
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "44",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       258.97,
+       583.39,
+       263.99,
+       588.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       258.97,
+       583.39,
+       263.99,
+       588.57
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      258.97,
+      583.39,
+      263.99,
+      588.57
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "45",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       264.98,
+       583.39,
+       270.14,
+       588.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       264.98,
+       583.39,
+       270.14,
+       588.57
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      264.98,
+      583.39,
+      270.14,
+      588.57
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       92.52,
+       658.34,
+       97.68,
+       663.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       92.52,
+       658.34,
+       97.68,
+       663.52
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      92.52,
+      658.34,
+      97.68,
+      663.52
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       467.94,
+       604.82,
+       473.1,
+       610.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       467.94,
+       604.82,
+       473.1,
+       610.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      467.94,
+      604.82,
+      473.1,
+      610.0
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "40",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       474.01,
+       604.82,
+       479.16,
+       610.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       474.01,
+       604.82,
+       479.16,
+       610.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      474.01,
+      604.82,
+      479.16,
+      610.0
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "46–50",
+   "core": {
+    "text": "46–50",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       446.12,
+       668.41,
+       458.78,
+       674.23
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "46–50",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       446.12,
+       668.41,
+       458.78,
+       674.23
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      446.12,
+      668.41,
+      458.78,
+      674.23
+     ]
+    }
+   ],
+   "targets": [
+    "r46",
+    "r47",
+    "r48",
+    "r49",
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "51",
+   "core": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       554.34,
+       722.63,
+       559.5,
+       727.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       554.34,
+       722.63,
+       559.5,
+       727.81
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      554.34,
+      722.63,
+      559.5,
+      727.81
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "52",
+   "core": {
+    "text": "52",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       148.93,
+       476.3,
+       153.95,
+       481.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "52",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       148.93,
+       476.3,
+       153.95,
+       481.48
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      148.93,
+      476.3,
+      153.95,
+      481.48
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "53",
+   "core": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       154.94,
+       476.3,
+       160.09,
+       481.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       154.94,
+       476.3,
+       160.09,
+       481.48
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      154.94,
+      476.3,
+      160.09,
+      481.48
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "54–56",
+   "core": {
+    "text": "54–56",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       100.69,
+       539.88,
+       113.44,
+       545.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "54–56",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       100.69,
+       539.88,
+       113.44,
+       545.71
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      100.69,
+      539.88,
+      113.44,
+      545.71
+     ]
+    }
+   ],
+   "targets": [
+    "r54",
+    "r55",
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "57–59",
+   "core": {
+    "text": "57–59",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       77.05,
+       604.17,
+       89.8,
+       610.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "57–59",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       77.05,
+       604.17,
+       89.8,
+       610.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      77.05,
+      604.17,
+      89.8,
+      610.0
+     ]
+    }
+   ],
+   "targets": [
+    "r57",
+    "r58",
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       232.5,
+       636.91,
+       237.65,
+       642.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       232.5,
+       636.91,
+       237.65,
+       642.09
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      232.5,
+      636.91,
+      237.65,
+      642.09
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "35–38",
+   "core": {
+    "text": "35–38",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       238.56,
+       636.26,
+       251.31,
+       642.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "35–38",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       238.56,
+       636.26,
+       251.31,
+       642.09
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      238.56,
+      636.26,
+      251.31,
+      642.09
+     ]
+    }
+   ],
+   "targets": [
+    "r35",
+    "r36",
+    "r37",
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "60",
+   "core": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       252.17,
+       636.91,
+       257.32,
+       642.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       252.17,
+       636.91,
+       257.32,
+       642.09
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      252.17,
+      636.91,
+      257.32,
+      642.09
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "61",
+   "core": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       358.13,
+       487.02,
+       363.14,
+       492.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       358.13,
+       487.02,
+       363.14,
+       492.19
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      358.13,
+      487.02,
+      363.14,
+      492.19
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "62",
+   "core": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       404.67,
+       519.11,
+       409.83,
+       524.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       404.67,
+       519.11,
+       409.83,
+       524.28
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      404.67,
+      519.11,
+      409.83,
+      524.28
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "63",
+   "core": {
+    "text": "63",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       410.74,
+       519.11,
+       415.89,
+       524.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "63",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       410.74,
+       519.11,
+       415.89,
+       524.28
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      410.74,
+      519.11,
+      415.89,
+      524.28
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       328.08,
+       551.25,
+       333.24,
+       556.43
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       328.08,
+       551.25,
+       333.24,
+       556.43
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      328.08,
+      551.25,
+      333.24,
+      556.43
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "44",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       330.01,
+       583.39,
+       335.16,
+       588.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       330.01,
+       583.39,
+       335.16,
+       588.57
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      330.01,
+      583.39,
+      335.16,
+      588.57
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "64",
+   "core": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       336.02,
+       583.39,
+       341.17,
+       588.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       336.02,
+       583.39,
+       341.17,
+       588.57
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      336.02,
+      583.39,
+      341.17,
+      588.57
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "65",
+   "core": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       342.08,
+       583.39,
+       347.24,
+       588.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       342.08,
+       583.39,
+       347.24,
+       588.57
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      342.08,
+      583.39,
+      347.24,
+      588.57
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "66",
+   "core": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       341.91,
+       679.77,
+       347.07,
+       684.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       341.91,
+       679.77,
+       347.07,
+       684.95
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      341.91,
+      679.77,
+      347.07,
+      684.95
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "67",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       347.92,
+       679.77,
+       353.08,
+       684.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       347.92,
+       679.77,
+       353.08,
+       684.95
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      347.92,
+      679.77,
+      353.08,
+      684.95
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       400.03,
+       701.2,
+       405.18,
+       706.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       400.03,
+       701.2,
+       405.18,
+       706.38
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      400.03,
+      701.2,
+      405.18,
+      706.38
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       406.2,
+       701.2,
+       411.36,
+       706.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       406.2,
+       701.2,
+       411.36,
+       706.38
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      406.2,
+      701.2,
+      411.36,
+      706.38
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       107.21,
+       433.44,
+       112.36,
+       438.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       107.21,
+       433.44,
+       112.36,
+       438.62
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      107.21,
+      433.44,
+      112.36,
+      438.62
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       107.77,
+       476.3,
+       112.93,
+       481.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       107.77,
+       476.3,
+       112.93,
+       481.48
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      107.77,
+      476.3,
+      112.93,
+      481.48
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "40",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       113.95,
+       476.3,
+       119.11,
+       481.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       113.95,
+       476.3,
+       119.11,
+       481.48
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      113.95,
+      476.3,
+      119.11,
+      481.48
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "60",
+   "core": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       120.08,
+       476.3,
+       125.23,
+       481.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       120.08,
+       476.3,
+       125.23,
+       481.48
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      120.08,
+      476.3,
+      125.23,
+      481.48
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "68",
+   "core": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       209.93,
+       540.54,
+       215.09,
+       545.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       209.93,
+       540.54,
+       215.09,
+       545.71
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      209.93,
+      540.54,
+      215.09,
+      545.71
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "69",
+   "core": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       216.11,
+       540.54,
+       221.27,
+       545.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       216.11,
+       540.54,
+       221.27,
+       545.71
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      216.11,
+      540.54,
+      221.27,
+      545.71
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       203.13,
+       604.82,
+       208.28,
+       610.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       203.13,
+       604.82,
+       208.28,
+       610.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      203.13,
+      604.82,
+      208.28,
+      610.0
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       209.25,
+       604.82,
+       214.41,
+       610.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       209.25,
+       604.82,
+       214.41,
+       610.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      209.25,
+      604.82,
+      214.41,
+      610.0
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "36–38",
+   "core": {
+    "text": "36–38",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       222.41,
+       614.89,
+       235.27,
+       620.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "36–38",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       222.41,
+       614.89,
+       235.27,
+       620.71
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      222.41,
+      614.89,
+      235.27,
+      620.71
+     ]
+    }
+   ],
+   "targets": [
+    "r36",
+    "r37",
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "70",
+   "core": {
+    "text": "70",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       138.73,
+       636.91,
+       143.88,
+       642.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "70",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       138.73,
+       636.91,
+       143.88,
+       642.09
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      138.73,
+      636.91,
+      143.88,
+      642.09
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "71",
+   "core": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       190.49,
+       658.34,
+       195.64,
+       663.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       190.49,
+       658.34,
+       195.64,
+       663.52
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      190.49,
+      658.34,
+      195.64,
+      663.52
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "60",
+   "core": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       217.36,
+       690.49,
+       222.51,
+       695.66
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       217.36,
+       690.49,
+       222.51,
+       695.66
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      217.36,
+      690.49,
+      222.51,
+      695.66
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "72",
+   "core": {
+    "text": "72",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       497.48,
+       508.45,
+       502.63,
+       513.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "72",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       497.48,
+       508.45,
+       502.63,
+       513.62
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      497.48,
+      508.45,
+      502.63,
+      513.62
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "73",
+   "core": {
+    "text": "73",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       353.25,
+       540.54,
+       358.41,
+       545.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "73",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       353.25,
+       540.54,
+       358.41,
+       545.71
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      353.25,
+      540.54,
+      358.41,
+      545.71
+     ]
+    }
+   ],
+   "targets": [
+    "r73"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "74",
+   "core": {
+    "text": "74",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       554.29,
+       561.96,
+       559.44,
+       567.14
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "74",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       554.29,
+       561.96,
+       559.44,
+       567.14
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      554.29,
+      561.96,
+      559.44,
+      567.14
+     ]
+    }
+   ],
+   "targets": [
+    "r74"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "75",
+   "core": {
+    "text": "75",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       370.43,
+       604.82,
+       375.59,
+       610.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "75",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       370.43,
+       604.82,
+       375.59,
+       610.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      370.43,
+      604.82,
+      375.59,
+      610.0
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "76",
+   "core": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       376.55,
+       604.82,
+       381.71,
+       610.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       376.55,
+       604.82,
+       381.71,
+       610.0
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      376.55,
+      604.82,
+      381.71,
+      610.0
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "8",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       558.71,
+       615.54,
+       561.29,
+       620.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       558.71,
+       615.54,
+       561.29,
+       620.71
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      558.71,
+      615.54,
+      561.29,
+      620.71
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "8",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       388.06,
+       647.63,
+       390.64,
+       652.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       388.06,
+       647.63,
+       390.64,
+       652.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      388.06,
+      647.63,
+      390.64,
+      652.8
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "15",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       391.69,
+       647.63,
+       396.84,
+       652.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       391.69,
+       647.63,
+       396.84,
+       652.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      391.69,
+      647.63,
+      396.84,
+      652.8
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       397.87,
+       647.63,
+       403.02,
+       652.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       397.87,
+       647.63,
+       403.02,
+       652.8
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      397.87,
+      647.63,
+      403.02,
+      652.8
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "77",
+   "core": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       240.49,
+       229.97,
+       245.64,
+       235.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       240.49,
+       229.97,
+       245.64,
+       235.15
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      240.49,
+      229.97,
+      245.64,
+      235.15
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       147.68,
+       379.92,
+       152.84,
+       385.1
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       147.68,
+       379.92,
+       152.84,
+       385.1
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      147.68,
+      379.92,
+      152.84,
+      385.1
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "41",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       259.31,
+       551.25,
+       264.47,
+       556.43
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       259.31,
+       551.25,
+       264.47,
+       556.43
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      259.31,
+      551.25,
+      264.47,
+      556.43
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c94",
+   "text": "78",
+   "core": {
+    "text": "78",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       554.34,
+       219.26,
+       559.5,
+       224.43
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "78",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       554.34,
+       219.26,
+       559.5,
+       224.43
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      554.34,
+      219.26,
+      559.5,
+      224.43
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c95",
+   "text": "79",
+   "core": {
+    "text": "79",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       459.84,
+       594.11,
+       464.99,
+       599.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "79",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       459.84,
+       594.11,
+       464.99,
+       599.29
+      ]
+     }
+    ]
+   },
+   "style": "superscript",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      459.84,
+      594.11,
+      464.99,
+      599.29
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 1,
+   "y": 690.77,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      39.69,
+      690.77,
+      75.25,
+      700.06
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Simultaneous detection of Aβ plaques, cell nuclei, cytochrome c, and lipids in tissue",
+   "level": 2,
+   "page": 1,
+   "y": 80.48,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.14,
+      80.48,
+      561.23,
+      100.01
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Distribution of lipids in the Aβ plaque microenvironment",
+   "level": 2,
+   "page": 1,
+   "y": 380.33,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.14,
+      380.33,
+      528.59,
+      389.4
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Molecular profiling of disease state",
+   "level": 2,
+   "page": 1,
+   "y": 649.03,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.14,
+      649.03,
+      447.52,
+      656.97
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Differentiation of disease states by biological entity",
+   "level": 2,
+   "page": 2,
+   "y": 702.55,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      306.14,
+      702.55,
+      510.85,
+      710.48
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 3,
+   "y": 712.2,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      306.14,
+      712.2,
+      358.23,
+      721.49
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methods",
+   "level": 1,
+   "page": 7,
+   "y": 508.73,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      39.69,
+      508.73,
+      81.45,
+      518.02
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Animal models and sample preparation",
+   "level": 2,
+   "page": 7,
+   "y": 520.51,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      39.63,
+      520.51,
+      197.04,
+      528.44
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Raman imaging",
+   "level": 2,
+   "page": 7,
+   "y": 92.08,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.14,
+      92.08,
+      369.29,
+      100.01
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Data preprocessing",
+   "level": 2,
+   "page": 7,
+   "y": 370.56,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.14,
+      370.56,
+      385.67,
+      378.49
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Vertex component analysis",
+   "level": 2,
+   "page": 7,
+   "y": 466.93,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.08,
+      466.93,
+      414.92,
+      474.87
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Analysis of distribution of lipids in tissue",
+   "level": 2,
+   "page": 7,
+   "y": 670.46,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.09,
+      670.46,
+      466.28,
+      678.4
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Analysis of plaque and lipid halo size",
+   "level": 2,
+   "page": 8,
+   "y": 92.08,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      39.63,
+      92.08,
+      186.26,
+      100.01
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Principal component analysis",
+   "level": 2,
+   "page": 8,
+   "y": 231.32,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      39.69,
+      231.32,
+      157.81,
+      239.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Peak ratio analysis",
+   "level": 2,
+   "page": 8,
+   "y": 477.65,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      39.69,
+      477.65,
+      115.35,
+      485.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Statistics and reproducibility",
+   "level": 2,
+   "page": 8,
+   "y": 627.45,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      39.69,
+      627.45,
+      154.42,
+      635.54
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Reporting summary",
+   "level": 2,
+   "page": 8,
+   "y": 49.28,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      49.28,
+      386.02,
+      57.21
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 10,
+   "y": 637.25,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      39.62,
+      637.25,
+      133.83,
+      646.54
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 10,
+   "y": 133.87,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.08,
+      133.87,
+      403.18,
+      143.17
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Funding",
+   "level": 1,
+   "page": 10,
+   "y": 198.16,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      198.16,
+      344.3,
+      207.46
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data availability",
+   "level": 1,
+   "page": 8,
+   "y": 91.01,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      91.01,
+      380.61,
+      100.31
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing interests",
+   "level": 1,
+   "page": 10,
+   "y": 230.08,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      230.08,
+      402.22,
+      239.54
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Ethics",
+   "level": 1,
+   "page": 10,
+   "y": 262.4,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      306.14,
+      262.4,
+      335.54,
+      271.69
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 8,
+   "y": 198.16,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      306.14,
+      198.16,
+      360.49,
+      207.46
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

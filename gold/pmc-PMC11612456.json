@@ -1,0 +1,12140 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11612456",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  },
+  {
+   "w": 595.28,
+   "h": 790.87
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "partial",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 0.9891,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "a0f5444084d83d9baea9f8bf8965f50c6b69e52484c13284b1cec1fbc44d59d4",
+   "pdf": "653614a1e37ed22b006e6c6a563747ddd72650d4796845aea719bf182de6df6b"
+  }
+ },
+ "metadata": {
+  "title": "Osmotic signaling releases PP2C-mediated inhibition of Arabidopsis SnRK2s via the receptor-like cytoplasmic kinase BIK1",
+  "authors": [
+   "Guo-Jun Li",
+   "Kong Chen",
+   "Shujing Sun",
+   "Yang Zhao"
+  ],
+  "doi": "10.1038/s44318-024-00277-0",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "The EMBO Journal"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "layout"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      306.14,
+      570.89,
+      552.84,
+      747.97
+     ]
+    },
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      82.48,
+      552.84,
+      747.97
+     ]
+    },
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      82.48,
+      552.87,
+      736.72
+     ]
+    },
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      81.96,
+      289.22,
+      498.21
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "CR1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bacete",
+    "title": "THESEUS1 modulates cell wall stiffness and abscisic acid production in Arabidopsis thaliana",
+    "year": "2022"
+   },
+   "text": "Bacete L, Schulz J, Engelsdorf T, Bartosova Z, Vaahtera L, Yan G, Gerhold JM, Tichá T, Øvstebø C, Gigli-Bisceglia N et al (2022) THESEUS1 modulates cell wall stiffness and abscisic acid production in Arabidopsis thaliana. Proc Natl Acad Sci USA 119:e2119258119",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      306.14,
+      570.89,
+      552.19,
+      611.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "CR2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bi",
+    "title": "Receptor-like cytoplasmic kinases directly link diverse pattern recognition receptors to the activation of mitogen-activated protein kinase cascades in Arabidopsis",
+    "year": "2018"
+   },
+   "text": "Bi G, Zhou Z, Wang W, Li L, Rao S, Wu Y, Zhang X, Menke FLH, Chen S, Zhou JM (2018) Receptor-like cytoplasmic kinases directly link diverse pattern recognition receptors to the activation of mitogen-activated protein kinase cascades in Arabidopsis. Plant Cell 30:1543–1561",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      306.14,
+      616.3,
+      552.76,
+      657.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "CR3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bi",
+    "title": "The cytosolic thiol peroxidase PRXIIB is an intracellular sensor for H2 O2 that regulates plant immunity through a redox relay",
+    "year": "2022"
+   },
+   "text": "Bi GZ, Hu M, Fu L, Zhang XJ, Zuo JR, Li JY, Yang J, Zhou JM (2022) The cytosolic thiol peroxidase PRXIIB is an intracellular sensor for H2O2 that regulates plant immunity through a redox relay. Nat Plants 8:1160–1175",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      306.14,
+      661.68,
+      552.84,
+      691.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "CR4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Boudsocq",
+    "title": "Identification of nine sucrose nonfermenting 1-related protein kinases 2 activated by hyperosmotic and saline stresses in Arabidopsis thaliana",
+    "year": "2004"
+   },
+   "text": "Boudsocq M, Barbier-Brygoo H, Lauriere C (2004) Identification of nine sucrose nonfermenting 1-related protein kinases 2 activated by hyperosmotic and saline stresses in Arabidopsis thaliana. J Biol Chem 279:41758–41766",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      306.14,
+      695.27,
+      552.73,
+      725.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "CR5",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cai",
+    "title": "GSK3-like kinases positively modulate abscisic acid signaling through phosphorylating subgroup III SnRK2s in Arabidopsis",
+    "year": "2014"
+   },
+   "text": "Cai Z, Liu J, Wang H, Yang C, Chen Y, Li Y, Pan S, Dong R, Tang G, Barajas-Lopez JdD et al (2014) GSK3-like kinases positively modulate abscisic acid signaling through phosphorylating subgroup III SnRK2s in Arabidopsis. Proc Natl Acad Sci USA 111:9651–9656",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      306.14,
+      729.86,
+      552.84,
+      747.97
+     ]
+    },
+    {
+     "page": 17,
+     "box": [
+      52.44,
+      82.48,
+      289.14,
+      100.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "CR6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chen",
+    "title": "TBtools-II: a “one for all, all for one” bioinformatics platform for biological big-data mining",
+    "year": "2023"
+   },
+   "text": "Chen C, Wu Y, Li J, Wang X, Zeng Z, Xu J, Liu Y, Feng J, Chen H, He Y (2023) TBtools-II: a “one for all, all for one” bioinformatics platform for biological big\u0002data mining. Mol Plant 16:1733–1742",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      105.18,
+      289.15,
+      134.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "CR7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chen",
+    "title": "FERONIA interacts with ABI2-type phosphatases to facilitate signaling cross-talk between abscisic acid and RALF peptide in Arabidopsis",
+    "year": "2016"
+   },
+   "text": "Chen J, Yu F, Liu Y, Du C, Li X, Zhu S, Wang X, Lan W, Rodriguez PL, Liu X et al (2016) FERONIA interacts with ABI2-type phosphatases to facilitate signaling cross-talk between abscisic acid and RALF peptide in Arabidopsis. Proc Natl Acad Sci USA 113:E5519–5527",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      139.29,
+      289.21,
+      180.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "CR8",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chen",
+    "title": "BONZAI proteins control global osmotic stress responses in plants",
+    "year": "2020"
+   },
+   "text": "Chen K, Gao J, Sun S, Zhang Z, Yu B, Li J, Xie C, Li G, Wang P, Song CP et al (2020) BONZAI proteins control global osmotic stress responses in plants. Curr Biol 30:4815–4825.e4814",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      184.7,
+      285.59,
+      214.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "CR9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chen",
+    "title": "Phosphorylation of SWEET sucrose transporters regulates plant root:shoot ratio under drought",
+    "year": "2022"
+   },
+   "text": "Chen Q, Hu T, Li X, Song C-P, Zhu J-K, Chen L, Zhao Y (2022) Phosphorylation of SWEET sucrose transporters regulates plant root:shoot ratio under drought. Nat Plants 8:68–77",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      218.74,
+      289.22,
+      248.37
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "CR10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chu",
+    "title": "Conservation of the PBL-RBOH immune module in land plants",
+    "year": "2023"
+   },
+   "text": "Chu J, Monte I, DeFalco TA, Köster P, Derbyshire P, Menke FLH, Zipfel C (2023) Conservation of the PBL-RBOH immune module in land plants. Curr Biol 33:1130–1137.e1135",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      252.81,
+      289.21,
+      282.44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "CR11",
+   "block": "b1",
+   "fields": {
+    "first_author": "Clough",
+    "title": "Floral dip: a simplified method for Agrobacterium‐mediated transformation of Arabidopsis thaliana",
+    "year": "1998"
+   },
+   "text": "Clough SJ, Bent AF (1998) Floral dip: a simplified method for Agrobacterium‐ mediated transformation of Arabidopsis thaliana. Plant J 16:735–743",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      286.4,
+      282.4,
+      305.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "CR12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ding",
+    "title": "OST1 kinase modulates freezing tolerance by enhancing ICE1 stability in Arabidopsis",
+    "year": "2015"
+   },
+   "text": "Ding Y, Li H, Zhang X, Xie Q, Gong Z, Yang S (2015) OST1 kinase modulates freezing tolerance by enhancing ICE1 stability in Arabidopsis. Dev Cell 32:278–289",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      309.62,
+      282.82,
+      339.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "CR13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fabregas",
+    "title": "Overexpression of the vascular brassinosteroid receptor BRL3 confers drought resistance without penalizing plant growth",
+    "year": "2018"
+   },
+   "text": "Fabregas N, Lozano-Elena F, Blasco-Escamez D, Tohge T, Martinez-Andujar C, Albacete A, Osorio S, Bustamante M, Riechmann JL, Nomura T et al (2018) Overexpression of the vascular brassinosteroid receptor BRL3 confers drought resistance without penalizing plant growth. Nat Commun 9:4680",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      343.72,
+      289.13,
+      384.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "CR14",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fujii",
+    "title": "Arabidopsis decuple mutant reveals the importance of SnRK2 kinases in osmotic stress responses in vivo",
+    "year": "2011"
+   },
+   "text": "Fujii H, Verslues PE, Zhu JK (2011) Arabidopsis decuple mutant reveals the importance of SnRK2 kinases in osmotic stress responses in vivo. Proc Natl Acad Sci USA 108:1717–1722",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      389.1,
+      286.32,
+      418.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "CR15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fujii",
+    "title": "Arabidopsis mutant deficient in 3 abscisic acid-activated protein kinases reveals critical roles in growth, reproduction, and stress",
+    "year": "2009"
+   },
+   "text": "Fujii H, Zhu JK (2009) Arabidopsis mutant deficient in 3 abscisic acid-activated protein kinases reveals critical roles in growth, reproduction, and stress. Proc Natl Acad Sci USA 106:8380–8385",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      422.69,
+      289.2,
+      452.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "CR16",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fujita",
+    "title": "Three SnRK2 protein kinases are the main positive regulators of abscisic acid signaling in response to water stress in Arabidopsis",
+    "year": "2009"
+   },
+   "text": "Fujita Y, Nakashima K, Yoshida T, Katagiri T, Kidokoro S, Kanamori N, Umezawa T, Fujita M, Maruyama K, Ishiyama K et al (2009) Three SnRK2 protein kinases are the main positive regulators of abscisic acid signaling in response to water stress in Arabidopsis. Plant Cell Physiol 50:2123–2132",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      457.27,
+      289.1,
+      498.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "CR17",
+   "block": "b1",
+   "fields": {
+    "first_author": "González-Guzmán",
+    "title": "The short-chain alcohol dehydrogenase ABA2 catalyzes the conversion of xanthoxin to abscisic aldehyde",
+    "year": "2002"
+   },
+   "text": "González-Guzmán M, Apostolova N, Bellés JM, Barrero JM, Piqueras P, Ponce MR, Micol JL, Serrano R, Rodriguez PL (2002) The short-chain alcohol ́ dehydrogenase ABA2 catalyzes the conversion of xanthoxin to abscisic aldehyde. Plant Cell 14:1833–1846",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      502.74,
+      283.65,
+      520.83
+     ]
+    },
+    {
+     "page": 17,
+     "box": [
+      52.44,
+      511.33,
+      272.54,
+      543.68
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "CR18",
+   "block": "b1",
+   "fields": {
+    "first_author": "Grison",
+    "title": "Plasma membrane-associated receptor-like kinases relocalize to plasmodesmata in response to osmotic stress",
+    "year": "2019"
+   },
+   "text": "Grison MS, Kirk P, Brault ML, Wu XN, Schulze WX, Benitez-Alfonso Y, Immel F, Bayer EM (2019) Plasma membrane-associated receptor-like kinases relocalize to plasmodesmata in response to osmotic stress. Plant Physiol 181:142–160",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      548.15,
+      289.22,
+      589.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "CR19",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hao",
+    "title": "The molecular basis of ABA-independent inhibition of PP2Cs by a subclass of PYL proteins",
+    "year": "2011"
+   },
+   "text": "Hao Q, Yin P, Li W, Wang L, Yan C, Lin Z, Wu JZ, Wang J, Yan SF, Yan N (2011) The molecular basis of ABA-independent inhibition of PP2Cs by a subclass of PYL proteins. Mol Cell 42:662–672",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      593.53,
+      289.23,
+      623.16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "CR20",
+   "block": "b1",
+   "fields": {
+    "first_author": "Huang",
+    "title": "A plant NLR receptor employs ABA central regulator PP2C-SnRK2 to activate antiviral immunity",
+    "year": "2024"
+   },
+   "text": "Huang S, Wang CL, Ding ZX, Zhao YQ, Dai J, Li J, Huang HN, Wang TK, Zhu M, Feng MF et al (2024) A plant NLR receptor employs ABA central regulator PP2C-SnRK2 to activate antiviral immunity. Nat Commun 15:3205",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      627.63,
+      289.12,
+      657.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "CR21",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hunter",
+    "title": "Why nature chose phosphate to modify proteins",
+    "year": "2012"
+   },
+   "text": "Hunter T (2012) Why nature chose phosphate to modify proteins. Philos T R Soc B 367:2513–2516",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      661.68,
+      289.21,
+      679.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "CR22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kadota",
+    "title": "Direct regulation of the NADPH oxidase RBOHD by the PRR-associated kinase BIK1 during plant immunity",
+    "year": "2014"
+   },
+   "text": "Kadota Y, Sklenar J, Derbyshire P, Stransfeld L, Asai S, Ntoukakis V, Jones JD, Shirasu K, Menke F, Jones A et al (2014) Direct regulation of the NADPH oxidase RBOHD by the PRR-associated kinase BIK1 during plant immunity. Mol Cell 54:43–55",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      684.44,
+      289.11,
+      725.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "CR23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Komatsu",
+    "title": "Group A PP2Cs evolved in land plants as key regulators of intrinsic desiccation tolerance",
+    "year": "2013"
+   },
+   "text": "Komatsu K, Suzuki N, Kuwamura M, Nishikawa Y, Nakatani M, Ohtawa H, Takezawa D, Seki M, Tanaka M, Taji T et al (2013) Group A PP2Cs evolved in land plants as key regulators of intrinsic desiccation tolerance. Nat Commun 4:2219",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      42.52,
+      729.86,
+      289.1,
+      747.97
+     ]
+    },
+    {
+     "page": 17,
+     "box": [
+      316.06,
+      82.48,
+      552.73,
+      100.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "CR24",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lal",
+    "title": "The receptor-like cytoplasmic kinase BIK1 localizes to the nucleus and regulates defense hormone expression during plant innate immunity",
+    "year": "2018"
+   },
+   "text": "Lal NK, Nagalakshmi U, Hurlburt NK, Flores R, Bak A, Sone P, Ma X, Song G, Walley J, Shan L et al (2018) The receptor-like cytoplasmic kinase BIK1 localizes to the nucleus and regulates defense hormone expression during plant innate immunity. Cell Host Microbe 23:485–497.e485",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      105.22,
+      544.89,
+      146.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "CR25",
+   "block": "b1",
+   "fields": {
+    "first_author": "Leung",
+    "title": "The Arabidopsis ABSCISIC ACID-INSENSITIVE2 (ABI2) and ABI1 genes encode homologous protein phosphatases 2C involved in abscisic acid signal transduction",
+    "year": "1997"
+   },
+   "text": "Leung J, Merlot S, Giraudat J (1997) The Arabidopsis ABSCISIC ACID\u0002INSENSITIVE2 (ABI2) and ABI1 genes encode homologous protein phosphatases 2C involved in abscisic acid signal transduction. Plant Cell 9:759–771",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      150.6,
+      539.77,
+      191.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "CR26",
+   "block": "b1",
+   "fields": {
+    "first_author": "Li",
+    "title": "Reconstitution of phytochrome A-mediated light modulation of the ABA signaling pathways in yeast",
+    "year": "2023"
+   },
+   "text": "Li H, Zhou Y, Qin X, Peng J, Han R, Lv Y, Li C, Qi L, Qu G-P, Yang L et al (2023) Reconstitution of phytochrome A-mediated light modulation of the ABA signaling pathways in yeast. Proc Natl Acad Sci USA 120:e2302901120",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      196.06,
+      552.83,
+      225.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "CR27",
+   "block": "b1",
+   "fields": {
+    "first_author": "Li",
+    "title": "Molecular basis for the selective and ABA-independent inhibition of PP2CA by PYL13",
+    "year": "2013"
+   },
+   "text": "Li W, Wang L, Sheng X, Yan C, Zhou R, Hang J, Yin P, Yan N (2013) Molecular basis for the selective and ABA-independent inhibition of PP2CA by PYL13. Cell Res 23:1369–1379",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      230.14,
+      552.73,
+      259.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "CR28",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lin",
+    "title": "Tyrosine phosphorylation of protein kinase complex BAK1/BIK1 mediates Arabidopsis innate immunity",
+    "year": "2014"
+   },
+   "text": "Lin WW, Li B, Lu DP, Chen SX, Zhu N, He P, Shan LB (2014) Tyrosine phosphorylation of protein kinase complex BAK1/BIK1 mediates Arabidopsis innate immunity. Proc Natl Acad Sci USA 111:3632–3637",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      264.21,
+      548.6,
+      293.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "CR29",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lin",
+    "title": "Initiation and amplification of SnRK2 activation in abscisic acid signaling",
+    "year": "2021"
+   },
+   "text": "Lin Z, Li Y, Wang Y, Liu X, Ma L, Zhang Z, Mu C, Zhang Y, Peng L, Xie S et al (2021) Initiation and amplification of SnRK2 activation in abscisic acid signaling. Nat Commun 12:2456",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      298.31,
+      550.43,
+      327.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "CR30",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lin",
+    "title": "A RAF-SnRK2 kinase cascade mediates early osmotic stress signaling in higher plants",
+    "year": "2020"
+   },
+   "text": "Lin Z, Li Y, Zhang Z, Liu X, Hsu CC, Du Y, Sang T, Zhu C, Wang Y, Satheesh V et al (2020) A RAF-SnRK2 kinase cascade mediates early osmotic stress signaling in higher plants. Nat Commun 11:613",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      332.38,
+      552.74,
+      361.84
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "CR31",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lind",
+    "title": "Stomatal guard cells co-opted an ancient ABA-dependent desiccation survival system to regulate stomatal closure",
+    "year": "2015"
+   },
+   "text": "Lind C, Dreyer I, Lopez-Sanjurjo EJ, von Meyer K, Ishizaki K, Kohchi T, Lang D, Zhao Y, Kreuzer I, Al-Rasheid KA et al (2015) Stomatal guard cells co-opted an ancient ABA-dependent desiccation survival system to regulate stomatal closure. Curr Biol 25:928–935",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      366.46,
+      552.75,
+      407.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "CR32",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lu",
+    "title": "A receptor-like cytoplasmic kinase, BIK1, associates with a flagellin receptor complex to initiate plant innate immunity",
+    "year": "2010"
+   },
+   "text": "Lu D, Wu S, Gao X, Zhang Y, Shan L, He P (2010) A receptor-like cytoplasmic kinase, BIK1, associates with a flagellin receptor complex to initiate plant innate immunity. Proc Natl Acad Sci USA 107:496–501",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      411.84,
+      550.59,
+      441.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "CR33",
+   "block": "b1",
+   "fields": {
+    "first_author": "Luo",
+    "title": "Abscisic acid inhibits root growth in Arabidopsis through ethylene biosynthesis",
+    "year": "2014"
+   },
+   "text": "Luo X, Chen Z, Gao J, Gong Z (2014) Abscisic acid inhibits root growth in Arabidopsis through ethylene biosynthesis. Plant J 79:44–55",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      445.91,
+      537.17,
+      464.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "CR34",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ma",
+    "title": "Regulators of PP2C phosphatase activity function as abscisic acid sensors",
+    "year": "2009"
+   },
+   "text": "Ma Y, Szostkiewicz I, Korte A, Moes D, Yang Y, Christmann A, Grill E (2009) Regulators of PP2C phosphatase activity function as abscisic acid sensors. Science 324:1064–1068",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      468.64,
+      548.85,
+      498.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "CR35",
+   "block": "b1",
+   "fields": {
+    "first_author": "Martiniere",
+    "title": "Osmotic stress activates two reactive oxygen species pathways with distinct effects on protein nanodomains and diffusion",
+    "year": "2019"
+   },
+   "text": "Martiniere A, Fiche JB, Smokvarska M, Mari S, Alcon C, Dumont X, Hematy K, Jaillais Y, Nollmann M, Maurel C (2019) Osmotic stress activates two reactive oxygen species pathways with distinct effects on protein nanodomains and diffusion. Plant Physiol 179:1581–1593",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      502.74,
+      552.73,
+      543.68
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "CR36",
+   "block": "b1",
+   "fields": {
+    "first_author": "Melcher",
+    "title": "A gate-latch-lock mechanism for hormone signalling by abscisic acid receptors",
+    "year": "2009"
+   },
+   "text": "Melcher K, Ng LM, Zhou XE, Soon FF, Xu Y, Suino-Powell KM, Park SY, Weiner JJ, Fujii H, Chinnusamy V et al (2009) A gate-latch-lock mechanism for hormone signalling by abscisic acid receptors. Nature 462:602–608",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      548.15,
+      552.74,
+      577.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "CR37",
+   "block": "b1",
+   "fields": {
+    "first_author": "Miyazono",
+    "title": "Structural basis of abscisic acid signalling",
+    "year": "2009"
+   },
+   "text": "Miyazono K, Miyakawa T, Sawano Y, Kubota K, Kang HJ, Asano A, Miyauchi Y, Takahashi M, Zhi Y, Fujita Y et al (2009) Structural basis of abscisic acid signalling. Nature 462:609–614",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      582.23,
+      552.84,
+      611.83
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "CR38",
+   "block": "b1",
+   "fields": {
+    "first_author": "Monaghan",
+    "title": "The calcium-dependent protein kinase CPK28 buffers plant immunity and regulates BIK1 turnover",
+    "year": "2014"
+   },
+   "text": "Monaghan J, Matschi S, Shorinola O, Rovenich H, Matei A, Segonzac C, Malinovsky FG, Rathjen JP, MacLean D, Romeis T et al (2014) The calcium\u0002dependent protein kinase CPK28 buffers plant immunity and regulates BIK1 turnover. Cell Host Microbe 16:605–615",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      616.3,
+      551.86,
+      657.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "CR39",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mustilli",
+    "title": "Arabidopsis OST1 protein kinase mediates the regulation of stomatal aperture by abscisic acid and acts upstream of reactive oxygen species production",
+    "year": "2002"
+   },
+   "text": "Mustilli AC, Merlot S, Vavasseur A, Fenzi F, Giraudat J (2002) Arabidopsis OST1 protein kinase mediates the regulation of stomatal aperture by abscisic acid and acts upstream of reactive oxygen species production. Plant Cell 14:3089–3099",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      661.68,
+      552.74,
+      702.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "CR40",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nakashima",
+    "title": "Three Arabidopsis SnRK2 protein kinases, SRK2D/SnRK2.2, SRK2E/SnRK2.6/OST1 and SRK2I/SnRK2.3, involved in ABA signaling are essential for the control of seed development and dormancy",
+    "year": "2009"
+   },
+   "text": "Nakashima K, Fujita Y, Kanamori N, Katagiri T, Umezawa T, Kidokoro S, Maruyama K, Yoshida T, Ishiyama K, Kobayashi M et al (2009) Three Arabidopsis SnRK2 protein kinases, SRK2D/SnRK2.2, SRK2E/SnRK2.6/ OST1 and SRK2I/SnRK2.3, involved in ABA signaling are essential for the control of seed development and dormancy. Plant Cell Physiol 50:1345–1363",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      306.14,
+      707.12,
+      552.75,
+      747.95
+     ]
+    },
+    {
+     "page": 18,
+     "box": [
+      52.44,
+      82.48,
+      256.26,
+      100.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "CR41",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ng",
+    "title": "Structural basis for basal activity and autoactivation of abscisic acid (ABA) signaling SnRK2 kinases",
+    "year": "2011"
+   },
+   "text": "Ng LM, Soon FF, Zhou XE, West GM, Kovach A, Suino-Powell KM, Chalmers MJ, Li J, Yong EL, Zhu JK et al (2011) Structural basis for basal activity and autoactivation of abscisic acid (ABA) signaling SnRK2 kinases. Proc Natl Acad Sci USA 108:21259–21264",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      105.21,
+      289.13,
+      146.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "CR42",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ngou",
+    "title": "Evolutionary trajectory of pattern recognition receptors in plants",
+    "year": "2024"
+   },
+   "text": "Ngou BPM, Wyler M, Schmid MW, Kadota Y, Shirasu K (2024) Evolutionary trajectory of pattern recognition receptors in plants. Nat Commun 15:308",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      150.59,
+      280.92,
+      168.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "CR43",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nishimura",
+    "title": "Control of seed dormancy and germination by DOG1-AHG1 PP2C phosphatase complex via binding to heme",
+    "year": "2018"
+   },
+   "text": "Nishimura N, Tsuchiya W, Moresco JJ, Hayashi Y, Satoh K, Kaiwa N, Irisa T, Kinoshita T, Schroeder JI, Yates 3rd JR et al (2018) Control of seed dormancy and germination by DOG1-AHG1 PP2C phosphatase complex via binding to heme. Nat Commun 9:2132",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      173.36,
+      289.14,
+      214.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "CR44",
+   "block": "b1",
+   "fields": {
+    "first_author": "Park",
+    "title": "Abscisic acid inhibits type 2C protein phosphatases via the PYR/PYL family of START proteins",
+    "year": "2009"
+   },
+   "text": "Park SY, Fung P, Nishimura N, Jensen DR, Fujii H, Zhao Y, Lumba S, Santiago J, Rodrigues A, Chow TF et al (2009) Abscisic acid inhibits type 2C protein phosphatases via the PYR/PYL family of START proteins. Science 324:1068–1071",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      218.77,
+      288.72,
+      259.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "CR45",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pei",
+    "title": "Phosphorylation of the plasma membrane H+ -ATPase AHA2 by BAK1 is required for ABA-induced stomatal closure in Arabidopsis",
+    "year": "2022"
+   },
+   "text": "Pei D, Hua DP, Deng JP, Wang ZF, Song CP, Wang Y, Wang Y, Qi JS, Kollist H, Yang SH et al (2022) Phosphorylation of the plasma membrane H+-ATPase AHA2 by BAK1 is required for ABA-induced stomatal closure in Arabidopsis. Plant Cell 34:2708–2729",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      264.24,
+      289.22,
+      305.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "CR46",
+   "block": "b1",
+   "fields": {
+    "first_author": "Qin",
+    "title": "Shedding light on hypo-osmotic sensing during pollen rehydration",
+    "year": "2024"
+   },
+   "text": "Qin X, Yu B, Zhao Y (2024) Shedding light on hypo-osmotic sensing during pollen rehydration. Innov Life 2:100089",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      309.62,
+      289.11,
+      327.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "CR47",
+   "block": "b1",
+   "fields": {
+    "first_author": "Raitt",
+    "title": "Yeast Cdc42 GTPase and Ste20 PAK-like kinase regulate Sho1-dependent activation of the Hog1 MAPK pathway",
+    "year": "2000"
+   },
+   "text": "Raitt DC, Posas F, Saito H (2000) Yeast Cdc42 GTPase and Ste20 PAK-like kinase regulate Sho1-dependent activation of the Hog1 MAPK pathway. EMBO J 19:4623–4631",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      332.35,
+      289.1,
+      361.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "CR48",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rubio",
+    "title": "Triple loss of function of protein phosphatases type 2C leads to partial constitutive response to endogenous abscisic acid",
+    "year": "2009"
+   },
+   "text": "Rubio S, Rodrigues A, Saez A, Dizon MB, Galle A, Kim TH, Santiago J, Flexas J, Schroeder JI, Rodriguez PL (2009) Triple loss of function of protein phosphatases type 2C leads to partial constitutive response to endogenous abscisic acid. Plant Physiol 150:1345–1355",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      366.45,
+      287.42,
+      407.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "CR49",
+   "block": "b1",
+   "fields": {
+    "first_author": "Saruhashi",
+    "title": "Plant Raf-like kinase integrates abscisic acid and hyperosmotic stress signaling upstream of SNF1-related protein kinase2",
+    "year": "2015"
+   },
+   "text": "Saruhashi M, Kumar Ghosh T, Arai K, Ishizaki Y, Hagiwara K, Komatsu K, Shiwa Y, Izumikawa K, Yoshikawa H, Umezawa T et al (2015) Plant Raf\u0002like kinase integrates abscisic acid and hyperosmotic stress signaling upstream of SNF1-related protein kinase2. Proc Natl Acad Sci USA 112:E6388–6396",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      411.86,
+      289.1,
+      464.14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "CR50",
+   "block": "b1",
+   "fields": {
+    "first_author": "Schneider",
+    "title": "NIH Image to ImageJ: 25 years of image analysis",
+    "year": "2012"
+   },
+   "text": "Schneider CA, Rasband WS, Eliceiri KW (2012) NIH Image to ImageJ: 25 years of image analysis. Nat Methods 9:671–675",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      468.64,
+      289.21,
+      486.88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "CR51",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sheen",
+    "title": "Mutational analysis of protein phosphatase 2C involved in abscisic acid signal transduction in higher plants",
+    "year": "1998"
+   },
+   "text": "Sheen J (1998) Mutational analysis of protein phosphatase 2C involved in abscisic acid signal transduction in higher plants. Proc Natl Acad Sci USA 95:975–980",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      491.32,
+      280.89,
+      520.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "CR52",
+   "block": "b1",
+   "fields": {
+    "first_author": "Shinozawa",
+    "title": "SnRK2 protein kinases represent an ancient system in plants for adaptation to a terrestrial environment",
+    "year": "2019"
+   },
+   "text": "Shinozawa A, Otake R, Takezawa D, Umezawa T, Komatsu K, Tanaka K, Amagai A, Ishikawa S, Hara Y, Kamisugi Y et al (2019) SnRK2 protein kinases represent an ancient system in plants for adaptation to a terrestrial environment. Commun Biol 2:30",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      525.42,
+      289.11,
+      566.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "CR53",
+   "block": "b1",
+   "fields": {
+    "first_author": "Smokvarska",
+    "title": "The receptor kinase FERONIA regulates phosphatidylserine localization at the cell surface to modulate ROP signaling",
+    "year": "2023"
+   },
+   "text": "Smokvarska M, Bayle V, Maneta-Peyret L, Fouillen L, Poitout A, Dongois A, Fiche J-B, Gronnier J, Garcia J, Höfte H et al (2023) The receptor kinase FERONIA regulates phosphatidylserine localization at the cell surface to modulate ROP signaling. Sci Adv 9:eadd4791",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      570.89,
+      289.21,
+      611.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "CR54",
+   "block": "b1",
+   "fields": {
+    "first_author": "Smokvarska",
+    "title": "A plasma membrane nanodomain ensures signal specificity during osmotic signaling in plants",
+    "year": "2020"
+   },
+   "text": "Smokvarska M, Francis C, Platre MP, Fiche JB, Alcon C, Dumont X, Nacry P, Bayle V, Nollmann M, Maurel C et al (2020) A plasma membrane nanodomain ensures signal specificity during osmotic signaling in plants. Curr Biol 30:4654–4664",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      616.3,
+      289.11,
+      657.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "CR55",
+   "block": "b1",
+   "fields": {
+    "first_author": "Soma",
+    "title": "Constitutively active B2 Raf-like kinases are required for drought-responsive gene expression upstream of ABA-activated SnRK2 kinases",
+    "year": "2023"
+   },
+   "text": "Soma F, Takahashi F, Kidokoro S, Kameoka H, Suzuki T, Uga Y, Shinozaki K, Yamaguchi-Shinozaki K (2023) Constitutively active B2 Raf-like kinases are required for drought-responsive gene expression upstream of ABA-activated SnRK2 kinases. Proc Natl Acad Sci USA 120:e2221863120",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      661.71,
+      288.29,
+      702.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "CR56",
+   "block": "b1",
+   "fields": {
+    "first_author": "Soma",
+    "title": "Plant Raf-like kinases regulate the mRNA population upstream of ABA-unresponsive SnRK2 kinases under drought stress",
+    "year": "2020"
+   },
+   "text": "Soma F, Takahashi F, Suzuki T, Shinozaki K, Yamaguchi-Shinozaki K (2020) Plant Raf-like kinases regulate the mRNA population upstream of ABA\u0002unresponsive SnRK2 kinases under drought stress. Nat Commun 11:1373",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      42.52,
+      707.09,
+      289.22,
+      736.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "CR57",
+   "block": "b1",
+   "fields": {
+    "first_author": "Soon",
+    "title": "Molecular mimicry regulates ABA signaling by SnRK2 kinases and PP2C phosphatases",
+    "year": "2012"
+   },
+   "text": "Soon FF, Ng LM, Zhou XE, West GM, Kovach A, Tan MH, Suino-Powell KM, He Y, Xu Y, Chalmers MJ et al (2012) Molecular mimicry regulates ABA signaling by SnRK2 kinases and PP2C phosphatases. Science 335:85–88",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      82.48,
+      552.84,
+      112.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "CR58",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sun",
+    "title": "A ligand-independent origin of abscisic acid perception",
+    "year": "2019"
+   },
+   "text": "Sun Y, Harpazi B, Wijerathna-Yapa A, Merilo E, de Vries J, Michaeli D, Gal M, Cuming AC, Kollist H, Mosquna A (2019) A ligand-independent origin of abscisic acid perception. Proc Natl Acad Sci USA 116:24892–24899",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      116.55,
+      549.34,
+      146.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "CR59",
+   "block": "b1",
+   "fields": {
+    "first_author": "Takahashi",
+    "title": "A small peptide modulates stomatal control via abscisic acid in long-distance signalling",
+    "year": "2018"
+   },
+   "text": "Takahashi F, Suzuki T, Osakabe Y, Betsuyaku S, Kondo Y, Dohmae N, Fukuda H, Yamaguchi-Shinozaki K, Shinozaki K (2018) A small peptide modulates stomatal control via abscisic acid in long-distance signalling. Nature 556:235–238",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      150.62,
+      552.71,
+      180.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "CR60",
+   "block": "b1",
+   "fields": {
+    "first_author": "Takahashi",
+    "title": "MAP3Kinase-dependent SnRK2-kinase activation is required for abscisic acid signal transduction and rapid osmotic stress response",
+    "year": "2020"
+   },
+   "text": "Takahashi Y, Zhang J, Hsu PK, Ceciliato PHO, Zhang L, Dubeaux G, Munemasa S, Ge C, Zhao Y, Hauser F et al (2020) MAP3Kinase-dependent SnRK2-kinase activation is required for abscisic acid signal transduction and rapid osmotic stress response. Nat Commun 11:12",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      184.7,
+      552.74,
+      225.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "CR61",
+   "block": "b1",
+   "fields": {
+    "first_author": "Thor",
+    "title": "The calcium-permeable channel OSCA1.3 regulates plant stomatal immunity",
+    "year": "2020"
+   },
+   "text": "Thor K, Jiang S, Michard E, George J, Scherzer S, Huang S, Dindas J, Derbyshire P, Leitao N, DeFalco TA et al (2020) The calcium-permeable channel OSCA1.3 regulates plant stomatal immunity. Nature 585:569–573",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      230.16,
+      552.87,
+      259.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "CR62",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tian",
+    "title": "A calmodulin-gated calcium channel links pathogen patterns to plant immunity",
+    "year": "2019"
+   },
+   "text": "Tian W, Hou C, Ren Z, Wang C, Zhao F, Dahlbeck D, Hu S, Zhang L, Niu Q, Li L et al (2019) A calmodulin-gated calcium channel links pathogen patterns to plant immunity. Nature 572:131–135",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      264.24,
+      552.78,
+      293.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "CR63",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tougane",
+    "title": "Evolutionarily conserved regulatory mechanisms of abscisic acid signaling in land plants: characterization of ABSCISIC ACID INSENSITIVE1-Like type 2C protein phosphatase in the liverwort Marchantia polymorpha",
+    "year": "2010"
+   },
+   "text": "Tougane K, Komatsu K, Bhyan SB, Sakata Y, Ishizaki K, Yamato KT, Kohchi T, Takezawa D (2010) Evolutionarily conserved regulatory mechanisms of abscisic acid signaling in land plants: characterization of ABSCISIC ACID INSENSITIVE1-Like type 2C protein phosphatase in the liverwort Marchantia polymorpha. Plant Physiol 152:1529–1543",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      298.31,
+      549.83,
+      350.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r64",
+   "xml_id": "CR64",
+   "block": "b1",
+   "fields": {
+    "first_author": "Umezawa",
+    "title": "Type 2C protein phosphatases directly regulate abscisic acid-activated protein kinases in Arabidopsis",
+    "year": "2009"
+   },
+   "text": "Umezawa T, Sugiyama N, Mizoguchi M, Hayashi S, Myouga F, Yamaguchi\u0002Shinozaki K, Ishihama Y, Hirayama T, Shinozaki K (2009) Type 2C protein phosphatases directly regulate abscisic acid-activated protein kinases in Arabidopsis. Proc Natl Acad Sci USA 106:17588–17593",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      355.06,
+      548.17,
+      396.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r65",
+   "xml_id": "CR65",
+   "block": "b1",
+   "fields": {
+    "first_author": "Veronese",
+    "title": "The membrane-anchored BOTRYTIS-INDUCED KINASE1 plays distinct roles in Arabidopsis resistance to necrotrophic and biotrophic pathogens",
+    "year": "2006"
+   },
+   "text": "Veronese P, Nakagami H, Bluhm B, Abuqamar S, Chen X, Salmeron J, Dietrich RA, Hirt H, Mengiste T (2006) The membrane-anchored BOTRYTIS-INDUCED KINASE1 plays distinct roles in Arabidopsis resistance to necrotrophic and biotrophic pathogens. Plant Cell 18:257–273",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      400.52,
+      552.83,
+      441.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r66",
+   "xml_id": "CR66",
+   "block": "b1",
+   "fields": {
+    "first_author": "Vlad",
+    "title": "Phospho-site mapping, genetic and in planta activation studies reveal key aspects of the different phosphorylation mechanisms involved in activation of SnRK2s",
+    "year": "2010"
+   },
+   "text": "Vlad F, Droillard MJ, Valot B, Khafif M, Rodrigues A, Brault M, Zivy M, Rodriguez PL, Merlot S, Lauriere C (2010) Phospho-site mapping, genetic and in planta activation studies reveal key aspects of the different phosphorylation mechanisms involved in activation of SnRK2s. Plant J 63:778–790",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      445.42,
+      552.83,
+      486.88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r67",
+   "xml_id": "CR67",
+   "block": "b1",
+   "fields": {
+    "first_author": "Xiong",
+    "title": "The Hippo/STE20 homolog SIK1 interacts with MOB1 to regulate cell proliferation and cell expansion in Arabidopsis",
+    "year": "2016"
+   },
+   "text": "Xiong J, Cui X, Yuan X, Yu X, Sun J, Gong Q (2016) The Hippo/STE20 homolog SIK1 interacts with MOB1 to regulate cell proliferation and cell expansion in Arabidopsis. J Exp Bot 67:1461–1475",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      491.32,
+      552.84,
+      520.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r68",
+   "xml_id": "CR68",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yang",
+    "title": "Calcium pumps and interacting BON1 protein modulate calcium signature, stomatal closure, and plant immunity",
+    "year": "2017"
+   },
+   "text": "Yang D-L, Shi Z, Bao Y, Yan J, Yang Z, Yu H, Li Y, Gou M, Wang S, Zou B et al (2017) Calcium pumps and interacting BON1 protein modulate calcium signature, stomatal closure, and plant immunity. Plant Physiol 175:424–437",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      525.42,
+      552.73,
+      555.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r69",
+   "xml_id": "CR69",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yin",
+    "title": "Structural insights into the mechanism of abscisic acid signaling by PYL proteins",
+    "year": "2009"
+   },
+   "text": "Yin P, Fan H, Hao Q, Yuan X, Wu D, Pang Y, Yan C, Li W, Wang J, Yan N (2009) Structural insights into the mechanism of abscisic acid signaling by PYL proteins. Nat Struct Mol Biol 16:1230–1236",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      559.46,
+      552.76,
+      589.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r70",
+   "xml_id": "CR70",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yoshida",
+    "title": "The regulatory domain of SRK2E/OST1/SnRK2.6 interacts with ABI1 and integrates abscisic acid (ABA) and osmotic stress signals controlling stomatal closure in Arabidopsis",
+    "year": "2006"
+   },
+   "text": "Yoshida R, Umezawa T, Mizoguchi T, Takahashi S, Takahashi F, Shinozaki K (2006) The regulatory domain of SRK2E/OST1/SnRK2.6 interacts with ABI1 and integrates abscisic acid (ABA) and osmotic stress signals controlling stomatal closure in Arabidopsis. J Biol Chem 281:5310–5318",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      593.56,
+      551.75,
+      634.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r71",
+   "xml_id": "CR71",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yu",
+    "title": "How plants sense and respond to osmotic stress",
+    "year": "2024"
+   },
+   "text": "Yu B, Chao D-Y, Zhao Y (2024a) How plants sense and respond to osmotic stress. J Integr Plant Biol 66:394–423",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      639.0,
+      543.87,
+      657.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r72",
+   "xml_id": "CR72",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yu",
+    "title": "Sensing of membrane tensions: the pleiotropic functions of OSCA/TMEM63 mechanosensitive ion channels",
+    "year": "2024"
+   },
+   "text": "Yu B, Costa A, Zhao Y (2024b) Sensing of membrane tensions: the pleiotropic functions of OSCA/TMEM63 mechanosensitive ion channels. J Genet Genomics 51:579–582",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      661.68,
+      551.04,
+      691.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r73",
+   "xml_id": "CR73",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yu",
+    "title": "FERONIA receptor kinase pathway suppresses abscisic acid signaling in Arabidopsis by activating ABI2 phosphatase",
+    "year": "2012"
+   },
+   "text": "Yu F, Qian L, Nibau C, Duan Q, Kita D, Levasseur K, Li X, Lu C, Li H, Hou C et al (2012) FERONIA receptor kinase pathway suppresses abscisic acid signaling in Arabidopsis by activating ABI2 phosphatase. Proc Natl Acad Sci USA 109:14693–14698",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      306.14,
+      695.78,
+      552.73,
+      736.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r74",
+   "xml_id": "CR74",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yu",
+    "title": "The Arabidopsis E3 ubiquitin ligase PUB4 regulates BIK1 and is targeted by a bacterial type-III effector",
+    "year": "2022"
+   },
+   "text": "Yu G, Derkacheva M, Rufian JS, Brillada C, Kowarschik K, Jiang S, Derbyshire P, Ma M, DeFalco TA, Morcillo RJL et al (2022) The Arabidopsis E3 ubiquitin ligase PUB4 regulates BIK1 and is targeted by a bacterial type-III effector. EMBO J 41:e107257",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      81.96,
+      289.12,
+      123.31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r75",
+   "xml_id": "CR75",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yuan",
+    "title": "OSCA1 mediates osmotic-stress-evoked Ca2+ increases vital for osmosensing in Arabidopsis",
+    "year": "2014"
+   },
+   "text": "Yuan F, Yang H, Xue Y, Kong D, Ye R, Li C, Zhang J, Theprungsirikul L, Shrift T, Krichilsky B et al (2014) OSCA1 mediates osmotic-stress-evoked Ca2+ increases vital for osmosensing in Arabidopsis. Nature 514:367–371",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      127.95,
+      289.12,
+      157.49
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r76",
+   "xml_id": "CR76",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Thriving under stress: how plants balance growth and the stress response",
+    "year": "2020"
+   },
+   "text": "Zhang H, Zhao Y, Zhu J-K (2020) Thriving under stress: how plants balance growth and the stress response. Dev Cell 55:529–543",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      161.99,
+      280.41,
+      180.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r77",
+   "xml_id": "CR77",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Receptor-like cytoplasmic kinases integrate signaling from multiple plant immune receptors and are targeted by a Pseudomonas syringae effector",
+    "year": "2010"
+   },
+   "text": "Zhang J, Li W, Xiang TT, Liu ZX, Laluk K, Ding XJ, Zou Y, Gao MH, Zhang XJ, Chen S et al (2010) Receptor-like cytoplasmic kinases integrate signaling from multiple plant immune receptors and are targeted by a Pseudomonas syringae effector. Cell Host Microbe 7:290–301",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      184.7,
+      289.22,
+      225.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r78",
+   "xml_id": "CR78",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "The MAP4 kinase SIK1 ensures robust extracellular ROS burst and antibacterial immunity in plants",
+    "year": "2018"
+   },
+   "text": "Zhang M, Chiang YH, Toruno TY, Lee D, Ma M, Liang X, Lal NK, Lemos M, Lu YJ, Ma S et al (2018) The MAP4 kinase SIK1 ensures robust extracellular ROS burst and antibacterial immunity in plants. Cell Host Microbe 24:379–391.e375",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      230.16,
+      289.18,
+      259.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r79",
+   "xml_id": "CR79",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "An improved method for whole protein extraction from yeast Saccharomyces cerevisiae",
+    "year": "2011"
+   },
+   "text": "Zhang T, Lei J, Yang H, Xu K, Wang R, Zhang Z (2011) An improved method for whole protein extraction from yeast Saccharomyces cerevisiae. Yeast 28:795–798",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      264.21,
+      289.12,
+      293.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r80",
+   "xml_id": "CR80",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "F-box protein RAE1 regulates the stability of the aluminum-resistance transcription factor STOP1 in Arabidopsis",
+    "year": "2019"
+   },
+   "text": "Zhang Y, Zhang J, Guo J, Zhou F, Singh S, Xu X, Xie Q, Yang Z, Huang C-F (2019) F-box protein RAE1 regulates the stability of the aluminum-resistance transcription factor STOP1 in Arabidopsis. Proc Natl Acad Sci USA 116:319–327",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      298.28,
+      289.14,
+      339.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r81",
+   "xml_id": "CR81",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhao",
+    "title": "The osmotic stress–activated receptor-like kinase DPY1 mediates SnRK2 kinase activation and drought tolerance in Setaria",
+    "year": "2023"
+   },
+   "text": "Zhao M, Zhang Q, Liu H, Tang S, Shang C, Zhang W, Sui Y, Zhang Y, Zheng C, Zhang H et al (2023) The osmotic stress–activated receptor-like kinase DPY1 mediates SnRK2 kinase activation and drought tolerance in Setaria. Plant Cell 35:3782–3808",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      343.72,
+      289.21,
+      384.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r82",
+   "xml_id": "CR82",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhao",
+    "title": "The unique mode of action of a divergent member of the ABA-receptor protein family in ABA and stress signaling",
+    "year": "2013"
+   },
+   "text": "Zhao Y, Chan Z, Xing L, Liu X, Hou YJ, Chinnusamy V, Wang P, Duan C, Zhu JK (2013) The unique mode of action of a divergent member of the ABA-receptor protein family in ABA and stress signaling. Cell Res 23:1380–1395",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      389.13,
+      289.12,
+      418.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r83",
+   "xml_id": "CR83",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhao",
+    "title": "Arabidopsis duodecuple mutant of PYL ABA receptors reveals PYL repression of ABA-independent SnRK2 activity",
+    "year": "2018"
+   },
+   "text": "Zhao Y, Zhang Z, Gao J, Wang P, Hu T, Wang Z, Hou YJ, Wan Y, Liu W, Xie S et al (2018a) Arabidopsis duodecuple mutant of PYL ABA receptors reveals PYL repression of ABA-independent SnRK2 activity. Cell Rep 23:3340–3351.e3345",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      423.2,
+      289.19,
+      452.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r84",
+   "xml_id": "CR84",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhao",
+    "title": "Arabidopsis duodecuple mutant of PYL ABA receptors reveals PYL repression of ABA-independent SnRK2 activity",
+    "year": "2018"
+   },
+   "text": "Zhao Y, Zhang Z, Gao J, Wang P, Hu T, Wang Z, Hou YJ, Wan Y, Liu W, Xie S et al (2018b) Arabidopsis duodecuple mutant of PYL ABA receptors reveals PYL repression of ABA-independent SnRK2 activity. Cell Rep 23:3340–3351",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      457.27,
+      289.15,
+      486.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r85",
+   "xml_id": "CR85",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhu",
+    "title": "Abiotic stress signaling and responses in plants",
+    "year": "2016"
+   },
+   "text": "Zhu JK (2016) Abiotic stress signaling and responses in plants. Cell 167:313–324",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      490.83,
+      289.12,
+      498.21
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(Boudsocq et al, 2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       231.36,
+       672.06,
+       248.81,
+       680.69
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       231.36,
+       672.06,
+       248.81,
+       680.69
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      170.81,
+      672.06,
+      248.81,
+      680.69
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "Fujii et al, 2011",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       42.52,
+       683.46,
+       59.97,
+       692.08
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       42.52,
+       683.46,
+       59.97,
+       692.08
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      253.13,
+      672.06,
+      289.12,
+      680.74
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      42.52,
+      683.46,
+      59.97,
+      692.08
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(Zhu, 2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       370.15,
+       251.85,
+       387.6,
+       260.48
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       370.15,
+       251.85,
+       387.6,
+       260.48
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      344.46,
+      251.85,
+      390.74,
+      260.48
+     ]
+    }
+   ],
+   "targets": [
+    "r85"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(Zhang et al, 2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       495.22,
+       263.25,
+       512.66,
+       271.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       495.22,
+       263.25,
+       512.66,
+       271.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      435.71,
+      263.25,
+      515.81,
+      271.93
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(Umezawa et al, 2009)",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       373.61,
+       297.32,
+       391.06,
+       305.94
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       373.61,
+       297.32,
+       391.06,
+       305.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      306.14,
+      297.32,
+      394.2,
+      305.94
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(Komatsu et al, 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       306.15,
+       320.0,
+       323.59,
+       328.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       306.15,
+       320.0,
+       323.59,
+       328.62
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      496.21,
+      308.66,
+      552.73,
+      317.28
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      306.15,
+      320.0,
+      323.59,
+      328.62
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "Rubio et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       372.82,
+       320.0,
+       390.27,
+       328.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       372.82,
+       320.0,
+       390.27,
+       328.62
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      328.26,
+      320.0,
+      390.27,
+      328.62
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "Tougane et al, 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       449.52,
+       320.0,
+       466.97,
+       328.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       449.52,
+       320.0,
+       466.97,
+       328.62
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      394.98,
+      320.0,
+      466.97,
+      328.68
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "Umezawa et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       530.08,
+       320.0,
+       547.53,
+       328.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       530.08,
+       320.0,
+       547.53,
+       328.62
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      471.63,
+      320.0,
+      547.53,
+      328.62
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(Soon et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       416.13,
+       354.07,
+       433.58,
+       362.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       416.13,
+       354.07,
+       433.58,
+       362.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      371.46,
+      354.07,
+      433.58,
+      362.7
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "Umezawa et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       497.43,
+       354.07,
+       514.88,
+       362.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       497.43,
+       354.07,
+       514.88,
+       362.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      438.47,
+      354.07,
+      514.88,
+      362.7
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "(Soma et al, 2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       510.13,
+       388.14,
+       527.58,
+       396.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       510.13,
+       388.14,
+       527.58,
+       396.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      462.73,
+      388.14,
+      530.72,
+      396.77
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(Ma et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       472.03,
+       479.02,
+       489.48,
+       487.65
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       472.03,
+       479.02,
+       489.48,
+       487.65
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      430.02,
+      479.02,
+      489.48,
+      487.65
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "Ng et al, 2011",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       533.26,
+       479.02,
+       550.71,
+       487.65
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       533.26,
+       479.02,
+       550.71,
+       487.65
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      495.55,
+      479.02,
+      550.71,
+      487.7
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "Park et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       347.08,
+       490.36,
+       364.53,
+       498.99
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       347.08,
+       490.36,
+       364.53,
+       498.99
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      306.15,
+      490.36,
+      364.53,
+      498.99
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "Soon et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       411.99,
+       490.36,
+       429.44,
+       498.99
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       411.99,
+       490.36,
+       429.44,
+       498.99
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      369.66,
+      490.36,
+      429.44,
+      498.99
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "(Miyazono et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       516.76,
+       513.1,
+       534.21,
+       521.72
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       516.76,
+       513.1,
+       534.21,
+       521.72
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      451.65,
+      513.1,
+      534.21,
+      521.77
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "Yin et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       329.84,
+       524.43,
+       347.29,
+       533.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       329.84,
+       524.43,
+       347.29,
+       533.06
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      539.78,
+      513.1,
+      552.69,
+      521.72
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      306.15,
+      524.43,
+      347.29,
+      533.06
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "(Lin et al, 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       374.57,
+       547.17,
+       392.02,
+       555.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       374.57,
+       547.17,
+       392.02,
+       555.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      337.16,
+      547.17,
+      392.02,
+      555.79
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "Lin et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       430.76,
+       547.17,
+       448.21,
+       555.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       430.76,
+       547.17,
+       448.21,
+       555.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      396.52,
+      547.17,
+      448.21,
+      555.79
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "Saruhashi et al, 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       510.7,
+       547.17,
+       528.14,
+       555.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       510.7,
+       547.17,
+       528.14,
+       555.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      452.7,
+      547.17,
+      528.14,
+      555.79
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "Soma et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       329.22,
+       558.51,
+       346.67,
+       567.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       329.22,
+       558.51,
+       346.67,
+       567.13
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      532.58,
+      547.17,
+      552.77,
+      555.79
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      306.15,
+      558.51,
+      346.67,
+      567.13
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "Takahashi et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       417.49,
+       558.51,
+       435.0,
+       567.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       417.49,
+       558.51,
+       435.0,
+       567.13
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      352.81,
+      558.51,
+      435.0,
+      567.13
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "(Lin et al, 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       533.26,
+       603.97,
+       550.71,
+       612.6
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       533.26,
+       603.97,
+       550.71,
+       612.6
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      484.84,
+      603.97,
+      550.71,
+      612.6
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "Saruhashi et al, 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       369.98,
+       615.31,
+       387.43,
+       623.94
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       369.98,
+       615.31,
+       387.43,
+       623.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      306.15,
+      615.31,
+      387.43,
+      623.94
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "Soma et al, 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       441.98,
+       615.31,
+       459.49,
+       623.94
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       441.98,
+       615.31,
+       459.49,
+       623.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      393.83,
+      615.31,
+      459.49,
+      623.94
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "(Lin et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       510.3,
+       660.73,
+       527.75,
+       669.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       510.3,
+       660.73,
+       527.75,
+       669.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      471.75,
+      660.73,
+      527.75,
+      669.35
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "Soma et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       327.01,
+       672.06,
+       344.46,
+       680.69
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       327.01,
+       672.06,
+       344.46,
+       680.69
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      532.58,
+      660.73,
+      552.77,
+      669.35
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      306.15,
+      672.06,
+      344.46,
+      680.69
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "(Lin et al, 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       441.41,
+       683.46,
+       458.86,
+       692.08
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       441.41,
+       683.46,
+       458.86,
+       692.08
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      397.63,
+      683.46,
+      458.86,
+      692.08
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "Soma et al, 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       514.15,
+       683.46,
+       531.6,
+       692.08
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       514.15,
+       683.46,
+       531.6,
+       692.08
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      465.45,
+      683.46,
+      531.6,
+      692.08
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "(Hao et al, 2011",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       150.86,
+       615.31,
+       168.31,
+       623.94
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       150.86,
+       615.31,
+       168.31,
+       623.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      106.58,
+      615.31,
+      168.31,
+      623.94
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "Li et al, 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       206.87,
+       615.31,
+       224.32,
+       623.94
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       206.87,
+       615.31,
+       224.32,
+       623.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      174.01,
+      615.31,
+      224.32,
+      623.94
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "Sun et al, 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       269.63,
+       615.31,
+       287.08,
+       623.94
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       269.63,
+       615.31,
+       287.08,
+       623.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      230.0,
+      615.31,
+      287.08,
+      623.94
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "Zhao et al, 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       87.93,
+       626.65,
+       105.38,
+       635.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       87.93,
+       626.65,
+       105.38,
+       635.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      42.52,
+      626.65,
+      105.38,
+      635.28
+     ]
+    }
+   ],
+   "targets": [
+    "r82"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "(Zhao et al, 2018b)",
+   "core": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       86.06,
+       649.38,
+       108.06,
+       658.01
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       86.06,
+       649.38,
+       108.06,
+       658.01
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      42.52,
+      649.38,
+      111.25,
+      658.01
+     ]
+    }
+   ],
+   "targets": [
+    "r84"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "(Ma et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       81.13,
+       706.13,
+       98.58,
+       714.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       81.13,
+       706.13,
+       98.58,
+       714.76
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      42.52,
+      706.13,
+      98.58,
+      714.76
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "Park et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       143.94,
+       706.13,
+       161.39,
+       714.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       143.94,
+       706.13,
+       161.39,
+       714.76
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      103.54,
+      706.13,
+      161.39,
+      714.76
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "Umezawa et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       225.58,
+       706.13,
+       243.03,
+       714.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       225.58,
+       706.13,
+       243.03,
+       714.76
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      166.34,
+      706.13,
+      243.03,
+      714.76
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "(Vlad et al, 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       394.58,
+       547.17,
+       412.03,
+       555.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       394.58,
+       547.17,
+       412.03,
+       555.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      349.62,
+      547.17,
+      412.03,
+      555.79
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "Yoshida et al, 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       471.34,
+       547.17,
+       488.79,
+       555.79
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       471.34,
+       547.17,
+       488.79,
+       555.79
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      417.32,
+      547.17,
+      488.79,
+      555.79
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "(Boudsocq et al, 2004)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       404.28,
+       592.58,
+       421.73,
+       601.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       404.28,
+       592.58,
+       421.73,
+       601.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      340.95,
+      592.58,
+      424.87,
+      601.2
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "(Yu et al, 2024a)",
+   "core": {
+    "text": "2024a",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       346.0,
+       672.06,
+       367.49,
+       680.69
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024a",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       346.0,
+       672.06,
+       367.49,
+       680.69
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.14,
+      672.06,
+      370.67,
+      680.69
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "(Qin et al, 2024",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       429.28,
+       717.53,
+       446.78,
+       726.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       429.28,
+       717.53,
+       446.78,
+       726.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      388.51,
+      717.53,
+      446.78,
+      726.15
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "Yu et al, 2024b",
+   "core": {
+    "text": "2024b",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       485.74,
+       717.53,
+       507.75,
+       726.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024b",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       485.74,
+       717.53,
+       507.75,
+       726.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      451.75,
+      717.53,
+      507.75,
+      726.15
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "Yuan et al, 2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       306.14,
+       728.87,
+       323.59,
+       737.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       306.14,
+       728.87,
+       323.59,
+       737.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      512.75,
+      717.53,
+      552.73,
+      726.15
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      306.14,
+      728.87,
+      323.59,
+      737.49
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "(Chen et al, 2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       225.81,
+       104.22,
+       243.26,
+       112.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       225.81,
+       104.22,
+       243.26,
+       112.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      179.47,
+      104.22,
+      246.46,
+      112.85
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "(Martiniere et al, 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       112.65,
+       172.37,
+       130.1,
+       181.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       112.65,
+       172.37,
+       130.1,
+       181.0
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      42.52,
+      172.37,
+      130.1,
+      181.0
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "Smokvarska et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       208.63,
+       172.37,
+       226.14,
+       181.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       208.63,
+       172.37,
+       226.14,
+       181.0
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      136.57,
+      172.37,
+      226.14,
+      181.0
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "(Smokvarska et al, 2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       186.41,
+       217.78,
+       203.86,
+       226.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       186.41,
+       217.78,
+       203.86,
+       226.41
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      114.25,
+      217.78,
+      207.0,
+      226.41
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "(Bacete et al, 2022)",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       147.52,
+       240.52,
+       164.96,
+       249.14
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       147.52,
+       240.52,
+       164.96,
+       249.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      98.07,
+      240.52,
+      168.11,
+      249.14
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "(Takahashi et al, 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       113.45,
+       285.93,
+       130.89,
+       294.55
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       113.45,
+       285.93,
+       130.89,
+       294.55
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      42.52,
+      285.93,
+      134.1,
+      294.55
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "(Bi et al, 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       42.52,
+       388.15,
+       59.97,
+       396.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       42.52,
+       388.15,
+       59.97,
+       396.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      256.37,
+      376.81,
+      289.07,
+      385.43
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      42.52,
+      388.15,
+      59.97,
+      396.77
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "Lal et al, 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       100.46,
+       388.15,
+       117.91,
+       396.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       100.46,
+       388.15,
+       117.91,
+       396.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      65.14,
+      388.15,
+      117.91,
+      396.77
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "Lu et al, 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       156.87,
+       388.15,
+       174.32,
+       396.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       156.87,
+       388.15,
+       174.32,
+       396.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      123.1,
+      388.15,
+      174.32,
+      396.77
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "Monaghan et al, 2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       243.16,
+       388.15,
+       260.61,
+       396.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       243.16,
+       388.15,
+       260.61,
+       396.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      179.5,
+      388.15,
+      260.61,
+      396.83
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "Zhang et al, 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       70.19,
+       399.54,
+       87.64,
+       408.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       70.19,
+       399.54,
+       87.64,
+       408.17
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      265.78,
+      388.15,
+      289.19,
+      396.83
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      42.52,
+      399.54,
+      87.64,
+      408.17
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "(Ma et al, 2009)",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       79.99,
+       683.46,
+       97.44,
+       692.08
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       79.99,
+       683.46,
+       97.44,
+       692.08
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      42.52,
+      683.46,
+      100.64,
+      692.08
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "(Boudsocq et al, 2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       42.52,
+       728.87,
+       59.97,
+       737.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       42.52,
+       728.87,
+       59.97,
+       737.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      230.91,
+      717.53,
+      289.11,
+      726.15
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      42.52,
+      728.87,
+      59.97,
+      737.49
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "Fujii et al, 2011",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       104.94,
+       728.87,
+       122.39,
+       737.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       104.94,
+       728.87,
+       122.39,
+       737.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      64.91,
+      728.87,
+      122.39,
+      737.55
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "Fujii and Zhu, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       183.12,
+       728.87,
+       200.57,
+       737.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       183.12,
+       728.87,
+       200.57,
+       737.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      127.28,
+      728.87,
+      200.57,
+      737.55
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "Fujita et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       249.9,
+       728.87,
+       267.35,
+       737.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       249.9,
+       728.87,
+       267.35,
+       737.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      205.46,
+      728.87,
+      267.35,
+      737.55
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "Lind et al, 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       62.02,
+       740.21,
+       79.47,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       62.02,
+       740.21,
+       79.47,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      272.24,
+      728.87,
+      289.15,
+      737.49
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      42.52,
+      740.21,
+      79.47,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "Nakashima et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       146.84,
+       740.21,
+       164.28,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       146.84,
+       740.21,
+       164.28,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      83.85,
+      740.21,
+      164.28,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "Shinozawa et al, 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       229.49,
+       740.21,
+       246.94,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       229.49,
+       740.21,
+       246.94,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      168.66,
+      740.21,
+      246.94,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "Soon et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       306.14,
+       81.49,
+       323.59,
+       90.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       306.14,
+       81.49,
+       323.59,
+       90.12
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      251.34,
+      740.21,
+      289.11,
+      748.83
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      306.14,
+      81.49,
+      323.59,
+      90.12
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "(Yuan et al, 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       530.08,
+       183.71,
+       547.53,
+       192.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       530.08,
+       183.71,
+       547.53,
+       192.33
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      482.74,
+      183.71,
+      550.67,
+      192.33
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "(Yang et al, 2017)",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       327.8,
+       206.44,
+       345.25,
+       215.07
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       327.8,
+       206.44,
+       345.25,
+       215.07
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      530.82,
+      195.1,
+      552.87,
+      203.78
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      306.14,
+      206.44,
+      348.39,
+      215.07
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "(Chen et al, 2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       306.14,
+       217.78,
+       323.59,
+       226.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       306.14,
+       217.78,
+       323.59,
+       226.41
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      508.42,
+      206.44,
+      552.73,
+      215.07
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      306.14,
+      217.78,
+      326.74,
+      226.41
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "(Smokvarska et al, 2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       466.19,
+       217.78,
+       483.64,
+       226.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       466.19,
+       217.78,
+       483.64,
+       226.41
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      392.26,
+      217.78,
+      486.84,
+      226.41
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "(Chen et al, 2022)",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       433.31,
+       229.18,
+       450.75,
+       237.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       433.31,
+       229.18,
+       450.75,
+       237.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      389.2,
+      229.18,
+      453.9,
+      237.8
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "(Ding et al, 2015)",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       421.8,
+       308.66,
+       439.24,
+       317.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       421.8,
+       308.66,
+       439.24,
+       317.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      375.87,
+      308.66,
+      442.39,
+      317.34
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "(Bi et al, 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       328.03,
+       388.14,
+       345.47,
+       396.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       328.03,
+       388.14,
+       345.47,
+       396.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      542.01,
+      376.8,
+      552.84,
+      385.43
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      306.14,
+      388.14,
+      345.47,
+      396.77
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "Lal et al, 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       387.5,
+       388.14,
+       404.95,
+       396.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       387.5,
+       388.14,
+       404.95,
+       396.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      351.04,
+      388.14,
+      404.95,
+      396.77
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "Lu et al, 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       445.38,
+       388.14,
+       462.83,
+       396.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       445.38,
+       388.14,
+       462.83,
+       396.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      410.51,
+      388.14,
+      462.83,
+      396.77
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "Monaghan et al, 2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       533.25,
+       388.14,
+       550.7,
+       396.77
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       533.25,
+       388.14,
+       550.7,
+       396.77
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      468.4,
+      388.14,
+      550.7,
+      396.82
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "Zhang et al, 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       361.64,
+       399.54,
+       379.09,
+       408.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       361.64,
+       399.54,
+       379.09,
+       408.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      306.14,
+      399.54,
+      379.09,
+      408.22
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "(Zhao et al, 2018b)",
+   "core": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       492.15,
+       626.65,
+       514.15,
+       635.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       492.15,
+       626.65,
+       514.15,
+       635.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      436.65,
+      626.65,
+      517.34,
+      635.28
+     ]
+    }
+   ],
+   "targets": [
+    "r84"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "(Komatsu et al, 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       201.54,
+       740.21,
+       218.99,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       201.54,
+       740.21,
+       218.99,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      138.05,
+      740.21,
+      218.99,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "Lind et al, 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       269.63,
+       740.21,
+       287.08,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       269.63,
+       740.21,
+       287.08,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      225.3,
+      740.21,
+      287.08,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "Rubio et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       351.78,
+       81.49,
+       369.23,
+       90.11
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       351.78,
+       81.49,
+       369.23,
+       90.11
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      306.14,
+      81.49,
+      369.23,
+      90.11
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "Soon et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       416.41,
+       81.49,
+       433.86,
+       90.11
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       416.41,
+       81.49,
+       433.86,
+       90.11
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      374.28,
+      81.49,
+      433.86,
+      90.11
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "Tougane et al, 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       494.53,
+       81.49,
+       511.98,
+       90.11
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       494.53,
+       81.49,
+       511.98,
+       90.11
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      438.86,
+      81.49,
+      511.98,
+      90.17
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "Umezawa et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       330.75,
+       92.88,
+       348.2,
+       101.51
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       330.75,
+       92.88,
+       348.2,
+       101.51
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      517.04,
+      81.49,
+      552.78,
+      90.11
+     ]
+    },
+    {
+     "page": 3,
+     "box": [
+      306.14,
+      92.88,
+      348.2,
+      101.51
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "(Vlad et al, 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       463.92,
+       740.2,
+       481.42,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       463.92,
+       740.2,
+       481.42,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      420.68,
+      740.2,
+      481.42,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "Zhao et al, 2018b",
+   "core": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       527.58,
+       740.2,
+       549.59,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       527.58,
+       740.2,
+       549.59,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      486.07,
+      740.2,
+      549.59,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r84"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "(Lu et al, 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       345.37,
+       581.24,
+       362.82,
+       589.86
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       345.37,
+       581.24,
+       362.82,
+       589.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      581.24,
+      362.82,
+      589.86
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "Monaghan et al, 2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       434.72,
+       581.24,
+       452.17,
+       589.86
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       434.72,
+       581.24,
+       452.17,
+       589.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      368.72,
+      581.24,
+      452.17,
+      589.92
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "(Lin et al, 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       360.4,
+       740.21,
+       377.85,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       360.4,
+       740.21,
+       377.85,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      323.22,
+      740.21,
+      380.99,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "(Lin et al, 2021)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       227.91,
+       535.83,
+       245.35,
+       544.45
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       227.91,
+       535.83,
+       245.35,
+       544.45
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      188.56,
+      535.83,
+      248.56,
+      544.45
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "(Lin et al, 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       110.15,
+       740.21,
+       127.6,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       110.15,
+       740.21,
+       127.6,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      71.79,
+      740.21,
+      130.75,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "(Melcher et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       306.14,
+       479.02,
+       323.12,
+       487.65
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       306.14,
+       479.02,
+       323.12,
+       487.65
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      499.35,
+      467.68,
+      552.81,
+      476.31
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      306.14,
+      479.02,
+      323.12,
+      487.65
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "Miyazono et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       395.09,
+       479.02,
+       412.07,
+       487.65
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       395.09,
+       479.02,
+       412.07,
+       487.65
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      330.07,
+      479.02,
+      412.07,
+      487.7
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "Soon et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       466.53,
+       479.02,
+       483.56,
+       487.65
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       466.53,
+       479.02,
+       483.56,
+       487.65
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      419.02,
+      479.02,
+      483.56,
+      487.65
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c94",
+   "text": "Yin et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       532.86,
+       479.02,
+       549.84,
+       487.65
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       532.86,
+       479.02,
+       549.84,
+       487.65
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      490.45,
+      479.02,
+      549.84,
+      487.65
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c95",
+   "text": "(Melcher et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       413.35,
+       524.43,
+       430.38,
+       533.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       413.35,
+       524.43,
+       430.38,
+       533.06
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      358.53,
+      524.43,
+      430.38,
+      533.06
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c96",
+   "text": "Miyazono et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       493.23,
+       524.43,
+       510.27,
+       533.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       493.23,
+       524.43,
+       510.27,
+       533.06
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      435.06,
+      524.43,
+      510.27,
+      533.11
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c97",
+   "text": "Soon et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       306.14,
+       535.83,
+       323.12,
+       544.45
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       306.14,
+       535.83,
+       323.12,
+       544.45
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      514.94,
+      524.43,
+      552.81,
+      533.06
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      306.14,
+      535.83,
+      323.12,
+      544.45
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c98",
+   "text": "Yin et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       361.08,
+       535.83,
+       378.11,
+       544.45
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       361.08,
+       535.83,
+       378.11,
+       544.45
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      327.23,
+      535.83,
+      378.11,
+      544.45
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c99",
+   "text": "(Soon et al, 2012)",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       108.62,
+       297.32,
+       126.13,
+       305.95
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       108.62,
+       297.32,
+       126.13,
+       305.95
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      64.12,
+      297.32,
+      129.27,
+      305.95
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c100",
+   "text": "(Mustilli et al, 2002)",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       368.67,
+       331.39,
+       386.12,
+       340.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       368.67,
+       331.39,
+       386.12,
+       340.02
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      306.14,
+      331.39,
+      389.32,
+      340.02
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c101",
+   "text": "(Hunter, 2012)",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       437.84,
+       479.02,
+       455.29,
+       487.65
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       437.84,
+       479.02,
+       455.29,
+       487.65
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      402.75,
+      479.02,
+      458.43,
+      487.65
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c102",
+   "text": "(Zhao et al, 2018b)",
+   "core": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       125.69,
+       660.72,
+       147.69,
+       669.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       125.69,
+       660.72,
+       147.69,
+       669.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      80.56,
+      660.72,
+      150.88,
+      669.35
+     ]
+    }
+   ],
+   "targets": [
+    "r84"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c103",
+   "text": "(Boudsocq et al, 2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       450.37,
+       615.31,
+       467.82,
+       623.94
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       450.37,
+       615.31,
+       467.82,
+       623.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      388.38,
+      615.31,
+      467.82,
+      623.94
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c104",
+   "text": "Fujii et al, 2011",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       512.22,
+       615.31,
+       529.67,
+       623.94
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       512.22,
+       615.31,
+       529.67,
+       623.94
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      472.59,
+      615.31,
+      529.67,
+      623.99
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c105",
+   "text": "Soon et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       326.72,
+       626.65,
+       344.17,
+       635.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       326.72,
+       626.65,
+       344.17,
+       635.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      534.45,
+      615.31,
+      552.68,
+      623.94
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      626.65,
+      344.17,
+      635.28
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c106",
+   "text": "Umezawa et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       408.36,
+       626.65,
+       425.81,
+       635.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       408.36,
+       626.65,
+       425.81,
+       635.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      349.11,
+      626.65,
+      425.81,
+      635.28
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c107",
+   "text": "(Soon et al, 2012)",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       437.56,
+       717.53,
+       455.0,
+       726.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       437.56,
+       717.53,
+       455.0,
+       726.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      392.54,
+      717.53,
+      458.15,
+      726.15
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c108",
+   "text": "(Ma et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       182.21,
+       320.0,
+       199.19,
+       328.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       182.21,
+       320.0,
+       199.19,
+       328.62
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      144.51,
+      320.0,
+      199.19,
+      328.62
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c109",
+   "text": "Park et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       243.16,
+       320.0,
+       260.19,
+       328.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       243.16,
+       320.0,
+       260.19,
+       328.62
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      203.87,
+      320.0,
+      260.19,
+      328.62
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c110",
+   "text": "(Melcher et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       189.01,
+       354.07,
+       206.05,
+       362.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       189.01,
+       354.07,
+       206.05,
+       362.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      133.12,
+      354.07,
+      206.05,
+      362.7
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c111",
+   "text": "Miyazono et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       270.37,
+       354.07,
+       287.35,
+       362.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       270.37,
+       354.07,
+       287.35,
+       362.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      211.07,
+      354.07,
+      287.35,
+      362.75
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c112",
+   "text": "Soon et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       90.37,
+       365.47,
+       107.41,
+       374.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       90.37,
+       365.47,
+       107.41,
+       374.09
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      42.52,
+      365.47,
+      107.41,
+      374.09
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c113",
+   "text": "Yin et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       157.21,
+       365.47,
+       174.19,
+       374.09
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       157.21,
+       365.47,
+       174.19,
+       374.09
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      114.46,
+      365.47,
+      174.19,
+      374.09
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c114",
+   "text": "(Leung et al, 1997",
+   "core": {
+    "text": "1997",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       236.24,
+       410.88,
+       253.22,
+       419.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1997",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       236.24,
+       410.88,
+       253.22,
+       419.5
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      189.07,
+      410.88,
+      253.22,
+      419.56
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c115",
+   "text": "Ma et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       42.52,
+       422.22,
+       59.5,
+       430.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       42.52,
+       422.22,
+       59.5,
+       430.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      257.67,
+      410.88,
+      289.19,
+      419.5
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      42.52,
+      422.22,
+      59.5,
+      430.84
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c116",
+   "text": "Park et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       104.54,
+       422.22,
+       121.52,
+       430.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       104.54,
+       422.22,
+       121.52,
+       430.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      64.46,
+      422.22,
+      121.52,
+      430.84
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c117",
+   "text": "Sheen, 1998",
+   "core": {
+    "text": "1998",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       152.39,
+       422.22,
+       169.37,
+       430.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1998",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       152.39,
+       422.22,
+       169.37,
+       430.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      126.43,
+      422.22,
+      169.37,
+      430.84
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c118",
+   "text": "Umezawa et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       232.73,
+       422.22,
+       249.71,
+       430.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       232.73,
+       422.22,
+       249.71,
+       430.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      174.33,
+      422.22,
+      249.71,
+      430.84
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c119",
+   "text": "(Melcher et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       127.96,
+       524.43,
+       144.94,
+       533.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       127.96,
+       524.43,
+       144.94,
+       533.06
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      73.08,
+      524.43,
+      144.94,
+      533.06
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c120",
+   "text": "Miyazono et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       207.89,
+       524.43,
+       224.87,
+       533.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       207.89,
+       524.43,
+       224.87,
+       533.06
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      149.67,
+      524.43,
+      224.87,
+      533.11
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c121",
+   "text": "Soon et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       270.37,
+       524.43,
+       287.35,
+       533.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       270.37,
+       524.43,
+       287.35,
+       533.06
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      229.6,
+      524.43,
+      287.35,
+      533.06
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c122",
+   "text": "Yin et al, 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       78.35,
+       535.83,
+       95.33,
+       544.45
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       78.35,
+       535.83,
+       95.33,
+       544.45
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      42.52,
+      535.83,
+      95.33,
+      544.45
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c123",
+   "text": "(Nishimura et al, 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       228.25,
+       569.9,
+       245.23,
+       578.53
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       228.25,
+       569.9,
+       245.23,
+       578.53
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      164.46,
+      569.9,
+      248.16,
+      578.53
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c124",
+   "text": "(Fujii et al, 2011",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       42.52,
+       626.65,
+       59.97,
+       635.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       42.52,
+       626.65,
+       59.97,
+       635.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      247.84,
+      615.31,
+      289.13,
+      623.99
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      42.52,
+      626.65,
+      59.97,
+      635.28
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c125",
+   "text": "Lin et al, 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       99.21,
+       626.65,
+       116.66,
+       635.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       99.21,
+       626.65,
+       116.66,
+       635.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      64.57,
+      626.65,
+      116.66,
+      635.28
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c126",
+   "text": "Lin et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       155.85,
+       626.65,
+       173.35,
+       635.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       155.85,
+       626.65,
+       173.35,
+       635.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      121.26,
+      626.65,
+      173.35,
+      635.28
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c127",
+   "text": "Soma et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       220.59,
+       626.65,
+       238.04,
+       635.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       220.59,
+       626.65,
+       238.04,
+       635.28
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      177.9,
+      626.65,
+      238.04,
+      635.28
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c128",
+   "text": "(Huang et al, 2024)",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       253.02,
+       717.53,
+       270.47,
+       726.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       253.02,
+       717.53,
+       270.47,
+       726.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      193.81,
+      717.53,
+      273.67,
+      726.21
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c129",
+   "text": "(Li et al, 2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       176.88,
+       740.21,
+       194.33,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       176.88,
+       740.21,
+       194.33,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      138.72,
+      740.21,
+      197.47,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c130",
+   "text": "(Chen et al, 2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       496.18,
+       331.39,
+       513.63,
+       340.02
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       496.18,
+       331.39,
+       513.63,
+       340.02
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      451.41,
+      331.39,
+      516.77,
+      340.02
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c131",
+   "text": "(Lin et al, 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       386.99,
+       444.95,
+       403.97,
+       453.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       386.99,
+       444.95,
+       403.97,
+       453.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      344.92,
+      444.95,
+      403.97,
+      453.58
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c132",
+   "text": "Lin et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       449.18,
+       444.95,
+       466.16,
+       453.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       449.18,
+       444.95,
+       466.16,
+       453.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      410.06,
+      444.95,
+      466.16,
+      453.58
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c133",
+   "text": "Saruhashi et al, 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       533.99,
+       444.95,
+       550.97,
+       453.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       533.99,
+       444.95,
+       550.97,
+       453.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      472.25,
+      444.95,
+      550.97,
+      453.58
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c134",
+   "text": "Takahashi et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       363.74,
+       456.29,
+       380.72,
+       464.92
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       363.74,
+       456.29,
+       380.72,
+       464.92
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.14,
+      456.29,
+      380.72,
+      464.92
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c135",
+   "text": "(Lin et al, 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       325.48,
+       501.76,
+       342.51,
+       510.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       325.48,
+       501.76,
+       342.51,
+       510.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      538.02,
+      490.36,
+      552.73,
+      498.99
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      306.14,
+      501.76,
+      342.51,
+      510.38
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c136",
+   "text": "Soma et al, 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       388.29,
+       501.76,
+       405.27,
+       510.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       388.29,
+       501.76,
+       405.27,
+       510.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      346.79,
+      501.76,
+      405.27,
+      510.38
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c137",
+   "text": "Takahashi et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       467.55,
+       501.76,
+       484.53,
+       510.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       467.55,
+       501.76,
+       484.53,
+       510.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      409.61,
+      501.76,
+      484.53,
+      510.38
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c138",
+   "text": "(Lin et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       533.99,
+       524.43,
+       550.97,
+       533.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       533.99,
+       524.43,
+       550.97,
+       533.06
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      494.08,
+      524.43,
+      550.97,
+      533.06
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c139",
+   "text": "Soma et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       349.23,
+       535.83,
+       366.26,
+       544.45
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       349.23,
+       535.83,
+       366.26,
+       544.45
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      306.14,
+      535.83,
+      366.26,
+      544.45
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c140",
+   "text": "(Cai et al, 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       530.99,
+       581.24,
+       547.97,
+       589.86
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       530.99,
+       581.24,
+       547.97,
+       589.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      486.65,
+      581.24,
+      550.9,
+      589.86
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c141",
+   "text": "(Yuan et al, 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       379.67,
+       694.8,
+       396.65,
+       703.42
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       379.67,
+       694.8,
+       396.65,
+       703.42
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      335.62,
+      694.8,
+      399.53,
+      703.42
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c142",
+   "text": "(Chen et al, 2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       416.58,
+       706.13,
+       433.56,
+       714.76
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       416.58,
+       706.13,
+       433.56,
+       714.76
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      364.02,
+      706.13,
+      436.44,
+      714.76
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c143",
+   "text": "(Martiniere et al, 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       401.39,
+       717.53,
+       418.37,
+       726.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       401.39,
+       717.53,
+       418.37,
+       726.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      338.23,
+      717.53,
+      418.37,
+      726.15
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c144",
+   "text": "Smokvarska et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       488.3,
+       717.53,
+       505.28,
+       726.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       488.3,
+       717.53,
+       505.28,
+       726.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      422.99,
+      717.53,
+      505.28,
+      726.15
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c145",
+   "text": "(Bacete et al 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       42.52,
+       81.49,
+       59.5,
+       90.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       42.52,
+       81.49,
+       59.5,
+       90.12
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      506.67,
+      740.21,
+      550.86,
+      748.83
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      42.52,
+      81.49,
+      59.5,
+      90.12
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c146",
+   "text": "Fabregas et al, 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       127.28,
+       81.49,
+       144.26,
+       90.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       127.28,
+       81.49,
+       144.26,
+       90.12
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      66.56,
+      81.49,
+      144.26,
+      90.17
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c147",
+   "text": "Grison et al, 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       205.4,
+       81.49,
+       222.38,
+       90.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       205.4,
+       81.49,
+       222.38,
+       90.12
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      151.31,
+      81.49,
+      222.38,
+      90.12
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c148",
+   "text": "Pei et al, 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       270.37,
+       81.49,
+       287.35,
+       90.12
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       270.37,
+       81.49,
+       287.35,
+       90.12
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      229.44,
+      81.49,
+      287.35,
+      90.12
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c149",
+   "text": "Smokvarska et al, 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       112.25,
+       92.89,
+       129.23,
+       101.51
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       112.25,
+       92.89,
+       129.23,
+       101.51
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      42.52,
+      92.89,
+      129.23,
+      101.51
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c150",
+   "text": "Takahashi et al, 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       198.71,
+       92.89,
+       215.75,
+       101.51
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       198.71,
+       92.89,
+       215.75,
+       101.51
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      135.38,
+      92.89,
+      215.75,
+      101.51
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c151",
+   "text": "Zhao et al, 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       267.36,
+       92.89,
+       284.34,
+       101.51
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       267.36,
+       92.89,
+       284.34,
+       101.51
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      221.85,
+      92.89,
+      284.34,
+      101.51
+     ]
+    }
+   ],
+   "targets": [
+    "r81"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c152",
+   "text": "(Bacete et al, 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       247.86,
+       115.56,
+       264.84,
+       124.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       247.86,
+       115.56,
+       264.84,
+       124.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      197.41,
+      115.56,
+      264.84,
+      124.19
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c153",
+   "text": "Chen et al, 2016",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       66.67,
+       126.96,
+       83.65,
+       135.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       66.67,
+       126.96,
+       83.65,
+       135.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      270.14,
+      115.56,
+      289.21,
+      124.19
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      42.52,
+      126.96,
+      83.65,
+      135.58
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c154",
+   "text": "Yu et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       129.66,
+       126.96,
+       146.64,
+       135.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       129.66,
+       126.96,
+       146.64,
+       135.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      90.35,
+      126.96,
+      146.64,
+      135.58
+     ]
+    }
+   ],
+   "targets": [
+    "r73"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c155",
+   "text": "(Lin et al, 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       62.99,
+       149.64,
+       80.02,
+       158.26
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       62.99,
+       149.64,
+       80.02,
+       158.26
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      274.39,
+      138.3,
+      289.11,
+      146.92
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      42.52,
+      149.64,
+      82.9,
+      158.26
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c156",
+   "text": "(Xiong et al, 2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       89.75,
+       172.37,
+       106.78,
+       181.0
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       89.75,
+       172.37,
+       106.78,
+       181.0
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      42.52,
+      172.37,
+      109.66,
+      181.05
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c157",
+   "text": "(Zhang et al, 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       267.36,
+       183.71,
+       284.35,
+       192.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       267.36,
+       183.71,
+       284.35,
+       192.33
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      213.28,
+      183.71,
+      287.28,
+      192.39
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c158",
+   "text": "(Raitt et al, 2000)",
+   "core": {
+    "text": "2000",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       225.69,
+       206.44,
+       242.68,
+       215.07
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2000",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       225.69,
+       206.44,
+       242.68,
+       215.07
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      184.94,
+      206.44,
+      245.61,
+      215.07
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c159",
+   "text": "(Ngou et al, 2024)",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       218.61,
+       274.59,
+       235.59,
+       283.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       218.61,
+       274.59,
+       235.59,
+       283.21
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      174.9,
+      274.59,
+      238.52,
+      283.27
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c160",
+   "text": "(Chu et al, 2023)",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       62.13,
+       308.66,
+       79.11,
+       317.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       62.13,
+       308.66,
+       79.11,
+       317.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      270.99,
+      297.32,
+      289.2,
+      305.95
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      42.52,
+      308.66,
+      82.05,
+      317.29
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c161",
+   "text": "(Thor et al, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       126.31,
+       399.54,
+       143.76,
+       408.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       126.31,
+       399.54,
+       143.76,
+       408.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      79.87,
+      399.54,
+      143.76,
+      408.16
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c162",
+   "text": "Tian et al, 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       191.11,
+       399.54,
+       208.56,
+       408.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       191.11,
+       399.54,
+       208.56,
+       408.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      149.21,
+      399.54,
+      208.56,
+      408.16
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c163",
+   "text": "(Kadota et al, 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       42.52,
+       422.21,
+       59.97,
+       430.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       42.52,
+       422.21,
+       59.97,
+       430.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      236.08,
+      410.88,
+      289.18,
+      419.5
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      42.52,
+      422.21,
+      63.11,
+      430.84
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c164",
+   "text": "(Bi et al, 2022)",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       42.52,
+       433.61,
+       59.97,
+       442.24
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       42.52,
+       433.61,
+       59.97,
+       442.24
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      256.48,
+      422.21,
+      289.11,
+      430.84
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      42.52,
+      433.61,
+      63.11,
+      442.24
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c165",
+   "text": "GonzalezGuzman et al, 2002",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       175.35,
+       404.89,
+       192.46,
+       411.64
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       175.35,
+       404.89,
+       192.46,
+       411.64
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      175.35,
+      386.98,
+      206.59,
+      393.73
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      175.35,
+      395.93,
+      219.55,
+      402.69
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      175.35,
+      404.89,
+      192.46,
+      411.64
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c166",
+   "text": "Veronese et al, 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       175.35,
+       456.54,
+       192.69,
+       463.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       175.35,
+       456.54,
+       192.69,
+       463.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      175.35,
+      447.58,
+      223.24,
+      454.33
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      175.35,
+      456.54,
+      192.69,
+      463.29
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c167",
+   "text": "Zhao et al, 2018a",
+   "core": {
+    "text": "2018a",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       175.35,
+       517.14,
+       194.4,
+       523.9
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018a",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       175.35,
+       517.14,
+       194.4,
+       523.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      175.35,
+      508.18,
+      209.51,
+      514.94
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      175.35,
+      517.14,
+      194.4,
+      523.9
+     ]
+    }
+   ],
+   "targets": [
+    "r83"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c168",
+   "text": "Zhang et al, 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       175.35,
+       554.56,
+       190.75,
+       561.31
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       175.35,
+       554.56,
+       190.75,
+       561.31
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      175.35,
+      545.6,
+      213.26,
+      552.36
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      175.35,
+      554.56,
+      190.75,
+      561.31
+     ]
+    }
+   ],
+   "targets": [
+    "r80"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c169",
+   "text": "Schneider et al, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       175.35,
+       575.03,
+       190.52,
+       581.78
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       175.35,
+       575.03,
+       190.52,
+       581.78
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      175.35,
+      566.07,
+      224.37,
+      572.82
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      175.35,
+      575.03,
+      190.52,
+      581.78
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c170",
+   "text": "Chen et al, 2023",
+   "core": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       210.33,
+       621.4,
+       226.66,
+       628.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       210.33,
+       621.4,
+       226.66,
+       628.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      175.35,
+      621.4,
+      226.66,
+      628.16
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c171",
+   "text": "(Fujii et al, 2011",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       42.52,
+       717.53,
+       59.97,
+       726.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       42.52,
+       717.53,
+       59.97,
+       726.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      244.76,
+      706.13,
+      289.08,
+      714.81
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      42.52,
+      717.53,
+      59.97,
+      726.15
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c172",
+   "text": "González-Guzmán et al, 2002",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       154.49,
+       717.53,
+       171.94,
+       726.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       154.49,
+       717.53,
+       171.94,
+       726.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      64.35,
+      717.53,
+      171.94,
+      726.15
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c173",
+   "text": "Veronese et al, 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       232.1,
+       717.53,
+       249.55,
+       726.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       232.1,
+       717.53,
+       249.55,
+       726.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      176.3,
+      717.53,
+      249.55,
+      726.15
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c174",
+   "text": "(Luo et al, 2014)",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       63.78,
+       740.21,
+       81.23,
+       748.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       63.78,
+       740.21,
+       81.23,
+       748.83
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      271.86,
+      728.87,
+      289.11,
+      737.49
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      42.52,
+      740.21,
+      84.37,
+      748.83
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c175",
+   "text": "(Ding et al, 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       495.67,
+       104.22,
+       513.12,
+       112.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       495.67,
+       104.22,
+       513.12,
+       112.85
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      447.13,
+      104.22,
+      513.12,
+      112.9
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c176",
+   "text": "Yu et al, 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       306.14,
+       115.56,
+       323.59,
+       124.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       306.14,
+       115.56,
+       323.59,
+       124.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      519.29,
+      104.22,
+      552.73,
+      112.85
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      306.14,
+      115.56,
+      323.59,
+      124.19
+     ]
+    }
+   ],
+   "targets": [
+    "r74"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c177",
+   "text": "Zhang et al, 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       382.05,
+       115.56,
+       399.5,
+       124.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       382.05,
+       115.56,
+       399.5,
+       124.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      330.18,
+      115.56,
+      399.5,
+      124.24
+     ]
+    }
+   ],
+   "targets": [
+    "r80"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c178",
+   "text": "Zhao et al, 2018a",
+   "core": {
+    "text": "2018a",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       453.43,
+       115.56,
+       474.87,
+       124.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018a",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       453.43,
+       115.56,
+       474.87,
+       124.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      406.17,
+      115.56,
+      474.87,
+      124.19
+     ]
+    }
+   ],
+   "targets": [
+    "r83"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c179",
+   "text": "(Clough and Bent, 1998)",
+   "core": {
+    "text": "1998",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       398.38,
+       263.25,
+       415.83,
+       271.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1998",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       398.38,
+       263.25,
+       415.83,
+       271.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      322.53,
+      263.25,
+      418.98,
+      271.93
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c180",
+   "text": "(Zhang et al, 2011)",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       159.31,
+       285.92,
+       176.76,
+       294.55
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       159.31,
+       285.92,
+       176.76,
+       294.55
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      108.21,
+      285.92,
+      179.9,
+      294.6
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c181",
+   "text": "(Zhao et al, 2018a)",
+   "core": {
+    "text": "2018a",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       42.52,
+       728.87,
+       63.96,
+       737.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018a",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       42.52,
+       728.87,
+       63.96,
+       737.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      241.12,
+      717.53,
+      289.11,
+      726.15
+     ]
+    },
+    {
+     "page": 15,
+     "box": [
+      42.52,
+      728.87,
+      67.14,
+      737.49
+     ]
+    }
+   ],
+   "targets": [
+    "r83"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c182",
+   "text": "(Zhao et al, 2018a)",
+   "core": {
+    "text": "2018a",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       92.41,
+       649.38,
+       113.85,
+       658.01
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018a",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       92.41,
+       649.38,
+       113.85,
+       658.01
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      42.52,
+      649.38,
+      117.03,
+      658.01
+     ]
+    }
+   ],
+   "targets": [
+    "r83"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 0,
+   "y": 623.68,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      42.52,
+      623.68,
+      109.91,
+      635.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 2,
+   "y": 544.2,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      42.52,
+      544.2,
+      82.68,
+      555.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "BIK1 interacts with SnRK2.6 and regulates SnRK2 activation under osmotic stress",
+   "level": 2,
+   "page": 2,
+   "y": 569.09,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      42.52,
+      569.09,
+      259.69,
+      589.44
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "BIK1 releases SnRK2.6 from PP2C binding and inhibition",
+   "level": 2,
+   "page": 2,
+   "y": 705.32,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      306.14,
+      705.32,
+      552.65,
+      714.33
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Release of SnRK2s from PP2Cs by BIK1 differs from that of PYLs",
+   "level": 2,
+   "page": 3,
+   "y": 659.91,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      306.14,
+      659.91,
+      533.83,
+      680.26
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Two tyrosine residues phosphorylated by BIK1 are critical for ABI1–SnRK2.6 interaction",
+   "level": 2,
+   "page": 4,
+   "y": 682.65,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      682.65,
+      552.75,
+      703.14
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The tryptophan lock of PP2C plays a critical role in PP2C-SnRK2.6 binding",
+   "level": 2,
+   "page": 5,
+   "y": 682.65,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.14,
+      682.65,
+      552.7,
+      702.99
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Phosphorylation of Y182 is critical for kinase activity and function of SnRK2.6",
+   "level": 2,
+   "page": 7,
+   "y": 523.62,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      42.52,
+      523.62,
+      289.19,
+      544.02
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "BIK1 controls osmotic stress responses",
+   "level": 2,
+   "page": 8,
+   "y": 637.24,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      42.52,
+      637.24,
+      213.59,
+      646.27
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 9,
+   "y": 555.54,
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      306.14,
+      555.54,
+      365.43,
+      567.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methods",
+   "level": 1,
+   "page": 12,
+   "y": 589.61,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      42.52,
+      589.61,
+      91.18,
+      601.32
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Plant materials and growth conditions",
+   "level": 2,
+   "page": 14,
+   "y": 659.91,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      42.52,
+      659.91,
+      209.54,
+      668.92
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Plant growth conditions and treatments",
+   "level": 2,
+   "page": 14,
+   "y": 296.51,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      306.14,
+      296.51,
+      480.48,
+      305.52
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Yeast two-hybrid (Y2H) assay",
+   "level": 2,
+   "page": 14,
+   "y": 523.58,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      306.14,
+      523.58,
+      439.67,
+      532.63
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Yeast three-hybrid (Y3H) assay",
+   "level": 2,
+   "page": 15,
+   "y": 80.64,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      42.52,
+      80.64,
+      182.64,
+      89.69
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Protein extraction and expression analyses in yeast cells",
+   "level": 2,
+   "page": 15,
+   "y": 251.04,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      42.52,
+      251.04,
+      289.07,
+      260.08
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Co-immunoprecipitation (IP) assay",
+   "level": 2,
+   "page": 15,
+   "y": 444.1,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      42.52,
+      444.1,
+      195.41,
+      453.18
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Split luciferase (LUC) complementation assay",
+   "level": 2,
+   "page": 15,
+   "y": 603.12,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      42.52,
+      603.12,
+      243.51,
+      612.2
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Immunoprecipitation-mass spectrometry (IP-MS)",
+   "level": 2,
+   "page": 15,
+   "y": 182.86,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      306.14,
+      182.86,
+      517.33,
+      191.93
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Bimolecular fluorescence complementation (BiFC)",
+   "level": 2,
+   "page": 15,
+   "y": 307.16,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      306.14,
+      307.16,
+      521.05,
+      317.01
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "In vitro phosphorylation assay",
+   "level": 2,
+   "page": 15,
+   "y": 466.87,
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      306.14,
+      466.87,
+      438.65,
+      475.91
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Measurement of water loss",
+   "level": 2,
+   "page": 16,
+   "y": 307.85,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      42.52,
+      307.85,
+      162.91,
+      316.86
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Measurement of ABA content",
+   "level": 2,
+   "page": 16,
+   "y": 387.33,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      42.52,
+      387.33,
+      173.71,
+      396.34
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "RNA extraction and expression analyses",
+   "level": 2,
+   "page": 16,
+   "y": 478.21,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      42.52,
+      478.21,
+      219.38,
+      487.25
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Immunoprecipitated kinase assay",
+   "level": 2,
+   "page": 16,
+   "y": 603.16,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      42.52,
+      603.16,
+      188.66,
+      612.2
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Quantification and statistical analysis",
+   "level": 2,
+   "page": 16,
+   "y": 216.28,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      306.14,
+      216.28,
+      471.17,
+      226.13
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 19,
+   "y": 512.28,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      42.52,
+      512.28,
+      127.23,
+      521.29
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 19,
+   "y": 148.83,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      306.14,
+      148.83,
+      397.06,
+      157.83
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data availability",
+   "level": 1,
+   "page": 16,
+   "y": 328.43,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      306.14,
+      328.43,
+      396.22,
+      340.13
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Disclosure and competing interests statement",
+   "level": 1,
+   "page": 19,
+   "y": 285.48,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      306.14,
+      285.48,
+      497.78,
+      294.06
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 16,
+   "y": 544.2,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      306.14,
+      544.2,
+      367.08,
+      555.91
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

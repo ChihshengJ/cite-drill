@@ -1,0 +1,7328 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11633749",
+ "pages": [
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "58e3cb4f7199b3ce04fe2d037375d6037a79c848a3a82dbcde8ce2319e9510b8",
+   "pdf": "fa9e89af4c42a2506cd8a7a14d82c73c137c76c396909447cc30842c73c9ef11"
+  }
+ },
+ "metadata": {
+  "title": "Identification of the Wnt signal peptide that directs secretion on extracellular vesicles",
+  "authors": [
+   "Uxia Gurriaran-Rodriguez",
+   "David Datzkiw",
+   "Leandro G. Radusky",
+   "Marie Esper",
+   "Ehsan Javandoost",
+   "Fan Xiao",
+   "Hong Ming",
+   "Solomon Fisher",
+   "Alberto Marina",
+   "Yves De Repentigny",
+   "Rashmi Kothary",
+   "Mikel Azkargorta",
+   "Felix Elortza",
+   "Adriana L. Rojas",
+   "Luis Serrano",
+   "Aitor Hierro",
+   "Michael A. Rudnicki"
+  ],
+  "doi": "10.1126/sciadv.ado5914",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Science Advances"
+ },
+ "tags": {
+  "style": "numeric",
+  "link_annotations": true,
+  "groups": [
+   "layout"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "REFERENCES AND NOTES",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      308.67,
+      617.64,
+      558.26,
+      706.47
+     ]
+    },
+    {
+     "page": 15,
+     "box": [
+      38.24,
+      58.45,
+      556.42,
+      696.85
+     ]
+    },
+    {
+     "page": 16,
+     "box": [
+      38.33,
+      58.69,
+      557.33,
+      507.62
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "R1",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Wellenstein",
+    "title": "Loss of p53 triggers WNT-dependent systemic inflammation to drive breast cancer metastasis",
+    "year": "2019"
+   },
+   "text": "1. M. D. Wellenstein, S. B. Coffelt, D. E. M. Duits, M. H. van Miltenburg, M. Slagter, I. de Rink, L. Henneman, S. M. Kas, S. Prekovic, C.-S. Hau, K. Vrijland, A. P. Drenth, R. de Korte-Grimmerink, E. Schut, I. van der Heijden, W. Zwart, L. F. A. Wessels, T. N. Schumacher, J. Jonkers, K. E. de Visser, Loss of p53 triggers WNT-dependent systemic inflammation to drive breast cancer metastasis. Nature 572, 538–542 (2019).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      308.67,
+      617.64,
+      556.86,
+      661.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "R2",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Willert",
+    "title": "Wnt proteins",
+    "year": "2012"
+   },
+   "text": "2. K. Willert, R. Nusse, Wnt proteins. Cold Spring Harb. Perspect. Biol. 4, a007864 (2012).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      308.67,
+      662.41,
+      539.42,
+      670.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "R3",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Polesskaya",
+    "title": "Wnt signaling induces the myogenic specification of resident CD45+ adult stem cells during muscle regeneration",
+    "year": "2003"
+   },
+   "text": "3. A. Polesskaya, P. Seale, M. A. Rudnicki, Wnt signaling induces the myogenic specification of resident CD45+ adult stem cells during muscle regeneration. Cell 113, 841–852 (2003).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      308.7,
+      671.65,
+      558.26,
+      690.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "R4",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Logan",
+    "title": "The Wnt signaling pathway in development and disease",
+    "year": "2004"
+   },
+   "text": "4. C. Y. Logan, R. Nusse, The Wnt signaling pathway in development and disease. Annu. Rev. Cell Dev. Biol. 20, 781–810 (2004).",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      308.68,
+      689.65,
+      554.61,
+      706.47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "R5",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Nile",
+    "title": "Fatty acylation of Wnt proteins",
+    "year": "2016"
+   },
+   "text": "5. A. H. Nile, R. N. Hannoush, Fatty acylation of Wnt proteins. Nat. Chem. Biol. 12, 60–69 (2016).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      41.67,
+      58.45,
+      275.71,
+      75.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "R6",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Routledge",
+    "title": "Mechanisms of intercellular wnt transport",
+    "year": "2019"
+   },
+   "text": "6. D. Routledge, S. Scholpp, Mechanisms of intercellular wnt transport. Development 146, dev176073 (2019).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      41.67,
+      76.45,
+      283.45,
+      93.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "R7",
+   "block": "b1",
+   "label": "7",
+   "fields": {},
+   "text": "7. K. Kaiser, D. Gyllborg, J. Procházka, A. Sala, P. Kompaníková, F. L. Molina, R. Laguna-goya, T. Radaszkiewicz, J. Harno, M. Procházková, D. Pot, R. A. Barker, Á. G. Casado, R. Sedlá, E. Arenas, J. C. Villaescusa, WNT5A is transported via lipoprotein particles in the cerebrospinal fl uid to regulate hindbrain morphogenesis. 1498 (2019).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      41.67,
+      94.7,
+      285.48,
+      129.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "R8",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Panáková",
+    "title": "Lipoprotein particles are required for Hedgehog and Wingless signalling",
+    "year": "2005"
+   },
+   "text": "8. D. Panáková, H. Sprong, E. Marois, C. Thiele, S. Eaton, Lipoprotein particles are required for Hedgehog and Wingless signalling. Nature 435, 58–65 (2005).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      41.67,
+      130.71,
+      282.42,
+      147.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "R9",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Mattes",
+    "title": "Wnt/PCP controls spreading of Wnt/β-catenin signals by cytonemes in vertebrates",
+    "year": "2018"
+   },
+   "text": "9. B. Mattes, Y. Dang, G. Greicius, L. T. Kaufmann, B. Prunsche, J. Rosenbauer, J. Stegmaier, R. Mikut, S. Özbek, G. U. Nienhaus, A. Schug, D. M. Virshup, S. Scholpp, Wnt/PCP controls spreading of Wnt/β-catenin signals by cytonemes in vertebrates. eLife 7, e36953–e36928 (2018).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      41.67,
+      148.71,
+      288.6,
+      183.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "R10",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Mcgough",
+    "title": "Glypicans shield the Wnt lipid moiety to enable signalling at a distance",
+    "year": "2020"
+   },
+   "text": "10. I. J. Mcgough, L. Vecchia, B. Bishop, T. Malinauskas, K. Beckett, D. Joshi, N. O’Reilly, C. Siebold, E. Y. Jones, J.-P. Vincent, Glypicans shield the Wnt lipid moiety to enable signalling at a distance. Nature 585, 85–90 (2020).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.33,
+      184.72,
+      270.91,
+      210.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "R11",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Mulligan",
+    "title": "Secreted Wingless-interacting molecule (Swim) promotes long-range signaling by maintaining Wingless solubility",
+    "year": "2012"
+   },
+   "text": "11. K. A. Mulligan, C. Fuerer, W. Ching, M. Fish, K. Willert, R. Nusse, Secreted Wingless\u0002interacting molecule (Swim) promotes long-range signaling by maintaining Wingless solubility. Proc. Natl. Acad. Sci. U.S.A. 109, 370–377 (2012).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.33,
+      211.73,
+      279.72,
+      237.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "R12",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Gross",
+    "title": "Active Wnt proteins are secreted on exosomes",
+    "year": "2012"
+   },
+   "text": "12. J. C. Gross, V. Chaudhary, K. Bartscherer, M. Boutros, Active Wnt proteins are secreted on exosomes. Nat. Cell Biol. 14, 1036–1045 (2012).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.33,
+      238.74,
+      285.31,
+      255.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "R13",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Luga",
+    "title": "Exosomes mediate stromal mobilization of autocrine Wnt-PCP signaling in breast cancer cell migration",
+    "year": "2012"
+   },
+   "text": "13. V. Luga, L. Zhang, A. M. Viloria-Petit, A. A. Ogunjimi, M. R. Inanlou, E. Chiu, M. Buchanan, A. N. Hosein, M. Basik, J. L. Wrana, Exosomes mediate stromal mobilization of autocrine Wnt-PCP signaling in breast cancer cell migration. Cell 151, 1542–1556 (2012).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.33,
+      256.74,
+      283.92,
+      282.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "R14",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Menck",
+    "title": "Induction and transport of Wnt 5a during macrophage-induced malignant invasion is mediated by two types of extracellular vesicles",
+    "year": "2013"
+   },
+   "text": "14. K. Menck, F. Klemm, J. C. Gross, T. Pukrop, D. Wenzel, C. Binder, Induction and transport of Wnt 5a during macrophage-induced malignant invasion is mediated by two types of extracellular vesicles. Oncotarget 4, 2057–2066 (2013).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.34,
+      283.75,
+      289.28,
+      309.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "R15",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Van Niel",
+    "title": "Shedding light on the cell biology of extracellular vesicles",
+    "year": "2018"
+   },
+   "text": "15. G. Van Niel, G. D’Angelo, G. Raposo, Shedding light on the cell biology of extracellular vesicles. Nat. Rev. Mol. Cell Biol. 19, 213–228 (2018).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      310.76,
+      279.3,
+      327.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "R16",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Pani",
+    "title": "Direct visualization of a native Wnt in vivo reveals that a long-range Wnt gradient forms by extracellular dispersal",
+    "year": "2018"
+   },
+   "text": "16. A. M. Pani, B. Goldstein, Direct visualization of a native Wnt in vivo reveals that a long-range Wnt gradient forms by extracellular dispersal. eLife 7, e38325 (2018).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      328.76,
+      264.98,
+      345.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "R17",
+   "block": "b1",
+   "label": "17",
+   "fields": {},
+   "text": "17. K. Beckett, S. Monier, L. Palmer, C. Alexandre, H. Green, G. Raposo, P. Thibault, R. Le Borgne, J. Vincent, Europe PMC Funders Group Drosophila Wingless is loaded on exosome-like vesicles but forms a gradient in an exosome-independent manner. 14, 82–96 (2015).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      346.77,
+      280.3,
+      381.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "R18",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "Korkut",
+    "title": "Trans-synaptic transmission of vesicular Wnt signals through Evi/Wntless",
+    "year": "2009"
+   },
+   "text": "18. C. Korkut, B. Ataman, P. Ramachandran, J. Ashley, R. Barria, N. Gherbesi, V. Budnik, Trans-synaptic transmission of vesicular Wnt signals through Evi/Wntless. Cell 139, 393–404 (2009).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      382.78,
+      271.25,
+      408.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "R19",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "Chang",
+    "title": "Satellite cells in muscular dystrophy–Lost in polarity",
+    "year": "2016"
+   },
+   "text": "19. N. C. Chang, F. P. Chevalier, M. A. Rudnicki, Satellite cells in muscular dystrophy–Lost in polarity. Trends Mol. Med. 22, 479–496 (2016).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      409.78,
+      281.19,
+      426.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "R20",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Bentzinger",
+    "title": "Wnt7a stimulates myogenic stem cell motility and engraftment resulting in improved muscle strength",
+    "year": "2014"
+   },
+   "text": "20. C. F. Bentzinger, J. von Maltzahn, N. A. Dumont, D. A. Stark, Y. X. Wang, K. Nhan, J. Frenette, D. D. W. Cornelison, M. A. Rudnicki, Wnt7a stimulates myogenic stem cell motility and engraftment resulting in improved muscle strength. J. Cell Biol. 205, 97–111 (2014).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.24,
+      427.79,
+      279.82,
+      462.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "R21",
+   "block": "b1",
+   "label": "21",
+   "fields": {
+    "first_author": "von Maltzahn",
+    "title": "Wnt7a-Fzd7 signalling directly activates the Akt/mTOR anabolic growth pathway in skeletal muscle",
+    "year": "2012"
+   },
+   "text": "21. J. von Maltzahn, C. F. Bentzinger, M. A. Rudnicki, Wnt7a-Fzd7 signalling directly activates the Akt/mTOR anabolic growth pathway in skeletal muscle. Nat. Cell Biol. 14, 186–191 (2012).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      463.8,
+      286.91,
+      489.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "R22",
+   "block": "b1",
+   "label": "22",
+   "fields": {
+    "first_author": "von Maltzahn",
+    "title": "Wnt7a treatment ameliorates muscular dystrophy",
+    "year": "2012"
+   },
+   "text": "22. J. von Maltzahn, J.-M. Renaud, G. Parise, M. A. Rudnicki, Wnt7a treatment ameliorates muscular dystrophy. Proc. Natl. Acad. Sci. U.S.A. 109, 20614–20619 (2012).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      490.81,
+      277.83,
+      507.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "R23",
+   "block": "b1",
+   "label": "23",
+   "fields": {
+    "first_author": "Janda",
+    "title": "Structural basis of Wnt recognition by frizzled",
+    "year": "2012"
+   },
+   "text": "23. C. Y. Janda, D. Waghray, A. M. Levin, C. Thomas, K. C. Garcia, Structural basis of Wnt recognition by frizzled. Science 337, 59–64 (2012).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      508.81,
+      269.8,
+      525.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "R24",
+   "block": "b1",
+   "label": "24",
+   "fields": {
+    "first_author": "Le Grand",
+    "title": "Wnt7a activates the planar cell polarity pathway to drive the symmetric expansion of satellite stem cells",
+    "year": "2009"
+   },
+   "text": "24. F. Le Grand, A. E. Jones, V. Seale, A. Scimè, M. A. Rudnicki, Wnt7a activates the planar cell polarity pathway to drive the symmetric expansion of satellite stem cells. Cell Stem Cell 4, 535–547 (2009).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      526.82,
+      288.99,
+      552.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "R25",
+   "block": "b1",
+   "label": "25",
+   "fields": {},
+   "text": "25. U. Gurriaran-Rodriguez, Y. De Repentigny, R. Kothary, M. A. Rudnicki, Isolation of small extracellular vesicles from regenerating muscle tissue using tangential flow filtration and size exclusion chromatography. Skelet. Muscle 14, 22 (2024).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      553.82,
+      289.7,
+      579.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "R26",
+   "block": "b1",
+   "label": "26",
+   "fields": {
+    "first_author": "Dunlap",
+    "title": "Postnatal deletion of Wnt7a inhibits uterine gland morphogenesis and compromises adult fertility in mice",
+    "year": "2011"
+   },
+   "text": "26. K. A. Dunlap, J. Filant, K. Hayashi, E. B. Rucker III, G. Song, J. M. Deng, R. R. Behringer, F. J. DeMayo, J. Lydon, J.-W. Jeong, T. E. Spencer, Postnatal deletion of Wnt7a inhibits uterine gland morphogenesis and compromises adult fertility in mice. Biol. Reprod. 85, 386–396 (2011).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      580.83,
+      282.77,
+      615.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "R27",
+   "block": "b1",
+   "label": "27",
+   "fields": {
+    "first_author": "Delgado",
+    "title": "FoldX 5.0: Working with RNA, small molecules and a new graphical interface",
+    "year": "2019"
+   },
+   "text": "27. J. Delgado, L. G. Radusky, D. Cianferoni, L. Serrano, FoldX 5.0: Working with RNA, small molecules and a new graphical interface. Bioinformatics 35, 4168–4169 (2019).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      616.84,
+      280.24,
+      633.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "R28",
+   "block": "b1",
+   "label": "28",
+   "fields": {
+    "first_author": "Los",
+    "title": "HaloTag: A novel protein labeling technology for cell imaging and protein analysis",
+    "year": "2008"
+   },
+   "text": "28. G. V. Los, L. P. Encell, M. G. McDougall, D. D. Hartzell, N. Karassina, C. Zimprich, M. G. Wood, R. Learish, R. F. Ohana, M. Urh, D. Simpson, J. Mendez, K. Zimmerman, P. Otto, G. Vidugiris, J. Zhu, A. Darzins, D. H. Klaubert, R. F. Bulleit, K. V. Wood, HaloTag: A novel protein labeling technology for cell imaging and protein analysis. ACS Chem. Biol. 3, 373–382 (2008).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      634.85,
+      290.19,
+      669.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "R29",
+   "block": "b1",
+   "label": "29",
+   "fields": {
+    "first_author": "Willert",
+    "title": "Wnt proteins are lipid-modi ed and can act as stem cell growth factors",
+    "year": "2003"
+   },
+   "text": "29. K. Willert, J. D. Brown, E. Danenberg, A. W. Duncan, I. L. Weissman, T. Reya, J. R. Yates III, R. Nusse, Wnt proteins are lipid-modi ed and can act as stem cell growth factors. Nature 423, 448–452 (2003).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      38.35,
+      670.86,
+      284.79,
+      696.68
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "R30",
+   "block": "b1",
+   "label": "30",
+   "fields": {
+    "first_author": "Komekado",
+    "title": "Glycosylation and palmitoylation of Wnt-3a are coupled to produce an active form of Wnt-3a",
+    "year": "2007"
+   },
+   "text": "30. H. Komekado, H. Yamamoto, T. Chiba, A. Kikuchi, Glycosylation and palmitoylation of Wnt-3a are coupled to produce an active form of Wnt-3a. Genes Cells 12, 521–534 (2007).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.15,
+      58.86,
+      553.07,
+      84.68
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "R31",
+   "block": "b1",
+   "label": "31",
+   "fields": {},
+   "text": "31. R. Takada, Y. Satomi, T. Kurata, N. Ueno, S. Norioka, H. Kondoh, T. Takao, S. Takada, Monounsaturated fatty acid modification of Wnt protein: Its role in Wnt secretion. 11, 791–801 (2006).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.37,
+      85.87,
+      546.15,
+      111.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "R32",
+   "block": "b1",
+   "label": "32",
+   "fields": {
+    "first_author": "von Maltzahn",
+    "title": "A truncated Wnt7a retains full biological activity in skeletal muscle",
+    "year": "2013"
+   },
+   "text": "32. J. von Maltzahn, R. Zinoviev, N. C. Chang, C. F. Bentzinger, M. A. Rudnicki, A truncated Wnt7a retains full biological activity in skeletal muscle. Nat. Commun. 4, 2869 (2013).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.37,
+      112.88,
+      544.79,
+      129.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "R33",
+   "block": "b1",
+   "label": "33",
+   "fields": {
+    "first_author": "Liu",
+    "title": "Targeting Wnt-driven cancer through the inhibition of Porcupine by LGK974",
+    "year": "2013"
+   },
+   "text": "33. J. Liu, S. Pan, M. H. Hsieh, N. Ng, F. Sun, T. Wang, S. Kasibhatla, A. G. Schuller, A. G. Li, D. Cheng, J. Li, C. Tompkins, A. Pferdekamper, A. Steffy, J. Cheng, C. Kowal, V. Phung, G. Guo, Y. Wang, M. P. Graham, S. Flynn, J. C. Brenner, C. Li, M. C. Villarroel, P. G. Schultz, X. Wu, P. McNamara, W. R. Sellers, L. Petruzzelli, A. L. Boral, H. M. Seidel, M. E. McLaughlin, J. Che, T. E. Carey, G. Vanasse, J. L. Harris, Targeting Wnt-driven cancer through the inhibition of Porcupine by LGK974. Proc. Natl. Acad. Sci. U.S.A. 110, 20224–20229 (2013).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.37,
+      130.88,
+      553.69,
+      183.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "R34",
+   "block": "b1",
+   "label": "34",
+   "fields": {
+    "first_author": "Bartscherer",
+    "title": "Secretion of Wnt ligands requires evi, a conserved transmembrane protein",
+    "year": "2006"
+   },
+   "text": "34. K. Bartscherer, N. Pelte, D. Ingelfinger, M. Boutros, Secretion of Wnt ligands requires evi, a conserved transmembrane protein. Cell 125, 523–533 (2006).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.39,
+      184.9,
+      555.54,
+      201.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "R35",
+   "block": "b1",
+   "label": "35",
+   "fields": {
+    "first_author": "Bänziger",
+    "title": "Wntless, a conserved membrane protein dedicated to the secretion of Wnt proteins from signaling cells",
+    "year": "2006"
+   },
+   "text": "35. C. Bänziger, D. Soldini, C. Schütt, P. Zipperlen, G. Hausmann, K. Basler, Wntless, a conserved membrane protein dedicated to the secretion of Wnt proteins from signaling cells. Cell 125, 509–522 (2006).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.39,
+      202.9,
+      554.28,
+      228.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "R36",
+   "block": "b1",
+   "label": "36",
+   "fields": {
+    "first_author": "Nygaard",
+    "title": "Structural basis of WLS/evi-mediated Wnt transport and secretion",
+    "year": "2021"
+   },
+   "text": "36. R. Nygaard, J. Yu, J. Kim, D. Ross, G. Parisi, O. B. Clarke, D. M. Virshup, F. Mancia, Structural basis of WLS/evi-mediated Wnt transport and secretion. Cell 184, 194–206.e14 (2021).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.39,
+      229.91,
+      552.44,
+      246.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "R37",
+   "block": "b1",
+   "label": "37",
+   "fields": {
+    "first_author": "Mathieu",
+    "title": "Specificities of exosome versus small ectosome secretion revealed by live intracellular tracking of CD63 and CD9",
+    "year": "2021"
+   },
+   "text": "37. M. Mathieu, N. Névo, M. Jouve, J. I. Valenzuela, M. Maurin, F. J. Verweij, R. Palmulli, D. Lankar, F. Dingli, D. Loew, E. Rubinstein, G. Boncompain, F. Perez, C. Théry, Specificities of exosome versus small ectosome secretion revealed by live intracellular tracking of CD63 and CD9. Nat. Commun. 12, 4389 (2021).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.39,
+      247.92,
+      553.97,
+      282.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "R38",
+   "block": "b1",
+   "label": "38",
+   "fields": {
+    "first_author": "Branon",
+    "title": "Efficient proximity labeling in living cells and organisms with TurboID",
+    "year": "2018"
+   },
+   "text": "38. T. C. Branon, J. A. Bosch, A. D. Sanchez, N. D. Udeshi, T. Svinkina, S. A. Carr, J. L. Feldman, N. Perrimon, A. Y. Ting, Efficient proximity labeling in living cells and organisms with TurboID. Nat. Biotechnol. 36, 880–887 (2018).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      283.93,
+      549.99,
+      309.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "R39",
+   "block": "b1",
+   "label": "39",
+   "fields": {
+    "first_author": "Chun",
+    "title": "Exosome proteome of U-87MG glioblastoma cells",
+    "year": "2016"
+   },
+   "text": "39. S. Chun, S. Ahn, C.-­H. Yeom, S. Park, Exosome proteome of U-87MG glioblastoma cells. Biology 5, 50 (2016).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      310.93,
+      547.8,
+      327.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "R40",
+   "block": "b1",
+   "label": "40",
+   "fields": {
+    "first_author": "Tauro",
+    "title": "Two distinct populations of exosomes are released from LIM1863 colon carcinoma cell-derived organoids",
+    "year": "2013"
+   },
+   "text": "40. B. J. Tauro, D. W. Greening, R. A. Mathias, S. Mathivanan, H. Ji, R. J. Simpson, Two distinct populations of exosomes are released from LIM1863 colon carcinoma cell-derived organoids. Mol. Cell. Proteomics 12, 587–598 (2013).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      328.94,
+      550.54,
+      354.76
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "R41",
+   "block": "b1",
+   "label": "41",
+   "fields": {
+    "first_author": "Gu",
+    "title": "ARF1 regulates pH-dependent COP functions in the early endocytic pathway",
+    "year": "2000"
+   },
+   "text": "41. F. Gu, J. Gruenberg, ARF1 regulates pH-dependent COP functions in the early endocytic pathway. J. Biol. Chem. 275, 8154–8160 (2000).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      355.95,
+      552.32,
+      372.76
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "R42",
+   "block": "b1",
+   "label": "42",
+   "fields": {
+    "first_author": "Aniento",
+    "title": "An endosomal beta COP is involved in the pH-dependent formation of transport vesicles destined for late endosomes",
+    "year": "1996"
+   },
+   "text": "42. J. Aniento, F. Gu, R. G. Parton, J. Gruenberg, An endosomal beta COP is involved in the pH-dependent formation of transport vesicles destined for late endosomes. J. Cell Biol. 133, 29–41 (1996).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      373.95,
+      549.57,
+      399.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "R43",
+   "block": "b1",
+   "label": "43",
+   "fields": {
+    "first_author": "Gu",
+    "title": "Functional dissection of COP-I subunits in the biogenesis of multivesicular endosomes",
+    "year": "1997"
+   },
+   "text": "43. F. Gu, F. Aniento, R. G. Parton, J. Gruenberg, Functional dissection of COP-­I subunits in the biogenesis of multivesicular endosomes. J. Cell Biol. 139, 1183–1195 (1997).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      400.96,
+      556.42,
+      417.77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "R44",
+   "block": "b1",
+   "label": "44",
+   "fields": {
+    "first_author": "Ma",
+    "title": "Rules for the recognition of dilysine retrieval motifs by coatomer",
+    "year": "2013"
+   },
+   "text": "44. W. Ma, J. Goldberg, Rules for the recognition of dilysine retrieval motifs by coatomer. EMBO J. 32, 926–937 (2013).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      418.96,
+      544.25,
+      435.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "R45",
+   "block": "b1",
+   "label": "45",
+   "fields": {
+    "first_author": "Kabsch",
+    "title": "XDS",
+    "year": "2010"
+   },
+   "text": "45. W. Kabsch, XDS. Acta Crystallogr. D Biol. Crystallogr. 66, 125–132 (2010).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      436.73,
+      507.35,
+      444.78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "R46",
+   "block": "b1",
+   "label": "46",
+   "fields": {
+    "first_author": "Witze",
+    "title": "Wnt5a control of cell polarity and directional movement by polarized redistribution of adhesion receptors",
+    "year": "2008"
+   },
+   "text": "46. E. S. Witze, E. S. Litman, G. M. Argast, R. T. Moon, N. G. Ahn, Wnt5a control of cell polarity and directional movement by polarized redistribution of adhesion receptors. Science 320, 365–369 (2008).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      445.97,
+      551.73,
+      471.79
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "R47",
+   "block": "b1",
+   "label": "47",
+   "fields": {
+    "first_author": "Witze",
+    "title": "Wnt5a directs polarized calcium gradients by recruiting cortical endoplasmic reticulum to the cell trailing edge",
+    "year": "2013"
+   },
+   "text": "47. E. S. Witze, M. K. Connacher, S. Houel, M. P. Schwartz, M. K. Morphew, L. Reid, D. B. Sacks, K. S. Anseth, N. G. Ahn, Wnt5a directs polarized calcium gradients by recruiting cortical endoplasmic reticulum to the cell trailing edge. Dev. Cell 26, 645–657 (2013).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      472.98,
+      551.74,
+      498.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "R48",
+   "block": "b1",
+   "label": "48",
+   "fields": {
+    "first_author": "Chen",
+    "title": "MicroRNA-4461 derived from bone marrow mesenchymal stem cell exosomes inhibits tumorigenesis by downregulating COPB2 expression in colorectal cancer",
+    "year": "2020"
+   },
+   "text": "48. H.-­L. Chen, J.-J. Li, F. Jiang, W.-J. Shi, G.-Y. Chang, MicroRNA-4461 derived from bone marrow mesenchymal stem cell exosomes inhibits tumorigenesis by downregulating COPB2 expression in colorectal cancer. Biosci. Biotechnol. Biochem. 84, 338–346 (2020).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.4,
+      499.98,
+      549.31,
+      525.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "R49",
+   "block": "b1",
+   "label": "49",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Aster-C coordinates with COP I vesicles to regulate lysosomal trafficking and activation of mTORC1",
+    "year": "2020"
+   },
+   "text": "49. J. Zhang, J.-P. Andersen, H. Sun, X. Liu, N. Sonenberg, J. Nie, Y. Shi, Aster-­C coordinates with COP I vesicles to regulate lysosomal trafficking and activation of mTORC1. EMBO Rep. 21, e49898 (2020).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.41,
+      526.99,
+      546.32,
+      552.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "R50",
+   "block": "b1",
+   "label": "50",
+   "fields": {
+    "first_author": "Eubelen",
+    "title": "A molecular mechanism for Wnt ligand-specific signaling",
+    "year": "2018"
+   },
+   "text": "50. M. Eubelen, N. Bostaille, P. Cabochette, A. Gauquier, P. Tebabi, A. C. Dumitru, M. Koehler, P. Gut, D. Alsteens, D. Y. R. Stainier, A. Garcia-Pino, B. Vanhollebeke, A molecular mechanism for Wnt ligand-specific signaling. Science 361, eaat1178 (2018).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.41,
+      554.0,
+      551.06,
+      579.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "R51",
+   "block": "b1",
+   "label": "51",
+   "fields": {
+    "first_author": "Vallon",
+    "title": "A RECK-WNT7 receptor-ligand interaction enables isoform-specific regulation of Wnt bioavailability",
+    "year": "2018"
+   },
+   "text": "51. M. Vallon, K. Yuki, T. D. Nguyen, J. Chang, J. Yuan, D. Siepe, Y. Miao, M. Essler, M. Noda, K. C. Garcia, C. J. Kuo, A RECK-WNT7 receptor-ligand interaction enables isoform-specific regulation of Wnt bioavailability. Cell Rep. 25, 339–349.e9 (2018).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.41,
+      581.01,
+      553.91,
+      606.83
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "R52",
+   "block": "b1",
+   "label": "52",
+   "fields": {
+    "first_author": "Chu",
+    "title": "Structural studies of wnts and identification of an LRP6 binding site",
+    "year": "2013"
+   },
+   "text": "52. M. L.-­H. Chu, V. E. Ahn, H.-J. Choi, D. L. Daniels, R. Nusse, W. I. Weis, Structural studies of wnts and identification of an LRP6 binding site. Structure 21, 1235–1242 (2013).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.42,
+      608.02,
+      547.93,
+      624.83
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "R53",
+   "block": "b1",
+   "label": "53",
+   "fields": {
+    "first_author": "Bentzinger",
+    "title": "Fibronectin regulates Wnt7a signaling and satellite cell expansion",
+    "year": "2013"
+   },
+   "text": "53. C. F. Bentzinger, Y. X. Wang, J. von Maltzahn, V. D. Soleimani, H. Yin, M. A. Rudnicki, Fibronectin regulates Wnt7a signaling and satellite cell expansion. Cell Stem Cell 12, 75–87 (2013).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.42,
+      626.02,
+      541.72,
+      651.84
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "R54",
+   "block": "b1",
+   "label": "54",
+   "fields": {
+    "first_author": "Wright",
+    "title": "Intrinsically disordered proteins in cellular signalling and regulation",
+    "year": "2015"
+   },
+   "text": "54. P. E. Wright, H. J. Dyson, Intrinsically disordered proteins in cellular signalling and regulation. Nat. Rev. Mol. Cell Biol. 16, 18–29 (2015).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.42,
+      653.03,
+      534.32,
+      669.84
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "R55",
+   "block": "b1",
+   "label": "55",
+   "fields": {
+    "first_author": "Yu",
+    "title": "WLS retrograde transport to the endoplasmic reticulum during Wnt secretion",
+    "year": "2014"
+   },
+   "text": "55. J. Yu, J. Chia, C. A. Canning, C. M. Jones, F. A. Bard, D. M. Virshup, WLS retrograde transport to the endoplasmic reticulum during Wnt secretion. Dev. Cell 29, 277–291 (2014).",
+   "regions": [
+    {
+     "page": 15,
+     "box": [
+      305.26,
+      671.03,
+      536.29,
+      696.85
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "R56",
+   "block": "b1",
+   "label": "56",
+   "fields": {
+    "first_author": "Schmidt",
+    "title": "The hairpin region of WNT7A is sufficient for binding to the Frizzled7 receptor and to elicit signaling in myogenic cells",
+    "year": "2022"
+   },
+   "text": "56. M. Schmidt, C. Poser, C. Janster, J. von Maltzahn, The hairpin region of WNT7A is sufficient for binding to the Frizzled7 receptor and to elicit signaling in myogenic cells. Comput. Struct. Biotechnol. J. 20, 6348–6359 (2022).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.33,
+      58.69,
+      289.98,
+      84.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "R57",
+   "block": "b1",
+   "label": "57",
+   "fields": {
+    "first_author": "Ching",
+    "title": "Lipid-independent secretion of a Drosophila Wnt protein",
+    "year": "2008"
+   },
+   "text": "57. W. Ching, H. C. Hang, R. Nusse, Lipid-independent secretion of a Drosophila Wnt protein. J. Biol. Chem. 283, 17092–17098 (2008).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.33,
+      85.69,
+      286.77,
+      102.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "R58",
+   "block": "b1",
+   "label": "58",
+   "fields": {
+    "first_author": "Richards",
+    "title": "Porcupine is not required for the production of the majority of wnts from primary human astrocytes and CD8+ T cells",
+    "year": "2014"
+   },
+   "text": "58. M. H. Richards, M. S. Seaton, J. Wallace, L. Al-­Harthi, Porcupine is not required for the production of the majority of wnts from primary human astrocytes and CD8+T cells. PLOS ONE 9, e92159 (2014).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.33,
+      103.7,
+      278.42,
+      129.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "R59",
+   "block": "b1",
+   "label": "59",
+   "fields": {
+    "first_author": "Yao",
+    "title": "Inhibiting PD-L1 palmitoylation enhances T-cell immune responses against tumours",
+    "year": "2019"
+   },
+   "text": "59. H. Yao, J. Lan, C. Li, H. Shi, J.-P. Brosseau, H. Wang, H. Lu, C. Fang, Y. Zhang, L. Liang, X. Zhou, C. Wang, Y. Xue, Y. Cui, J. Xu, Inhibiting PD-­L1 palmitoylation enhances T-cell immune responses against tumours. Nat. Biomed. Eng. 3, 306–317 (2019).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.33,
+      130.71,
+      276.91,
+      156.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "R60",
+   "block": "b1",
+   "label": "60",
+   "fields": {
+    "first_author": "Qiao",
+    "title": "LAMP2A, LAMP2B and LAMP2C: Similar structures, divergent roles",
+    "year": "2023"
+   },
+   "text": "60. L. Qiao, J. Hu, X. Qiu, C. Wang, J. Peng, C. Zhang, M. Zhang, H. Lu, W. Chen, LAMP2A, LAMP2B and LAMP2C: Similar structures, divergent roles. Autophagy 19, 2837–2852 (2023).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.35,
+      157.71,
+      275.32,
+      183.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "R61",
+   "block": "b1",
+   "label": "61",
+   "fields": {
+    "first_author": "Salvador",
+    "title": "Import of a cytosolic protein into lysosomes by chaperone-mediated autophagy depends on its folding state",
+    "year": "2000"
+   },
+   "text": "61. N. Salvador, C. Aguado, M. Horst, E. Knecht, Import of a cytosolic protein into lysosomes by chaperone-mediated autophagy depends on its folding state. J. Biol. Chem. 275, 27447–27456 (2000).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.35,
+      184.72,
+      285.62,
+      210.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "R62",
+   "block": "b1",
+   "label": "62",
+   "fields": {
+    "first_author": "Ferreira",
+    "title": "LAMP2A regulates the loading of proteins into exosomes",
+    "year": "2022"
+   },
+   "text": "62. J. V. Ferreira, A. da Rosa Soares, J. Ramalho, C. Máximo Carvalho, M. H. Cardoso, P. Pintado, A. S. Carvalho, H. C. Beck, R. Matthiesen, M. Zuzarte, H. Girão, G. van Niel, P. Pereira, LAMP2A regulates the loading of proteins into exosomes. Sci. Adv. 8, eabm1140 (2022).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.35,
+      211.73,
+      289.77,
+      237.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "R63",
+   "block": "b1",
+   "label": "63",
+   "fields": {
+    "first_author": "Sahu",
+    "title": "Microautophagy of cytosolic proteins by late endosomes",
+    "year": "2011"
+   },
+   "text": "63. R. Sahu, S. Kaushik, C. C. Clement, E. S. Cannizzo, B. Scharf, A. Follenzi, I. Potolicchio, E. Nieves, A. M. Cuervo, L. Santambrogio, Microautophagy of cytosolic proteins by late endosomes. Dev. Cell 20, 131–139 (2011).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.35,
+      238.74,
+      281.52,
+      264.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r64",
+   "xml_id": "R64",
+   "block": "b1",
+   "label": "64",
+   "fields": {
+    "first_author": "Gurriarán-Rodríguez",
+    "title": "The obestatin/GPR39 system is up-regulated by muscle injury and functions as an autocrine regenerative system",
+    "year": "2012"
+   },
+   "text": "64. U. Gurriarán-Rodríguez, I. Santos-Zas, O. Al-Massadi, C. S. Mosteiro, D. Beiroa, R. Nogueiras, A. B. Crujeiras, L. M. Seoane, J. Señarís, T. García-­Caballero, R. Gallego, F. F. Casanueva, Y. Pazos, J. P. Camiña, The obestatin/GPR39 system is up-regulated by muscle injury and functions as an autocrine regenerative system. J. Biol. Chem. 287, 38379–38389 (2012).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.35,
+      265.74,
+      278.08,
+      309.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r65",
+   "xml_id": "R65",
+   "block": "b1",
+   "label": "65",
+   "fields": {
+    "first_author": "Kuang",
+    "title": "Asymmetric self-renewal and commitment of satellite stem cells in muscle",
+    "year": "2007"
+   },
+   "text": "65. S. Kuang, K. Kuroda, F. Le Grand, M. A. Rudnicki, Asymmetric self-renewal and commitment of satellite stem cells in muscle. Cell 129, 999–1010 (2007).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.35,
+      310.76,
+      257.09,
+      327.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r66",
+   "xml_id": "R66",
+   "block": "b1",
+   "label": "66",
+   "fields": {},
+   "text": "66. M. C. Sincennes, Y. X. Wang, M. A. Rudnicki, Primary mouse myoblast purification using magnetic cell separation, in Muscle Stem Cells: Methods and Protocols, E. Perdiguero, D. D. W. Cornelison, Eds. (Springer, 2017), pp. 41–50.",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.35,
+      328.76,
+      282.25,
+      354.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r67",
+   "xml_id": "R67",
+   "block": "b1",
+   "label": "67",
+   "fields": {
+    "first_author": "Théry",
+    "title": "Isolation and characterization of exosomes from cell culture supernatants",
+    "year": "2006"
+   },
+   "text": "67. C. Théry, S. Amigorena, G. Raposo, A. Clayton, Isolation and characterization of exosomes from cell culture supernatants. Curr. Protoc. Cell Biol., 10.1002/0471143030.cb0322s30, (2006).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.35,
+      355.77,
+      289.03,
+      381.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r68",
+   "xml_id": "R68",
+   "block": "b1",
+   "label": "68",
+   "fields": {
+    "first_author": "Gurriarán-Rodríguez",
+    "title": "Action of obestatin in skeletal muscle repair: Stem cell expansion, muscle growth, and microenvironment remodeling",
+    "year": "2015"
+   },
+   "text": "68. U. Gurriarán-Rodríguez, I. Santos-Zas, J. González-Sánchez, D. Beiroa, V. Moresi, C. S. Mosteiro, W. Lin, J. E. Viñuela, J. Señarís, T. García-­Caballero, F. F. Casanueva, R. Nogueiras, R. Gallego, J.-M. Renaud, S. Adamo, Y. Pazos, J. P. Camiña, Action of obestatin in skeletal muscle repair: Stem cell expansion, muscle growth, and microenvironment remodeling. Mol. Ther. 23, 1003–1021 (2015).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.35,
+      382.78,
+      290.94,
+      426.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r69",
+   "xml_id": "R69",
+   "block": "b1",
+   "label": "69",
+   "fields": {
+    "first_author": "Smith",
+    "title": "SMASH - semi-automatic muscle analysis using segmentation of histology: A MATLAB application",
+    "year": "2014"
+   },
+   "text": "69. L. R. Smith, E. R. Barton, SMASH - semi-automatic muscle analysis using segmentation of histology: A MATLAB application. Skelet Muscle 4, 21 (2014).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.37,
+      427.79,
+      287.25,
+      444.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r70",
+   "xml_id": "R70",
+   "block": "b1",
+   "label": "70",
+   "fields": {
+    "first_author": "MacDonald",
+    "title": "Disulfide bond requirements for active Wnt ligands",
+    "year": "2014"
+   },
+   "text": "70. B. T. MacDonald, A. Hien, X. Zhang, O. Iranloye, D. M. Virshup, M. L. Waterman, X. He, Disulfide bond requirements for active Wnt ligands. J. Biol. Chem. 289, 18122–18136 (2014).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.5,
+      445.79,
+      290.18,
+      462.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r71",
+   "xml_id": "R71",
+   "block": "b1",
+   "label": "71",
+   "fields": {
+    "first_author": "Berman",
+    "title": "The worldwide protein data bank (wwPDB): Ensuring a single, uniform archive of PDB data",
+    "year": "2007"
+   },
+   "text": "71. H. Berman, K. Henrick, H. Nakamura, J. L. Markley, The worldwide protein data bank (wwPDB): Ensuring a single, uniform archive of PDB data. Nucleic Acids Res. 35, D301–D303 (2007).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.37,
+      463.8,
+      273.84,
+      489.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r72",
+   "xml_id": "R72",
+   "block": "b1",
+   "label": "72",
+   "fields": {
+    "first_author": "Hirai",
+    "title": "Crystal structure of a mammalian Wnt–frizzled complex",
+    "year": "2019"
+   },
+   "text": "72. H. Hirai, K. Matoba, E. Mihara, T. Arimori, J. Takagi, Crystal structure of a mammalian Wnt–frizzled complex. Nat. Struct. Mol. Biol. 26, 372–379 (2019).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      38.37,
+      490.81,
+      273.22,
+      507.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r73",
+   "xml_id": "R73",
+   "block": "b1",
+   "label": "73",
+   "fields": {
+    "first_author": "Bateman",
+    "title": "The Pfam protein families database",
+    "year": "2004"
+   },
+   "text": "73. A. Bateman, L. Coin, R. Durbin, R. D. Finn, V. Hollich, S. Griffiths-Jones, A. Khanna, M. Marshall, S. Moxon, E. L. L. Sonnhammer, D. J. Studholme, C. Yeats, S. R. Eddy, The Pfam protein families database. Nucleic Acids Res. 32, D138–D141 (2004).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      305.37,
+      58.81,
+      556.6,
+      84.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r74",
+   "xml_id": "R74",
+   "block": "b1",
+   "label": "74",
+   "fields": {
+    "first_author": "Blanco",
+    "title": "Protein-assisted RNA fragment docking (RnaX) for modeling RNA–protein interactions using ModelX",
+    "year": "2019"
+   },
+   "text": "74. J. D. Blanco, L. G. Radusky, D. Cianferoni, L. Serrano, Protein-assisted RNA fragment docking (RnaX) for modeling RNA–protein interactions using ModelX. Proc. Natl. Acad. Sci. U.S.A. 116, 24568–24573 (2019).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      305.39,
+      85.82,
+      548.5,
+      111.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r75",
+   "xml_id": "R75",
+   "block": "b1",
+   "label": "75",
+   "fields": {
+    "first_author": "Shevchenko",
+    "title": "In-gel digestion for mass spectrometric characterization of proteins and proteomes",
+    "year": "2006"
+   },
+   "text": "75. A. Shevchenko, H. Tomas, J. Havliš, J. V. Olsen, M. Mann, In-gel digestion for mass spectrometric characterization of proteins and proteomes. Nat. Protoc. 1, 2856–2860 (2006).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      305.54,
+      112.83,
+      557.33,
+      129.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r76",
+   "xml_id": "R76",
+   "block": "b1",
+   "label": "76",
+   "fields": {
+    "first_author": "Adams",
+    "title": "PHENIX: A comprehensive Python-based system for macromolecular structure solution",
+    "year": "2010"
+   },
+   "text": "76. P. D. Adams, P. V. Afonine, G. Bunkóczi, V. B. Chen, I. W. Davis, N. Echols, J. J. Headd, L.-W. Hung, G. J. Kapral, R. W. Grosse-Kunstleve, A. J. McCoy, N. W. Moriarty, R. Oeffner, R. J. Read, D. C. Richardson, J. S. Richardson, T. C. Terwilliger, P. H. Zwart, PHENIX: A comprehensive Python-based system for macromolecular structure solution. Acta Crystallogr. D Biol. Crystallogr. 66, 213–221 (2010).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      305.39,
+      130.83,
+      545.95,
+      174.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r77",
+   "xml_id": "R77",
+   "block": "b1",
+   "label": "77",
+   "fields": {
+    "first_author": "Emsley",
+    "title": "Features and development of coot",
+    "year": "2010"
+   },
+   "text": "77. P. Emsley, B. Lohkamp, W. G. Scott, K. Cowtan, Features and development of coot. Acta Crystallogr. D Biol. Crystallogr. 66, 486–501 (2010).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      305.39,
+      175.84,
+      547.87,
+      192.66
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r78",
+   "xml_id": "R78",
+   "block": "b1",
+   "label": "78",
+   "fields": {
+    "first_author": "Skubák",
+    "title": "Direct incorporation of experimental phase information in model refinement",
+    "year": "2004"
+   },
+   "text": "78. P. Skubák, G. N. Murshudov, N. S. Pannu, Direct incorporation of experimental phase information in model refinement. Acta Crystallogr. D Biol. Crystallogr. 60, 2196–2201 (2004).",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      305.39,
+      193.85,
+      542.68,
+      219.67
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       272.68,
+       343.43,
+       277.21,
+       356.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       272.68,
+       343.43,
+       277.21,
+       356.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      269.47,
+      343.43,
+      277.21,
+      356.37
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       281.17,
+       343.43,
+       285.7,
+       356.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       281.17,
+       343.43,
+       285.7,
+       356.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      281.17,
+      343.43,
+      285.7,
+      356.37
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       121.26,
+       376.44,
+       125.79,
+       389.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       121.26,
+       376.44,
+       125.79,
+       389.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      118.05,
+      376.44,
+      125.79,
+      389.38
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "4",
+   "core": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       130.42,
+       376.44,
+       134.95,
+       389.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       130.42,
+       376.44,
+       134.95,
+       389.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      130.42,
+      376.44,
+      134.95,
+      389.38
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(5)",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       105.69,
+       387.44,
+       110.22,
+       400.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       105.69,
+       387.44,
+       110.22,
+       400.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      102.48,
+      387.44,
+      113.43,
+      400.38
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(6)",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       58.32,
+       409.44,
+       63.1,
+       422.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       58.32,
+       409.44,
+       63.1,
+       422.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      55.11,
+      409.44,
+      66.07,
+      422.38
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       60.52,
+       431.44,
+       65.51,
+       444.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       60.52,
+       431.44,
+       65.51,
+       444.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      57.16,
+      431.44,
+      65.51,
+      444.38
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "8",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       70.12,
+       431.44,
+       74.66,
+       444.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       70.12,
+       431.44,
+       74.66,
+       444.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      70.12,
+      431.44,
+      74.66,
+      444.38
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "(9)",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       215.15,
+       431.44,
+       219.69,
+       444.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       215.15,
+       431.44,
+       219.69,
+       444.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      211.79,
+      431.44,
+      223.05,
+      444.38
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       150.67,
+       442.44,
+       159.65,
+       455.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       150.67,
+       442.44,
+       159.65,
+       455.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      147.45,
+      442.44,
+      159.65,
+      455.38
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       163.78,
+       442.44,
+       172.77,
+       455.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       163.78,
+       442.44,
+       172.77,
+       455.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      163.78,
+      442.44,
+      172.77,
+      455.38
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "(12–14)",
+   "core": {
+    "text": "12–14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       140.69,
+       453.44,
+       163.45,
+       466.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12–14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       140.69,
+       453.44,
+       163.45,
+       466.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      137.48,
+      453.44,
+      166.66,
+      466.38
+     ]
+    }
+   ],
+   "targets": [
+    "r12",
+    "r13",
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(15)",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       57.38,
+       497.45,
+       66.45,
+       510.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       57.38,
+       497.45,
+       66.45,
+       510.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      54.1,
+      497.45,
+      69.73,
+      510.39
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "(12–14)",
+   "core": {
+    "text": "12–14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       39.48,
+       530.45,
+       63.3,
+       543.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12–14",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       39.48,
+       530.45,
+       63.3,
+       543.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      36.0,
+      530.45,
+      66.78,
+      543.39
+     ]
+    }
+   ],
+   "targets": [
+    "r12",
+    "r13",
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "(16)",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       98.99,
+       541.45,
+       108.3,
+       554.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       98.99,
+       541.45,
+       108.3,
+       554.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      95.71,
+      541.45,
+      111.34,
+      554.39
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "(12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       176.57,
+       541.45,
+       185.63,
+       554.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       176.57,
+       541.45,
+       185.63,
+       554.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      173.28,
+      541.45,
+      185.63,
+      554.39
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       190.08,
+       541.45,
+       199.6,
+       554.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       190.08,
+       541.45,
+       199.6,
+       554.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      190.08,
+      541.45,
+      199.6,
+      554.39
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       203.6,
+       541.45,
+       212.66,
+       554.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       203.6,
+       541.45,
+       212.66,
+       554.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      203.6,
+      541.45,
+      212.66,
+      554.39
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "(19)",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       411.06,
+       332.45,
+       420.13,
+       345.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       411.06,
+       332.45,
+       420.13,
+       345.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      407.77,
+      332.45,
+      423.41,
+      345.39
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "(20)",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       394.44,
+       354.45,
+       403.7,
+       367.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       394.44,
+       354.45,
+       403.7,
+       367.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      390.97,
+      354.45,
+      407.17,
+      367.39
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "(21)",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       334.62,
+       376.46,
+       343.69,
+       389.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       334.62,
+       376.46,
+       343.69,
+       389.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      331.34,
+      376.46,
+      346.97,
+      389.39
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "(22)",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       527.55,
+       398.46,
+       536.61,
+       411.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       527.55,
+       398.46,
+       536.61,
+       411.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      524.26,
+      398.46,
+      539.9,
+      411.4
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "(23)",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       480.26,
+       442.46,
+       489.32,
+       455.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       480.26,
+       442.46,
+       489.32,
+       455.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      476.97,
+      442.46,
+      492.61,
+      455.4
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "(24)",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       244.55,
+       90.23,
+       253.78,
+       103.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       244.55,
+       90.23,
+       253.78,
+       103.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      241.09,
+      90.23,
+      257.24,
+      103.17
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "(25)",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       39.32,
+       244.25,
+       48.42,
+       257.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       39.32,
+       244.25,
+       48.42,
+       257.19
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      35.99,
+      244.25,
+      51.74,
+      257.19
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       247.26,
+       321.23,
+       256.44,
+       334.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       247.26,
+       321.23,
+       256.44,
+       334.17
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      244.11,
+      321.23,
+      259.35,
+      334.17
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "(2)",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       443.49,
+       57.41,
+       448.03,
+       70.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       443.49,
+       57.41,
+       448.03,
+       70.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      439.97,
+      57.41,
+      451.53,
+      70.35
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "(23)",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       418.33,
+       200.42,
+       427.15,
+       213.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       418.33,
+       200.42,
+       427.15,
+       213.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      415.28,
+      200.42,
+      430.2,
+      213.36
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "(27)",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       306.49,
+       222.43,
+       316.22,
+       235.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       306.49,
+       222.43,
+       316.22,
+       235.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      303.0,
+      222.43,
+      319.26,
+      235.37
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "(28)",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       543.46,
+       695.47,
+       552.53,
+       708.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       543.46,
+       695.47,
+       552.53,
+       708.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      540.18,
+      695.47,
+      555.81,
+      708.41
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "(29–31)",
+   "core": {
+    "text": "29–31",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       206.98,
+       211.62,
+       230.05,
+       224.56
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29–31",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       206.98,
+       211.62,
+       230.05,
+       224.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      203.69,
+      211.62,
+      233.33,
+      224.56
+     ]
+    }
+   ],
+   "targets": [
+    "r29",
+    "r30",
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "(23)",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       178.11,
+       233.62,
+       187.17,
+       246.56
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       178.11,
+       233.62,
+       187.17,
+       246.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      174.82,
+      233.62,
+      190.46,
+      246.56
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "(32)",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       276.52,
+       244.62,
+       285.58,
+       257.56
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       276.52,
+       244.62,
+       285.58,
+       257.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      273.23,
+      244.62,
+      288.87,
+      257.56
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "(33)",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       213.64,
+       277.63,
+       222.7,
+       290.56
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       213.64,
+       277.63,
+       222.7,
+       290.56
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      210.35,
+      277.63,
+      225.99,
+      290.56
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "(34–36)",
+   "core": {
+    "text": "34–36",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       126.27,
+       332.63,
+       149.66,
+       345.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34–36",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       126.27,
+       332.63,
+       149.66,
+       345.57
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      122.97,
+      332.63,
+      152.72,
+      345.57
+     ]
+    }
+   ],
+   "targets": [
+    "r34",
+    "r35",
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "(37)",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       219.48,
+       420.64,
+       229.02,
+       433.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       219.48,
+       420.64,
+       229.02,
+       433.58
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      216.18,
+      420.64,
+      231.87,
+      433.58
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "(38)",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       39.52,
+       563.65,
+       48.83,
+       576.59
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       39.52,
+       563.65,
+       48.83,
+       576.59
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      36.0,
+      563.65,
+      52.35,
+      576.59
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "(39",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       323.89,
+       79.45,
+       332.96,
+       92.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       323.89,
+       79.45,
+       332.96,
+       92.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      320.6,
+      79.45,
+      332.96,
+      92.39
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "40",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       337.27,
+       79.45,
+       346.34,
+       92.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       337.27,
+       79.45,
+       346.34,
+       92.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      337.27,
+      79.45,
+      346.34,
+      92.39
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "(41–43)",
+   "core": {
+    "text": "41–43",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       371.25,
+       189.46,
+       395.26,
+       202.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "41–43",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       371.25,
+       189.46,
+       395.26,
+       202.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      367.72,
+      189.46,
+      398.79,
+      202.4
+     ]
+    }
+   ],
+   "targets": [
+    "r41",
+    "r42",
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "(44)",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       306.28,
+       508.49,
+       315.35,
+       521.43
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       306.28,
+       508.49,
+       315.35,
+       521.43
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      303.0,
+      508.49,
+      318.63,
+      521.43
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "(45)",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       276.46,
+       156.61,
+       285.53,
+       169.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       276.46,
+       156.61,
+       285.53,
+       169.54
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      273.18,
+      156.61,
+      288.81,
+      169.54
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "(12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       145.73,
+       585.65,
+       154.8,
+       598.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       145.73,
+       585.65,
+       154.8,
+       598.58
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      142.45,
+      585.65,
+      154.8,
+      598.58
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       158.73,
+       585.65,
+       168.25,
+       598.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       158.73,
+       585.65,
+       168.25,
+       598.58
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      158.73,
+      585.65,
+      168.25,
+      598.58
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       171.74,
+       585.65,
+       180.81,
+       598.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       171.74,
+       585.65,
+       180.81,
+       598.58
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      171.74,
+      585.65,
+      180.81,
+      598.58
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "(22)",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       480.81,
+       266.45,
+       489.87,
+       279.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       480.81,
+       266.45,
+       489.87,
+       279.39
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      477.52,
+      266.45,
+      493.16,
+      279.39
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "(43)",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       398.92,
+       640.4,
+       407.98,
+       653.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       398.92,
+       640.4,
+       407.98,
+       653.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      395.63,
+      640.4,
+      411.27,
+      653.34
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "(40)",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       543.51,
+       640.4,
+       552.57,
+       653.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       543.51,
+       640.4,
+       552.57,
+       653.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      540.22,
+      640.4,
+      555.86,
+      653.34
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "(46",
+   "core": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       396.04,
+       673.4,
+       405.35,
+       686.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       396.04,
+       673.4,
+       405.35,
+       686.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      392.75,
+      673.4,
+      405.35,
+      686.34
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "47",
+   "core": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       410.15,
+       673.4,
+       419.67,
+       686.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       410.15,
+       673.4,
+       419.67,
+       686.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      410.15,
+      673.4,
+      419.67,
+      686.34
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "(48)",
+   "core": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       385.04,
+       695.41,
+       394.1,
+       708.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       385.04,
+       695.41,
+       394.1,
+       708.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      381.75,
+      695.41,
+      397.39,
+      708.34
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "(49)",
+   "core": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       162.07,
+       68.39,
+       171.14,
+       81.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       162.07,
+       68.39,
+       171.14,
+       81.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      158.78,
+      68.39,
+      174.42,
+      81.33
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "(50",
+   "core": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       141.48,
+       134.39,
+       150.54,
+       147.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       141.48,
+       134.39,
+       150.54,
+       147.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      138.19,
+      134.39,
+      150.54,
+      147.33
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "51",
+   "core": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       154.82,
+       134.39,
+       163.88,
+       147.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "51",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       154.82,
+       134.39,
+       163.88,
+       147.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      154.82,
+      134.39,
+      163.88,
+      147.33
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "(52)",
+   "core": {
+    "text": "52",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       275.76,
+       189.4,
+       285.06,
+       202.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "52",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       275.76,
+       189.4,
+       285.06,
+       202.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      272.24,
+      189.4,
+      288.58,
+      202.34
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "(53)",
+   "core": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       209.48,
+       222.4,
+       218.78,
+       235.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       209.48,
+       222.4,
+       218.78,
+       235.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      205.95,
+      222.4,
+      222.3,
+      235.34
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "(54)",
+   "core": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       172.86,
+       244.4,
+       182.16,
+       257.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       172.86,
+       244.4,
+       182.16,
+       257.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      169.34,
+      244.4,
+      185.68,
+      257.34
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "(34",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       193.09,
+       288.41,
+       202.2,
+       301.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       193.09,
+       288.41,
+       202.2,
+       301.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      189.75,
+      288.41,
+      202.2,
+      301.35
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "35",
+   "core": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       209.09,
+       288.41,
+       218.2,
+       301.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "35",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       209.09,
+       288.41,
+       218.2,
+       301.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      209.09,
+      288.41,
+      218.2,
+      301.35
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "(55)",
+   "core": {
+    "text": "55",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       220.03,
+       310.41,
+       229.1,
+       323.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "55",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       220.03,
+       310.41,
+       229.1,
+       323.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      216.75,
+      310.41,
+      232.38,
+      323.35
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "(36)",
+   "core": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       100.43,
+       365.42,
+       109.74,
+       378.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "36",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       100.43,
+       365.42,
+       109.74,
+       378.35
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      97.14,
+      365.42,
+      112.78,
+      378.35
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "(32)",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       135.5,
+       453.42,
+       144.57,
+       466.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       135.5,
+       453.42,
+       144.57,
+       466.36
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      132.22,
+      453.42,
+      147.85,
+      466.36
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "(56)",
+   "core": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       70.01,
+       486.43,
+       79.32,
+       499.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       70.01,
+       486.43,
+       79.32,
+       499.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      66.72,
+      486.43,
+      82.36,
+      499.37
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "(23)",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       239.78,
+       508.43,
+       248.85,
+       521.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       239.78,
+       508.43,
+       248.85,
+       521.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      236.5,
+      508.43,
+      252.13,
+      521.37
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "(57)",
+   "core": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       206.25,
+       552.43,
+       215.77,
+       565.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       206.25,
+       552.43,
+       215.77,
+       565.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      202.96,
+      552.43,
+      218.6,
+      565.37
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "(58)",
+   "core": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       224.09,
+       596.44,
+       233.15,
+       609.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       224.09,
+       596.44,
+       233.15,
+       609.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      220.8,
+      596.44,
+      236.44,
+      609.38
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "(29)",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       39.29,
+       640.44,
+       48.36,
+       653.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       39.29,
+       640.44,
+       48.36,
+       653.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      36.0,
+      640.44,
+      51.64,
+      653.38
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "(59)",
+   "core": {
+    "text": "59",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       79.13,
+       695.45,
+       88.5,
+       708.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "59",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       79.13,
+       695.45,
+       88.5,
+       708.38
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      75.53,
+      695.45,
+      92.08,
+      708.38
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "(60",
+   "core": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       419.78,
+       189.46,
+       428.8,
+       202.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       419.78,
+       189.46,
+       428.8,
+       202.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      416.54,
+      189.46,
+      428.8,
+      202.4
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "61",
+   "core": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       432.9,
+       189.46,
+       441.92,
+       202.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       432.9,
+       189.46,
+       441.92,
+       202.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      432.9,
+      189.46,
+      441.92,
+      202.4
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "(62",
+   "core": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       504.07,
+       200.46,
+       513.08,
+       213.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       504.07,
+       200.46,
+       513.08,
+       213.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      500.83,
+      200.46,
+      513.08,
+      213.4
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "63",
+   "core": {
+    "text": "63",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       517.03,
+       200.46,
+       526.05,
+       213.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "63",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       517.03,
+       200.46,
+       526.05,
+       213.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      517.03,
+      200.46,
+      526.05,
+      213.4
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "(64)",
+   "core": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       345.98,
+       596.39,
+       355.02,
+       609.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       345.98,
+       596.39,
+       355.02,
+       609.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      342.71,
+      596.39,
+      358.29,
+      609.33
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "(65)",
+   "core": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       407.1,
+       651.4,
+       416.07,
+       664.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       407.1,
+       651.4,
+       416.07,
+       664.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      403.9,
+      651.4,
+      419.26,
+      664.34
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       495.45,
+       651.39,
+       504.67,
+       664.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       495.45,
+       651.39,
+       504.67,
+       664.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      492.25,
+      651.39,
+      507.61,
+      664.33
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "(66)",
+   "core": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       100.07,
+       211.39,
+       109.29,
+       224.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       100.07,
+       211.39,
+       109.29,
+       224.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      96.87,
+      211.39,
+      112.25,
+      224.33
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "(67)",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       210.14,
+       299.39,
+       219.57,
+       312.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       210.14,
+       299.39,
+       219.57,
+       312.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      206.94,
+      299.39,
+      222.32,
+      312.33
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "(66)",
+   "core": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       110.87,
+       332.4,
+       120.1,
+       345.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       110.87,
+       332.4,
+       120.1,
+       345.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      107.67,
+      332.4,
+      123.05,
+      345.33
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "(67)",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       458.87,
+       376.43,
+       468.15,
+       389.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       458.87,
+       376.43,
+       468.15,
+       389.37
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      455.82,
+      376.43,
+      470.74,
+      389.37
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "(25)",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       444.21,
+       508.39,
+       453.27,
+       521.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       444.21,
+       508.39,
+       453.27,
+       521.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      440.92,
+      508.39,
+      456.56,
+      521.33
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "(68)",
+   "core": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       278.64,
+       68.61,
+       287.7,
+       81.55
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       278.64,
+       68.61,
+       287.7,
+       81.55
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      275.35,
+      68.61,
+      290.99,
+      81.55
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "(69)",
+   "core": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       72.17,
+       288.63,
+       81.19,
+       301.57
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       72.17,
+       288.63,
+       81.19,
+       301.57
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      68.93,
+      288.63,
+      84.42,
+      301.57
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "(70)",
+   "core": {
+    "text": "70",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       425.07,
+       211.46,
+       434.37,
+       224.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "70",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       425.07,
+       211.46,
+       434.37,
+       224.4
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      421.55,
+      211.46,
+      437.9,
+      224.4
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "(71)",
+   "core": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       412.76,
+       365.47,
+       421.82,
+       378.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "71",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       412.76,
+       365.47,
+       421.82,
+       378.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      409.47,
+      365.47,
+      425.11,
+      378.41
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "(72)",
+   "core": {
+    "text": "72",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       476.8,
+       365.47,
+       485.86,
+       378.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "72",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       476.8,
+       365.47,
+       485.86,
+       378.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      473.51,
+      365.47,
+      489.15,
+      378.41
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "(27)",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       545.68,
+       365.47,
+       555.19,
+       378.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       545.68,
+       365.47,
+       555.19,
+       378.41
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      542.39,
+      365.47,
+      558.02,
+      378.41
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "(73)",
+   "core": {
+    "text": "73",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       336.68,
+       541.39,
+       345.74,
+       554.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "73",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       336.68,
+       541.39,
+       345.74,
+       554.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      333.39,
+      541.39,
+      349.03,
+      554.33
+     ]
+    }
+   ],
+   "targets": [
+    "r73"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "(74)",
+   "core": {
+    "text": "74",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       339.67,
+       684.4,
+       348.74,
+       697.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "74",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       339.67,
+       684.4,
+       348.74,
+       697.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      336.39,
+      684.4,
+      352.02,
+      697.34
+     ]
+    }
+   ],
+   "targets": [
+    "r74"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "(75)",
+   "core": {
+    "text": "75",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       409.67,
+       200.4,
+       418.73,
+       213.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "75",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       409.67,
+       200.4,
+       418.73,
+       213.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      406.37,
+      200.4,
+      422.02,
+      213.34
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "(45)",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       208.46,
+       629.39,
+       217.44,
+       642.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       208.46,
+       629.39,
+       217.44,
+       642.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      205.25,
+      629.39,
+      220.65,
+      642.33
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "(76)",
+   "core": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       263.23,
+       629.39,
+       272.47,
+       642.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "76",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       263.23,
+       629.39,
+       272.47,
+       642.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      260.02,
+      629.39,
+      275.43,
+      642.33
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "(77)",
+   "core": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       243.67,
+       662.39,
+       253.03,
+       675.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "77",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       243.67,
+       662.39,
+       253.03,
+       675.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      240.53,
+      662.39,
+      255.71,
+      675.33
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "(78)",
+   "core": {
+    "text": "78",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       231.33,
+       673.39,
+       240.32,
+       686.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "78",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       231.33,
+       673.39,
+       240.32,
+       686.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      228.12,
+      673.39,
+      243.53,
+      686.33
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "INTRODUCTION",
+   "level": 1,
+   "page": 0,
+   "y": 311.08,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      36.0,
+      311.08,
+      99.5,
+      322.23
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "RESULTS",
+   "level": 1,
+   "page": 1,
+   "y": 57.85,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      36.0,
+      57.85,
+      70.51,
+      69.0
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Wnt7a is secreted on EVs following muscle injury",
+   "level": 2,
+   "page": 1,
+   "y": 68.35,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      36.0,
+      68.35,
+      240.84,
+      80.12
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Wnt7a secretion on EVs is regulated by an internal sequence",
+   "level": 2,
+   "page": 1,
+   "y": 541.36,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      36.0,
+      541.36,
+      288.49,
+      553.13
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The EBP is sufficient to confer targeting to EVs",
+   "level": 2,
+   "page": 1,
+   "y": 409.57,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      303.0,
+      409.57,
+      495.77,
+      421.34
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Wnt7a-EV secretion does not require the SP or palmitoylation",
+   "level": 2,
+   "page": 5,
+   "y": 57.73,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      36.0,
+      57.73,
+      218.79,
+      80.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Wnt7a binds coatomer proteins",
+   "level": 2,
+   "page": 5,
+   "y": 519.77,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      36.0,
+      519.77,
+      168.62,
+      531.54
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The KxK motif mediates EBP binding to coatomer",
+   "level": 2,
+   "page": 5,
+   "y": 475.61,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      303.0,
+      475.61,
+      509.46,
+      487.38
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Wnt7a interaction with coatomer is required for the muscle regenerative response",
+   "level": 2,
+   "page": 8,
+   "y": 662.78,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      36.01,
+      662.78,
+      284.0,
+      685.55
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "DISCUSSION",
+   "level": 1,
+   "page": 8,
+   "y": 487.01,
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      303.0,
+      487.01,
+      353.13,
+      498.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "MATERIAL AND METHODS",
+   "level": 1,
+   "page": 10,
+   "y": 509.01,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      303.0,
+      509.01,
+      407.08,
+      520.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Mice",
+   "level": 2,
+   "page": 10,
+   "y": 519.51,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      303.0,
+      519.51,
+      322.89,
+      531.28
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Cell cultures",
+   "level": 2,
+   "page": 11,
+   "y": 101.51,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      36.0,
+      101.51,
+      87.77,
+      113.29
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Pre-embedding immunogold labeling for tissue TEM",
+   "level": 2,
+   "page": 11,
+   "y": 508.51,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      36.0,
+      508.51,
+      256.68,
+      520.28
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Pre-embedding immunogold labeling for cells and EVs TEM",
+   "level": 2,
+   "page": 11,
+   "y": 134.54,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      303.0,
+      134.54,
+      552.34,
+      146.31
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conditioned media production for cell-derived EVs",
+   "level": 2,
+   "page": 11,
+   "y": 332.55,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      303.0,
+      332.55,
+      516.42,
+      344.32
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Production and isolation of EVs",
+   "level": 2,
+   "page": 11,
+   "y": 486.51,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      303.0,
+      486.51,
+      434.71,
+      498.28
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Immunoblot analysis and immunohistochemistry",
+   "level": 2,
+   "page": 12,
+   "y": 57.73,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      36.0,
+      57.73,
+      243.58,
+      69.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Myotube hypertrophy assay",
+   "level": 2,
+   "page": 12,
+   "y": 387.76,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      36.0,
+      387.76,
+      154.49,
+      399.53
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Construction of Wnt7a mutants",
+   "level": 2,
+   "page": 12,
+   "y": 134.58,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      303.0,
+      134.58,
+      434.74,
+      146.35
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "In silico homology modeling of Wnt7a",
+   "level": 2,
+   "page": 12,
+   "y": 332.59,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      303.0,
+      332.59,
+      462.38,
+      344.36
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "In silico determination of the EBP region",
+   "level": 2,
+   "page": 12,
+   "y": 453.6,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      303.0,
+      453.6,
+      472.46,
+      465.37
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Modeling of the EBP-loop swapping",
+   "level": 2,
+   "page": 12,
+   "y": 629.52,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      303.0,
+      629.52,
+      453.99,
+      641.29
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "HALO uptake assay",
+   "level": 2,
+   "page": 13,
+   "y": 101.51,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      36.0,
+      101.51,
+      116.81,
+      113.29
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Drug inhibition of PORCN",
+   "level": 2,
+   "page": 13,
+   "y": 266.53,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      36.0,
+      266.53,
+      143.7,
+      278.3
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Knockdown by siRNA transfection",
+   "level": 2,
+   "page": 13,
+   "y": 354.54,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      36.0,
+      354.54,
+      178.95,
+      366.31
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "BioID interactome analysis",
+   "level": 2,
+   "page": 13,
+   "y": 519.55,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      35.99,
+      519.55,
+      148.48,
+      531.32
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Proteomic analysis",
+   "level": 2,
+   "page": 13,
+   "y": 178.52,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      303.0,
+      178.52,
+      382.23,
+      190.29
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Proximity ligation assay",
+   "level": 2,
+   "page": 13,
+   "y": 376.52,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      303.0,
+      376.52,
+      403.85,
+      388.29
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Immunoprecipitation",
+   "level": 2,
+   "page": 13,
+   "y": 585.53,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      303.0,
+      585.53,
+      393.63,
+      597.31
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Recombinant protein production",
+   "level": 2,
+   "page": 14,
+   "y": 90.51,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      36.0,
+      90.51,
+      175.0,
+      102.28
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Crystallization and data collection",
+   "level": 2,
+   "page": 14,
+   "y": 464.52,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      36.0,
+      464.52,
+      179.79,
+      476.29
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ITC assays",
+   "level": 2,
+   "page": 14,
+   "y": 57.73,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      303.0,
+      57.73,
+      345.31,
+      69.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Electroporation of TA muscles",
+   "level": 2,
+   "page": 14,
+   "y": 310.73,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      303.0,
+      310.73,
+      428.18,
+      322.5
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Statistical analysis",
+   "level": 2,
+   "page": 14,
+   "y": 431.74,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      303.0,
+      431.74,
+      380.56,
+      443.51
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Supplementary Materials",
+   "level": 1,
+   "page": 14,
+   "y": 553.75,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      303.0,
+      553.75,
+      409.95,
+      565.52
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "This PDF file includes:",
+   "level": 2,
+   "page": 14,
+   "y": 565.7,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      303.0,
+      565.7,
+      363.83,
+      573.75
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "REFERENCES AND NOTES",
+   "level": 1,
+   "page": 14,
+   "y": 605.43,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      303.1,
+      605.43,
+      411.97,
+      617.2
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

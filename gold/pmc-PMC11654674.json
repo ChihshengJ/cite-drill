@@ -1,0 +1,7800 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11654674",
+ "pages": [
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  },
+  {
+   "w": 594.0,
+   "h": 756.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "b7f9c04eb6afd37d08698a5282610bb536d425ecf7c1c842a8506722414f2c04",
+   "pdf": "4e7a557bef005be2b3abadc6fd51132e84d70de3abfc06bfb1b44324402ca2ab"
+  }
+ },
+ "metadata": {
+  "title": "Terrestrial evidence for volcanogenic sulfate-driven cooling event ~30 kyr before the Cretaceous–Paleogene mass extinction",
+  "authors": [
+   "Lauren K. O’Connor",
+   "Rhodri M. Jerrett",
+   "Gregory D. Price",
+   "Tyler R. Lyson",
+   "Sabine K. Lengger",
+   "Francien Peterse",
+   "Bart E. van Dongen"
+  ],
+  "doi": "10.1126/sciadv.ado5478",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Science Advances"
+ },
+ "tags": {
+  "style": "numeric",
+  "link_annotations": true,
+  "groups": [
+   "layout"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "REFERENCES AND NOTES",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      305.33,
+      302.72,
+      557.98,
+      706.64
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      38.33,
+      58.69,
+      558.01,
+      705.62
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      38.0,
+      58.69,
+      557.4,
+      381.59
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "R1",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "MacLeod",
+    "title": "The Cretaceous-Tertiary biotic transition",
+    "year": "1997"
+   },
+   "text": "1. N. MacLeod, P. F. Rawson, P. L. Forey, F. T. Banner, M. K. Boudagher-Fadel, P. R. Bown, J. A. Burnett, P. Chambers, S. Culver, S. E. Evans, C. Jeffery, M. A. Kaminski, A. R. Lord, A. C. Milner, A. R. Milner, N. Morris, E. Owen, B. R. Rosen, A. B. Smith, P. D. Taylor, E. Urquhart, J. R. Young, The Cretaceous-­Tertiary biotic transition. J. Geol. Soc. 154, 265–292 (1997).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      308.67,
+      302.72,
+      539.35,
+      346.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "R2",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "O’Leary",
+    "title": "The placental mammal ancestor and the post–K–Pg radiation of placentals",
+    "year": "2013"
+   },
+   "text": "2. M. A. O’Leary, J. I. Bloch, J. J. Flynn, T. J. Gaudin, A. Giallombardo, N. P. Giannini, S. L. Goldberg, B. P. Kraatz, Z.-X. Luo, J. Meng, X. Ni, M. J. Novacek, F. A. Perini, Z. S. Randall, G. W. Rougier, E. J. Sargis, M. T. Silcox, N. B. Simmons, M. Spaulding, P. M. Velazco, M. Weksler, J. R. Wible, A. L. Cirranello, The placental mammal ancestor and the post–K–Pg radiation of placentals. Science 339, 662–667 (2013).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      308.69,
+      347.73,
+      557.98,
+      391.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "R3",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Hull",
+    "title": "Life in the aftermath of mass extinctions",
+    "year": "2015"
+   },
+   "text": "3. P. Hull, Life in the aftermath of mass extinctions. Curr. Biol. 25, R941–R952 (2015).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      308.69,
+      392.5,
+      533.45,
+      400.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "R4",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Alvarez",
+    "title": "Extraterrestrial cause for the Cretaceous-Tertiary extinction",
+    "year": "1980"
+   },
+   "text": "4. L. W. Alvarez, W. Alvarez, F. Asro, H. V. Michel, Extraterrestrial cause for the Cretaceous\u0002Tertiary extinction. Science 208, 1095–1108 (1980).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      308.69,
+      401.75,
+      546.9,
+      418.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "R5",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Hildebrand",
+    "title": "Chicxulub crater—A possible Cretaceous-Tertiary boundary impact crater on the Yucatan Peninsula, Mexico",
+    "year": "1991"
+   },
+   "text": "5. A. R. Hildebrand, G. T. Penfield, D. A. Kring, M. Pilkington, A. Camargo, S. B. Jacobsen, W. V. Boynton, Chicxulub crater—A possible Cretaceous-­Tertiary boundary impact crater on the Yucatan Peninsula, Mexico. Geology 19, 867–871 (1991).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      308.69,
+      419.75,
+      554.78,
+      445.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "R6",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Schulte",
+    "title": "The Chicxulub asteroid impact and mass extinction at the Cretaceous-Paleogene boundary",
+    "year": "2010"
+   },
+   "text": "6. P. Schulte, L. Alegret, I. Arenillas, J. A. Arz, P. J. Barton, P. R. Bown, T. J. Bralower, G. L. Christeson, P. Claeys, C. S. Cockell, G. S. Collins, The Chicxulub asteroid impact and mass extinction at the Cretaceous-Paleogene boundary. Science 327, 1214–1218 (2010).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      308.64,
+      446.76,
+      554.06,
+      481.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "R7",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Courtillot",
+    "title": "Deccan flood basalt at the Cretaceous/Tertiary boundary?",
+    "year": "1986"
+   },
+   "text": "7. V. Courtillot, J. Besse, D. Vandamme, R. Montigny, J. J. Jaeger, H. Cappetta, Deccan flood basalt at the Cretaceous/Tertiary boundary? Earth Planet. Sci. Lett. 80, 361–374 (1986).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      308.69,
+      482.77,
+      551.11,
+      499.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "R8",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Duncan",
+    "title": "Rapid eruption of the Deccan flood basalts at the Cretaceous/Tertiary boundary",
+    "year": "1988"
+   },
+   "text": "8. R. A. Duncan, D. G. Pyle, Rapid eruption of the Deccan flood basalts at the Cretaceous/ Tertiary boundary. Nature 333, 841–843 (1988).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      308.69,
+      500.77,
+      548.45,
+      517.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "R9",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Courtillot",
+    "title": "Cretaceous extinctions: The volcanic hypothesis",
+    "year": "2010"
+   },
+   "text": "9. V. Courtillot, F. Fluteau, Cretaceous extinctions: The volcanic hypothesis. Science 328, 973–974 (2010).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      308.69,
+      518.54,
+      544.74,
+      535.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "R10",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Gertsch",
+    "title": "Environmental effects of Deccan volcanism across the Cretaceous-Tertiary transition in Meghalaya, India",
+    "year": "2011"
+   },
+   "text": "10. B. Gertsch, G. Keller, T. Adatte, R. Garg, V. Prasad, Z. Berner, D. Fleitmann, Environmental effects of Deccan volcanism across the Cretaceous-­Tertiary transition in Meghalaya, India. Earth Planet. Sci. Lett. 310, 272–285 (2011).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      305.36,
+      536.78,
+      557.83,
+      562.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "R11",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Font",
+    "title": "Mercury anomaly, Deccan volcanism, and the end-Cretaceous mass extinction",
+    "year": "2016"
+   },
+   "text": "11. E. Font, T. Adatte, A. N. Sial, L. D. de Lacerda, G. Keller, J. Punekar, Mercury anomaly, Deccan volcanism, and the end-Cretaceous mass extinction. Geology 44, 171–174 (2016).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      305.33,
+      563.79,
+      539.89,
+      589.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "R12",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Keller",
+    "title": "Mercury linked to Deccan Traps volcanism, climate change and the end-Cretaceous mass extinction",
+    "year": "2020"
+   },
+   "text": "12. G. Keller, P. Mateo, J. Monkenbusch, N. Thibault, J. Punekar, J. E. Spangenberg, S. Abramovich, S. Ashckenazi-Polivoda, B. Schoene, M. P. Eddy, K. M. Samperton, Mercury linked to Deccan Traps volcanism, climate change and the end-Cretaceous mass extinction. Global Planet. Change 194, 103312 (2020).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      305.37,
+      590.8,
+      555.34,
+      625.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "R13",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Pope",
+    "title": "Impact winter and the Cretaceous/Tertiary extinctions: Results of a Chicxulub asteroid impact model",
+    "year": "1994"
+   },
+   "text": "13. K. O. Pope, K. H. Baines, A. C. Ocampo, B. A. Ivanov, Impact winter and the Cretaceous/ Tertiary extinctions: Results of a Chicxulub asteroid impact model. Earth Planet. Sci. Lett. 128, 719–725 (1994).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      305.38,
+      626.81,
+      552.3,
+      652.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "R14",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Bardeen",
+    "title": "On transient climate change at the Cretaceous-Paleogene boundary due to atmospheric soot injections",
+    "year": "2017"
+   },
+   "text": "14. C. G. Bardeen, R. R. Garcia, O. B. Toon, A. J. Conley, On transient climate change at the Cretaceous-Paleogene boundary due to atmospheric soot injections. Proc. Natl. Acad. Sci. U.S.A. 114, E7415–E7424 (2017).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      305.38,
+      653.82,
+      556.34,
+      679.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "R15",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Brugger",
+    "title": "Baby, it’s cold outside: Climate model simulations of the effects of the asteroid impact at the end of the Cretaceous",
+    "year": "2017"
+   },
+   "text": "15. J. Brugger, G. Feulner, S. Petri, Baby, it’s cold outside: Climate model simulations of the effects of the asteroid impact at the end of the Cretaceous. Geophys. Res. Lett. 44, 419–427 (2017).",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      305.38,
+      680.82,
+      547.88,
+      706.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "R16",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Senel",
+    "title": "Chicxulub impact winter sustained by fine silicate dust",
+    "year": "2013"
+   },
+   "text": "16. C. B. Senel, P. Kaskes, O. Temel, J. Vellekoop, S. Goderis, R. DePalma, M. A. Prins, P. Claeys, Ö. Karatekin, Chicxulub impact winter sustained by fine silicate dust. Nat. Geosci. 16, 1033–1040 (2013).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.33,
+      58.69,
+      284.18,
+      84.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "R17",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "Officer",
+    "title": "Late Cretaceous and paroxysmal Cretaceous/Tertiary extinctions",
+    "year": "1987"
+   },
+   "text": "17. C. B. Officer, A. Hallam, C. L. Drake, J. D. Devine, Late Cretaceous and paroxysmal Cretaceous/Tertiary extinctions. Nature 326, 143–149 (1987).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.33,
+      85.69,
+      264.48,
+      102.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "R18",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "O’Keefe",
+    "title": "Impact production of CO2 by the Cretaceous/Tertiary extinction bolide and the resultant heating of the Earth",
+    "year": "1989"
+   },
+   "text": "18. J. D. O’Keefe, T. J. Ahrens, Impact production of CO2 by the Cretaceous/Tertiary extinction bolide and the resultant heating of the Earth. Nature 338, 247–249 (1989).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.33,
+      103.69,
+      289.69,
+      120.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "R19",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "Self",
+    "title": "Emplacement characteristics, time scales, and volcanic gas release rates of continental flood basalt eruptions on Earth",
+    "year": "2014"
+   },
+   "text": "19. S. Self, A. Schmidt, T. A. Mather, Emplacement characteristics, time scales, and volcanic gas release rates of continental flood basalt eruptions on Earth. Geol. Soc. Am. Spec. Pap. 505, 319–337 (2014).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.34,
+      121.69,
+      285.67,
+      147.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "R20",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Dessert",
+    "title": "Erosion of Deccan Traps determined by river geochemistry: Impact on the global climate and the Sr-87/Sr-86 ratio of seawater",
+    "year": "2001"
+   },
+   "text": "20. C. Dessert, B. Dupre, L. M. Francois, J. Schott, J. Gaillardet, G. Chakrapani, S. Bajpai, Erosion of Deccan Traps determined by river geochemistry: Impact on the global climate and the Sr-87/Sr-86 ratio of seawater. Earth Planet. Sci. Lett. 188, 459–474 (2001).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.34,
+      148.7,
+      290.38,
+      174.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "R21",
+   "block": "b1",
+   "label": "21",
+   "fields": {
+    "first_author": "Schmidt",
+    "title": "Selective environmental stress from sulfur emitted by continental flood basalt eruptions",
+    "year": "2016"
+   },
+   "text": "21. A. Schmidt, R. A. Skeffington, T. Thordarson, S. Self, P. M. Forster, A. Rap, A. Ridgwell, D. Fowler, M. Wilson, G. W. Mann, P. B. Wignall, Selective environmental stress from sulfur emitted by continental flood basalt eruptions. Nat. Geosci. 9, 77–82 (2016).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.34,
+      175.71,
+      287.07,
+      201.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "R22",
+   "block": "b1",
+   "label": "22",
+   "fields": {
+    "first_author": "Callegaro",
+    "title": "Recurring volcanic winters during the latest Cretaceous: Sulfur and fluorine budgets of Deccan Traps lavas",
+    "year": "2023"
+   },
+   "text": "22. S. Callegaro, D. R. Baker, P. R. Renne, L. Melluso, K. Geraki, M. J. Whitehouse, A. De Min, A. Marzoli, Recurring volcanic winters during the latest Cretaceous: Sulfur and fluorine budgets of Deccan Traps lavas. Sci. Adv. 9, eadg8284 (2023).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.34,
+      202.71,
+      282.19,
+      228.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "R23",
+   "block": "b1",
+   "label": "23",
+   "fields": {
+    "first_author": "Cox",
+    "title": "A Bayesian inversion for emissions and export productivity across the end-Cretaceous boundary",
+    "year": "2023"
+   },
+   "text": "23. A. A. Cox, C. B. Keller, A Bayesian inversion for emissions and export productivity across the end-Cretaceous boundary. Science 381, 1446–1451 (2023).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.34,
+      229.72,
+      283.49,
+      246.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "R24",
+   "block": "b1",
+   "label": "24",
+   "fields": {
+    "first_author": "Renne",
+    "title": "Time scales of critical events around the Cretaceous-Paleogene boundary",
+    "year": "2013"
+   },
+   "text": "24. P. R. Renne, A. L. Deino, F. J. Hilgen, K. F. Kuiper, D. F. Mark, W. S. Mitchell, L. E. Morgan, R. Mundil, J. Smit, Time scales of critical events around the Cretaceous-Paleogene boundary. Science 339, 684–687 (2013).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.34,
+      247.73,
+      277.12,
+      273.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "R25",
+   "block": "b1",
+   "label": "25",
+   "fields": {
+    "first_author": "Clyde",
+    "title": "Direct high-precision U-Pb geochronology of the end-Cretaceous extinction and calibration of Paleocene astronomical timescales",
+    "year": "2016"
+   },
+   "text": "25. W. C. Clyde, J. Ramezani, K. R. Johnson, S. A. Bowring, M. J. Jones, Direct high-precision U-Pb geochronology of the end-Cretaceous extinction and calibration of Paleocene astronomical timescales. Earth Planet. Sci. Lett. 452, 272–280 (2016).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.34,
+      274.73,
+      281.54,
+      300.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "R26",
+   "block": "b1",
+   "label": "26",
+   "fields": {
+    "first_author": "Schoene",
+    "title": "U-Pb constraints on pulsed eruption of the Deccan Traps across the end-Cretaceous mass extinction",
+    "year": "2019"
+   },
+   "text": "26. B. Schoene, M. P. Eddy, K. M. Samperton, C. B. Keller, G. Keller, T. Adatte, S. F. R. Khadri, U-Pb constraints on pulsed eruption of the Deccan Traps across the end-Cretaceous mass extinction. Science 363, 862–866 (2019).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.34,
+      301.74,
+      290.85,
+      327.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "R27",
+   "block": "b1",
+   "label": "27",
+   "fields": {
+    "first_author": "Schoene",
+    "title": "An evaluation of Deccan Traps eruption rates using geochronologic data",
+    "year": "2021"
+   },
+   "text": "27. B. Schoene, M. P. Eddy, C. B. Keller, K. M. Samperton, An evaluation of Deccan Traps eruption rates using geochronologic data. Geochronology 3, 181–198 (2021).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.35,
+      328.75,
+      271.54,
+      345.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "R28",
+   "block": "b1",
+   "label": "28",
+   "fields": {
+    "first_author": "Weijers",
+    "title": "Environmental controls on bacterial tetraether membrane lipid distribution in soils",
+    "year": "2007"
+   },
+   "text": "28. J. . W. Weijers, S. Schouten, J. C. van den Donker, E. C. Hopmans, J. S. Sinninghe Damsté, Environmental controls on bacterial tetraether membrane lipid distribution in soils. Geochim. Cosmochim. Acta 71, 703–713 (2007).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.35,
+      346.75,
+      283.29,
+      372.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "R29",
+   "block": "b1",
+   "label": "29",
+   "fields": {
+    "first_author": "De Jonge",
+    "title": "Occurrence and abundance of 6-methyl branched glycerol dialkyl glycerol tetraethers in soils: Implications for palaeoclimate reconstruction",
+    "year": "2014"
+   },
+   "text": "29. C. De Jonge, E. C. Hopmans, C. I. Zell, J. H. Kim, S. Schouten, J. S. Sinninghe Damsté, Occurrence and abundance of 6-methyl branched glycerol dialkyl glycerol tetraethers in soils: Implications for palaeoclimate reconstruction. Geochim. Cosmochim. Acta 141, 97–112 (2014).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.35,
+      373.76,
+      287.9,
+      408.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "R30",
+   "block": "b1",
+   "label": "30",
+   "fields": {
+    "first_author": "Naafs",
+    "title": "Introducing global peat-specific temperature and pH calibrations based on brGDGT bacterial lipids",
+    "year": "2017"
+   },
+   "text": "30. B. D. A. Naafs, G. N. Inglis, Y. Zheng, M. J. Amesbury, H. Biester, R. Bindler, J. Blewett, M. A. Burrows, D. del Castillo Torres, F. M. Chambers, A. D. Cohen, Introducing global peat-specific temperature and pH calibrations based on brGDGT bacterial lipids. Geochim. Cosmochim. Acta 208, 285–301 (2017).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.35,
+      409.77,
+      274.86,
+      444.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "R31",
+   "block": "b1",
+   "label": "31",
+   "fields": {
+    "first_author": "O’Connor",
+    "title": "Steady decline in mean annual air temperatures in the first 30 ky after the Cretaceous-Paleogene boundary",
+    "year": "2023"
+   },
+   "text": "31. L. K. O’Connor, E. D. Crampton-Flood, R. M. Jerrett, G. D. Price, B. D. A. Naafs, R. D. Pancost, P. McCormack, A. Lempotesis-Davies, B. E. van Dongen, S. K. Lengger, Steady decline in mean annual air temperatures in the first 30 ky after the Cretaceous-Paleogene boundary. Geology 51, 486–490 (2023).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.36,
+      445.78,
+      288.36,
+      480.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "R32",
+   "block": "b1",
+   "label": "32",
+   "fields": {
+    "first_author": "Johnson",
+    "title": "High-resolution leaf-fossil record spanning the Cretaceous/Tertiary boundary",
+    "year": "1989"
+   },
+   "text": "32. K. R. Johnson, D. J. Nichols, M. Attrep Jr., C. J. Orth, High-resolution leaf-fossil record spanning the Cretaceous/Tertiary boundary. Nature 340, 708–711 (1989).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.37,
+      481.79,
+      273.6,
+      498.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "R33",
+   "block": "b1",
+   "label": "33",
+   "fields": {
+    "first_author": "Barclay",
+    "title": "Stratigraphy and megaflora of a K-T boundary section in the eastern Denver Basin, Colorado",
+    "year": "2003"
+   },
+   "text": "33. R. S. Barclay, K. R. Johnson, W. J. Betterton, D. L. Dilcher, Stratigraphy and megaflora of a K-­T boundary section in the eastern Denver Basin, Colorado. Rocky Mt. Geol. 38, 45–71 (2003).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.37,
+      499.8,
+      284.26,
+      525.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "R34",
+   "block": "b1",
+   "label": "34",
+   "fields": {
+    "first_author": "Sprain",
+    "title": "The eruptive tempo of Deccan volcanism in relation to the Cretaceous-Paleogene boundary",
+    "year": "2019"
+   },
+   "text": "34. C. J. Sprain, P. R. Renne, L. Vanderkluysen, K. Pande, S. Self, T. Mittal, The eruptive tempo of Deccan volcanism in relation to the Cretaceous-Paleogene boundary. Science 363, 866–870 (2019).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.37,
+      526.8,
+      290.62,
+      552.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "R35",
+   "block": "b1",
+   "label": "35",
+   "fields": {
+    "first_author": "Hsü",
+    "title": "A “Strangelove” ocean in the earliest Tertiary",
+    "year": "1985"
+   },
+   "text": "35. K. J. Hsü, J. A. McKenzie, A “Strangelove” ocean in the earliest Tertiary. Geophys. Monogr. Ser. 32, 487–492 (1985).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.38,
+      553.81,
+      283.88,
+      570.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "R36",
+   "block": "b1",
+   "label": "36",
+   "fields": {
+    "first_author": "Zachos",
+    "title": "Chemobiostratigraphy of the Cretaceous/Paleocene boundary at Site 750, Southern Kerguelen Plateau",
+    "year": "1992"
+   },
+   "text": "36. J. C. Zachos, M. P. Aubry, W. A. Berggren, T. Ehrendorfer, F. Heider, K. Lohmann, Chemobiostratigraphy of the Cretaceous/Paleocene boundary at Site 750, Southern Kerguelen Plateau. Proc. Sci. Results 120, 961–977 (1992).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.38,
+      571.82,
+      276.36,
+      597.63
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "R37",
+   "block": "b1",
+   "label": "37",
+   "fields": {
+    "first_author": "D’Hondt",
+    "title": "Organic carbon fluxes and ecological recovery from the Cretaceous-Tertiary mass extinction",
+    "year": "1998"
+   },
+   "text": "37. S. D’Hondt, P. Donaghay, J. C. Zachos, D. Luttenberg, M. Lindinger, Organic carbon fluxes and ecological recovery from the Cretaceous-­Tertiary mass extinction. Science 282, 276–279 (1998).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.39,
+      598.82,
+      287.07,
+      624.64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "R38",
+   "block": "b1",
+   "label": "38",
+   "fields": {
+    "first_author": "Arens",
+    "title": "Carbon isotope excursion in atmospheric CO2 at the Cretaceous-Tertiary boundary: Evidence from terrestrial sediments",
+    "year": "2000"
+   },
+   "text": "38. N. C. Arens, A. H. Jahren, Carbon isotope excursion in atmospheric CO2 at the Cretaceous-­Tertiary boundary: Evidence from terrestrial sediments. Palaios 15, 314–322 (2000).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.39,
+      625.69,
+      285.61,
+      651.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "R39",
+   "block": "b1",
+   "label": "39",
+   "fields": {
+    "first_author": "Kroon",
+    "title": "Leg 208 synthesis: Cenozoic climate cycles and excursions",
+    "year": "2007"
+   },
+   "text": "39. D. Kroon, J. C. Zachos, C. Richter, P. Blum, J. Bowles, P. Gaillot, T. Hasegawa, E. C. Hathorne, D. A. Hodell, D. C. Kelly, J. H. Jung, Leg 208 synthesis: Cenozoic climate cycles and excursions. Proc. Ocean Drilling Prog. 10.2973/odp.proc.sr.208.201.2007 , (2007).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.33,
+      652.69,
+      288.29,
+      678.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "R40",
+   "block": "b1",
+   "label": "40",
+   "fields": {
+    "first_author": "Jerrett",
+    "title": "A paleoclimatic and paleoatmospheric record from peatlands accumulating during the Cretaceous-Paleogene boundary event, Western Interior Basin, Canada",
+    "year": "2015"
+   },
+   "text": "40. R. M. Jerrett, G. D. Price, S. T. Grimes, A. T. Dawson, A paleoclimatic and paleoatmospheric record from peatlands accumulating during the Cretaceous-Paleogene boundary event, Western Interior Basin, Canada. Geol. Soc. Am. Bull. 127, 1564–1582 (2015).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      38.33,
+      679.7,
+      288.44,
+      705.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "R41",
+   "block": "b1",
+   "label": "41",
+   "fields": {
+    "first_author": "Barnet",
+    "title": "A high-fidelity benthic stable isotope record of Late Cretaceous–early Eocene climate change and carbon-cycling",
+    "year": "2019"
+   },
+   "text": "41. J. S. Barnet, K. Littler, T. Westerhold, D. Kroon, M. J. Leng, I. Bailey, U. Röhl, J. C. Zachos, A high-fidelity benthic stable isotope record of Late Cretaceous–early Eocene climate change and carbon-cycling. Paleoceanogr. Paleoclimatol. 34, 672–691 (2019).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.33,
+      58.7,
+      546.95,
+      84.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "R42",
+   "block": "b1",
+   "label": "42",
+   "fields": {
+    "first_author": "Peterse",
+    "title": "Decoupled warming and monsoon precipitation in East Asia over the last deglaciation",
+    "year": "2011"
+   },
+   "text": "42. F. Peterse, M. A. Prins, C. J. Beets, S. R. Troelstra, H. Zheng, Z. Gu, S. Schouten, J. S. Sinninghe Damsté, Decoupled warming and monsoon precipitation in East Asia over the last deglaciation. Earth Planet. Sci. Lett. 301, 256–264 (2011).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      85.71,
+      556.86,
+      111.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "R43",
+   "block": "b1",
+   "label": "43",
+   "fields": {
+    "first_author": "Tobin",
+    "title": "Environmental change across a terrestrial Cretaceous-Paleogene boundary section in eastern Montana, USA, constrained by carbonate clumped isotope paleothermometry",
+    "year": "2014"
+   },
+   "text": "43. T. S. Tobin, G. P. Wilson, J. M. Eiler, J. H. Hartman, Environmental change across a terrestrial Cretaceous-Paleogene boundary section in eastern Montana, USA, constrained by carbonate clumped isotope paleothermometry. Geology 42, 351–354 (2014).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      112.72,
+      556.92,
+      138.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "R44",
+   "block": "b1",
+   "label": "44",
+   "fields": {
+    "first_author": "Arens",
+    "title": "Can C3 plants faithfully record the isotopic composition of atmospheric carbon dioxide?",
+    "year": "2000"
+   },
+   "text": "44. N. C. Arens, A. H. Jahren, R. Amundson, Can C3 plants faithfully record the isotopic composition of atmospheric carbon dioxide? Paleobiology 26, 137–164 (2000).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      139.73,
+      537.4,
+      156.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "R45",
+   "block": "b1",
+   "label": "45",
+   "fields": {
+    "first_author": "Barnet",
+    "title": "A new high-resolution chronology for the late Maastrichtian warming event: Establishing robust temporal links with the onset of Deccan volcanism",
+    "year": "2018"
+   },
+   "text": "45. J. S. Barnet, K. Littler, D. Kroon, M. J. Leng, T. Westerhold, U. Röhl, J. C. Zachos, A new high-resolution chronology for the late Maastrichtian warming event: Establishing robust temporal links with the onset of Deccan volcanism. Geology 46, 147–150 (2018).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      157.73,
+      557.96,
+      183.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "R46",
+   "block": "b1",
+   "label": "46",
+   "fields": {
+    "first_author": "Gilabert",
+    "title": "Contribution of orbital forcing and Deccan volcanism to global climatic and biotic changes across the Cretaceous-Paleogene boundary at Zumaia, Spain",
+    "year": "2022"
+   },
+   "text": "46. V. Gilabert, S. J. Batenburg, I. Arenillas, J. A. Arz, Contribution of orbital forcing and Deccan volcanism to global climatic and biotic changes across the Cretaceous-Paleogene boundary at Zumaia, Spain. Geology 50, 21–25 (2022).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      184.74,
+      558.01,
+      210.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "R47",
+   "block": "b1",
+   "label": "47",
+   "fields": {
+    "first_author": "Caldeira",
+    "title": "Carbon dioxide emissions from Deccan volcanism and a K/T boundary greenhouse effect",
+    "year": "1990"
+   },
+   "text": "47. K. Caldeira, M. R. Rampino, Carbon dioxide emissions from Deccan volcanism and a K/T boundary greenhouse effect. Geophys. Res. Lett. 17, 1299–1302 (1990).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      211.75,
+      551.0,
+      228.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "R48",
+   "block": "b1",
+   "label": "48",
+   "fields": {
+    "first_author": "Tobin",
+    "title": "Modeling climatic effects of carbon dioxide emissions from Deccan Traps volcanic eruptions around the Cretaceous–Paleogene boundary",
+    "year": "2017"
+   },
+   "text": "48. T. S. Tobin, C. M. Bitz, D. Archer, Modeling climatic effects of carbon dioxide emissions from Deccan Traps volcanic eruptions around the Cretaceous–Paleogene boundary. Palaeogeogr. Palaeoclimatol. Palaeoecol. 478, 139–148 (2017).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      229.75,
+      546.01,
+      255.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "R49",
+   "block": "b1",
+   "label": "49",
+   "fields": {
+    "first_author": "Hernandez Nava",
+    "title": "Reconciling early Deccan Traps CO2 outgassing and pre-KPB global climate",
+    "year": "2021"
+   },
+   "text": "49. A. Hernandez Nava, B. A. Black, S. A. Gibson, R. J. Bodnar, P. R. Renne, L. Vanderkluysen, Reconciling early Deccan Traps CO2 outgassing and pre-KPB global climate. Proc. Natl. Acad. Sci. U.S.A. 118, e2007797118 (2021).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      256.76,
+      548.0,
+      282.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "R50",
+   "block": "b1",
+   "label": "50",
+   "fields": {
+    "first_author": "Self",
+    "title": "The effects and consequences of very large explosive volcanic eruptions",
+    "year": "2006"
+   },
+   "text": "50. S. Self, The effects and consequences of very large explosive volcanic eruptions. Philos. Trans. A Math Phys. Eng. Sci. 364, 2073–2097 (2006).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.33,
+      283.69,
+      549.63,
+      300.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "R51",
+   "block": "b1",
+   "label": "51",
+   "fields": {
+    "first_author": "Svensen",
+    "title": "Siberian gas venting and the end Permian environmental crisis",
+    "year": "2009"
+   },
+   "text": "51. H. Svensen, S. Planke, A. G. Polozov, N. Schmidbauer, F. Corfu, Y. Y. Podladchikov, B. Jamtveit, Siberian gas venting and the end Permian environmental crisis. Earth Planet. Sci. Lett. 277, 490–500 (2009).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.33,
+      301.7,
+      554.56,
+      327.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "R52",
+   "block": "b1",
+   "label": "52",
+   "fields": {
+    "first_author": "Aarnes",
+    "title": "The impact of hostrock composition on devolatilization of sedimentary rocks during contact metamorphism around mafic sheet intrusions",
+    "year": "2011"
+   },
+   "text": "52. I. Aarnes, K. Fristad, S. Planke, H. Svensen, The impact of hostrock composition on devolatilization of sedimentary rocks during contact metamorphism around mafic sheet intrusions. Geochem. Geophys. Geosyst. 12, Q10019 (2011).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.33,
+      328.7,
+      555.47,
+      354.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "R53",
+   "block": "b1",
+   "label": "53",
+   "fields": {
+    "first_author": "Eddy",
+    "title": "U-Pb zircon age constraints on the earliest eruptions of the Deccan Large Igneous Province, Malwa Plateau, India",
+    "year": "2020"
+   },
+   "text": "53. M. P. Eddy, B. Schoene, K. M. Samperton, G. Keller, T. Adatte, S. F. Khadri, U-Pb zircon age constraints on the earliest eruptions of the Deccan Large Igneous Province, Malwa Plateau, India. Earth Planet. Sci. Lett. 540, 116249 (2020).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.33,
+      355.71,
+      551.61,
+      381.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "R54",
+   "block": "b1",
+   "label": "54",
+   "fields": {
+    "first_author": "Petersen",
+    "title": "End-Cretaceous extinction in Antarctica linked to both Deccan volcanism and meteorite impact via climate change",
+    "year": "2016"
+   },
+   "text": "54. S. V. Petersen, A. Dutton, K. C. Lohmann, End-Cretaceous extinction in Antarctica linked to both Deccan volcanism and meteorite impact via climate change. Nat. Commun. 7, 12079 (2016).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      382.72,
+      551.28,
+      408.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "R55",
+   "block": "b1",
+   "label": "55",
+   "fields": {},
+   "text": "55. A. R. Sweet, D. R. Braman, J. F. Lerbekmo, Palynofloral response to K/T boundary events; A transitory interruption within a dynamic system, in Global Catastrophes in Earth History; An Interdisciplinary Conference on Impacts, Volcanism, and Mass Mortality, V. L. Sharpton, P. D. Ward, Eds. (Geological Society of America, 1990).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      409.73,
+      556.57,
+      444.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "R56",
+   "block": "b1",
+   "label": "56",
+   "fields": {
+    "first_author": "Jones",
+    "title": "The effects of large igneous provinces on the global carbon and sulfur cycles",
+    "year": "2016"
+   },
+   "text": "56. M. T. Jones, D. A. Jerram, H. H. Svensen, C. Grove, The effects of large igneous provinces on the global carbon and sulfur cycles. Palaeogeogr. Palaeoclimatol. Palaeoecol. 441, 4–21 (2016).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      445.74,
+      557.91,
+      471.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "R57",
+   "block": "b1",
+   "label": "57",
+   "fields": {
+    "first_author": "Kump",
+    "title": "Interpreting carbon-isotope excursions: Carbonates and organic matter",
+    "year": "1999"
+   },
+   "text": "57. L. R. Kump, M. A. Arthur, Interpreting carbon-isotope excursions: Carbonates and organic matter. Chem. Geol. 161, 181–198 (1999).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      472.74,
+      556.16,
+      489.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "R58",
+   "block": "b1",
+   "label": "58",
+   "fields": {
+    "first_author": "Mason",
+    "title": "Remobilization of crustal carbon may dominate volcanic arc emissions",
+    "year": "2017"
+   },
+   "text": "58. E. Mason, M. Edmonds, A. V. Turchyn, Remobilization of crustal carbon may dominate volcanic arc emissions. Science 357, 290–294 (2017).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      490.75,
+      545.69,
+      507.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "R59",
+   "block": "b1",
+   "label": "59",
+   "fields": {
+    "first_author": "Robock",
+    "title": "Volcanic eruptions and climate",
+    "year": "2000"
+   },
+   "text": "59. A. Robock, Volcanic eruptions and climate. Rev. Geophys. 38, 191–219 (2000).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      508.51,
+      523.11,
+      516.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "R60",
+   "block": "b1",
+   "label": "60",
+   "fields": {
+    "first_author": "Delmelle",
+    "title": "Environmental impacts of tropospheric volcanic gas plumes",
+    "year": "2003"
+   },
+   "text": "60. P. Delmelle, Environmental impacts of tropospheric volcanic gas plumes. Geol. Soc. Spec. Publ. 213, 381–399 (2003).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      517.75,
+      553.62,
+      534.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "R61",
+   "block": "b1",
+   "label": "61",
+   "fields": {
+    "first_author": "Fendley",
+    "title": "Constraints on the volume and rate of Deccan Traps flood basalt eruptions using a combination of high-resolution terrestrial mercury records and geochemical box models",
+    "year": "2019"
+   },
+   "text": "61. I. M. Fendley, A. Fendley, T. Mittal, C. J. Sprain, M. Marvin-DiPasquale, T. S. Tobin, P. R. Renne, Constraints on the volume and rate of Deccan Traps flood basalt eruptions using a combination of high-resolution terrestrial mercury records and geochemical box models. Earth Planet. Sci. Lett. 524, 115721 (2019).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      535.76,
+      555.63,
+      570.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "R62",
+   "block": "b1",
+   "label": "62",
+   "fields": {
+    "first_author": "Chenet",
+    "title": "Determination of rapid Deccan eruptions across the Cretaceous-Tertiary boundary using paleomagnetic secular variation: Results from a 1200-m-thick section in the Mahabaleshwar escarpment",
+    "year": "2008"
+   },
+   "text": "62. A.-­L. Chenet, F. Fluteau, V. Courtillot, M. Gérard, K. V. Subbarao, Determination of rapid Deccan eruptions across the Cretaceous-­Tertiary boundary using paleomagnetic secular variation: Results from a 1200-m-thick section in the Mahabaleshwar escarpment. J. Geophys. Res. 113, B04101 (2008).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      571.77,
+      554.86,
+      606.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "R63",
+   "block": "b1",
+   "label": "63",
+   "fields": {
+    "first_author": "Large",
+    "title": "Use of carbon accumulation rates to estimate the duration of coal seams and the influence of atmospheric dust deposition on coal composition",
+    "year": "2015"
+   },
+   "text": "63. D. J. Large, C. Marshall, Use of carbon accumulation rates to estimate the duration of coal seams and the influence of atmospheric dust deposition on coal composition. Geol. Soc. Spec. Publ. 404, 303–315 (2015).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      607.78,
+      556.18,
+      633.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r64",
+   "xml_id": "R64",
+   "block": "b1",
+   "label": "64",
+   "fields": {
+    "first_author": "Sweet",
+    "title": "An integrated analysis of the Brackett coal basin, Northwest Territories",
+    "year": "1989"
+   },
+   "text": "64. A. R. Sweet, B. D. Rickets, A. R. Cameron, D. K. Norris, An integrated analysis of the Brackett coal basin, Northwest Territories. Geol. Surv. Prof. Pap. 89, 85–99 (1989).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      634.79,
+      557.95,
+      651.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r65",
+   "xml_id": "R65",
+   "block": "b1",
+   "label": "65",
+   "fields": {
+    "first_author": "Nichols",
+    "title": "Palynology and palynostratigraphy of Maastrichtian, Paleocene, and Eocene strata in the Denver Basin, Colorado",
+    "year": "2002"
+   },
+   "text": "65. D. J. Nichols, R. F. Fleming, Palynology and palynostratigraphy of Maastrichtian, Paleocene, and Eocene strata in the Denver Basin, Colorado. Rocky Mt. Geol. 37, 135–163 (2002).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      652.79,
+      554.28,
+      678.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r66",
+   "xml_id": "R66",
+   "block": "b1",
+   "label": "66",
+   "fields": {
+    "first_author": "Nichols",
+    "title": "Palynology and microstratigraphy of Cretaceous-Tertiary boundary sections in southwestern North Dakota",
+    "year": "2002"
+   },
+   "text": "66. D. J. Nichols, K. R. Johnson, Palynology and microstratigraphy of Cretaceous-­Tertiary boundary sections in southwestern North Dakota. Geol. Soc. Am. Spec. Paper 361, 95–143 (2002).",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      305.34,
+      679.8,
+      556.06,
+      705.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r67",
+   "xml_id": "R67",
+   "block": "b1",
+   "label": "67",
+   "fields": {
+    "first_author": "Hopmans",
+    "title": "A novel proxy for terrestrial organic matter in sediments based on branched and isoprenoid tetraether lipids",
+    "year": "2004"
+   },
+   "text": "67. E. C. Hopmans, J. W. Weijers, E. Schefuß, L. Herfort, J. S. Sinninghe Damsté, S. Schouten, A novel proxy for terrestrial organic matter in sediments based on branched and isoprenoid tetraether lipids. Earth Planet. Sci. Lett. 224, 107–116 (2004).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.33,
+      58.69,
+      282.27,
+      84.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r68",
+   "xml_id": "R68",
+   "block": "b1",
+   "label": "68",
+   "fields": {
+    "first_author": "De Jonge",
+    "title": "The influence of soil chemistry on branched tetraether lipids in mid-and high latitude soils: Implications for brGDGT-based paleothermometry",
+    "year": "2021"
+   },
+   "text": "68. C. De Jonge, E. E. Kuramae, D. Radujković, J. T. Weedon, I. A. Janssens, F. Peterse, The influence of soil chemistry on branched tetraether lipids in mid-and high latitude soils: Implications for brGDGT-based paleothermometry. Geochim. Cosmochim. Acta 310, 95–112 (2021).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.33,
+      85.69,
+      283.51,
+      120.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r69",
+   "xml_id": "R69",
+   "block": "b1",
+   "label": "69",
+   "fields": {
+    "first_author": "De Jonge",
+    "title": "Lipid biomarker temperature proxy responds to abrupt shift in the bacterial community composition in geothermally heated soils",
+    "year": "2019"
+   },
+   "text": "69. C. De Jonge, D. Radujković, B. D. Sigurdsson, J. T. Weedon, I. Janssens, F. Peterse, Lipid biomarker temperature proxy responds to abrupt shift in the bacterial community composition in geothermally heated soils. Org. Geochem. 137, 103897 (2019).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.34,
+      121.7,
+      277.87,
+      147.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r70",
+   "xml_id": "R70",
+   "block": "b1",
+   "label": "70",
+   "fields": {
+    "first_author": "van Hinsbergen",
+    "title": "A paleolatitude calculator for paleoclimate studies",
+    "year": "2015"
+   },
+   "text": "70. D. J. van Hinsbergen, L. V. De Groot, S. J. van Schaik, W. Spakman, P. K. Bijl, A. Sluijs, C. G. Langereis, H. Brinkhuis, A paleolatitude calculator for paleoclimate studies. PLOS ONE 10, e0126946 (2015).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.34,
+      148.71,
+      279.38,
+      174.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r71",
+   "xml_id": "R71",
+   "block": "b1",
+   "label": "71",
+   "fields": {
+    "first_author": "Diessel",
+    "title": "On balanced and unbalanced accommodation/peat accumulation ratios in the Cretaceous coals from Gates Formation, Western Canada, and their sequence-stratigraphic significance",
+    "year": "2003"
+   },
+   "text": "71. C. Diessel, R. Boyd, J. Wadsworth, D. Leckie, G. Chalmers, On balanced and unbalanced accommodation/peat accumulation ratios in the Cretaceous coals from Gates Formation, Western Canada, and their sequence-stratigraphic significance. Int. J. Coal Geol. 43, 143–186 (2003).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.34,
+      175.72,
+      290.03,
+      210.54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r72",
+   "xml_id": "R72",
+   "block": "b1",
+   "label": "72",
+   "fields": {
+    "first_author": "Hopmans",
+    "title": "The effect of improved chromatography on GDGT-based palaeoproxies",
+    "year": "2016"
+   },
+   "text": "72. E. C. Hopmans, S. Schouten, J. S. Sinninghe Damsté, The effect of improved chromatography on GDGT-based palaeoproxies. Org. Geochem. 93, 1–6 (2016).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.34,
+      211.73,
+      261.77,
+      228.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r73",
+   "xml_id": "R73",
+   "block": "b1",
+   "label": "73",
+   "fields": {
+    "first_author": "Schouten",
+    "title": "The effect of maturity and depositional redox conditions on archaeal tetraether lipid palaeothermometry",
+    "year": "2004"
+   },
+   "text": "73. S. Schouten, E. C. Hopmans, J. S. Sinninghe Damsté, The effect of maturity and depositional redox conditions on archaeal tetraether lipid palaeothermometry. Org. Geochem. 35, 567–571 (2004).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.34,
+      229.73,
+      275.82,
+      255.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r74",
+   "xml_id": "R74",
+   "block": "b1",
+   "label": "74",
+   "fields": {
+    "first_author": "Weijers",
+    "title": "Bacterial tetraether membrane lipids in peat and coal: Testing the MBT–CBT temperature proxy for climate reconstruction",
+    "year": "2011"
+   },
+   "text": "74. J. W. H. Weijers, P. Steinmann, E. C. Hopmans, S. Schouten, J. S. Sinninghe Damsté, Bacterial tetraether membrane lipids in peat and coal: Testing the MBT–CBT temperature proxy for climate reconstruction. Org. Geochem. 42, 477–486 (2011).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.34,
+      256.74,
+      288.93,
+      282.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r75",
+   "xml_id": "R75",
+   "block": "b1",
+   "label": "75",
+   "fields": {
+    "first_author": "Sluijs",
+    "title": "Late Paleocene–early Eocene Arctic Ocean sea surface temperatures: Reassessing biomarker paleothermometry at Lomonosov Ridge",
+    "year": "2020"
+   },
+   "text": "75. A. Sluijs, J. Frieling, G. N. Inglis, K. G. Nierop, F. Peterse, F. Sangiorgi, S. Schouten, Late Paleocene–early Eocene Arctic Ocean sea surface temperatures: Reassessing biomarker paleothermometry at Lomonosov Ridge. Clim. Past 16, 2381–2400 (2020).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.0,
+      283.75,
+      283.01,
+      318.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r76",
+   "xml_id": "R76",
+   "block": "b1",
+   "label": "76",
+   "fields": {
+    "first_author": "De Jonge",
+    "title": "In situ produced branched glycerol dialkyl glycerol tetraethers in suspended particulate matter from the Yenisei River, Eastern Siberia",
+    "year": "2014"
+   },
+   "text": "76. C. De Jonge, A. Stadnitskaia, E. C. Hopmans, G. Cherkashov, A. Fedotov, J. S. Sinninghe Damsté, In situ produced branched glycerol dialkyl glycerol tetraethers in suspended particulate matter from the Yenisei River, Eastern Siberia. Geochim. Cosmochim. Acta 125, 476–491 (2014).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.35,
+      319.76,
+      288.17,
+      354.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r77",
+   "xml_id": "R77",
+   "block": "b1",
+   "label": "77",
+   "fields": {
+    "first_author": "Hughes",
+    "title": "The impact of high tephra loading on late-Holocene carbon accumulation and vegetation succession in peatland communities",
+    "year": "2013"
+   },
+   "text": "77. P. D. Hughes, G. Mallon, A. Brown, H. J. Essex, J. D. Stanford, S. Hotes, The impact of high tephra loading on late-­Holocene carbon accumulation and vegetation succession in peatland communities. Quat. Sci. Rev. 67, 160–175 (2013).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      38.35,
+      355.77,
+      283.92,
+      381.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r78",
+   "xml_id": "R78",
+   "block": "b1",
+   "label": "78",
+   "fields": {
+    "first_author": "Ratcliffe",
+    "title": "Rapid carbon accumulation in a peatland following Late Holocene tephra deposition",
+    "year": "2020"
+   },
+   "text": "78. J. L. Ratcliffe, D. J. Lowe, L. A. Schipper, M. J. Gehrels, A. D. French, D. I. Campbell, Rapid carbon accumulation in a peatland following Late Holocene tephra deposition. Quat. Sci. Rev. 246, 106505 (2020).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      305.35,
+      58.77,
+      556.07,
+      84.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r79",
+   "xml_id": "R79",
+   "block": "b1",
+   "label": "79",
+   "fields": {
+    "first_author": "Payne",
+    "title": "Distal volcanic impacts on peatlands: Palaeoecological evidence from Alaska",
+    "year": "2008"
+   },
+   "text": "79. R. Payne, J. Blackford, Distal volcanic impacts on peatlands: Palaeoecological evidence from Alaska. Quat. Sci. Rev. 27, 2012–2030 (2008).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      305.35,
+      85.78,
+      548.62,
+      102.59
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r80",
+   "xml_id": "R80",
+   "block": "b1",
+   "label": "80",
+   "fields": {
+    "first_author": "Crowley",
+    "title": "The effects of volcanic ash disturbances on a peat: Forming environment: Environmental disruption and taphonomic consequences",
+    "year": "1994"
+   },
+   "text": "80. S. S. Crowley, D. A. Dufek, R. W. Stanton, T. A. Ryer, The effects of volcanic ash disturbances on a peat: Forming environment: Environmental disruption and taphonomic consequences. Palaios 9, 158–174 (1994).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      305.35,
+      103.78,
+      557.4,
+      129.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r81",
+   "xml_id": "R81",
+   "block": "b1",
+   "label": "81",
+   "fields": {
+    "first_author": "Dirghangi",
+    "title": "Distribution of glycerol dialkyl glycerol tetraethers in soils from two environmental transects in the USA",
+    "year": "2013"
+   },
+   "text": "81. S. S. Dirghangi, M. Pagani, M. T. Hren, B. J. Tipple, Distribution of glycerol dialkyl glycerol tetraethers in soils from two environmental transects in the USA. Org. Geochem. 59, 49–60 (2013).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      305.35,
+      130.79,
+      552.11,
+      156.61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r82",
+   "xml_id": "R82",
+   "block": "b1",
+   "label": "82",
+   "fields": {
+    "first_author": "Blaga",
+    "title": "Tetraether membrane lipid distributions in water-column particulate matter and sediments: A study of 47 European lakes along a north–south transect",
+    "year": "2009"
+   },
+   "text": "82. C. I. Blaga, G. J. Reichart, O. Heiri, J. S. Sinninghe Damsté, Tetraether membrane lipid distributions in water-column particulate matter and sediments: A study of 47 European lakes along a north–south transect. J. Paleolimnol. 41, 523–540 (2009).",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      305.35,
+      157.8,
+      555.04,
+      183.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r83",
+   "xml_id": "R83",
+   "block": "b1",
+   "label": "83",
+   "fields": {},
+   "text": "83. E. D. Crampton-Flood, J. E. Tierney, F. Peterse, F. M. Kirkels, J. S. Sinninghe Damsté, Global soil and peat branched GDGT compilation dataset. PANGAEA (2019); https://doi. org/10.1594/PANGAEA.907818.",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      305.35,
+      184.81,
+      553.71,
+      210.62
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(1)",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       192.71,
+       343.34,
+       197.24,
+       356.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       192.71,
+       343.34,
+       197.24,
+       356.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      189.43,
+      343.34,
+      200.53,
+      356.28
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "(2",
+   "core": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       65.44,
+       365.34,
+       69.97,
+       378.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       65.44,
+       365.34,
+       69.97,
+       378.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      62.15,
+      365.34,
+      69.97,
+      378.28
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       75.58,
+       365.34,
+       80.11,
+       378.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       75.58,
+       365.34,
+       80.11,
+       378.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      75.58,
+      365.34,
+      80.11,
+      378.28
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(4–6)",
+   "core": {
+    "text": "4–6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       158.71,
+       387.35,
+       172.96,
+       400.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "4–6",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       158.71,
+       387.35,
+       172.96,
+       400.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      155.42,
+      387.35,
+      176.0,
+      400.28
+     ]
+    }
+   ],
+   "targets": [
+    "r4",
+    "r5",
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(7–12)",
+   "core": {
+    "text": "7–12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       87.08,
+       398.35,
+       105.62,
+       411.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "7–12",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       87.08,
+       398.35,
+       105.62,
+       411.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      83.79,
+      398.35,
+      108.9,
+      411.29
+     ]
+    }
+   ],
+   "targets": [
+    "r7",
+    "r8",
+    "r9",
+    "r10",
+    "r11",
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(13–17)",
+   "core": {
+    "text": "13–17",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       245.25,
+       442.35,
+       268.77,
+       455.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "13–17",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       245.25,
+       442.35,
+       268.77,
+       455.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      241.96,
+      442.35,
+      271.6,
+      455.29
+     ]
+    }
+   ],
+   "targets": [
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(18)",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       156.18,
+       464.34,
+       165.24,
+       477.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       156.18,
+       464.34,
+       165.24,
+       477.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      152.89,
+      464.34,
+      168.53,
+      477.28
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "(19)",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       39.35,
+       497.34,
+       48.49,
+       510.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       39.35,
+       497.34,
+       48.49,
+       510.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      36.0,
+      497.34,
+      51.84,
+      510.28
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "(20)",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       82.43,
+       508.34,
+       91.49,
+       521.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       82.43,
+       508.34,
+       91.49,
+       521.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      79.14,
+      508.34,
+      94.78,
+      521.28
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(21–23)",
+   "core": {
+    "text": "21–23",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       88.49,
+       530.34,
+       111.56,
+       543.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21–23",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       88.49,
+       530.34,
+       111.56,
+       543.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      85.2,
+      530.34,
+      114.84,
+      543.28
+     ]
+    }
+   ],
+   "targets": [
+    "r21",
+    "r22",
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "(24",
+   "core": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       246.14,
+       552.34,
+       255.2,
+       565.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "24",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       246.14,
+       552.34,
+       255.2,
+       565.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      242.85,
+      552.34,
+      255.2,
+      565.28
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "25",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       260.88,
+       552.34,
+       269.94,
+       565.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       260.88,
+       552.34,
+       269.94,
+       565.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      260.88,
+      552.34,
+      269.94,
+      565.28
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       184.5,
+       574.34,
+       193.81,
+       587.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       184.5,
+       574.34,
+       193.81,
+       587.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      181.21,
+      574.34,
+      196.85,
+      587.28
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "(26",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       78.88,
+       596.35,
+       88.39,
+       609.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       78.88,
+       596.35,
+       88.39,
+       609.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      75.4,
+      596.35,
+      88.39,
+      609.29
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "27",
+   "core": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       93.32,
+       596.35,
+       103.03,
+       609.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "27",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       93.32,
+       596.35,
+       103.03,
+       609.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      93.32,
+      596.35,
+      103.03,
+      609.29
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "(28",
+   "core": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       530.53,
+       431.34,
+       539.37,
+       444.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "28",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       530.53,
+       431.34,
+       539.37,
+       444.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      527.47,
+      431.34,
+      539.37,
+      444.28
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       543.06,
+       431.34,
+       551.91,
+       444.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       543.06,
+       431.34,
+       551.91,
+       444.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      543.06,
+      431.34,
+      551.91,
+      444.28
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "(30)",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       323.55,
+       453.34,
+       332.61,
+       466.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       323.55,
+       453.34,
+       332.61,
+       466.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      320.26,
+      453.34,
+      335.9,
+      466.28
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "(31)",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       512.87,
+       464.34,
+       521.99,
+       477.28
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       512.87,
+       464.34,
+       521.99,
+       477.28
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      509.53,
+      464.34,
+      525.34,
+      477.28
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "(25)",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       414.05,
+       343.82,
+       421.43,
+       352.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       414.05,
+       343.82,
+       421.43,
+       352.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      411.92,
+      343.82,
+      423.56,
+      352.84
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c21",
+   "text": "(32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       537.74,
+       353.81,
+       545.12,
+       362.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       537.74,
+       353.81,
+       545.12,
+       362.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      535.61,
+      353.81,
+      545.12,
+      362.84
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c22",
+   "text": "66",
+   "core": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       548.48,
+       353.81,
+       555.86,
+       362.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       548.48,
+       353.81,
+       555.86,
+       362.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      548.48,
+      353.81,
+      555.86,
+      362.84
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c23",
+   "text": "(33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       86.89,
+       363.81,
+       94.27,
+       372.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       86.89,
+       363.81,
+       94.27,
+       372.83
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      84.76,
+      363.81,
+      94.27,
+      372.83
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c24",
+   "text": "65",
+   "core": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       97.77,
+       363.81,
+       105.15,
+       372.83
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       97.77,
+       363.81,
+       105.15,
+       372.83
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      97.77,
+      363.81,
+      105.15,
+      372.83
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c25",
+   "text": "(32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       458.35,
+       596.35,
+       467.41,
+       609.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       458.35,
+       596.35,
+       467.41,
+       609.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      455.06,
+      596.35,
+      467.41,
+      609.29
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       472.28,
+       596.35,
+       481.35,
+       609.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       472.28,
+       596.35,
+       481.35,
+       609.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      472.28,
+      596.35,
+      481.35,
+      609.29
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "(25)",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       461.49,
+       629.36,
+       470.55,
+       642.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       461.49,
+       629.36,
+       470.55,
+       642.29
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      458.2,
+      629.36,
+      473.84,
+      642.29
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "(25)",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       350.01,
+       640.36,
+       359.07,
+       653.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       350.01,
+       640.36,
+       359.07,
+       653.3
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      346.72,
+      640.36,
+      362.36,
+      653.3
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       332.35,
+       651.36,
+       341.66,
+       664.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       332.35,
+       651.36,
+       341.66,
+       664.3
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      329.06,
+      651.36,
+      344.7,
+      664.3
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "(34)",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       542.34,
+       651.36,
+       551.41,
+       664.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       542.34,
+       651.36,
+       551.41,
+       664.3
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      539.06,
+      651.36,
+      554.69,
+      664.3
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "(25)",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       451.47,
+       695.36,
+       460.53,
+       708.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       451.47,
+       695.36,
+       460.53,
+       708.3
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      448.18,
+      695.36,
+      463.82,
+      708.3
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "(25)",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       210.11,
+       409.24,
+       219.17,
+       422.18
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       210.11,
+       409.24,
+       219.17,
+       422.18
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      206.82,
+      409.24,
+      222.46,
+      422.18
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       63.15,
+       508.24,
+       72.46,
+       521.18
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       63.15,
+       508.24,
+       72.46,
+       521.18
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      59.86,
+      508.24,
+      75.5,
+      521.18
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       66.11,
+       585.24,
+       75.42,
+       598.18
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       66.11,
+       585.24,
+       75.42,
+       598.18
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      62.82,
+      585.24,
+      78.46,
+      598.18
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "(30)",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       258.5,
+       640.24,
+       267.56,
+       653.18
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       258.5,
+       640.24,
+       267.56,
+       653.18
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      255.21,
+      640.24,
+      270.85,
+      653.18
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       82.99,
+       490.04,
+       90.37,
+       499.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       82.99,
+       490.04,
+       90.37,
+       499.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      80.86,
+      490.04,
+      92.5,
+      499.06
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c37",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       356.87,
+       490.04,
+       364.25,
+       499.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       356.87,
+       490.04,
+       364.25,
+       499.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      354.74,
+      490.04,
+      366.38,
+      499.06
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c38",
+   "text": "(35–41)",
+   "core": {
+    "text": "35–41",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       476.83,
+       574.02,
+       499.9,
+       586.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "35–41",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       476.83,
+       574.02,
+       499.9,
+       586.96
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      473.55,
+      574.02,
+      503.19,
+      586.96
+     ]
+    }
+   ],
+   "targets": [
+    "r35",
+    "r36",
+    "r37",
+    "r38",
+    "r39",
+    "r40",
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "(42)",
+   "core": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       350.29,
+       662.02,
+       359.35,
+       674.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "42",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       350.29,
+       662.02,
+       359.35,
+       674.96
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      347.0,
+      662.02,
+      362.64,
+      674.96
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "(31)",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       523.16,
+       684.02,
+       532.13,
+       696.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       523.16,
+       684.02,
+       532.13,
+       696.96
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      519.97,
+      684.02,
+      535.32,
+      696.96
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "(43)",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       113.04,
+       519.12,
+       122.1,
+       532.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       113.04,
+       519.12,
+       122.1,
+       532.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      109.75,
+      519.12,
+      125.39,
+      532.05
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "(40)",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       98.69,
+       541.12,
+       107.75,
+       554.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       98.69,
+       541.12,
+       107.75,
+       554.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      95.41,
+      541.12,
+      111.04,
+      554.06
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "(38",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       128.3,
+       552.12,
+       137.36,
+       565.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       128.3,
+       552.12,
+       137.36,
+       565.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      125.01,
+      552.12,
+      137.36,
+      565.05
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "44",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       141.68,
+       552.12,
+       150.75,
+       565.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       141.68,
+       552.12,
+       150.75,
+       565.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      141.68,
+      552.12,
+      150.75,
+      565.05
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "(39)",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       202.7,
+       607.12,
+       211.77,
+       620.05
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       202.7,
+       607.12,
+       211.77,
+       620.05
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      199.41,
+      607.12,
+      215.05,
+      620.05
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "(31)",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       63.38,
+       618.12,
+       72.53,
+       631.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       63.38,
+       618.12,
+       72.53,
+       631.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      60.01,
+      618.12,
+      75.9,
+      631.06
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "(39",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       53.69,
+       651.12,
+       62.76,
+       664.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       53.69,
+       651.12,
+       62.76,
+       664.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      50.4,
+      651.12,
+      62.76,
+      664.06
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "41",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       67.07,
+       651.12,
+       76.14,
+       664.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       67.07,
+       651.12,
+       76.14,
+       664.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      67.07,
+      651.12,
+      76.14,
+      664.06
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "45",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       80.46,
+       651.12,
+       89.52,
+       664.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       80.46,
+       651.12,
+       89.52,
+       664.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      80.46,
+      651.12,
+      89.52,
+      664.06
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       222.14,
+       695.12,
+       231.45,
+       708.06
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       222.14,
+       695.12,
+       231.45,
+       708.06
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      218.85,
+      695.12,
+      234.49,
+      708.06
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "(39",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       511.24,
+       518.91,
+       520.4,
+       531.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       511.24,
+       518.91,
+       520.4,
+       531.85
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      507.85,
+      518.91,
+      520.4,
+      531.85
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "44",
+   "core": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       525.69,
+       518.91,
+       534.84,
+       531.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "44",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       525.69,
+       518.91,
+       534.84,
+       531.85
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      525.69,
+      518.91,
+      534.84,
+      531.85
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       350.72,
+       540.91,
+       360.03,
+       553.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       350.72,
+       540.91,
+       360.03,
+       553.85
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      347.44,
+      540.91,
+      363.07,
+      553.85
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       522.8,
+       551.91,
+       532.11,
+       564.85
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       522.8,
+       551.91,
+       532.11,
+       564.85
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      519.51,
+      551.91,
+      535.15,
+      564.85
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       385.82,
+       573.9,
+       395.13,
+       586.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       385.82,
+       573.9,
+       395.13,
+       586.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      382.53,
+      573.9,
+      398.17,
+      586.84
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "(34)",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       413.25,
+       584.9,
+       422.31,
+       597.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       413.25,
+       584.9,
+       422.31,
+       597.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      409.96,
+      584.9,
+      425.6,
+      597.84
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "(46)",
+   "core": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       445.65,
+       628.9,
+       454.96,
+       641.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "46",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       445.65,
+       628.9,
+       454.96,
+       641.84
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      442.36,
+      628.9,
+      458.0,
+      641.84
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "(34)",
+   "core": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       59.67,
+       68.39,
+       68.74,
+       81.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "34",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       59.67,
+       68.39,
+       68.74,
+       81.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      56.39,
+      68.39,
+      72.02,
+      81.33
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "(47)",
+   "core": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       278.63,
+       101.39,
+       288.15,
+       114.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "47",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       278.63,
+       101.39,
+       288.15,
+       114.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      275.34,
+      101.39,
+      290.98,
+      114.33
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "(19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       66.81,
+       112.39,
+       75.88,
+       125.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       66.81,
+       112.39,
+       75.88,
+       125.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      63.52,
+      112.39,
+      75.88,
+      125.33
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       80.89,
+       112.39,
+       89.95,
+       125.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       80.89,
+       112.39,
+       89.95,
+       125.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      80.89,
+      112.39,
+      89.95,
+      125.33
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "48",
+   "core": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       94.97,
+       112.39,
+       104.03,
+       125.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       94.97,
+       112.39,
+       104.03,
+       125.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      94.97,
+      112.39,
+      104.03,
+      125.33
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "(49)",
+   "core": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       39.29,
+       145.39,
+       48.36,
+       158.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       39.29,
+       145.39,
+       48.36,
+       158.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      36.0,
+      145.39,
+      51.64,
+      158.33
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "(49)",
+   "core": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       214.19,
+       266.4,
+       223.39,
+       279.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       214.19,
+       266.4,
+       223.39,
+       279.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      210.78,
+      266.4,
+      226.8,
+      279.34
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "(20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       39.3,
+       332.39,
+       48.37,
+       345.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       39.3,
+       332.39,
+       48.37,
+       345.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      36.0,
+      332.39,
+      48.37,
+      345.33
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "48",
+   "core": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       53.91,
+       332.39,
+       62.98,
+       345.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "48",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       53.91,
+       332.39,
+       62.98,
+       345.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      53.91,
+      332.39,
+      62.98,
+      345.33
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "(50)",
+   "core": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       125.78,
+       343.39,
+       134.85,
+       356.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "50",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       125.78,
+       343.39,
+       134.85,
+       356.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      122.49,
+      343.39,
+      138.15,
+      356.33
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "(45)",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       222.76,
+       376.39,
+       232.14,
+       389.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       222.76,
+       376.39,
+       232.14,
+       389.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      219.15,
+      376.39,
+      235.75,
+      389.33
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "(51–53)",
+   "core": {
+    "text": "51–53",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       60.27,
+       442.39,
+       83.34,
+       455.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "51–53",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       60.27,
+       442.39,
+       83.34,
+       455.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      56.99,
+      442.39,
+      86.63,
+      455.33
+     ]
+    }
+   ],
+   "targets": [
+    "r51",
+    "r52",
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "(54",
+   "core": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       238.36,
+       464.39,
+       247.42,
+       477.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "54",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       238.36,
+       464.39,
+       247.42,
+       477.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      235.07,
+      464.39,
+      247.42,
+      477.33
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "55",
+   "core": {
+    "text": "55",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       252.14,
+       464.39,
+       261.21,
+       477.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "55",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       252.14,
+       464.39,
+       261.21,
+       477.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      252.14,
+      464.39,
+      261.21,
+      477.33
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "(56)",
+   "core": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       169.42,
+       475.39,
+       178.73,
+       488.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       169.42,
+       475.39,
+       178.73,
+       488.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      166.13,
+      475.39,
+      181.77,
+      488.33
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "(45)",
+   "core": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       142.98,
+       574.39,
+       152.05,
+       587.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "45",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       142.98,
+       574.39,
+       152.05,
+       587.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      139.7,
+      574.39,
+      155.33,
+      587.33
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "(53)",
+   "core": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       189.17,
+       596.39,
+       198.23,
+       609.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "53",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       189.17,
+       596.39,
+       198.23,
+       609.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      185.88,
+      596.39,
+      201.52,
+      609.33
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "(56)",
+   "core": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       39.29,
+       618.39,
+       48.6,
+       631.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       39.29,
+       618.39,
+       48.6,
+       631.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      36.0,
+      618.39,
+      51.64,
+      631.33
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "(56)",
+   "core": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       107.84,
+       629.39,
+       117.15,
+       642.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "56",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       107.84,
+       629.39,
+       117.15,
+       642.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      104.55,
+      629.39,
+      120.19,
+      642.33
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "(57",
+   "core": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       102.66,
+       640.39,
+       112.18,
+       653.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "57",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       102.66,
+       640.39,
+       112.18,
+       653.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      99.38,
+      640.39,
+      112.18,
+      653.33
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "58",
+   "core": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       116.26,
+       640.39,
+       125.32,
+       653.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "58",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       116.26,
+       640.39,
+       125.32,
+       653.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      116.26,
+      640.39,
+      125.32,
+      653.33
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "(43)",
+   "core": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       349.73,
+       79.39,
+       358.79,
+       92.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "43",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       349.73,
+       79.39,
+       358.79,
+       92.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      346.44,
+      79.39,
+      362.08,
+      92.33
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "(12)",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       306.29,
+       90.39,
+       315.35,
+       103.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       306.29,
+       90.39,
+       315.35,
+       103.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      303.0,
+      90.39,
+      318.64,
+      103.33
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "(12)",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       346.56,
+       101.39,
+       355.62,
+       114.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       346.56,
+       101.39,
+       355.62,
+       114.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      343.27,
+      101.39,
+      358.91,
+      114.33
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "(21–23",
+   "core": {
+    "text": "21–23",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       379.33,
+       167.39,
+       402.4,
+       180.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21–23",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       379.33,
+       167.39,
+       402.4,
+       180.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      376.05,
+      167.39,
+      402.4,
+      180.33
+     ]
+    }
+   ],
+   "targets": [
+    "r21",
+    "r22",
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "59",
+   "core": {
+    "text": "59",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       406.72,
+       167.39,
+       415.79,
+       180.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "59",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       406.72,
+       167.39,
+       415.79,
+       180.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      406.72,
+      167.39,
+      415.79,
+      180.33
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "60",
+   "core": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       420.11,
+       167.39,
+       429.17,
+       180.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "60",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       420.11,
+       167.39,
+       429.17,
+       180.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      420.11,
+      167.39,
+      429.17,
+      180.33
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       395.68,
+       200.39,
+       404.98,
+       213.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       395.68,
+       200.39,
+       404.98,
+       213.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      392.41,
+      200.39,
+      408.0,
+      213.33
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "(25)",
+   "core": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       514.01,
+       211.39,
+       523.05,
+       224.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "25",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       514.01,
+       211.39,
+       523.05,
+       224.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      510.74,
+      211.39,
+      526.32,
+      224.33
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "(49)",
+   "core": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       543.55,
+       222.39,
+       552.6,
+       235.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       543.55,
+       222.39,
+       552.6,
+       235.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      540.28,
+      222.39,
+      555.86,
+      235.33
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "(61)",
+   "core": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       415.77,
+       299.39,
+       424.83,
+       312.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       415.77,
+       299.39,
+       424.83,
+       312.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      412.48,
+      299.39,
+      428.12,
+      312.33
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "(61)",
+   "core": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       490.36,
+       299.39,
+       499.42,
+       312.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "61",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       490.36,
+       299.39,
+       499.42,
+       312.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      487.07,
+      299.39,
+      502.71,
+      312.33
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "(26",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       306.28,
+       354.4,
+       315.59,
+       367.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       306.28,
+       354.4,
+       315.59,
+       367.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      302.99,
+      354.4,
+      315.59,
+      367.33
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "62",
+   "core": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       319.84,
+       354.4,
+       328.9,
+       367.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "62",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       319.84,
+       354.4,
+       328.9,
+       367.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      319.84,
+      354.4,
+      328.9,
+      367.33
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "(21)",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       341.86,
+       387.4,
+       350.92,
+       400.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       341.86,
+       387.4,
+       350.92,
+       400.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      338.57,
+      387.4,
+      354.21,
+      400.34
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "(21)",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       450.5,
+       409.4,
+       459.56,
+       422.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       450.5,
+       409.4,
+       459.56,
+       422.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      447.21,
+      409.4,
+      462.85,
+      422.34
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c94",
+   "text": "(21–23)",
+   "core": {
+    "text": "21–23",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       369.62,
+       640.39,
+       392.69,
+       653.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21–23",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       369.62,
+       640.39,
+       392.69,
+       653.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      366.34,
+      640.39,
+      395.98,
+      653.33
+     ]
+    }
+   ],
+   "targets": [
+    "r21",
+    "r22",
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c95",
+   "text": "(19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       155.32,
+       145.39,
+       164.44,
+       158.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       155.32,
+       145.39,
+       164.44,
+       158.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      151.99,
+      145.39,
+      164.44,
+      158.33
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c96",
+   "text": "49",
+   "core": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       169.9,
+       145.39,
+       179.02,
+       158.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "49",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       169.9,
+       145.39,
+       179.02,
+       158.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      169.9,
+      145.39,
+      179.02,
+      158.33
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c97",
+   "text": "(21)",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       178.32,
+       167.39,
+       187.38,
+       180.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       178.32,
+       167.39,
+       187.38,
+       180.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      175.03,
+      167.39,
+      190.67,
+      180.33
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c98",
+   "text": "(26)",
+   "core": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       191.81,
+       200.39,
+       201.12,
+       213.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "26",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       191.81,
+       200.39,
+       201.12,
+       213.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      188.53,
+      200.39,
+      204.16,
+      213.33
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c99",
+   "text": "(63)",
+   "core": {
+    "text": "63",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       240.48,
+       222.39,
+       249.54,
+       235.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "63",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       240.48,
+       222.39,
+       249.54,
+       235.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      237.19,
+      222.39,
+      252.83,
+      235.33
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c100",
+   "text": "(64)",
+   "core": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       141.04,
+       354.39,
+       150.1,
+       367.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "64",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       141.04,
+       354.39,
+       150.1,
+       367.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      137.75,
+      354.39,
+      153.39,
+      367.33
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c101",
+   "text": "(33",
+   "core": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       39.29,
+       442.39,
+       48.35,
+       455.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "33",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       39.29,
+       442.39,
+       48.35,
+       455.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      36.0,
+      442.39,
+      48.35,
+      455.33
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c102",
+   "text": "65",
+   "core": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       53.03,
+       442.39,
+       62.09,
+       455.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "65",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       53.03,
+       442.39,
+       62.09,
+       455.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      53.03,
+      442.39,
+      62.09,
+      455.33
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c103",
+   "text": "(32",
+   "core": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       145.86,
+       442.39,
+       154.92,
+       455.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "32",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       145.86,
+       442.39,
+       154.92,
+       455.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      142.57,
+      442.39,
+      154.92,
+      455.33
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c104",
+   "text": "66",
+   "core": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       159.59,
+       442.39,
+       168.9,
+       455.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       159.59,
+       442.39,
+       168.9,
+       455.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      159.59,
+      442.39,
+      168.9,
+      455.33
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c105",
+   "text": "(66)",
+   "core": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       228.32,
+       475.39,
+       237.63,
+       488.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "66",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       228.32,
+       475.39,
+       237.63,
+       488.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      225.03,
+      475.39,
+      240.67,
+      488.33
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c106",
+   "text": "(31)",
+   "core": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       401.08,
+       57.4,
+       410.11,
+       70.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "31",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       401.08,
+       57.4,
+       410.11,
+       70.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      397.82,
+      57.4,
+      413.37,
+      70.34
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c107",
+   "text": "(67)",
+   "core": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       427.29,
+       79.4,
+       436.78,
+       92.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "67",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       427.29,
+       79.4,
+       436.78,
+       92.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      424.03,
+      79.4,
+      439.58,
+      92.34
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c108",
+   "text": "(68)",
+   "core": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       407.12,
+       90.4,
+       416.15,
+       103.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       407.12,
+       90.4,
+       416.15,
+       103.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      403.86,
+      90.4,
+      419.41,
+      103.34
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c109",
+   "text": "(68)",
+   "core": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       505.55,
+       90.4,
+       514.58,
+       103.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "68",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       505.55,
+       90.4,
+       514.58,
+       103.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      502.29,
+      90.4,
+      517.84,
+      103.34
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c110",
+   "text": "(69)",
+   "core": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       358.37,
+       101.4,
+       367.42,
+       114.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "69",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       358.37,
+       101.4,
+       367.42,
+       114.34
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      355.12,
+      101.4,
+      370.67,
+      114.34
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c111",
+   "text": "(29)",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       444.71,
+       123.39,
+       453.76,
+       136.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       444.71,
+       123.39,
+       453.76,
+       136.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      441.48,
+      123.39,
+      457.01,
+      136.33
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c112",
+   "text": "(30)",
+   "core": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       371.62,
+       134.39,
+       380.65,
+       147.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "30",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       371.62,
+       134.39,
+       380.65,
+       147.33
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      368.36,
+      134.39,
+      383.91,
+      147.33
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "INTRODUCTION",
+   "level": 1,
+   "page": 0,
+   "y": 310.96,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      36.01,
+      310.96,
+      99.51,
+      322.11
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "RESULTS",
+   "level": 1,
+   "page": 1,
+   "y": 618.86,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      36.0,
+      618.86,
+      70.51,
+      630.01
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "DISCUSSION",
+   "level": 1,
+   "page": 1,
+   "y": 607.64,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      303.0,
+      607.64,
+      353.13,
+      618.79
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "MATERIALS AND METHODS",
+   "level": 1,
+   "page": 4,
+   "y": 575.01,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      36.0,
+      575.01,
+      144.94,
+      586.16
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Supplementary Materials",
+   "level": 1,
+   "page": 4,
+   "y": 196.52,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      303.0,
+      196.52,
+      409.95,
+      208.29
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "The PDF file includes:",
+   "level": 2,
+   "page": 4,
+   "y": 208.48,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      303.0,
+      208.48,
+      362.66,
+      216.53
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Other Supplementary Material for this manuscript includes the following:",
+   "level": 2,
+   "page": 4,
+   "y": 262.49,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      303.0,
+      262.49,
+      512.8,
+      270.54
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "REFERENCES AND NOTES",
+   "level": 1,
+   "page": 4,
+   "y": 290.51,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      303.09,
+      290.51,
+      411.97,
+      302.28
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

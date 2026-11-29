@@ -1,0 +1,5452 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11556312",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "33e017fa12354360a3e47908ebcb6d6c2d6a52b6f83658e4f61a0c6b7c11fa22",
+   "pdf": "eebfea0a92aa8223e2c730617b352ce15f6ab36b81c2b479d83ee3b5dd8268dd"
+  }
+ },
+ "metadata": {
+  "title": "Intracellular dynamics of ubiquitin-like 3 visualized using an inducible fluorescent timer expression system",
+  "authors": [
+   "Yuka Terada",
+   "Kumi Obara",
+   "Yusuke Yoshioka",
+   "Takahiro Ochiya",
+   "Haruhiko Bito",
+   "Kunihiro Tsuchida",
+   "Hiroshi Ageta",
+   "Natsumi Ageta-Ishihara"
+  ],
+  "doi": "10.1242/bio.060345",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Biology Open"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "layout"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      449.92,
+      564.24,
+      737.68
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      58.34,
+      564.3,
+      693.92
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "BIO060345C1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ageta-Ishihara",
+    "year": "2013",
+    "title": "Septins promote dendrite and axon development by negatively regulating microtubule stability via HDAC6-mediated deacetylation"
+   },
+   "text": "Ageta-Ishihara, N., Miyata, T., Ohshima, C., Watanabe, M., Sato, Y., Hamamura, Y., Higashiyama, T., Mazitschek, R., Bito, H. and Kinoshita, M. (2013). Septins promote dendrite and axon development by negatively regulating microtubule stability via HDAC6-mediated deacetylation. Nat. Commun. 4, 2532. doi:10.1038/ ncomms3532",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      449.92,
+      564.0,
+      492.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "BIO060345C2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ageta",
+    "year": "2018",
+    "title": "UBL3 modification influences protein sorting to small extracellular vesicles"
+   },
+   "text": "Ageta, H., Ageta-Ishihara, N., Hitachi, K., Karayel, O., Onouchi, T., Yamaguchi, H., Kahyo, T., Hatanaka, K., Ikegami, K., Yoshioka, Y. et al. (2018). UBL3 modification influences protein sorting to small extracellular vesicles. Nat. Commun. 9, 3936. doi:10.1038/s41467-018-06197-y",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      493.97,
+      563.96,
+      527.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "BIO060345C3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ageta",
+    "year": "2019",
+    "title": "Post-translational modification and protein sorting to small extracellular vesicles including exosomes by ubiquitin and UBLs"
+   },
+   "text": "Ageta, H. and Tsuchida, K. (2019). Post-translational modification and protein sorting to small extracellular vesicles including exosomes by ubiquitin and UBLs. Cell. Mol. Life Sci. 76, 4829-4848. doi:10.1007/s00018-019-03246-7",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      529.12,
+      563.99,
+      553.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "BIO060345C4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ahearn",
+    "year": "2011",
+    "title": "Regulating the regulator: post-translational modification of RAS"
+   },
+   "text": "Ahearn, I. M., Haigis, K., Bar-Sagi, D. and Philips, M. R. (2011). Regulating the regulator: post-translational modification of RAS. Nat. Rev. Mol. Cell Biol. 13, 39-51. doi:10.1038/nrm3255",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      555.37,
+      564.0,
+      579.67
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "BIO060345C5",
+   "block": "b1",
+   "fields": {
+    "first_author": "Alberts",
+    "year": "2022",
+    "title": "Molecular Biology of the Cell"
+   },
+   "text": "Alberts, B., Wilson, J. H., Hunt, T., Heald, R., Johnson, A. D., Morgan, D. O., Raff, M. C., Roberts, K. and Walter, P. (2022). Molecular Biology of the Cell. W.W. Norton & Company.",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      581.62,
+      564.0,
+      605.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "BIO060345C6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Aminzadeh",
+    "year": "2018",
+    "title": "Exosome-mediated benefits of cell therapy in mouse and human models of duchenne muscular dystrophy"
+   },
+   "text": "Aminzadeh, M. A., Rogers, R. G., Fournier, M., Tobin, R. E., Guan, X., Childers, M. K., Andres, A. M., Taylor, D. J., Ibrahim, A., Ding, X. et al. (2018). Exosome\u0002mediated benefits of cell therapy in mouse and human models of duchenne muscular dystrophy. Stem. Cell Rep. 10, 942-955. doi:10.1016/j.stemcr.2018.01.023",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      607.93,
+      563.99,
+      641.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "BIO060345C7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bending",
+    "year": "2018",
+    "title": "A timer for analyzing temporally dynamic changes in transcription during differentiation in vivo"
+   },
+   "text": "Bending, D., Prieto Martin, P., Paduraru, A., Ducker, C., Marzaganov, E., Laviron, M., Kitano, S., Miyachi, H., Crompton, T. and Ono, M. (2018). A timer for analyzing temporally dynamic changes in transcription during differentiation in vivo. J. Cell Biol. 217, 2931-2950. doi:10.1083/jcb.201711048",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      643.08,
+      564.13,
+      676.29
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "BIO060345C8",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chang",
+    "year": "2011",
+    "title": "Identification of human housekeeping genes and tissue-selective genes by microarray meta-analysis"
+   },
+   "text": "Chang, C. W., Cheng, W. C., Chen, C. R., Shu, W. Y., Tsai, M. L., Huang, C. L. and Hsu, I. C. (2011). Identification of human housekeeping genes and tissue\u0002selective genes by microarray meta-analysis. PLoS One 6, e22859. doi:10.1371/ journal.pone.0022859",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      678.23,
+      563.99,
+      711.44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "BIO060345C9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Choi",
+    "year": "2015",
+    "title": "Proteomics of extracellular vesicles: Exosomes and ectosomes"
+   },
+   "text": "Choi, D. S., Kim, D. K., Kim, Y. K. and Gho, Y. S. (2015). Proteomics of extracellular vesicles: Exosomes and ectosomes. Mass Spectrom. Rev. 34, 474-490. doi:10.1002/mas.21420",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      713.38,
+      564.24,
+      737.68
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "BIO060345C10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Collins",
+    "year": "2017",
+    "title": "The logic of the 26S proteasome"
+   },
+   "text": "Collins, G. A. and Goldberg, A. L. (2017). The logic of the 26S proteasome. Cell 169, 792-806. doi:10.1016/j.cell.2017.04.023",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      58.34,
+      300.28,
+      73.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "BIO060345C11",
+   "block": "b1",
+   "fields": {
+    "first_author": "Colombo",
+    "year": "2014",
+    "title": "Biogenesis, secretion, and intercellular interactions of exosomes and other extracellular vesicles"
+   },
+   "text": "Colombo, M., Raposo, G. and Théry, C. (2014). Biogenesis, secretion, and intercellular interactions of exosomes and other extracellular vesicles. Annu. Rev. Cell Dev. Biol. 30, 255-289. doi:10.1146/annurev-cellbio-101512- 122326",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      73.62,
+      299.94,
+      107.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "BIO060345C12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Deribe",
+    "year": "2010",
+    "title": "Post-translational modifications in signal integration"
+   },
+   "text": "Deribe, Y. L., Pawson, T. and Dikic, I. (2010). Post-translational modifications in signal integration. Nat. Struct. Mol. Biol. 17, 666-672. doi:10.1038/nsmb.1842",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      109.37,
+      299.96,
+      124.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "BIO060345C13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dowil",
+    "year": "2011",
+    "title": "Arabidopsis membrane-anchored ubiquitin-fold (MUB) proteins localize a specific subset of ubiquitin-conjugating (E2) enzymes to the plasma membrane"
+   },
+   "text": "Dowil, R. T., Lu, X., Saracco, S. A., Vierstra, R. D. and Downes, B. P. (2011). Arabidopsis membrane-anchored ubiquitin-fold (MUB) proteins localize a specific subset of ubiquitin-conjugating (E2) enzymes to the plasma membrane. J. Biol. Chem. 286, 14913-14921. doi:10.1074/jbc.M110.158808",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      126.38,
+      299.94,
+      158.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "BIO060345C14",
+   "block": "b1",
+   "fields": {
+    "first_author": "Downes",
+    "year": "2006",
+    "title": "MUBs, a family of ubiquitin-fold proteins that are plasma membrane-anchored by prenylation"
+   },
+   "text": "Downes, B. P., Saracco, S. A., Lee, S. S., Crowell, D. N. and Vierstra, R. D. (2006). MUBs, a family of ubiquitin-fold proteins that are plasma membrane\u0002anchored by prenylation. J. Biol. Chem. 281, 27145-27157. doi:10.1074/jbc. M602283200",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      160.34,
+      299.97,
+      192.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "BIO060345C15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Efremov",
+    "year": "2019",
+    "title": "Anisotropy vs isotropy in living cell indentation with AFM"
+   },
+   "text": "Efremov, Y. M., Velay-Lizancos, M., Weaver, C. J., Athamneh, A. I., Zavattieri, P. D., Suter, D. M. and Raman, A. (2019). Anisotropy vs isotropy in living cell indentation with AFM. Sci. Rep. 9, 5757. doi:10.1038/s41598-019-42077-1",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      194.35,
+      300.01,
+      217.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "BIO060345C16",
+   "block": "b1",
+   "fields": {
+    "first_author": "Farrelly",
+    "year": "2019",
+    "title": "Histone serotonylation is a permissive modification that enhances TFIID binding to H3K4me3"
+   },
+   "text": "Farrelly, L. A., Thompson, R. E., Zhao, S., Lepack, A. E., Lyu, Y., Bhanu, N. V., Zhang, B., Loh, Y. E., Ramakrishnan, A., Vadodaria, K. C. et al. (2019). Histone serotonylation is a permissive modification that enhances TFIID binding to H3K4me3. Nature 567, 535-539. doi:10.1038/s41586-019-1024-7",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      219.87,
+      299.99,
+      251.93
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "BIO060345C17",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fevrier",
+    "year": "2004",
+    "title": "Cells release prions in association with exosomes"
+   },
+   "text": "Fevrier, B., Vilette, D., Archer, F., Loew, D., Faigle, W., Vidal, M., Laude, H. and Raposo, G. (2004). Cells release prions in association with exosomes. Proc. Natl. Acad. Sci. USA 101, 9683-9688. doi:10.1073/pnas.0308413101",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      253.97,
+      299.98,
+      277.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "BIO060345C18",
+   "block": "b1",
+   "fields": {
+    "first_author": "Grice",
+    "year": "2016",
+    "title": "The recognition of ubiquitinated proteins by the proteasome"
+   },
+   "text": "Grice, G. L. and Nathan, J. A. (2016). The recognition of ubiquitinated proteins by the proteasome. Cell. Mol. Life Sci. 73, 3497-3506. doi:10.1007/s00018-016- 2255-5",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      279.34,
+      300.01,
+      302.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "BIO060345C19",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hernandez",
+    "year": "2013",
+    "title": "MitoTimer: a novel tool for monitoring mitochondrial turnover"
+   },
+   "text": "Hernandez, G., Thornton, C., Stotland, A., Lui, D., Sin, J., Ramil, J., Magee, N., Andres, A., Quarato, G., Carreira, R. S. et al. (2013). MitoTimer: a novel tool for monitoring mitochondrial turnover. Autophagy 9, 1852-1861. doi:10.4161/auto. 26501",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      304.85,
+      300.14,
+      336.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "BIO060345C20",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hill",
+    "year": "2019",
+    "title": "Extracellular vesicles and neurodegenerative diseases"
+   },
+   "text": "Hill, A. F. (2019). Extracellular vesicles and neurodegenerative diseases. J. Neurosci. 39, 9269-9273. doi:10.1523/JNEUROSCI.0147-18.2019",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      338.87,
+      299.97,
+      353.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "BIO060345C21",
+   "block": "b1",
+   "fields": {
+    "first_author": "Huang",
+    "year": "2012",
+    "title": "Identification of a 7-gene signature that predicts relapse and survival for early stage patients with cervical carcinoma"
+   },
+   "text": "Huang, L., Zheng, M., Zhou, Q. M., Zhang, M. Y., Yu, Y. H., Yun, J. P. and Wang, H. Y. (2012). Identification of a 7-gene signature that predicts relapse and survival for early stage patients with cervical carcinoma. Med. Oncol. 29, 2911-2918. doi:10.1007/s12032-012-0166-3",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      355.88,
+      300.0,
+      387.94
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "BIO060345C22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Inoue",
+    "year": "2015",
+    "title": "Rational design of a high-affinity, fast, red calcium indicator R-CaMP2"
+   },
+   "text": "Inoue, M., Takeuchi, A., Horigane, S., Ohkura, M., Gengyo-Ando, K., Fujii, H., Kamijo, S., Takemoto-Kimura, S., Kano, M., Nakai, J. et al. (2015). Rational design of a high-affinity, fast, red calcium indicator R-CaMP2. Nat. Methods 12, 64-70. doi:10.1038/nmeth.3185",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      389.84,
+      300.01,
+      421.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "BIO060345C23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Inoue",
+    "year": "2019",
+    "title": "Rational engineering of XCaMPs, a multicolor GECI suite for in vivo imaging of complex brain circuit dynamics"
+   },
+   "text": "Inoue, M., Takeuchi, A., Manita, S., Horigane, S. I., Sakamoto, M., Kawakami, R., Yamaguchi, K., Otomo, K., Yokoyama, H., Kim, R. et al. (2019). Rational engineering of XCaMPs, a multicolor GECI suite for in vivo imaging of complex brain circuit dynamics. Cell 177, 1346-1360.e24. doi:10.1016/j.cell.2019.04.007",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      423.84,
+      300.09,
+      455.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "BIO060345C24",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kanmert",
+    "year": "2015",
+    "title": "C-Terminally truncated forms of tau, but not full-length tau or its c-terminal fragments, are released from neurons independently of cell death"
+   },
+   "text": "Kanmert, D., Cantlon, A., Muratore, C. R., Jin, M., O’Malley, T. T., Lee, G., Young\u0002Pearse, T. L., Selkoe, D. J. and Walsh, D. M. (2015). C-Terminally truncated forms of tau, but not full-length tau or its c-terminal fragments, are released from neurons independently of cell death. J. Neurosci. 35, 10851-10865. doi:10.1523/ JNEUROSCI.0387-15.2015",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      457.86,
+      300.05,
+      498.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "BIO060345C25",
+   "block": "b1",
+   "fields": {
+    "first_author": "Komander",
+    "year": "2012",
+    "title": "The ubiquitin code"
+   },
+   "text": "Komander, D. and Rape, M. (2012). The ubiquitin code. Annu. Rev. Biochem. 81, 203-229. doi:10.1146/annurev-biochem-060310-170328",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      500.38,
+      299.98,
+      515.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "BIO060345C26",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kwon",
+    "year": "2017",
+    "title": "The ubiquitin code in the ubiquitin-proteasome system and autophagy"
+   },
+   "text": "Kwon, Y. T. and Ciechanover, A. (2017). The ubiquitin code in the ubiquitin\u0002proteasome system and autophagy. Trends Biochem. Sci. 42, 873-886. doi:10. 1016/j.tibs.2017.09.002",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      517.33,
+      300.0,
+      540.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "BIO060345C27",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lee",
+    "year": "2014",
+    "title": "Extracellular alpha--synuclein-a novel and crucial factor in Lewy body diseases"
+   },
+   "text": "Lee, H. J., Bae, E. J. and Lee, S. J. (2014). Extracellular alpha–synuclein-a novel and crucial factor in Lewy body diseases. Nat. Rev. Neurol. 10, 92-98. doi:10. 1038/nrneurol.2013.275",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      542.84,
+      300.0,
+      566.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "BIO060345C28",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lee",
+    "year": "2018",
+    "title": "BRCA1/2-negative, high-risk breast cancers (BRCAX) for Asian women: genetic susceptibility loci and their potential impacts"
+   },
+   "text": "Lee, J. Y., Kim, J., Kim, S. W., Park, S. K., Ahn, S. H., Lee, M. H., Suh, Y. J., Noh, D. Y., Son, B. H., Cho, Y. U. et al. (2018). BRCA1/2-negative, high-risk breast cancers (BRCAX) for Asian women: genetic susceptibility loci and their potential impacts. Sci. Rep. 8, 15263. doi:10.1038/s41598-018-31859-8",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      568.36,
+      299.98,
+      600.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "BIO060345C29",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lim",
+    "year": "2015",
+    "title": "Neuronal aggregates: formation, clearance, and spreading"
+   },
+   "text": "Lim, J. and Yue, Z. (2015). Neuronal aggregates: formation, clearance, and spreading. Dev. Cell 32, 491-501. doi:10.1016/j.devcel.2015.02.002",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      602.37,
+      299.99,
+      617.44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "BIO060345C30",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lu",
+    "year": "2016",
+    "title": "A MUB E2 structure reveals E1 selectivity between cognate ubiquitin E2s in eukaryotes"
+   },
+   "text": "Lu, X., Malley, K. R., Brenner, C. C., Koroleva, O., Korolev, S. and Downes, B. P. (2016). A MUB E2 structure reveals E1 selectivity between cognate ubiquitin E2s in eukaryotes. Nat. Commun. 7, 12580. doi:10.1038/ncomms12580",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      619.38,
+      299.98,
+      642.89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "BIO060345C31",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lucotti",
+    "year": "2022",
+    "title": "Extracellular vesicles and particles impact the systemic landscape of cancer"
+   },
+   "text": "Lucotti, S., Kenific, C. M., Zhang, H. and Lyden, D. (2022). Extracellular vesicles and particles impact the systemic landscape of cancer. EMBO J. 41, e109288. doi:10.15252/embj.2021109288",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      644.84,
+      300.0,
+      668.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "BIO060345C32",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mathieu",
+    "year": "2019",
+    "title": "Specificities of secretion and uptake of exosomes and other extracellular vesicles for cell-to-cell communication"
+   },
+   "text": "Mathieu, M., Martin-Jaular, L., Lavieu, G. and Théry, C. (2019). Specificities of secretion and uptake of exosomes and other extracellular vesicles for cell-to-cell communication. Nat. Cell Biol. 21, 9-17. doi:10.1038/s41556-018-0250-9",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      48.02,
+      668.62,
+      300.28,
+      693.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "BIO060345C33",
+   "block": "b1",
+   "fields": {
+    "first_author": "Maxfield",
+    "year": "2004",
+    "title": "Endocytic recycling"
+   },
+   "text": "Maxfield, F. R. and McGraw, T. E. (2004). Endocytic recycling. Nat. Rev. Mol. Cell Biol. 5, 121-132. doi:10.1038/nrm1315",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      58.35,
+      564.3,
+      73.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "BIO060345C34",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mellman",
+    "year": "1996",
+    "title": "Endocytosis and molecular sorting"
+   },
+   "text": "Mellman, I. (1996). Endocytosis and molecular sorting. Annu. Rev. Cell Dev. Biol. 12, 575-625. doi:10.1146/annurev.cellbio.12.1.575",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      75.53,
+      563.96,
+      90.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "BIO060345C35",
+   "block": "b1",
+   "fields": {
+    "first_author": "Miyatsuka",
+    "year": "2014",
+    "title": "Chronological analysis with fluorescent timer reveals unique features of newly generated beta-cells"
+   },
+   "text": "Miyatsuka, T., Matsuoka, T. A., Sasaki, S., Kubo, F., Shimomura, I., Watada, H., German, M. S. and Hara, M. (2014). Chronological analysis with fluorescent timer reveals unique features of newly generated beta-cells. Diabetes 63, 3388-3393. doi:10.2337/db13-1312",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      92.71,
+      564.13,
+      125.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "BIO060345C36",
+   "block": "b1",
+   "fields": {
+    "first_author": "Morris",
+    "year": "2017",
+    "title": "SUMO in the DNA double-stranded break response: similarities, differences, and cooperation with ubiquitin"
+   },
+   "text": "Morris, J. R. and Garvin, A. J. (2017). SUMO in the DNA double-stranded break response: similarities, differences, and cooperation with ubiquitin. J. Mol. Biol. 429, 3376-3387. doi:10.1016/j.jmb.2017.05.012",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      127.17,
+      563.98,
+      151.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "BIO060345C37",
+   "block": "b1",
+   "fields": {
+    "first_author": "Palade",
+    "year": "1975",
+    "title": "Intracellular aspects of the process of protein synthesis"
+   },
+   "text": "Palade, G. (1975). Intracellular aspects of the process of protein synthesis. Science 189, 347-358. doi:10.1126/science.1096303",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      153.02,
+      563.93,
+      168.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "BIO060345C38",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pickart",
+    "year": "2004",
+    "title": "Polyubiquitin chains: polymeric protein signals"
+   },
+   "text": "Pickart, C. M. and Fushman, D. (2004). Polyubiquitin chains: polymeric protein signals. Curr. Opin. Chem. Biol. 8, 610-616. doi:10.1016/j.cbpa.2004.09.009",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      170.2,
+      563.96,
+      185.43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "BIO060345C39",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rajendran",
+    "year": "2006",
+    "title": "Alzheimer's disease beta-amyloid peptides are released in association with exosomes"
+   },
+   "text": "Rajendran, L., Honsho, M., Zahn, T. R., Keller, P., Geiger, K. D., Verkade, P. and Simons, K. (2006). Alzheimer’s disease beta-amyloid peptides are released in association with exosomes. Proc. Natl. Acad. Sci. USA 103, 11172-11177. doi:10. 1073/pnas.0603838103",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      187.38,
+      564.01,
+      219.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "BIO060345C40",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rome",
+    "year": "2019",
+    "title": "Skeletal muscle-released extracellular vesicles: state of the art"
+   },
+   "text": "Rome, S., Forterre, A., Mizgier, M. L. and Bouzakri, K. (2019). Skeletal muscle\u0002released extracellular vesicles: state of the art. Front Physiol 10, 929. doi:10.3389/ fphys.2019.00929",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      221.85,
+      563.99,
+      245.76
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "BIO060345C41",
+   "block": "b1",
+   "fields": {
+    "first_author": "Scott",
+    "year": "2015",
+    "title": "Ubiquitin-binding domains: mechanisms of ubiquitin recognition and use as tools to investigate ubiquitin-modified proteomes"
+   },
+   "text": "Scott, D., Oldham, N. J., Strachan, J., Searle, M. S. and Layfield, R. (2015). Ubiquitin-binding domains: mechanisms of ubiquitin recognition and use as tools to investigate ubiquitin-modified proteomes. Proteomics 15, 844-861. doi:10. 1002/pmic.201400341",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      247.7,
+      564.01,
+      280.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "BIO060345C42",
+   "block": "b1",
+   "fields": {
+    "first_author": "Shi",
+    "year": "2021",
+    "title": "Identification of genes universally differentially expressed in gastric Cancer"
+   },
+   "text": "Shi, Y., Qi, L., Chen, H., Zhang, J., Guan, Q., He, J., Li, M., Guo, Z., Yan, H. and Li, P. (2021). Identification of genes universally differentially expressed in gastric Cancer. Biomed. Res. Int. 2021, 7326853.",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      282.17,
+      563.99,
+      306.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "BIO060345C43",
+   "block": "b1",
+   "fields": {
+    "first_author": "Subach",
+    "year": "2009",
+    "title": "Monomeric fluorescent timers that change color from blue to red report on cellular trafficking"
+   },
+   "text": "Subach, F. V., Subach, O. M., Gundorov, I. S., Morozova, K. S., Piatkevich, K. D., Cuervo, A. M. and Verkhusha, V. V. (2009). Monomeric fluorescent timers that change color from blue to red report on cellular trafficking. Nat. Chem. Biol. 5, 118-126. doi:10.1038/nchembio.138",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      308.02,
+      564.09,
+      340.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "BIO060345C44",
+   "block": "b1",
+   "fields": {
+    "first_author": "Terskikh",
+    "year": "2000",
+    "title": "Fluorescent timer\": protein that changes color with time"
+   },
+   "text": "Terskikh, A., Fradkov, A., Ermakova, G., Zaraisky, A., Tan, P., Kajava, A. V., Zhao, X., Lukyanov, S., Matz, M., Kim, S. et al. (2000). Fluorescent timer\": protein that changes color with time. Science 290, 1585-1588. doi:10.1126/ science.290.5496.1585",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      342.5,
+      564.02,
+      375.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "BIO060345C45",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tsuboi",
+    "year": "2010",
+    "title": "Age-dependent preferential dense-core vesicle exocytosis in neuroendocrine cells revealed by newly developed monomeric fluorescent timer protein"
+   },
+   "text": "Tsuboi, T., Kitaguchi, T., Karasawa, S., Fukuda, M. and Miyawaki, A. (2010). Age-dependent preferential dense-core vesicle exocytosis in neuroendocrine cells revealed by newly developed monomeric fluorescent timer protein. Mol. Biol. Cell 21, 87-94. doi:10.1091/mbc.e09-08-0722",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      377.02,
+      563.97,
+      409.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "BIO060345C46",
+   "block": "b1",
+   "fields": {
+    "first_author": "Uzunova",
+    "year": "2007",
+    "title": "Ubiquitin-dependent proteolytic control of SUMO conjugates"
+   },
+   "text": "Uzunova, K., Gottsche, K., Miteva, M., Weisshaar, S. R., Glanemann, C., Schnellhardt, M., Niessen, M., Scheel, H., Hofmann, K., Johnson, E. S. et al. (2007). Ubiquitin-dependent proteolytic control of SUMO conjugates. J. Biol. Chem. 282, 34167-34175. doi:10.1074/jbc.M706505200",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      411.49,
+      563.97,
+      444.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "BIO060345C47",
+   "block": "b1",
+   "fields": {
+    "first_author": "van Niel",
+    "year": "2018",
+    "title": "Shedding light on the cell biology of extracellular vesicles"
+   },
+   "text": "van Niel, G., D’Angelo, G. and Raposo, G. (2018). Shedding light on the cell biology of extracellular vesicles. Nat. Rev. Mol. Cell Biol. 19, 213-228. doi:10. 1038/nrm.2017.125",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      446.02,
+      564.01,
+      469.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "BIO060345C48",
+   "block": "b1",
+   "fields": {
+    "first_author": "Vella",
+    "year": "2007",
+    "title": "Packaging of prions into exosomes is associated with a novel pathway of PrP processing"
+   },
+   "text": "Vella, L. J., Sharples, R. A., Lawson, V. A., Masters, C. L., Cappai, R. and Hill, A. F. (2007). Packaging of prions into exosomes is associated with a novel pathway of PrP processing. J. Pathol. 211, 582-590. doi:10.1002/path.2145",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      471.86,
+      563.98,
+      495.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "BIO060345C49",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wang",
+    "year": "2017",
+    "title": "Ubiquitin-like modifications in the DNA damage response"
+   },
+   "text": "Wang, Z., Zhu, W. G. and Xu, X. (2017). Ubiquitin-like modifications in the DNA damage response. Mutat. Res. 803-805, 56-75. doi:10.1016/j.mrfmmm.2017.07. 001",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      497.66,
+      564.01,
+      521.56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "BIO060345C50",
+   "block": "b1",
+   "fields": {
+    "first_author": "Xunian",
+    "year": "2020",
+    "title": "Biology and therapeutic potential of mesenchymal stem cell-derived exosomes"
+   },
+   "text": "Xunian, Z. and Kalluri, R. (2020). Biology and therapeutic potential of mesenchymal stem cell-derived exosomes. Cancer Sci. 111, 3100-3110. doi:10.1111/cas.14563",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      523.51,
+      564.24,
+      547.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "BIO060345C51",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yang",
+    "year": "2009",
+    "title": "The E3 ligase TRAF6 regulates Akt ubiquitination and activation"
+   },
+   "text": "Yang, W. L., Wang, J., Chan, C. H., Lee, S. W., Campos, A. D., Lamothe, B., Hur, L., Grabiner, B. C., Lin, X., Darnay, B. G. et al. (2009). The E3 ligase TRAF6 regulates Akt ubiquitination and activation. Science 325, 1134-1138. doi:10.1126/ science.1175065",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      549.36,
+      564.01,
+      581.88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "BIO060345C52",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yau",
+    "year": "2016",
+    "title": "The increasing complexity of the ubiquitin code"
+   },
+   "text": "Yau, R. and Rape, M. (2016). The increasing complexity of the ubiquitin code. Nat. Cell Biol. 18, 579-586. doi:10.1038/ncb3358",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      583.83,
+      563.96,
+      599.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "BIO060345C53",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2019",
+    "title": "Metabolic regulation of gene expression by histone lactylation"
+   },
+   "text": "Zhang, D., Tang, Z., Huang, H., Zhou, G., Cui, C., Weng, Y., Liu, W., Kim, S., Lee, S., Perez-Neut, M. et al. (2019). Metabolic regulation of gene expression by histone lactylation. Nature 574, 575-580. doi:10.1038/s41586-019-1678-1",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      601.01,
+      563.99,
+      624.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "BIO060345C54",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2023",
+    "title": "Quantitative assessment of near-infrared fluorescent proteins"
+   },
+   "text": "Zhang, H., Papadaki, S., Sun, X., Wang, X., Drobizhev, M., Yao, L., Rehbock, M., Koster, R. W., Wu, L., Namikawa, K. et al. (2023). Quantitative assessment of near-infrared fluorescent proteins. Nat. Methods 20, 1605-1616. doi:10.1038/ s41592-023-01975-z",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      626.86,
+      564.29,
+      659.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "BIO060345C55",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhao",
+    "year": "2020",
+    "title": "Identification of a potential tumor suppressor gene, UBL3, in non-small cell lung cancer"
+   },
+   "text": "Zhao, X., Yongchun, Z., Qian, H., Sanhui, G., Jie, L., Hong, Y., Yanfei, Z., Guizhen, W., Yunchao, H. and Guangbiao, Z. (2020). Identification of a potential tumor suppressor gene, UBL3, in non-small cell lung cancer. Cancer Biol Med 17, 76-87. doi:10.20892/j.issn.2095-3941.2019.0279",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      311.98,
+      661.33,
+      564.0,
+      693.92
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(Colombo et al., 2014)",
+   "core": {
+    "text": "Colombo et al., 2014",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       51.08,
+       553.59,
+       136.07,
+       562.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       117.07,
+       553.59,
+       136.07,
+       562.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      48.02,
+      553.59,
+      139.13,
+      562.22
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "(Mathieu et al., 2019",
+   "core": {
+    "text": "Mathieu et al., 2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       409.32,
+       201.58,
+       492.65,
+       210.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       474.01,
+       201.58,
+       492.65,
+       210.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      406.38,
+      201.58,
+      492.65,
+      210.22
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "van Niel et al., 2018",
+   "core": {
+    "text": "van Niel et al., 2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       500.6,
+       201.58,
+       564.08,
+       210.15
+      ]
+     },
+     {
+      "page": 0,
+      "box": [
+       311.98,
+       212.58,
+       330.78,
+       221.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       311.98,
+       212.58,
+       330.78,
+       221.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      500.6,
+      201.58,
+      564.08,
+      210.15
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      311.98,
+      212.58,
+      330.78,
+      221.15
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(Hill, 2019",
+   "core": {
+    "text": "Hill, 2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       547.49,
+       223.58,
+       563.98,
+       232.15
+      ]
+     },
+     {
+      "page": 0,
+      "box": [
+       311.98,
+       234.58,
+       330.78,
+       243.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       311.98,
+       234.58,
+       330.78,
+       243.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      544.54,
+      223.58,
+      563.98,
+      232.21
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      311.98,
+      234.58,
+      330.78,
+      243.15
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "Lucotti et al., 2022",
+   "core": {
+    "text": "Lucotti et al., 2022",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       336.13,
+       234.58,
+       408.11,
+       243.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       389.31,
+       234.58,
+       408.11,
+       243.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      336.13,
+      234.58,
+      408.11,
+      243.15
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(Fevrier et al., 2004",
+   "core": {
+    "text": "Fevrier et al., 2004",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       341.06,
+       256.63,
+       412.93,
+       265.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       394.13,
+       256.63,
+       412.93,
+       265.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      338.12,
+      256.63,
+      412.93,
+      265.27
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "Kanmert et al., 2015",
+   "core": {
+    "text": "Kanmert et al., 2015",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       418.39,
+       256.63,
+       496.44,
+       265.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       477.7,
+       256.63,
+       496.44,
+       265.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      418.39,
+      256.63,
+      496.44,
+      265.2
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "Lee et al., 2014",
+   "core": {
+    "text": "Lee et al., 2014",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       501.9,
+       256.63,
+       561.64,
+       265.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       542.84,
+       256.63,
+       561.64,
+       265.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      501.9,
+      256.63,
+      561.64,
+      265.2
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "Rajendran et al., 2006",
+   "core": {
+    "text": "Rajendran et al., 2006",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       311.98,
+       267.63,
+       395.52,
+       276.26
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       376.72,
+       267.63,
+       395.52,
+       276.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      311.98,
+      267.63,
+      395.52,
+      276.26
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "Vella et al., 2007",
+   "core": {
+    "text": "Vella et al., 2007",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       400.99,
+       267.63,
+       466.56,
+       276.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       447.76,
+       267.63,
+       466.56,
+       276.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      400.99,
+      267.63,
+      466.56,
+      276.2
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "(Choi et al., 2015)",
+   "core": {
+    "text": "Choi et al., 2015",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       390.22,
+       278.63,
+       451.42,
+       287.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       432.63,
+       278.63,
+       451.42,
+       287.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      387.27,
+      278.63,
+      454.22,
+      287.26
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "(Rome et al., 2019)",
+   "core": {
+    "text": "Rome et al., 2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       471.18,
+       289.63,
+       536.92,
+       298.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       518.12,
+       289.63,
+       536.92,
+       298.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      468.23,
+      289.63,
+      539.77,
+      298.26
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(Xunian and Kalluri, 2020)",
+   "core": {
+    "text": "Xunian and Kalluri, 2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       388.01,
+       322.62,
+       482.11,
+       331.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       463.47,
+       322.62,
+       482.11,
+       331.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      385.06,
+      322.62,
+      485.17,
+      331.26
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "(Aminzadeh et al., 2018)",
+   "core": {
+    "text": "Aminzadeh et al., 2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       353.88,
+       344.62,
+       440.65,
+       353.18
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       421.84,
+       344.62,
+       440.65,
+       353.18
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      350.88,
+      344.62,
+      443.51,
+      353.25
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "(Ageta-Ishihara et al., 2013",
+   "core": {
+    "text": "Ageta-Ishihara et al., 2013",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       315.1,
+       377.61,
+       420.33,
+       386.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       401.33,
+       377.61,
+       420.33,
+       386.18
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      311.98,
+      377.61,
+      420.33,
+      386.25
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "Ageta and Tsuchida, 2019",
+   "core": {
+    "text": "Ageta and Tsuchida, 2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       427.13,
+       377.61,
+       531.68,
+       386.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       512.68,
+       377.61,
+       531.68,
+       386.18
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      427.13,
+      377.61,
+      531.68,
+      386.25
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "Deribe et al., 2010",
+   "core": {
+    "text": "Deribe et al., 2010",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       538.42,
+       377.61,
+       564.0,
+       386.18
+      ]
+     },
+     {
+      "page": 0,
+      "box": [
+       311.98,
+       388.61,
+       356.04,
+       397.18
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       337.04,
+       388.61,
+       356.04,
+       397.18
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      538.42,
+      377.61,
+      564.0,
+      386.18
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      311.98,
+      388.61,
+      356.04,
+      397.18
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "(Ahearn et al., 2011)",
+   "core": {
+    "text": "Ahearn et al., 2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       476.5,
+       421.6,
+       548.48,
+       430.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       529.11,
+       421.6,
+       548.48,
+       430.17
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      473.33,
+      421.6,
+      551.67,
+      430.24
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "(Farrelly et al., 2019",
+   "core": {
+    "text": "Farrelly et al., 2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       533.99,
+       443.6,
+       564.0,
+       452.23
+      ]
+     },
+     {
+      "page": 0,
+      "box": [
+       311.98,
+       454.6,
+       355.61,
+       463.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       336.22,
+       454.6,
+       355.61,
+       463.17
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      530.81,
+      443.6,
+      564.0,
+      452.23
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      311.98,
+      454.6,
+      355.61,
+      463.17
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "Zhang et al., 2019",
+   "core": {
+    "text": "Zhang et al., 2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       361.06,
+       454.6,
+       432.13,
+       463.23
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       412.75,
+       454.6,
+       432.13,
+       463.17
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      361.06,
+      454.6,
+      432.13,
+      463.23
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "(Downes et al., 2006)",
+   "core": {
+    "text": "Downes et al., 2006",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       362.5,
+       487.59,
+       437.28,
+       496.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       418.28,
+       487.59,
+       437.28,
+       496.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      359.38,
+      487.59,
+      440.34,
+      496.23
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "(Downes et al., 2006)",
+   "core": {
+    "text": "Downes et al., 2006",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       348.72,
+       542.58,
+       429.61,
+       551.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       410.97,
+       542.58,
+       429.61,
+       551.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      345.77,
+      542.58,
+      432.67,
+      551.22
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "(Chang et al., 2011)",
+   "core": {
+    "text": "Chang et al., 2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       478.89,
+       553.58,
+       545.7,
+       562.22
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       526.9,
+       553.58,
+       545.7,
+       562.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      475.94,
+      553.58,
+      548.56,
+      562.22
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "(Huang et al., 2012",
+   "core": {
+    "text": "Huang et al., 2012",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       419.75,
+       564.58,
+       486.91,
+       573.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       468.11,
+       564.58,
+       486.91,
+       573.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      416.75,
+      564.58,
+      486.91,
+      573.21
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "Lee et al., 2018",
+   "core": {
+    "text": "Lee et al., 2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       491.19,
+       564.58,
+       547.35,
+       573.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       528.55,
+       564.58,
+       547.35,
+       573.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      491.19,
+      564.58,
+      547.35,
+      573.15
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "Shi et al., 2021",
+   "core": {
+    "text": "Shi et al., 2021",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       551.62,
+       564.58,
+       564.0,
+       573.15
+      ]
+     },
+     {
+      "page": 0,
+      "box": [
+       311.98,
+       575.58,
+       351.71,
+       584.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       333.07,
+       575.58,
+       351.71,
+       584.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      551.62,
+      564.58,
+      564.0,
+      573.15
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      311.98,
+      575.58,
+      351.71,
+      584.15
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "Zhao et al., 2020",
+   "core": {
+    "text": "Zhao et al., 2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       355.86,
+       575.58,
+       416.39,
+       584.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       397.65,
+       575.58,
+       416.39,
+       584.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      355.86,
+      575.58,
+      416.39,
+      584.15
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "(Ageta et al., 2018",
+   "core": {
+    "text": "Ageta et al., 2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       541.93,
+       597.57,
+       564.1,
+       606.21
+      ]
+     },
+     {
+      "page": 0,
+      "box": [
+       311.98,
+       608.63,
+       353.98,
+       617.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       335.34,
+       608.63,
+       353.98,
+       617.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      538.98,
+      597.57,
+      564.1,
+      606.21
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      311.98,
+      608.63,
+      353.98,
+      617.2
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "Ageta and Tsuchida, 2019",
+   "core": {
+    "text": "Ageta and Tsuchida, 2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       359.21,
+       608.63,
+       457.89,
+       617.26
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       439.09,
+       608.63,
+       457.89,
+       617.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      359.21,
+      608.63,
+      457.89,
+      617.26
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "(Ageta et al., 2018)",
+   "core": {
+    "text": "Ageta et al., 2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       315.16,
+       674.62,
+       397.46,
+       683.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       378.1,
+       674.62,
+       397.46,
+       683.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      311.98,
+      674.62,
+      400.64,
+      683.25
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "(Terskikh et al., 2000)",
+   "core": {
+    "text": "Terskikh et al., 2000",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       108.68,
+       124.59,
+       185.4,
+       133.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2000",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       166.4,
+       124.59,
+       185.4,
+       133.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      105.62,
+      124.59,
+      188.46,
+      133.23
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "(Subach et al., 2009",
+   "core": {
+    "text": "Subach et al., 2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       150.18,
+       168.59,
+       220.77,
+       177.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       201.77,
+       168.59,
+       220.77,
+       177.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      147.12,
+      168.59,
+      220.77,
+      177.22
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "Tsuboi et al., 2010",
+   "core": {
+    "text": "Tsuboi et al., 2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       225.3,
+       168.59,
+       294.53,
+       177.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       275.53,
+       168.59,
+       294.53,
+       177.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      225.3,
+      168.59,
+      294.53,
+      177.15
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "(Bending et al., 2018)",
+   "core": {
+    "text": "Bending et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       204.21,
+       201.58,
+       294.89,
+       210.22
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       276.1,
+       201.58,
+       294.89,
+       210.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      201.26,
+      201.58,
+      297.69,
+      210.22
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "(Hernandez et al., 2013)",
+   "core": {
+    "text": "Hernandez et al., 2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       140.01,
+       212.58,
+       226.91,
+       221.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       208.11,
+       212.58,
+       226.91,
+       221.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      137.07,
+      212.58,
+      229.77,
+      221.21
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "(Miyatsuka et al., 2014)",
+   "core": {
+    "text": "Miyatsuka et al., 2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       113.27,
+       223.63,
+       202.99,
+       232.27
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       184.2,
+       223.63,
+       202.99,
+       232.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      110.32,
+      223.63,
+      205.85,
+      232.27
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "(Subach et al., 2009)",
+   "core": {
+    "text": "Subach et al., 2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       50.97,
+       234.63,
+       122.26,
+       243.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       103.46,
+       234.63,
+       122.26,
+       243.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      48.02,
+      234.63,
+      125.12,
+      243.27
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "(Subach et al., 2009)",
+   "core": {
+    "text": "Subach et al., 2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       221.67,
+       465.6,
+       294.53,
+       474.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       275.53,
+       465.6,
+       294.53,
+       474.17
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      218.61,
+      465.6,
+      297.59,
+      474.24
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "(Downes et al., 2006)",
+   "core": {
+    "text": "Downes et al., 2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       143.32,
+       509.59,
+       225.02,
+       518.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       206.02,
+       509.59,
+       225.02,
+       518.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      140.26,
+      509.59,
+      228.08,
+      518.23
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "(Ageta et al., 2018)",
+   "core": {
+    "text": "Ageta et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       51.08,
+       531.59,
+       135.05,
+       540.23
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       116.05,
+       531.59,
+       135.05,
+       540.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      48.02,
+      531.59,
+      138.11,
+      540.23
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "(Inoue et al., 2015",
+   "core": {
+    "text": "Inoue et al., 2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       181.42,
+       542.59,
+       248.89,
+       551.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       229.89,
+       542.59,
+       248.89,
+       551.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      178.36,
+      542.59,
+      248.89,
+      551.22
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "Inoue et al., 2019",
+   "core": {
+    "text": "Inoue et al., 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       254.44,
+       542.59,
+       299.98,
+       551.16
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       48.02,
+       553.59,
+       67.02,
+       562.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       48.02,
+       553.59,
+       67.02,
+       562.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      254.44,
+      542.59,
+      299.98,
+      551.16
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      48.02,
+      553.59,
+      67.02,
+      562.16
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "(Ageta et al., 2018)",
+   "core": {
+    "text": "Ageta et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       74.55,
+       586.58,
+       139.87,
+       595.22
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       120.87,
+       586.58,
+       139.87,
+       595.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      71.49,
+      586.58,
+      142.93,
+      595.22
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "(Efremov et al., 2019)",
+   "core": {
+    "text": "Efremov et al., 2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       420.78,
+       311.62,
+       500.16,
+       320.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       481.16,
+       311.62,
+       500.16,
+       320.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      417.66,
+      311.62,
+      503.22,
+      320.25
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "(Ageta et al., 2018)",
+   "core": {
+    "text": "Ageta et al., 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       475.59,
+       619.64,
+       543.24,
+       628.27
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       524.24,
+       619.64,
+       543.24,
+       628.2
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      472.54,
+      619.64,
+      546.3,
+      628.27
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "(Ageta et al., 2018)",
+   "core": {
+    "text": "Ageta et al., 2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       485.01,
+       674.57,
+       558.5,
+       683.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       539.5,
+       674.57,
+       558.5,
+       683.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      481.89,
+      674.57,
+      561.55,
+      683.21
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "(Zhang et al., 2023)",
+   "core": {
+    "text": "Zhang et al., 2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       315.1,
+       696.57,
+       386.99,
+       705.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       367.99,
+       696.57,
+       386.99,
+       705.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      311.98,
+      696.57,
+      390.05,
+      705.2
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "(Komander and Rape, 2012",
+   "core": {
+    "text": "Komander and Rape, 2012",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       166.79,
+       685.57,
+       270.89,
+       694.18
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       251.89,
+       685.57,
+       270.89,
+       694.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      163.68,
+      685.57,
+      270.89,
+      694.21
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "Kwon and Ciechanover, 2017",
+   "core": {
+    "text": "Kwon and Ciechanover, 2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       276.84,
+       685.57,
+       299.98,
+       694.14
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       48.02,
+       696.57,
+       135.9,
+       705.14
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       116.9,
+       696.57,
+       135.9,
+       705.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      276.84,
+      685.57,
+      299.98,
+      694.14
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      48.02,
+      696.57,
+      135.9,
+      705.14
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "(Grice and Nathan, 2016",
+   "core": {
+    "text": "Grice and Nathan, 2016",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       228.93,
+       718.56,
+       299.96,
+       727.13
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       48.02,
+       729.56,
+       67.02,
+       738.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       48.02,
+       729.56,
+       67.02,
+       738.13
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      225.87,
+      718.56,
+      299.96,
+      727.2
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      48.02,
+      729.56,
+      67.02,
+      738.13
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "Scott et al., 2015",
+   "core": {
+    "text": "Scott et al., 2015",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       71.89,
+       729.56,
+       135.34,
+       738.13
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       116.34,
+       729.56,
+       135.34,
+       738.13
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      71.89,
+      729.56,
+      135.34,
+      738.13
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "(Collins and Goldberg, 2017",
+   "core": {
+    "text": "Collins and Goldberg, 2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       518.12,
+       487.6,
+       564.02,
+       496.17
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       311.98,
+       498.6,
+       371.8,
+       507.23
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       352.8,
+       498.6,
+       371.8,
+       507.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      515.06,
+      487.6,
+      564.02,
+      496.23
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      311.98,
+      498.6,
+      371.8,
+      507.23
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "Lim and Yue, 2015",
+   "core": {
+    "text": "Lim and Yue, 2015",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       377.12,
+       498.6,
+       451.8,
+       507.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       432.8,
+       498.6,
+       451.8,
+       507.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      377.12,
+      498.6,
+      451.8,
+      507.16
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "Pickart and Fushman, 2004",
+   "core": {
+    "text": "Pickart and Fushman, 2004",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       457.12,
+       498.6,
+       561.39,
+       507.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       542.39,
+       498.6,
+       561.39,
+       507.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      457.12,
+      498.6,
+      561.39,
+      507.16
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "Yang et al., 2009",
+   "core": {
+    "text": "Yang et al., 2009",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       311.98,
+       509.59,
+       380.7,
+       518.23
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       361.7,
+       509.59,
+       380.7,
+       518.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      311.98,
+      509.59,
+      380.7,
+      518.23
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "(Morris and Garvin, 2017",
+   "core": {
+    "text": "Morris and Garvin, 2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       464.83,
+       597.58,
+       561.39,
+       606.15
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       542.39,
+       597.58,
+       561.39,
+       606.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      461.77,
+      597.58,
+      561.39,
+      606.21
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "Wang et al., 2017",
+   "core": {
+    "text": "Wang et al., 2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       311.98,
+       608.58,
+       379.17,
+       617.21
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       360.17,
+       608.58,
+       379.17,
+       617.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      311.98,
+      608.58,
+      379.17,
+      617.21
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "Yau and Rape, 2016",
+   "core": {
+    "text": "Yau and Rape, 2016",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       384.32,
+       608.58,
+       462.11,
+       617.18
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       443.11,
+       608.58,
+       462.11,
+       617.15
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      384.32,
+      608.58,
+      462.11,
+      617.18
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "(Uzunova et al., 2007)",
+   "core": {
+    "text": "Uzunova et al., 2007",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       473.61,
+       619.58,
+       558.49,
+       628.14
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       539.49,
+       619.58,
+       558.49,
+       628.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      470.56,
+      619.58,
+      561.55,
+      628.21
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "(Downes et al., 2006)",
+   "core": {
+    "text": "Downes et al., 2006",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       451.27,
+       641.57,
+       532.35,
+       650.14
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       513.35,
+       641.57,
+       532.35,
+       650.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      448.21,
+      641.57,
+      535.41,
+      650.21
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "(Dowil et al., 2011",
+   "core": {
+    "text": "Dowil et al., 2011",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       419.75,
+       652.57,
+       492.27,
+       661.14
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       473.27,
+       652.57,
+       492.27,
+       661.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      416.69,
+      652.57,
+      492.27,
+      661.21
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "Lu et al., 2016",
+   "core": {
+    "text": "Lu et al., 2016",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       498.84,
+       652.57,
+       558.49,
+       661.14
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       539.49,
+       652.57,
+       558.49,
+       661.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      498.84,
+      652.57,
+      558.49,
+      661.14
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "(Ageta et al., 2018)",
+   "core": {
+    "text": "Ageta et al., 2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       315.1,
+       674.57,
+       391.59,
+       683.2
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       372.59,
+       674.57,
+       391.59,
+       683.14
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      311.98,
+      674.57,
+      394.65,
+      683.2
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "(Alberts et al., 2022",
+   "core": {
+    "text": "Alberts et al., 2022",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       456.72,
+       113.59,
+       531.36,
+       122.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       512.56,
+       113.59,
+       531.36,
+       122.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      453.77,
+      113.59,
+      531.36,
+      122.23
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "Palade, 1975",
+   "core": {
+    "text": "Palade, 1975",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       537.45,
+       113.59,
+       563.98,
+       122.16
+      ]
+     },
+     {
+      "page": 6,
+      "box": [
+       311.98,
+       124.59,
+       330.78,
+       133.16
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1975",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       311.98,
+       124.59,
+       330.78,
+       133.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      537.45,
+      113.59,
+      563.98,
+      122.16
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      311.98,
+      124.59,
+      330.78,
+      133.16
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "(Ageta et al., 2018)",
+   "core": {
+    "text": "Ageta et al., 2018",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       444.87,
+       135.59,
+       508.28,
+       144.23
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       489.49,
+       135.59,
+       508.28,
+       144.16
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      441.92,
+      135.59,
+      511.14,
+      144.23
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "(Ageta et al., 2018)",
+   "core": {
+    "text": "Ageta et al., 2018",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       450.26,
+       311.62,
+       517.92,
+       320.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       499.13,
+       311.62,
+       517.92,
+       320.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      447.25,
+      311.62,
+      520.78,
+      320.25
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "(Maxfield and McGraw, 2004",
+   "core": {
+    "text": "Maxfield and McGraw, 2004",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       474.35,
+       388.61,
+       563.97,
+       397.17
+      ]
+     },
+     {
+      "page": 6,
+      "box": [
+       311.98,
+       399.6,
+       330.78,
+       408.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       311.98,
+       399.6,
+       330.78,
+       408.17
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      471.34,
+      388.61,
+      563.97,
+      397.24
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      311.98,
+      399.6,
+      330.78,
+      408.17
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "Mellman, 1996",
+   "core": {
+    "text": "Mellman, 1996",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       335.51,
+       399.6,
+       392.23,
+       408.17
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1996",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       373.44,
+       399.6,
+       392.23,
+       408.17
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      335.51,
+      399.6,
+      392.23,
+      408.17
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "(Inoue et al., 2019)",
+   "core": {
+    "text": "Inoue et al., 2019",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       406.16,
+       630.82,
+       470.57,
+       638.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       453.57,
+       630.82,
+       470.57,
+       638.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      403.43,
+      630.82,
+      473.31,
+      638.55
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "(Inoue et al., 2015)",
+   "core": {
+    "text": "Inoue et al., 2015",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       413.15,
+       650.83,
+       473.76,
+       658.5
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       456.76,
+       650.83,
+       473.76,
+       658.5
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      410.41,
+      650.83,
+      476.5,
+      658.56
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "(Ageta et al., 2018)",
+   "core": {
+    "text": "Ageta et al., 2018",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       216.08,
+       650.1,
+       295.16,
+       657.82
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       278.16,
+       650.1,
+       295.16,
+       657.76
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      213.34,
+      650.1,
+      297.89,
+      657.82
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "INTRODUCTION",
+   "level": 1,
+   "page": 0,
+   "y": 488.0,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      48.02,
+      488.0,
+      114.05,
+      495.98
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "RESULTS",
+   "level": 1,
+   "page": 1,
+   "y": 400.02,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      48.02,
+      400.02,
+      86.95,
+      407.99
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Design and application of a system for spatiotemporal visualization of UBL3 post-translational translocation",
+   "level": 2,
+   "page": 1,
+   "y": 411.01,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      48.02,
+      411.01,
+      270.1,
+      429.99
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "UBL3 is transported from the cytosol to MVBs/late endosomes and the plasma membrane and finally accumulates in MVBs",
+   "level": 2,
+   "page": 1,
+   "y": 59.01,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      311.98,
+      59.01,
+      518.05,
+      88.98
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Analyses of the changes of spatiotemporal localization mutants lacking UBL3 modification activity",
+   "level": 2,
+   "page": 1,
+   "y": 532.0,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      311.98,
+      532.0,
+      538.13,
+      550.97
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "UBL3 conjugation activity is required for UBL3 transport to MVBs",
+   "level": 2,
+   "page": 2,
+   "y": 355.97,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      311.98,
+      355.97,
+      553.88,
+      374.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Spatiotemporal visualization system for UBL3 captures the association of UBL3 with α-tubulin, one of the UBL3 substrates, and its transport to MVBs",
+   "level": 2,
+   "page": 2,
+   "y": 608.99,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      311.98,
+      608.99,
+      554.33,
+      638.96
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "DISCUSSION",
+   "level": 1,
+   "page": 4,
+   "y": 641.98,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      48.02,
+      641.98,
+      101.18,
+      649.96
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "MATERIALS AND METHODS",
+   "level": 1,
+   "page": 6,
+   "y": 509.49,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      311.98,
+      509.49,
+      425.8,
+      517.46
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Cell culture",
+   "level": 2,
+   "page": 6,
+   "y": 520.4,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      311.98,
+      520.4,
+      356.57,
+      527.9
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Plasmid construction",
+   "level": 2,
+   "page": 6,
+   "y": 590.96,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      311.98,
+      590.96,
+      394.57,
+      598.37
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Live imaging",
+   "level": 2,
+   "page": 6,
+   "y": 710.47,
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      311.98,
+      710.47,
+      361.14,
+      717.88
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Biochemical analysis",
+   "level": 2,
+   "page": 7,
+   "y": 470.27,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      48.02,
+      470.27,
+      130.52,
+      477.67
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Statistical analysis",
+   "level": 2,
+   "page": 7,
+   "y": 700.29,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      48.02,
+      700.29,
+      122.02,
+      707.79
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 7,
+   "y": 90.16,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      90.16,
+      374.79,
+      97.1
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 7,
+   "y": 441.05,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      311.98,
+      441.05,
+      347.8,
+      448.07
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}
