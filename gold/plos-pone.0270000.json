@@ -1,0 +1,2365 @@
+{
+ "schema": "cite-drill/gold@0.1",
+ "id": "plos-pone.0270000",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": 1.0,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "2ff96d8447a8f876a6b0caef644fdf2b6d9ca91d182c3d9031e314db61cb6e3c",
+   "pdf": "fa637235bedf92476bff24e309b2507fe9ab06de5efb5daf5b97b95629d2cd4a"
+  }
+ },
+ "metadata": {
+  "title": "Impact of atorvastatin reload on the prevention of contrast-induced nephropathy in patients on chronic statin therapy: A prospective randomized trial",
+  "authors": [
+   "Rania Hammami",
+   "Omar Masmoudi",
+   "Jihen Jdidi",
+   "Mouna Turki",
+   "Rim Charfi",
+   "Imtinene Ben Mrad",
+   "Amine Bahloul",
+   "Tarek Ellouze",
+   "Rania Gargouri",
+   "Samir Kammoun",
+   "Selma Charfeddine",
+   "Fatma Ayedi",
+   "Leila Abid"
+  ],
+  "doi": "10.1371/journal.pone.0270000",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "PLOS ONE"
+ },
+ "tags": {
+  "style": "numeric-bracket",
+  "link_annotations": true,
+  "groups": [
+   "easy"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      204.89,
+      639.1,
+      572.64,
+      710.44
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      77.39,
+      576.08,
+      683.53
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      77.39,
+      576.06,
+      619.22
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "pone.0270000.ref001",
+   "block": "b1",
+   "label": "1",
+   "fields": {
+    "first_author": "Katsiki",
+    "title": "Contrast-induced acute kidney injury in diabetes mellitus: Clinical relevance and predisposing factors. Could statins be of benefit?",
+    "year": "2018"
+   },
+   "text": "1. Katsiki N, Fonseca V, Mikhailidis DP. Contrast-induced acute kidney injury in diabetes mellitus: Clinical relevance and predisposing factors. Could statins be of benefit? J Diabetes Complications 2018; 32: 982–984. https://doi.org/10.1016/j.jdiacomp.2018.08.008 PMID: 30131213",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      204.89,
+      639.1,
+      572.64,
+      665.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "pone.0270000.ref002",
+   "block": "b1",
+   "label": "2",
+   "fields": {
+    "first_author": "Chandiramani",
+    "title": "Contrast-induced acute kidney injury",
+    "year": "2020"
+   },
+   "text": "2. Chandiramani R, Cao D, Nicolas J, et al. Contrast-induced acute kidney injury. Cardiovasc Interv Ther 2020; 35: 209–217. https://doi.org/10.1007/s12928-020-00660-8 PMID: 32253719",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      204.89,
+      671.13,
+      569.89,
+      688.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "pone.0270000.ref003",
+   "block": "b1",
+   "label": "3",
+   "fields": {
+    "first_author": "Leisman",
+    "title": "Radiocontrast Toxicity",
+    "year": "2020"
+   },
+   "text": "3. Leisman S. Radiocontrast Toxicity. Adv Chronic Kidney Dis 2020; 27: 50–55. https://doi.org/10.1053/j. ackd.2019.08.002 PMID: 32147002",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      204.89,
+      693.58,
+      572.18,
+      710.44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "pone.0270000.ref004",
+   "block": "b1",
+   "label": "4",
+   "fields": {
+    "first_author": "Novak",
+    "title": "Contrast Nephropathy Associated with Percutaneous Coronary Angiography and Intervention",
+    "year": "2019"
+   },
+   "text": "4. Novak JE, Handa R. Contrast Nephropathy Associated with Percutaneous Coronary Angiography and Intervention. Cardiol Clin 2019; 37: 287–296. https://doi.org/10.1016/j.ccl.2019.04.004 PMID: 31279422",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      77.39,
+      570.91,
+      103.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "pone.0270000.ref005",
+   "block": "b1",
+   "label": "5",
+   "fields": {
+    "first_author": "Budano",
+    "title": "Impact of contrast-induced acute kidney injury definition on clinical outcomes",
+    "year": "2011"
+   },
+   "text": "5. Budano C, Levis M, D’Amico M, et al. Impact of contrast-induced acute kidney injury definition on clinical outcomes. Am Heart J 2011; 161: 963–971. https://doi.org/10.1016/j.ahj.2011.02.004 PMID: 21570530",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      109.36,
+      576.05,
+      126.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "pone.0270000.ref006",
+   "block": "b1",
+   "label": "6",
+   "fields": {
+    "first_author": "Nash",
+    "title": "Hospital-acquired renal insufficiency",
+    "year": "2002"
+   },
+   "text": "6. Nash K, Hafeez A, Hou S. Hospital-acquired renal insufficiency. Am J Kidney Dis 2002; 39: 930–936. https://doi.org/10.1053/ajkd.2002.32766 PMID: 11979336",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      131.87,
+      567.77,
+      149.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "pone.0270000.ref007",
+   "block": "b1",
+   "label": "7",
+   "fields": {
+    "first_author": "Fähling",
+    "title": "Understanding and preventing contrast-induced acute kidney injury",
+    "year": "2017"
+   },
+   "text": "7. Fa¨hling M, Seeliger E, Patzak A, et al. Understanding and preventing contrast-induced acute kidney injury. Nature Reviews Nephrology 2017; 13: 169–180. https://doi.org/10.1038/nrneph.2016.196 PMID: 28138128",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      154.34,
+      562.51,
+      180.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "pone.0270000.ref008",
+   "block": "b1",
+   "label": "8",
+   "fields": {
+    "first_author": "Zhou",
+    "title": "Efficacy of short-term moderate or high-dose statin therapy for the prevention of contrast-induced nephropathy in high-risk patients with chronic kidney disease: Systematic review and meta-analysis",
+    "year": "2021"
+   },
+   "text": "8. Zhou YL, Chen LQ, Du XG. Efficacy of short-term moderate or high-dose statin therapy for the preven\u0002tion of contrast-induced nephropathy in high-risk patients with chronic kidney disease: Systematic review and meta-analysis. Clinics; 76. Epub ahead of print 2021. https://doi.org/10.6061/CLINICS/ 2021/E1876 PMID: 33787670",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      186.41,
+      571.29,
+      222.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "pone.0270000.ref009",
+   "block": "b1",
+   "label": "9",
+   "fields": {
+    "first_author": "Vlachopanos",
+    "title": "Pathophysiology of Contrast-Induced Acute Kidney Injury (CIAKI)",
+    "year": "2019"
+   },
+   "text": "9. Vlachopanos G, Schizas D, Hasemaki N, et al. Pathophysiology of Contrast-Induced Acute Kidney Injury (CIAKI). Curr Pharm Des 2019; 25: 4642–4647. https://doi.org/10.2174/ 1381612825666191210152944 PMID: 31820694",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      204.89,
+      227.9,
+      558.39,
+      254.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "pone.0270000.ref010",
+   "block": "b1",
+   "label": "10",
+   "fields": {
+    "first_author": "Lin",
+    "title": "Effect of statins on post-contrast acute kidney injury: a multicenter retrospective observational study"
+   },
+   "text": "10. Lin M, Xu T, Zhang W, et al. Effect of statins on post-contrast acute kidney injury: a multicenter retro\u0002spective observational study. Lipids Health Dis; 20. Epub ahead of print 1 December 2021. https://doi. org/10.1186/s12944-021-01489-7 PMID: 34225750",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      259.95,
+      570.73,
+      286.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "pone.0270000.ref011",
+   "block": "b1",
+   "label": "11",
+   "fields": {
+    "first_author": "Moitinho",
+    "title": "Contrast-Induced Nephropathy in patients submitted to percutaneous coronary intervention",
+    "year": "2020"
+   },
+   "text": "11. Moitinho MS, Santos ES, Caixeta AM, et al. Contrast-Induced Nephropathy in patients submitted to per\u0002cutaneous coronary intervention: an integrative review. 2020; 73: e20200190.",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      291.91,
+      576.03,
+      309.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "pone.0270000.ref012",
+   "block": "b1",
+   "label": "12",
+   "fields": {
+    "first_author": "Cheungpasitporn",
+    "title": "Periprocedural effects of statins on the incidence of contrast-induced acute kidney injury: A systematic review and meta-analysis of randomized controlled trials",
+    "year": "2015"
+   },
+   "text": "12. Cheungpasitporn W, Thongprayoon C, Kittanamongkolchai W, et al. Periprocedural effects of statins on the incidence of contrast-induced acute kidney injury: A systematic review and meta-analysis of ran\u0002domized controlled trials. Ren Fail 2015; 37: 664–671. https://doi.org/10.3109/0886022X.2015. 1010939 PMID: 25703707",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      314.36,
+      573.77,
+      350.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "pone.0270000.ref013",
+   "block": "b1",
+   "label": "13",
+   "fields": {
+    "first_author": "Zhou",
+    "title": "Comparative Efficacy of Statins for Prevention of Contrast-Induced Acute Kidney Injury in Patients With Chronic Kidney Disease: A Network Meta-Analysis",
+    "year": "2019"
+   },
+   "text": "13. Zhou X, Dai J, Xu X, et al. Comparative Efficacy of Statins for Prevention of Contrast-Induced Acute Kid\u0002ney Injury in Patients With Chronic Kidney Disease: A Network Meta-Analysis. Angiology 2019; 70: 305–316. https://doi.org/10.1177/0003319718801246 PMID: 30261736",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      355.86,
+      576.03,
+      382.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "pone.0270000.ref014",
+   "block": "b1",
+   "label": "14",
+   "fields": {
+    "first_author": "Giacoppo",
+    "title": "Preventive Strategies for Contrast-Induced Acute Kidney Injury in Patients Undergoing Percutaneous Coronary Procedures: Evidence From a Hierarchical Bayesian Network Meta-Analysis of 124 Trials and 28 240 Patients"
+   },
+   "text": "14. Giacoppo D, Gargiulo G, Buccheri S, et al. Preventive Strategies for Contrast-Induced Acute Kidney Injury in Patients Undergoing Percutaneous Coronary Procedures: Evidence From a Hierarchical Bayesian Network Meta-Analysis of 124 Trials and 28 240 Patients. Circ Cardiovasc Interv; 10. Epub ahead of print 1 May 2017. https://doi.org/10.1161/CIRCINTERVENTIONS.116.004383 PMID: 28487354",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      387.89,
+      567.47,
+      433.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "pone.0270000.ref015",
+   "block": "b1",
+   "label": "15",
+   "fields": {
+    "first_author": "Neumann",
+    "title": "2018 ESC/EACTS Guidelines on myocardial revascularization",
+    "year": "2019"
+   },
+   "text": "15. Neumann FJ, Sousa-Uva M, Ahlsson A, et al. 2018 ESC/EACTS Guidelines on myocardial revasculari\u0002zation. Eur Heart J 2019; 40: 87–165. https://doi.org/10.1093/eurheartj/ehy394 PMID: 30165437",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      438.86,
+      574.19,
+      456.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "pone.0270000.ref016",
+   "block": "b1",
+   "label": "16",
+   "fields": {
+    "first_author": "Banda",
+    "title": "Biomarkers for diagnosis and prediction of outcomes in contrast-induced nephropathy",
+    "year": "2020"
+   },
+   "text": "16. Banda J, Duarte R, Dix-Peek T, et al. Biomarkers for diagnosis and prediction of outcomes in contrast\u0002induced nephropathy. Int J Nephrol 2020; 2020: 1–11. https://doi.org/10.1155/2020/8568139 PMID: 32411464",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      461.44,
+      570.58,
+      487.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "pone.0270000.ref017",
+   "block": "b1",
+   "label": "17",
+   "fields": {
+    "first_author": "Gu",
+    "title": "Elevation of preoperative cystatin C as an early predictor of contrast-induced nephropathy in patients receiving percutaneous coronary intervention",
+    "year": "2021"
+   },
+   "text": "17. Gu G, Yu N, Zhou Y, et al. Elevation of preoperative cystatin C as an early predictor of contrast-induced nephropathy in patients receiving percutaneous coronary intervention. Singapore Med J 2021; 1–16.",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      493.4,
+      574.1,
+      510.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "pone.0270000.ref018",
+   "block": "b1",
+   "label": "18",
+   "fields": {
+    "first_author": "Briguori",
+    "title": "Cystatin C and contrast-induced acute kidney injury",
+    "year": "2010"
+   },
+   "text": "18. Briguori C, Visconti G, Rivera N V., et al. Cystatin C and contrast-induced acute kidney injury. Circula\u0002tion 2010; 121: 2117–2122. https://doi.org/10.1161/CIRCULATIONAHA.109.919639 PMID: 20439784",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      515.9,
+      573.8,
+      533.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "pone.0270000.ref019",
+   "block": "b1",
+   "label": "19",
+   "fields": {
+    "first_author": "D’Amore",
+    "title": "Biomarkers of Contrast-Induced Nephropathy:: Which Ones are Clinically Important?",
+    "year": "2020"
+   },
+   "text": "19. D’Amore C, Nuzzo S, Briguori C. Biomarkers of Contrast-Induced Nephropathy:: Which Ones are Clini\u0002cally Important? Interventional Cardiology Clinics 2020; 9: 335–344. https://doi.org/10.1016/j.iccl.2020. 02.004 PMID: 32471674",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      538.41,
+      574.84,
+      564.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "pone.0270000.ref020",
+   "block": "b1",
+   "label": "20",
+   "fields": {
+    "first_author": "Quintavalle",
+    "title": "Impact of a high loading dose of atorvastatin on contrast-induced acute kidney injury",
+    "year": "2012"
+   },
+   "text": "20. Quintavalle C, Fiore D, De Micco F, et al. Impact of a high loading dose of atorvastatin on contrast\u0002induced acute kidney injury. Circulation 2012; 126: 3008–3016. https://doi.org/10.1161/ CIRCULATIONAHA.112.103317 PMID: 23147173",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      570.38,
+      557.03,
+      596.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "pone.0270000.ref021",
+   "block": "b1",
+   "label": "21",
+   "fields": {
+    "first_author": "Khwaja",
+    "title": "KDIGO clinical practice guidelines for acute kidney injury",
+    "year": "2012"
+   },
+   "text": "21. Khwaja A. KDIGO clinical practice guidelines for acute kidney injury. Nephron—Clinical Practice; 120. Epub ahead of print October 2012. https://doi.org/10.1159/000339789 PMID: 22890468",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      602.36,
+      568.87,
+      619.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "pone.0270000.ref022",
+   "block": "b1",
+   "label": "22",
+   "fields": {
+    "first_author": "Mehran",
+    "title": "A simple risk score for prediction of contrast-induced nephropathy after percutaneous coronary intervention: Development and initial validation",
+    "year": "2004"
+   },
+   "text": "22. Mehran R, Aymong ED, Nikolsky E, et al. A simple risk score for prediction of contrast-induced nephrop\u0002athy after percutaneous coronary intervention: Development and initial validation. J Am Coll Cardiol 2004; 44: 1393–1399. https://doi.org/10.1016/j.jacc.2004.06.068 PMID: 15464318",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      624.94,
+      576.08,
+      651.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "pone.0270000.ref023",
+   "block": "b1",
+   "label": "23",
+   "fields": {
+    "first_author": "Fu",
+    "title": "High Loading Dose of Atorvastatin for the Prevention of Serum Creatinine and Cystatin C-Based Contrast-Induced Nephropathy Following Percutaneous Coronary Intervention",
+    "year": "2018"
+   },
+   "text": "23. Fu N, Liang M, Yang S. High Loading Dose of Atorvastatin for the Prevention of Serum Creatinine and Cystatin C-Based Contrast-Induced Nephropathy Following Percutaneous Coronary Intervention. Angiology 2018; 69: 692–699. https://doi.org/10.1177/0003319717750903 PMID: 29343076",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      200.52,
+      656.9,
+      569.21,
+      683.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "pone.0270000.ref024",
+   "block": "b1",
+   "label": "24",
+   "fields": {
+    "first_author": "Kusirisin",
+    "title": "Contrast-induced nephropathy and oxidative stress: mechanistic insights for better interventional approaches"
+   },
+   "text": "24. Kusirisin P, Chattipakorn SC, Chattipakorn N. Contrast-induced nephropathy and oxidative stress: mechanistic insights for better interventional approaches. J Transl Med; 18. Epub ahead of print 1 December 2020. https://doi.org/10.1186/s12967-020-02574-8 PMID: 33081797",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      77.39,
+      557.27,
+      104.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "pone.0270000.ref025",
+   "block": "b1",
+   "label": "25",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Advances in the pathogenesis and prevention of contrast-induced nephropathy"
+   },
+   "text": "25. Zhang F, Lu Z, Wang F. Advances in the pathogenesis and prevention of contrast-induced nephropa\u0002thy. Life Sci; 259. Epub ahead of print 15 October 2020. https://doi.org/10.1016/j.lfs.2020.118379 PMID: 32890604",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      109.43,
+      567.45,
+      135.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "pone.0270000.ref026",
+   "block": "b1",
+   "label": "26",
+   "fields": {
+    "first_author": "Toso",
+    "title": "Pharmacologic Prophylaxis of Contrast-Induced Nephropathy",
+    "year": "2020"
+   },
+   "text": "26. Toso A, Leoncini M, Maioli M, et al. Pharmacologic Prophylaxis of Contrast-Induced Nephropathy. Interv Cardiol Clin 2020; 9: 369–383. https://doi.org/10.1016/j.iccl.2020.02.006 PMID: 32471677",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      141.39,
+      556.42,
+      158.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "pone.0270000.ref027",
+   "block": "b1",
+   "label": "27",
+   "fields": {
+    "first_author": "Pistolesi",
+    "title": "Contrast medium induced acute kidney injury: a narrative review",
+    "year": "2018"
+   },
+   "text": "27. Pistolesi V, Regolisti G, Morabito S, et al. Contrast medium induced acute kidney injury: a narrative review. J Nephrol 2018; 31: 797–812. https://doi.org/10.1007/s40620-018-0498-y PMID: 29802583",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      163.9,
+      562.45,
+      181.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "pone.0270000.ref028",
+   "block": "b1",
+   "label": "28",
+   "fields": {
+    "first_author": "Cho",
+    "title": "Clinical Benefit of Statins in Korean Patients with Acute Myocardial Infarction",
+    "year": "2020"
+   },
+   "text": "28. Cho KH, Jeong MH. Clinical Benefit of Statins in Korean Patients with Acute Myocardial Infarction: Experience of the Korea Acute Myocardial Infarction Registry. 2020; 9: 362–379.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      186.41,
+      556.42,
+      203.51
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "pone.0270000.ref029",
+   "block": "b1",
+   "label": "29",
+   "fields": {
+    "first_author": "Qiao",
+    "title": "Clinical efficacy and safety of statin treatment after carotid artery stenting",
+    "year": "2019"
+   },
+   "text": "29. Qiao L, Wang S, Jia Q, et al. Clinical efficacy and safety of statin treatment after carotid artery stenting. Artif Cells, Nanomedicine Biotechnol 2019; 47: 3110–3115. https://doi.org/10.1080/21691401.2019. 1645149 PMID: 31352800",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      208.86,
+      571.53,
+      235.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "pone.0270000.ref030",
+   "block": "b1",
+   "label": "30",
+   "fields": {
+    "first_author": "Bangalore",
+    "title": "Statins for Prevention of Contrast-Associated Acute Kidney Injury: Is the Debate a Moot Point?",
+    "year": "2019"
+   },
+   "text": "30. Bangalore S. Statins for Prevention of Contrast-Associated Acute Kidney Injury: Is the Debate a Moot Point? Cardiovasc Revascularization Med 2019; 20: 632–633. https://doi.org/10.1016/j.carrev.2019. 07.004 PMID: 31420072",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      240.89,
+      567.6,
+      267.21
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "pone.0270000.ref031",
+   "block": "b1",
+   "label": "31",
+   "fields": {
+    "first_author": "Shen",
+    "title": "Effects of statin therapy on chronic kidney disease patients with coronary artery disease"
+   },
+   "text": "31. Shen H, Chen X, Lu J, et al. Effects of statin therapy on chronic kidney disease patients with coronary artery disease. Lipids Health Dis; 17. Epub ahead of print 17 April 2018. https://doi.org/10.1186/ S12944-018-0742-4 PMID: 29665812",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      272.86,
+      567.08,
+      299.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "pone.0270000.ref032",
+   "block": "b1",
+   "label": "32",
+   "fields": {
+    "first_author": "Anjum",
+    "title": "Statins role in preventing contrast-induced acute kidney injury: A scoping review",
+    "year": "2019"
+   },
+   "text": "32. Anjum I, Akmal M, Hasnain N, et al. Statins role in preventing contrast-induced acute kidney injury: A scoping review. Hong Kong Med J 2019; 25: 216–221. https://doi.org/10.12809/hkmj187459 PMID: 31178439",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      304.89,
+      564.66,
+      331.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "pone.0270000.ref033",
+   "block": "b1",
+   "label": "33",
+   "fields": {
+    "first_author": "Cho",
+    "title": "Beneficial effect of statin on preventing contrast-induced acute kidney injury in patients with renal insufficiency: A meta-analysis",
+    "year": "2020"
+   },
+   "text": "33. Cho Aj, Lee YK, Sohn SY. Beneficial effect of statin on preventing contrast-induced acute kidney injury in patients with renal insufficiency: A meta-analysis. Medicine (Baltimore) 2020; 99: e19473. https://doi. org/10.1097/MD.0000000000019473 PMID: 32150109",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      336.87,
+      575.44,
+      363.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "pone.0270000.ref034",
+   "block": "b1",
+   "label": "34",
+   "fields": {
+    "first_author": "Sreenivasan",
+    "title": "Statins and Incidence of Contrast-Induced Acute Kidney Injury Following Coronary Angiography—Five Year Experience at a Tertiary Care Center",
+    "year": "2019"
+   },
+   "text": "34. Sreenivasan J, Khan MS, Li H, et al. Statins and Incidence of Contrast-Induced Acute Kidney Injury Fol\u0002lowing Coronary Angiography—Five Year Experience at a Tertiary Care Center. Cardiovasc Revascu\u0002larization Med 2019; 20: 654–658. https://doi.org/10.1016/j.carrev.2018.09.012 PMID: 30318173",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      368.9,
+      575.38,
+      395.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "pone.0270000.ref035",
+   "block": "b1",
+   "label": "35",
+   "fields": {
+    "first_author": "Park",
+    "title": "Is there association between statin usage and contrast-associated acute kidney injury after intravenous administration of iodine-based contrast media in enhanced computed tomography?",
+    "year": "2020"
+   },
+   "text": "35. Park JH, Shin HJ, Choi JY, et al. Is there association between statin usage and contrast-associated acute kidney injury after intravenous administration of iodine-based contrast media in enhanced com\u0002puted tomography? Eur Radiol 2020; 30: 5261–5271. https://doi.org/10.1007/s00330-020-06897-4 PMID: 32399711",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      400.87,
+      567.49,
+      436.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "pone.0270000.ref036",
+   "block": "b1",
+   "label": "36",
+   "fields": {
+    "first_author": "Newman",
+    "title": "Statin Safety and Associated Adverse Events A Scientific Statement from the American Heart Association",
+    "year": "2019"
+   },
+   "text": "36. Newman CB, Preiss D, Tobert JA, et al. Statin Safety and Associated Adverse Events A Scientific Statement from the American Heart Association. Arterioscler Thromb Vasc Biol 2019; 39: E38–E81. https://doi.org/10.1161/ATV.0000000000000073 PMID: 30580575",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      442.37,
+      564.67,
+      469.01
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "pone.0270000.ref037",
+   "block": "b1",
+   "label": "37",
+   "fields": {
+    "first_author": "Mohammad",
+    "title": "Pleiotropic Effects of Statins: Untapped Potential for Statin Pharmacotherapy",
+    "year": "2018"
+   },
+   "text": "37. Mohammad S, Nguyen H, Nguyen M, et al. Pleiotropic Effects of Statins: Untapped Potential for Statin Pharmacotherapy. Curr Vasc Pharmacol 2018; 17: 239–261.",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      474.4,
+      570.29,
+      491.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "pone.0270000.ref038",
+   "block": "b1",
+   "label": "38",
+   "fields": {
+    "first_author": "Katsiki",
+    "title": "Statin loading in cardiovascular surgery: Never too early to treat",
+    "year": "2018"
+   },
+   "text": "38. Katsiki N, Triposkiadis F, Giannoukas AD, et al. Statin loading in cardiovascular surgery: Never too early to treat. Curr Opin Cardiol 2018; 33: 436–443. https://doi.org/10.1097/HCO.0000000000000519 PMID: 29601328",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      496.85,
+      570.75,
+      523.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "pone.0270000.ref039",
+   "block": "b1",
+   "label": "39",
+   "fields": {
+    "first_author": "Zhang",
+    "title": "Efficacy of statin pretreatment for the prevention of contrast-induced nephropathy: A meta-analysis of randomised controlled trials",
+    "year": "2011"
+   },
+   "text": "39. Zhang L, Zhang L, Lu Y, et al. Efficacy of statin pretreatment for the prevention of contrast-induced nephropathy: A meta-analysis of randomised controlled trials. International Journal of Clinical Practice 2011; 65: 624–630. https://doi.org/10.1111/j.1742-1241.2010.02588.x PMID: 21489086",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      528.96,
+      570.01,
+      555.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "pone.0270000.ref040",
+   "block": "b1",
+   "label": "40",
+   "fields": {
+    "first_author": "Shehata",
+    "title": "Impact of High Loading Dose of Atorvastatin in Diabetic Patients with Renal Dysfunction Undergoing Elective Percutaneous Coronary Intervention: A Randomized Controlled Trial",
+    "year": "2015"
+   },
+   "text": "40. Shehata M, Hamza M. Impact of High Loading Dose of Atorvastatin in Diabetic Patients with Renal Dys\u0002function Undergoing Elective Percutaneous Coronary Intervention: A Randomized Controlled Trial. Car\u0002diovasc Ther 2015; 33: 35–41. https://doi.org/10.1111/1755-5922.12108 PMID: 25677920",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      560.86,
+      576.06,
+      587.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "pone.0270000.ref041",
+   "block": "b1",
+   "label": "41",
+   "fields": {
+    "first_author": "Yan",
+    "title": "Atorvastatin protects against contrast-induced acute kidney injury via upregulation of endogenous hydrogen sulfide",
+    "year": "2020"
+   },
+   "text": "41. Yan L, Jiaqiong L, Yue G, et al. Atorvastatin protects against contrast-induced acute kidney injury via upregulation of endogenous hydrogen sulfide. Ren Fail 2020; 42: 270–281. https://doi.org/10.1080/ 0886022X.2020.1740098 PMID: 33685337",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      200.52,
+      592.89,
+      565.1,
+      619.22
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "1–4",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      304.6,
+      272.81,
+      319.3,
+      281.81
+     ]
+    }
+   ],
+   "targets": [
+    "r1",
+    "r2",
+    "r3",
+    "r4"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "5",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      392.76,
+      285.79,
+      397.55,
+      294.79
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "6",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      377.79,
+      311.81,
+      382.58,
+      320.81
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "7",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      323.99,
+      324.79,
+      328.78,
+      333.79
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "8",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      500.53,
+      337.78,
+      505.32,
+      346.78
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "1",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      419.34,
+      415.78,
+      424.13,
+      424.78
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "3",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      428.6,
+      415.78,
+      433.39,
+      424.78
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "7",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      437.78,
+      415.78,
+      442.57,
+      424.78
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "9",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      447.02,
+      415.78,
+      451.81,
+      424.78
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "10",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      562.09,
+      428.82,
+      571.63,
+      437.82
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "11",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      441.81,
+      209.55,
+      450.81
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "12",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      548.89,
+      454.79,
+      558.43,
+      463.79
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "13",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      467.77,
+      209.55,
+      476.77
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "14",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      276.31,
+      558.82,
+      285.85,
+      567.82
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "15",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      334.53,
+      584.79,
+      344.07,
+      593.79
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "16–18",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      503.93,
+      662.79,
+      528.13,
+      671.79
+     ]
+    }
+   ],
+   "targets": [
+    "r16",
+    "r17",
+    "r18"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "15",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      380.0,
+      519.82,
+      389.54,
+      528.82
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "19",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      460.16,
+      160.72,
+      469.7,
+      169.72
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "20",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      502.91,
+      212.71,
+      512.45,
+      221.71
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "18",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      221.83,
+      281.76,
+      231.37,
+      290.76
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "21",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      319.28,
+      307.79,
+      328.82,
+      316.79
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "22",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      508.86,
+      385.74,
+      518.4,
+      394.74
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "22",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      481.76,
+      411.76,
+      491.3,
+      420.76
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "22",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      457.38,
+      450.76,
+      466.92,
+      459.76
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "20",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      203.4,
+      667.61,
+      212.94,
+      676.61
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "23",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      217.36,
+      667.61,
+      226.9,
+      676.61
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "3",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      308.0,
+      268.16,
+      312.79,
+      277.16
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "9",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      317.2,
+      268.16,
+      321.99,
+      277.16
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "24–27",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      326.44,
+      268.16,
+      350.64,
+      277.16
+     ]
+    }
+   ],
+   "targets": [
+    "r24",
+    "r25",
+    "r26",
+    "r27"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "14",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      540.04,
+      294.18,
+      549.58,
+      303.18
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "1",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      555.35,
+      320.14,
+      560.14,
+      329.14
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "10",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      200.01,
+      333.13,
+      209.55,
+      342.13
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "12",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      213.96,
+      333.13,
+      223.5,
+      342.13
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "13",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      227.9,
+      333.13,
+      237.45,
+      342.13
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "28–37",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      241.91,
+      333.13,
+      266.11,
+      342.13
+     ]
+    }
+   ],
+   "targets": [
+    "r28",
+    "r29",
+    "r30",
+    "r31",
+    "r32",
+    "r33",
+    "r34",
+    "r35",
+    "r36",
+    "r37"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "29",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      544.92,
+      359.15,
+      554.46,
+      368.15
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "37",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      558.88,
+      359.15,
+      568.42,
+      368.15
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "38",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      200.01,
+      372.13,
+      209.55,
+      381.13
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "39",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      222.96,
+      386.36,
+      232.5,
+      395.36
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "20",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      265.14,
+      317.76,
+      274.68,
+      326.76
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "40",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      507.9,
+      343.79,
+      517.44,
+      352.79
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "13",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      233.22,
+      395.77,
+      242.76,
+      404.77
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "15",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      405.4,
+      408.75,
+      414.94,
+      417.75
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "16",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      224.26,
+      525.77,
+      233.8,
+      534.77
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "19",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      238.22,
+      525.77,
+      247.76,
+      534.77
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "17",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      422.74,
+      603.78,
+      432.28,
+      612.78
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "18",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      436.76,
+      603.78,
+      446.3,
+      612.78
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "8",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      327.28,
+      233.4,
+      332.07,
+      242.4
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "41",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      203.4,
+      324.4,
+      212.94,
+      333.4
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "40",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      524.79,
+      337.38,
+      534.33,
+      346.38
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "23",
+   "style": "numeric-bracket",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      476.26,
+      402.4,
+      485.8,
+      411.4
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 1,
+   "y": 241.32,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      200.01,
+      241.32,
+      269.76,
+      252.18
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Methods",
+   "level": 1,
+   "page": 2,
+   "y": 77.31,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      77.31,
+      249.12,
+      88.11
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Study population",
+   "level": 2,
+   "page": 2,
+   "y": 95.28,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      95.28,
+      286.75,
+      106.83
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Study protocol",
+   "level": 2,
+   "page": 2,
+   "y": 371.37,
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      200.01,
+      371.37,
+      273.97,
+      382.93
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Laboratory parameters",
+   "level": 2,
+   "page": 3,
+   "y": 77.31,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      200.01,
+      77.31,
+      315.05,
+      88.86
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Study end-points and definitions",
+   "level": 2,
+   "page": 3,
+   "y": 237.29,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      200.01,
+      237.29,
+      364.12,
+      248.85
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Statistical analysis",
+   "level": 2,
+   "page": 3,
+   "y": 501.37,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      200.01,
+      501.37,
+      291.3,
+      512.93
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 4,
+   "y": 143.64,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      200.01,
+      143.64,
+      243.0,
+      154.44
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 4,
+   "y": 657.33,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      200.01,
+      657.33,
+      263.62,
+      668.19
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Study limitations",
+   "level": 2,
+   "page": 10,
+   "y": 427.44,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      200.01,
+      427.44,
+      286.44,
+      439.0
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Conclusions",
+   "level": 1,
+   "page": 10,
+   "y": 548.67,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      200.01,
+      548.67,
+      271.69,
+      559.68
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Supporting information",
+   "level": 1,
+   "page": 10,
+   "y": 670.17,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      200.01,
+      670.17,
+      332.13,
+      681.59
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 11,
+   "y": 622.78,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      622.78,
+      264.0,
+      633.66
+     ]
+    }
+   ],
+   "context": "back"
+  }
+ ],
+ "crossrefs": []
+}

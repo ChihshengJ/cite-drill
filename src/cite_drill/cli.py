@@ -32,8 +32,9 @@ def cmd_fetch(args) -> int:
 
 
 def cmd_align(args) -> int:
-    from .align.build import align_paper
+    from .align.build import Thresholds, align_paper
     from .fetch import cached
+    from .schema import check
 
     out_dir = RUNS_DIR / "align"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -41,8 +42,10 @@ def cmd_align(args) -> int:
     rows = []
     for e in manifest.select(manifest.load(), args.ids):
         files = cached(e)
-        gold, report = align_paper(e["id"], files.xml, files.pdf, entry=e)
+        gold, report = align_paper(e["id"], files.xml, files.pdf, entry=e,
+                                   th=Thresholds(unicode_scope=args.unicode_scope))
         gold["provenance"]["sha256"] = files.sha256
+        check(gold, "gold")
         (out_dir / f"{e['id']}.gold.json").write_text(json.dumps(gold, ensure_ascii=False, indent=1))
         (out_dir / f"{e['id']}.report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
         gold_path = GOLD_DIR / f"{e['id']}.json"
@@ -63,7 +66,7 @@ def _print_row(r: dict) -> None:
     print(f"{'PASS' if r['passed'] else 'FAIL'} {r['id']:<36} refs {m['refs_aligned']:.3f}{mark('refs_aligned'):<2}"
           f"({m['refs']:>3})  xrefs {m['xrefs_found']:.3f}{mark('xrefs_found'):<2}({m['xrefs']:>3})  "
           f"labels {lab}{mark('labels_ok'):<2} heads {m['headings_found']:.2f}{mark('headings_found'):<1}/"
-          f"{m['headings_in_order']:.2f}{mark('headings_in_order'):<2} unicode {m['unicode_map_errors']}+{m['bad_glyphs']}{mark('unicode')}")
+          f"{m['headings_in_order']:.2f}{mark('headings_in_order'):<2} unicode page {m['bad_glyphs_on_pages']} / text {m['unicode_map_errors'] + m['bad_glyphs']}{mark('unicode')}")
 
 
 def _summary(rows: list[dict]) -> None:
@@ -91,6 +94,8 @@ def main(argv: list[str] | None = None) -> int:
     a = sub.add_parser("align", help="align JATS to the PDF and run the quality filter")
     a.add_argument("ids", nargs="*")
     a.add_argument("--write-gold", action="store_true", help="write gold/<id>.json for papers that pass")
+    a.add_argument("--unicode-scope", choices=["page", "gold-text"], default="gold-text",
+                   help="where unmapped glyphs count against a paper (default: only text the gold is read from)")
     a.set_defaults(fn=cmd_align)
     o = sub.add_parser("overlay", help="render the overlay viewer for aligned papers")
     o.add_argument("ids", nargs="*")

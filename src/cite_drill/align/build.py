@@ -33,6 +33,9 @@ class Thresholds:
     headings_found: float = 0.90
     headings_in_order: float = 0.95
     marker_similarity: float = 80  # rapidfuzz ratio between xref text and the PDF span
+    # "gold-text" (decided in P0, 2026-11-29): only text the gold data is read from counts;
+    # "page" is the stricter reading (any bad glyph on a page holding gold data)
+    unicode_scope: str = "gold-text"
 
 
 @dataclass
@@ -580,26 +583,28 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
                 good += 1
         labels = good / n_refs if n_refs else 0.0
 
-    # Unicode check, two readings of §5.3:
-    #  * strict: any bad glyph on a page that holds aligned text;
-    #  * scoped: only inside what the gold data is built from (aligned paragraphs,
-    #    reference entries, headings): a "≥" in a table or a label inside a figure
-    #    graphic does not make the citations on that page unreliable.
-    scoped: set[int] = set()
+    # Unicode check (§5.3), measured two ways:
+    #  * page: any bad glyph on a page that holds gold data (the plan's wording);
+    #  * gold-text: only characters the gold data is read from — reference entries,
+    #    headings, and the covered text of paragraphs that contain citations (aligned
+    #    characters plus short gaps between them). A table or figure that interrupts a
+    #    paragraph, or a "≥" in a table cell without citations, is not part of it.
+    gold_text: set[int] = set()
     for s in states:
-        scoped.update(s.chars)
-    for _, _, al in unit_align.values():
-        sp = al.span
-        if sp and al.score >= 0.5:
-            scoped.update(range(n2p[sp[0]], n2p[sp[1] - 1] + 1))
+        gold_text.update(s.chars)
     for h in head_states:
         if h["status"] == "ok":
-            scoped.update(range(h["ps"], h["pe"]))
-    touched_pages = {pdf.page[i] for i in scoped}
-    page_bad = sum(1 for i in range(len(pdf)) if pdf.page[i] in touched_pages and _bad_glyph(pdf, i))
-    map_errors = sum(1 for i in scoped if pdf.map_error[i])
-    bad_glyphs = sum(1 for i in scoped if _bad_glyph(pdf, i) and not pdf.map_error[i])
-
+            gold_text.update(range(h["ps"], h["pe"]))
+    for idx, (_, _, al) in unit_align.items():
+        if not jp.units[idx].xrefs:
+            continue
+        mapped = sorted({n2p[j] for j in al.mapping if j >= 0})
+        for a, b in zip(mapped, mapped[1:]):
+            gold_text.update(range(a, b + 1) if b - a <= 6 else (a, b))
+    pages = {pdf.page[i] for i in gold_text}
+    page_bad = sum(1 for i in range(len(pdf)) if pdf.page[i] in pages and _bad_glyph(pdf, i))
+    map_errors = sum(1 for i in gold_text if pdf.map_error[i])
+    bad_glyphs = sum(1 for i in gold_text if _bad_glyph(pdf, i) and not pdf.map_error[i])
     unit_scores = [al.score for (_, _, al) in unit_align.values()]
     metrics = {
         "refs": n_refs,
@@ -626,7 +631,7 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
         "labels_ok": labels is None or labels >= th.labels_ok,
         "headings_found": heads_found >= th.headings_found,
         "headings_in_order": in_order >= th.headings_in_order,
-        "unicode": map_errors == 0 and bad_glyphs == 0,
+        "unicode": (page_bad == 0) if th.unicode_scope == "page" else (map_errors == 0 and bad_glyphs == 0),
     }
     return {
         "id": paper_id,
@@ -651,21 +656,27 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
 # ====================================================================== assembly
 
 
-def _style(pdf, ps: int, pe: int, x: jats.XrefRun, numeric_text: bool) -> str:
-    if not numeric_text:
+def _style(pdf, ps: int, pe: int, numeric_marker: bool) -> str:
+    if not numeric_marker:
         return "author-year"
-    hs = [pdf.box[i][3] - pdf.box[i][1] for i in range(ps, pe) if visible(pdf, i) and pdf.chars[i].isdigit()]
-    ctx = [i for i in range(max(0, ps - 40), min(len(pdf), pe + 40)) if (i < ps or i >= pe) and visible(pdf, i)
-           and pdf.chars[i].isalpha()]
-    if hs and ctx:
+    # inside an unclosed bracket group, e.g. the "7" in "[1, 3, 7, 9]"
+    for i in range(ps, max(-1, ps - 40), -1):
+        c = pdf.chars[i]
+        if c in "[［":
+            return "numeric-bracket"
+        if c in "]］" or (c.isalpha() and i < ps):
+            break
+    # raised above the baseline of the surrounding text on the same line
+    line = pdf.line[ps]
+    digits = [i for i in range(ps, pe) if visible(pdf, i) and pdf.chars[i].isdigit()]
+    ctx = [i for i in range(max(0, ps - 60), min(len(pdf), pe + 60))
+           if (i < ps or i >= pe) and pdf.line[i] == line and visible(pdf, i) and pdf.chars[i].isalpha()]
+    if digits and len(ctx) >= 3:
         ch = statistics.median(pdf.box[i][3] - pdf.box[i][1] for i in ctx)
         cb = statistics.median(pdf.box[i][3] for i in ctx)
-        xb = statistics.median(pdf.box[i][3] for i in range(ps, pe) if visible(pdf, i))
-        if statistics.median(hs) < 0.85 * ch and xb < cb - 0.15 * ch:
+        xb = statistics.median(pdf.box[i][3] for i in digits)
+        if xb < cb - 0.2 * ch:
             return "superscript"
-    before = pdf.text(max(0, ps - 3), ps)
-    if "[" in before or pdf.text(ps, pe).startswith("["):
-        return "numeric-bracket"
     return "numeric"
 
 
@@ -702,11 +713,11 @@ def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report
     for n, c in enumerate(citations, 1):
         x: jats.XrefRun = c["xref"]
         ps, pe = c["chars"][0], c["chars"][-1] + 1
-        is_num = bool(re.fullmatch(r"[\s\[\]()\d,–\-a-z]*", x.xml_text)) and any(ch.isdigit() for ch in x.xml_text)
+        is_num = _is_numeric_marker(x, jp)
         cits.append({
             "id": f"c{n}",
             "text": c["text"],
-            "style": _style(pdf, ps, pe, x, is_num),
+            "style": _style(pdf, ps, pe, is_num),
             "regions": char_regions(pdf, c["chars"], merge=False),
             "targets": [ref_id[r] for r in x.rids if r in ref_id],
             "targets_unplaced": [ref_id[r] for r in x.rids if r in ref_id and r not in ok_refs] or None,

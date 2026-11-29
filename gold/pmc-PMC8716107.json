@@ -1,0 +1,7667 @@
+{
+ "schema": "cite-drill/gold@0.1",
+ "id": "pmc-PMC8716107",
+ "pages": [
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  },
+  {
+   "w": 612.0,
+   "h": 792.0
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "99d512ee06b7eb4b94ca74252ff284e4840a513af8917672b0e5458774c8bd9f",
+   "pdf": "71a80453335f25e0f993cd75d634cc4d668f9367748c9ef0d3c784a239080b9b"
+  }
+ },
+ "metadata": {
+  "title": "Partial connectomes of labeled dopaminergic circuits reveal non-synaptic communication and axonal remodeling after exposure to cocaine",
+  "authors": [
+   "Gregg Wildenberg",
+   "Anastasia Sorokina",
+   "Jessica Koranda",
+   "Alexis Monical",
+   "Chad Heer",
+   "Mark Sheffield",
+   "Xiaoxi Zhuang",
+   "Daniel McGehee",
+   "Bobby Kasthuri"
+  ],
+  "doi": "10.7554/eLife.71981",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "eLife"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "layout"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      68.96,
+      574.52,
+      698.58
+     ]
+    },
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      52.42,
+      575.02,
+      712.26
+     ]
+    },
+    {
+     "page": 28,
+     "box": [
+      168.5,
+      52.42,
+      575.44,
+      712.26
+     ]
+    },
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      52.42,
+      574.78,
+      702.05
+     ]
+    },
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      52.42,
+      575.01,
+      722.05
+     ]
+    },
+    {
+     "page": 31,
+     "box": [
+      168.38,
+      52.42,
+      574.96,
+      292.05
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "bib1",
+   "block": "b1",
+   "fields": {
+    "first_author": "Agnati",
+    "year": "1995",
+    "title": "Intercellular communication in the brain: wiring versus volume transmission"
+   },
+   "text": "Agnati LF, Zoli M, Strömberg I, Fuxe K. 1995. Intercellular communication in the brain: wiring versus volume transmission. Neuroscience 69:711–726. DOI: https://doi.org/10.1016/0306-4522(95)00308-6, PMID: 8596642",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      68.96,
+      569.83,
+      88.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "bib2",
+   "block": "b1",
+   "fields": {
+    "first_author": "Alcantara",
+    "year": "2011",
+    "title": "Cocaine- and morphine-induced synaptic plasticity in the nucleus accumbens"
+   },
+   "text": "Alcantara AA, Lim HY, Floyd CE, Garces J, Mendenhall JM, Lyons CL, Berlanga ML. 2011. Cocaine- and morphine-induced synaptic plasticity in the nucleus accumbens. Synapse 65:309–320. DOI: https://doi.org/10. 1002/syn.20849, PMID: 20730804",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      88.96,
+      570.21,
+      118.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "bib3",
+   "block": "b1",
+   "fields": {
+    "first_author": "Alcaro",
+    "year": "2007",
+    "title": "Behavioral functions of the mesolimbic dopaminergic system: an affective neuroethological perspective"
+   },
+   "text": "Alcaro A, Huber R, Panksepp J. 2007. Behavioral functions of the mesolimbic dopaminergic system: an affective neuroethological perspective. Brain Research Reviews 56:283–321. DOI: https://doi.org/10.1016/j.brainresrev. 2007.07.014, PMID: 17905440",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      118.96,
+      570.35,
+      148.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "bib4",
+   "block": "b1",
+   "fields": {
+    "first_author": "Avery",
+    "year": "2017",
+    "title": "Neuromodulatory Systems and Their Interactions: A Review of Models, Theories, and Experiments"
+   },
+   "text": "Avery MC, Krichmar JL. 2017. Neuromodulatory Systems and Their Interactions: A Review of Models, Theories, and Experiments. Frontiers in Neural Circuits 11:108. DOI: https://doi.org/10.3389/fncir.2017.00108, PMID: 29311844",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      148.96,
+      568.6,
+      178.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "bib5",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bae",
+    "year": "2018",
+    "title": "Digital Museum of Retinal Ganglion Cells with Dense Anatomy and Physiology"
+   },
+   "text": "Bae JA, Mu S, Kim JS, Turner NL, Tartavull I, Kemnitz N, Jordan CS, Norton AD, Silversmith WM, Prentki R, Sorek M, David C, Jones DL, Bland D, Sterling ALR, Park J, Briggman KL, Seung HS, Eyewirers. 2018. Digital Museum of Retinal Ganglion Cells with Dense Anatomy and Physiology. Cell 173:1293-1306.. DOI: https://doi. org/10.1016/j.cell.2018.04.040, PMID: 29775596",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      178.96,
+      571.39,
+      218.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "bib6",
+   "block": "b1",
+   "fields": {
+    "first_author": "Balice-Gordon",
+    "year": "1993",
+    "title": "Gradual loss of synaptic cartels precedes axon withdrawal at developing neuromuscular junctions"
+   },
+   "text": "Balice-Gordon RJ, Chua CK, Nelson CC, Lichtman JW. 1993. Gradual loss of synaptic cartels precedes axon withdrawal at developing neuromuscular junctions. Neuron 11:801–815. DOI: https://doi.org/10.1016/0896- 6273(93)90110-d, PMID: 8240805",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      218.96,
+      562.99,
+      248.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "bib7",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bargmann",
+    "year": "2012",
+    "title": "Beyond the connectome: how neuromodulators shape neural circuits"
+   },
+   "text": "Bargmann CI. 2012. Beyond the connectome: how neuromodulators shape neural circuits. BioEssays 34:458– 465. DOI: https://doi.org/10.1002/bies.201100185, PMID: 22396302",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      248.96,
+      560.76,
+      268.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "bib8",
+   "block": "b1",
+   "fields": {
+    "first_author": "Barrientos",
+    "year": "2018",
+    "title": "Cocaine-Induced Structural Plasticity in Input Regions to Distinct Cell Types in Nucleus Accumbens"
+   },
+   "text": "Barrientos C, Knowland D, Wu MMJ, Lilascharoen V, Huang KW, Malenka RC, Lim BK. 2018. Cocaine-Induced Structural Plasticity in Input Regions to Distinct Cell Types in Nucleus Accumbens. Biological Psychiatry 84:893–904. DOI: https://doi.org/10.1016/j.biopsych.2018.04.019, PMID: 29921416",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      268.96,
+      562.61,
+      298.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "bib9",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bates",
+    "year": "2020",
+    "title": "Complete Connectomic Reconstruction of Olfactory Projection Neurons in the Fly Brain"
+   },
+   "text": "Bates AS, Schlegel P, Roberts RJV, Drummond N, Tamimi IFM, Turnbull R, Zhao X, Marin EC, Popovici PD, Dhawan S, Jamasb A, Javier A, Serratosa Capdevila L, Li F, Rubin GM, Waddell S, Bock DD, Costa M, Jefferis GSXE. 2020. Complete Connectomic Reconstruction of Olfactory Projection Neurons in the Fly Brain. Current Biology 30:3183-3199.. DOI: https://doi.org/10.1016/j.cub.2020.06.042, PMID: 32619485",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      298.96,
+      566.32,
+      338.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "bib10",
+   "block": "b1",
+   "fields": {
+    "first_author": "Beckstead",
+    "year": "1979",
+    "title": "Efferent connections of the substantia nigra and ventral tegmental area in the rat"
+   },
+   "text": "Beckstead RM, Domesick VB, Nauta WJ. 1979. Efferent connections of the substantia nigra and ventral tegmental area in the rat. Brain Research 175:191–217. DOI: https://doi.org/10.1016/0006-8993(79)91001-1, PMID: 314832",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      338.96,
+      565.36,
+      368.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "bib11",
+   "block": "b1",
+   "fields": {
+    "first_author": "Beeler",
+    "year": "2009",
+    "title": "Loss of cocaine locomotor response in Pitx3-deficient mice lacking a nigrostriatal pathway"
+   },
+   "text": "Beeler JA, Cao ZFH, Kheirbek MA, Zhuang X. 2009. Loss of cocaine locomotor response in Pitx3-deficient mice lacking a nigrostriatal pathway. Neuropsychopharmacology 34:1149–1161. DOI: https://doi.org/10.1038/npp. 2008.117, PMID: 18704092",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      368.96,
+      568.75,
+      398.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "bib12",
+   "block": "b1",
+   "fields": {
+    "first_author": "Benuck",
+    "year": "1987",
+    "title": "Pharmacokinetics of systemically administered cocaine and locomotor stimulation in mice"
+   },
+   "text": "Benuck M, Lajtha A, Reith ME. 1987. Pharmacokinetics of systemically administered cocaine and locomotor stimulation in mice. The Journal of Pharmacology and Experimental Therapeutics 243:144–149 PMID: 3668848.,",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      398.96,
+      553.9,
+      428.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "bib13",
+   "block": "b1",
+   "fields": {
+    "first_author": "Berger",
+    "year": "2018",
+    "title": "VAST (Volume Annotation and Segmentation Tool): Efficient Manual and Semi-Automatic Labeling of Large 3D Image Stacks"
+   },
+   "text": "Berger DR, Seung HS, Lichtman JW. 2018. VAST (Volume Annotation and Segmentation Tool): Efficient Manual and Semi-Automatic Labeling of Large 3D Image Stacks. Frontiers in Neural Circuits 12:88. DOI: https://doi. org/10.3389/fncir.2018.00088, PMID: 30386216",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      428.96,
+      567.17,
+      458.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "bib14",
+   "block": "b1",
+   "fields": {
+    "first_author": "Berke",
+    "year": "2000",
+    "title": "Addiction, dopamine, and the molecular mechanisms of memory"
+   },
+   "text": "Berke JD, Hyman SE. 2000. Addiction, dopamine, and the molecular mechanisms of memory. Neuron 25:515– 532. DOI: https://doi.org/10.1016/s0896-6273(00)81056-9, PMID: 10774721",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      458.96,
+      565.02,
+      478.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "bib15",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bérubé-Carrière",
+    "year": "2012",
+    "title": "Ultrastructural characterization of the mesostriatal dopamine innervation in mice, including two mouse lines of conditional VGLUT2 knockout in dopamine neurons"
+   },
+   "text": "Bérubé-Carrière N, Guay G, Fortin GM, Kullander K, Olson L, Wallén-Mackenzie Å, Trudeau LE, Descarries L. 2012. Ultrastructural characterization of the mesostriatal dopamine innervation in mice, including two mouse lines of conditional VGLUT2 knockout in dopamine neurons. The European Journal of Neuroscience 35:527– 538. DOI: https://doi.org/10.1111/j.1460-9568.2012.07992.x, PMID: 22330100",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      478.96,
+      564.46,
+      518.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "bib16",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bishop",
+    "year": "2004",
+    "title": "Axon branch removal at developing synapses by axosome shedding"
+   },
+   "text": "Bishop DL, Misgeld T, Walsh MK, Gan WB, Lichtman JW. 2004. Axon branch removal at developing synapses by axosome shedding. Neuron 44:651–661. DOI: https://doi.org/10.1016/j.neuron.2004.10.026, PMID: 15541313",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      518.96,
+      571.04,
+      538.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "bib17",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bixby",
+    "year": "1981",
+    "title": "Ultrastructural observations on synapse elimination in neonatal rabbit skeletal muscle"
+   },
+   "text": "Bixby JL. 1981. Ultrastructural observations on synapse elimination in neonatal rabbit skeletal muscle. Journal of Neurocytology 10:81–100. DOI: https://doi.org/10.1007/BF01181746, PMID: 7310447",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      538.96,
+      573.33,
+      558.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "bib18",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bodian",
+    "year": "1970",
+    "title": "An electron microscopic characterization of classes of synaptic vesicles by means of controlled aldehyde fixation"
+   },
+   "text": "Bodian D. 1970. An electron microscopic characterization of classes of synaptic vesicles by means of controlled aldehyde fixation. The Journal of Cell Biology 44:115–124. DOI: https://doi.org/10.1083/jcb.44.1.115, PMID: 4982204",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      558.96,
+      566.98,
+      588.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "bib19",
+   "block": "b1",
+   "fields": {
+    "first_author": "Briggman",
+    "year": "2011",
+    "title": "Wiring specificity in the direction-selectivity circuit of the retina"
+   },
+   "text": "Briggman KL, Helmstaedter M, Denk W. 2011. Wiring specificity in the direction-selectivity circuit of the retina. Nature 471:183–188. DOI: https://doi.org/10.1038/nature09818, PMID: 21390125",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      588.96,
+      567.02,
+      608.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "bib20",
+   "block": "b1",
+   "fields": {
+    "first_author": "Calabresi",
+    "year": "2007",
+    "title": "Dopamine-mediated regulation of corticostriatal synaptic plasticity"
+   },
+   "text": "Calabresi P, Picconi B, Tozzi A, Di Filippo M. 2007. Dopamine-mediated regulation of corticostriatal synaptic plasticity. Trends in Neurosciences 30:211–219. DOI: https://doi.org/10.1016/j.tins.2007.03.001, PMID: 17367873",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      608.96,
+      558.17,
+      638.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "bib21",
+   "block": "b1",
+   "fields": {
+    "first_author": "Canty",
+    "year": "2020",
+    "title": "In vivo imaging of injured cortical axons reveals a rapid onset form of Wallerian degeneration"
+   },
+   "text": "Canty AJ, Jackson JS, Huang L, Trabalza A, Bass C, Little G, Tortora M, Khan S, De Paola V. 2020. In vivo imaging of injured cortical axons reveals a rapid onset form of Wallerian degeneration. BMC Biology 18:170. DOI: https://doi.org/10.1186/s12915-020-00869-2, PMID: 33208154",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      638.96,
+      574.52,
+      668.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "bib22",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cardona",
+    "year": "2012",
+    "title": "TrakEM2 software for neural circuit reconstruction"
+   },
+   "text": "Cardona A, Saalfeld S, Schindelin J, Arganda-Carreras I, Preibisch S, Longair M, Tomancak P, Hartenstein V, Douglas RJ. 2012. TrakEM2 software for neural circuit reconstruction. PLOS ONE 7:e38011. DOI: https://doi. org/10.1371/journal.pone.0038011, PMID: 22723842",
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      668.96,
+      564.96,
+      698.58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "bib23",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chuhma",
+    "year": "2004",
+    "title": "Dopamine neurons mediate a fast excitatory signal via their glutamatergic synapses"
+   },
+   "text": "Chuhma N, Zhang H, Masson J, Zhuang X, Sulzer D, Hen R, Rayport S. 2004. Dopamine neurons mediate a fast excitatory signal via their glutamatergic synapses. The Journal of Neuroscience 24:972–981. DOI: https://doi. org/10.1523/JNEUROSCI.4317-03.2004, PMID: 14749442",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      52.42,
+      567.39,
+      82.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "bib24",
+   "block": "b1",
+   "fields": {
+    "first_author": "De Luca",
+    "year": "2020",
+    "title": "Glial remodeling enhances short-term memory performance in Wistar rats"
+   },
+   "text": "De Luca SN, Soch A, Sominsky L, Nguyen TX, Bosakhar A, Spencer SJ. 2020. Glial remodeling enhances short-term memory performance in Wistar rats. Journal of Neuroinflammation 17:52. DOI: https://doi.org/10. 1186/s12974-020-1729-4, PMID: 32028971",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      82.42,
+      567.01,
+      112.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "bib25",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dietrich",
+    "year": "2005",
+    "title": "Acute or repeated cocaine administration generates reactive oxygen species and induces antioxidant enzyme activity in dopaminergic rat brain structures"
+   },
+   "text": "Dietrich JB, Mangeol A, Revel MO, Burgun C, Aunis D, Zwiller J. 2005. Acute or repeated cocaine administration generates reactive oxygen species and induces antioxidant enzyme activity in dopaminergic rat brain structures. Neuropharmacology 48:965–974. DOI: https://doi.org/10.1016/j.neuropharm.2005.01.018, PMID: 15857623",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      112.42,
+      574.78,
+      152.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "bib26",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dos Santos",
+    "year": "2018",
+    "title": "Cocaine increases dopaminergic connectivity in the nucleus accumbens"
+   },
+   "text": "Dos Santos M, Cahill EN, Bo GD, Vanhoutte P, Caboche J, Giros B, Heck N. 2018. Cocaine increases dopaminergic connectivity in the nucleus accumbens. Brain Structure & Function 223:913–923. DOI: https:// doi.org/10.1007/s00429-017-1532-x, PMID: 29027032",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      152.42,
+      563.28,
+      182.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "bib27",
+   "block": "b1",
+   "fields": {
+    "first_author": "Edwards",
+    "year": "1998",
+    "title": "Neurotransmitter release: variations on a theme"
+   },
+   "text": "Edwards RH. 1998. Neurotransmitter release: variations on a theme. Current Biology 8:R883–R885. DOI: https:// doi.org/10.1016/s0960-9822(07)00551-9, PMID: 9843673",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      182.42,
+      573.78,
+      202.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "bib28",
+   "block": "b1",
+   "fields": {
+    "first_author": "Eipper-Mains",
+    "year": "2013",
+    "title": "Effects of cocaine and withdrawal on the mouse nucleus accumbens transcriptome"
+   },
+   "text": "Eipper-Mains JE, Kiraly DD, Duff MO, Horowitz MJ, McManus CJ, Eipper BA, Graveley BR, Mains RE. 2013. Effects of cocaine and withdrawal on the mouse nucleus accumbens transcriptome. Genes, Brain, and Behavior 12:21–33. DOI: https://doi.org/10.1111/j.1601-183X.2012.00873.x, PMID: 23094851",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      202.42,
+      573.38,
+      232.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "bib29",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ertürk",
+    "year": "2007",
+    "title": "Disorganized microtubules underlie the formation of retraction bulbs and the failure of axonal regeneration"
+   },
+   "text": "Ertürk A, Hellal F, Enes J, Bradke F. 2007. Disorganized microtubules underlie the formation of retraction bulbs and the failure of axonal regeneration. The Journal of Neuroscience 27:9169–9180. DOI: https://doi.org/10. 1523/JNEUROSCI.0612-07.2007, PMID: 17715353",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      232.42,
+      566.64,
+      262.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "bib30",
+   "block": "b1",
+   "fields": {
+    "first_author": "Eskenazi",
+    "year": "2021",
+    "title": "Dopamine Neurons That Cotransmit Glutamate, From Synapses to Circuits to Behavior"
+   },
+   "text": "Eskenazi D, Malave L, Mingote S, Yetnikoff L, Ztaou S, Velicu V, Rayport S, Chuhma N. 2021. Dopamine Neurons That Cotransmit Glutamate, From Synapses to Circuits to Behavior. Frontiers in Neural Circuits 15:665386. DOI: https://doi.org/10.3389/fncir.2021.665386, PMID: 34093138",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      262.42,
+      575.02,
+      292.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "bib31",
+   "block": "b1",
+   "fields": {
+    "first_author": "Feng",
+    "year": "2014",
+    "title": "Chronic cocaine-regulated epigenomic changes in mouse nucleus accumbens"
+   },
+   "text": "Feng J, Wilkinson M, Liu X, Purushothaman I, Ferguson D, Vialou V, Maze I, Shao N, Kennedy P, Koo J, Dias C, Laitman B, Stockman V, LaPlant Q, Cahill ME, Nestler EJ, Shen L. 2014. Chronic cocaine-regulated epigenomic changes in mouse nucleus accumbens. Genome Biology 15:R65. DOI: https://doi.org/10.1186/gb-2014-15-4- r65, PMID: 24758366",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      292.42,
+      570.99,
+      332.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "bib32",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fernández-Arjona",
+    "year": "2017",
+    "title": "Microglia Morphological Categorization in a Rat Model of Neuroinflammation by Hierarchical Cluster and Principal Components Analysis"
+   },
+   "text": "Fernández-Arjona MDM, Grondona JM, Granados-Durán P, Fernández-Llebrez P, López-Ávalos MD. 2017. Microglia Morphological Categorization in a Rat Model of Neuroinflammation by Hierarchical Cluster and Principal Components Analysis. Frontiers in Cellular Neuroscience 11:235. DOI: https://doi.org/10.3389/fncel. 2017.00235, PMID: 28848398",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      332.42,
+      568.89,
+      372.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "bib33",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fulton",
+    "year": "2021",
+    "title": "Permeabilization-free en bloc immunohistochemistry for correlative microscopy"
+   },
+   "text": "Fulton KA, Briggman KL. 2021. Permeabilization-free en bloc immunohistochemistry for correlative microscopy. eLife 10:e63392. DOI: https://doi.org/10.7554/eLife.63392, PMID: 33983117",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      372.42,
+      569.31,
+      392.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "bib34",
+   "block": "b1",
+   "fields": {
+    "first_author": "Funke",
+    "year": "2019",
+    "title": "Large Scale Image Segmentation with Structured Loss Based Deep Learning for Connectome Reconstruction"
+   },
+   "text": "Funke J, Tschopp F, Grisaitis W, Sheridan A, Singh C, Saalfeld S, Turaga SC. 2019. Large Scale Image Segmentation with Structured Loss Based Deep Learning for Connectome Reconstruction. IEEE Transactions on Pattern Analysis and Machine Intelligence 41:1669–1680. DOI: https://doi.org/10.1109/TPAMI.2018. 2835450, PMID: 29993708",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      392.42,
+      564.29,
+      432.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "bib35",
+   "block": "b1",
+   "fields": {
+    "first_author": "Giros",
+    "year": "1996",
+    "title": "Hyperlocomotion and indifference to cocaine and amphetamine in mice lacking the dopamine transporter"
+   },
+   "text": "Giros B, Jaber M, Jones SR, Wightman RM, Caron MG. 1996. Hyperlocomotion and indifference to cocaine and amphetamine in mice lacking the dopamine transporter. Nature 379:606–612. DOI: https://doi.org/10.1038/ 379606a0, PMID: 8628395",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      432.42,
+      569.65,
+      462.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "bib36",
+   "block": "b1",
+   "fields": {
+    "first_author": "Glancy",
+    "year": "2020",
+    "title": "The Functional Impact of Mitochondrial Structure Across Subcellular Scales"
+   },
+   "text": "Glancy B, Kim Y, Katti P, Willingham TB. 2020. The Functional Impact of Mitochondrial Structure Across Subcellular Scales. Frontiers in Physiology 11:541040. DOI: https://doi.org/10.3389/fphys.2020.541040, PMID: 33262702",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      462.42,
+      560.38,
+      482.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "bib37",
+   "block": "b1",
+   "fields": {
+    "first_author": "Grabner",
+    "year": "2005",
+    "title": "Mouse chromaffin cells have two populations of dense core vesicles"
+   },
+   "text": "Grabner CP, Price SD, Lysakowski A, Fox AP. 2005. Mouse chromaffin cells have two populations of dense core vesicles. Journal of Neurophysiology 94:2093–2104. DOI: https://doi.org/10.1152/jn.00316.2005, PMID: 15944233",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      482.42,
+      568.3,
+      502.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "bib38",
+   "block": "b1",
+   "fields": {
+    "first_author": "Grimm",
+    "year": "2001",
+    "title": "Neuroadaptation: Incubation of cocaine craving after withdrawal"
+   },
+   "text": "Grimm JW, Hope BT, Wise RA, Shaham Y. 2001. Neuroadaptation: Incubation of cocaine craving after withdrawal. Nature 412:141–142. DOI: https://doi.org/10.1038/35084134, PMID: 11449260",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      502.42,
+      533.86,
+      522.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "bib39",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hayworth",
+    "year": "2020",
+    "title": "Gas cluster ion beam SEM for imaging of large tissue samples with 10 nm isotropic resolution"
+   },
+   "text": "Hayworth KJ, Peale D, Januszewski M, Knott GW, Lu Z, Xu CS, Hess HF. 2020. Gas cluster ion beam SEM for imaging of large tissue samples with 10 nm isotropic resolution. Nature Methods 17:68–71. DOI: https://doi. org/10.1038/s41592-019-0641-2, PMID: 31740820",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      522.42,
+      564.29,
+      552.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "bib40",
+   "block": "b1",
+   "fields": {
+    "first_author": "Heindl",
+    "year": "2018",
+    "title": "Automated Morphological Analysis of Microglia After Stroke"
+   },
+   "text": "Heindl S, Gesierich B, Benakis C, Llovera G, Duering M, Liesz A. 2018. Automated Morphological Analysis of Microglia After Stroke. Frontiers in Cellular Neuroscience 12:106. DOI: https://doi.org/10.3389/fncel.2018. 00106, PMID: 29725290",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      552.42,
+      558.82,
+      582.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "bib41",
+   "block": "b1",
+   "fields": {
+    "first_author": "Helmstaedter",
+    "year": "2013",
+    "title": "Connectomic reconstruction of the inner plexiform layer in the mouse retina"
+   },
+   "text": "Helmstaedter M, Briggman KL, Turaga SC, Jain V, Seung HS, Denk W. 2013. Connectomic reconstruction of the inner plexiform layer in the mouse retina. Nature 500:168–174. DOI: https://doi.org/10.1038/nature12346, PMID: 23925239",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      582.42,
+      570.52,
+      612.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "bib42",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hnasko",
+    "year": "2012",
+    "title": "Neurotransmitter corelease: mechanism and physiological role"
+   },
+   "text": "Hnasko TS, Edwards RH. 2012. Neurotransmitter corelease: mechanism and physiological role. Annual Review of Physiology 74:225–243. DOI: https://doi.org/10.1146/annurev-physiol-020911-153315, PMID: 22054239",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      612.42,
+      574.06,
+      632.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "bib43",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hollander",
+    "year": "2007",
+    "title": "Cocaine-associated stimuli increase cocaine seeking and activate accumbens core neurons after abstinence"
+   },
+   "text": "Hollander JA, Carelli RM. 2007. Cocaine-associated stimuli increase cocaine seeking and activate accumbens core neurons after abstinence. The Journal of Neuroscience 27:3535–3539. DOI: https://doi.org/10.1523/ JNEUROSCI.3667-06.2007, PMID: 17392469",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      632.42,
+      560.54,
+      662.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "bib44",
+   "block": "b1",
+   "fields": {
+    "first_author": "Horton",
+    "year": "1984",
+    "title": "Mapping of cytochrome oxidase patches and ocular dominance columns in human visual cortex"
+   },
+   "text": "Horton JC, Hedley-Whyte ET. 1984. Mapping of cytochrome oxidase patches and ocular dominance columns in human visual cortex. Philosophical Transactions of the Royal Society of London. Series B, Biological Sciences 304:255–272. DOI: https://doi.org/10.1098/rstb.1984.0022, PMID: 6142485",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      662.42,
+      569.15,
+      692.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "bib45",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hua",
+    "year": "2015",
+    "title": "Large-volume en-bloc staining for electron microscopy-based connectomics"
+   },
+   "text": "Hua Y, Laserstein P, Helmstaedter M. 2015. Large-volume en-bloc staining for electron microscopy-based connectomics. Nature Communications 6:7923. DOI: https://doi.org/10.1038/ncomms8923, PMID: 26235643",
+   "regions": [
+    {
+     "page": 27,
+     "box": [
+      168.53,
+      692.42,
+      566.9,
+      712.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "bib46",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hubel",
+    "year": "1977",
+    "title": "Plasticity of ocular dominance columns in monkey striate cortex"
+   },
+   "text": "Hubel DH, Wiesel TN, LeVay S. 1977. Plasticity of ocular dominance columns in monkey striate cortex. Philosophical Transactions of the Royal Society of London. Series B, Biological Sciences 278:377–409. DOI: https://doi.org/10.1098/rstb.1977.0050, PMID: 19791",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      52.42,
+      557.98,
+      82.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "bib47",
+   "block": "b1",
+   "fields": {
+    "first_author": "Januszewski",
+    "year": "2018",
+    "title": "High-precision automated reconstruction of neurons with flood-filling networks"
+   },
+   "text": "Januszewski M, Kornfeld J, Li PH, Pope A, Blakely T, Lindsey L, Maitin-Shepard J, Tyka M, Denk W, Jain V. 2018. High-precision automated reconstruction of neurons with flood-filling networks. Nature Methods 15:605–610. DOI: https://doi.org/10.1038/s41592-018-0049-4, PMID: 30013046",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.5,
+      82.42,
+      571.34,
+      112.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "bib48",
+   "block": "b1",
+   "fields": {
+    "first_author": "Jay",
+    "year": "2003",
+    "title": "Dopamine: a potential substrate for synaptic plasticity and memory mechanisms"
+   },
+   "text": "Jay TM. 2003. Dopamine: a potential substrate for synaptic plasticity and memory mechanisms. Progress in Neurobiology 69:375–390. DOI: https://doi.org/10.1016/s0301-0082(03)00085-6, PMID: 12880632",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.5,
+      112.42,
+      553.3,
+      132.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "bib49",
+   "block": "b1",
+   "fields": {
+    "first_author": "Joesch",
+    "year": "2016",
+    "title": "Reconstruction of genetically identified neurons imaged by serial-section electron microscopy"
+   },
+   "text": "Joesch M, Mankus D, Yamagata M, Shahbazi A, Schalek R, Suissa-Peleg A, Meister M, Lichtman JW, Scheirer WJ, Sanes JR. 2016. Reconstruction of genetically identified neurons imaged by serial-section electron microscopy. eLife 5:e15015. DOI: https://doi.org/10.7554/eLife.15015, PMID: 27383271",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.5,
+      132.42,
+      574.45,
+      162.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "bib50",
+   "block": "b1",
+   "fields": {
+    "first_author": "Johnson",
+    "year": "2013",
+    "title": "Axonal pathology in traumatic brain injury"
+   },
+   "text": "Johnson VE, Stewart W, Smith DH. 2013. Axonal pathology in traumatic brain injury. Experimental Neurology 246:35–43. DOI: https://doi.org/10.1016/j.expneurol.2012.01.013, PMID: 22285252",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.5,
+      162.42,
+      561.72,
+      182.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "bib51",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kalivas",
+    "year": "2009",
+    "title": "The glutamate homeostasis hypothesis of addiction"
+   },
+   "text": "Kalivas PW. 2009. The glutamate homeostasis hypothesis of addiction. Nature Reviews. Neuroscience 10:561– 572. DOI: https://doi.org/10.1038/nrn2515, PMID: 19571793",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      182.42,
+      566.97,
+      202.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "bib52",
+   "block": "b1",
+   "fields": {
+    "first_author": "Karimi",
+    "year": "2020",
+    "title": "Cell-type specific innervation of cortical pyramidal cells at their apical dendrites"
+   },
+   "text": "Karimi A, Odenthal J, Drawitsch F, Boergens KM, Helmstaedter M. 2020. Cell-type specific innervation of cortical pyramidal cells at their apical dendrites. eLife 9:e46876. DOI: https://doi.org/10.7554/eLife.46876, PMID: 32108571",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      202.42,
+      574.71,
+      232.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "bib53",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kasthuri",
+    "year": "2015",
+    "title": "Saturated Reconstruction of a Volume of Neocortex"
+   },
+   "text": "Kasthuri N, Hayworth KJ, Berger DR, Schalek RL, Conchello JA, Knowles-Barley S, Lee D, Vázquez-Reina A, Kaynig V, Jones TR, Roberts M, Morgan JL, Tapia JC, Seung HS, Roncal WG, Vogelstein JT, Burns R, Sussman DL, Priebe CE, Pfister H, et al. 2015. Saturated Reconstruction of a Volume of Neocortex. Cell 162:648–661. DOI: https://doi.org/10.1016/j.cell.2015.06.054, PMID: 26232230",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      232.42,
+      554.04,
+      272.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "bib54",
+   "block": "b1",
+   "fields": {
+    "first_author": "Korneliussen",
+    "year": "1976",
+    "title": "Morphological aspects of the elimination of polyneuronal innervation of skeletal muscle fibres in newborn rats"
+   },
+   "text": "Korneliussen H, Jansen JK. 1976. Morphological aspects of the elimination of polyneuronal innervation of skeletal muscle fibres in newborn rats. Journal of Neurocytology 5:591–604. DOI: https://doi.org/10.1007/ BF01175572, PMID: 978234",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      272.42,
+      556.35,
+      302.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "bib55",
+   "block": "b1",
+   "fields": {
+    "first_author": "Korogod",
+    "year": "2015",
+    "title": "Ultrastructural analysis of adult mouse neocortex comparing aldehyde perfusion with cryo fixation"
+   },
+   "text": "Korogod N, Petersen CCH, Knott GW. 2015. Ultrastructural analysis of adult mouse neocortex comparing aldehyde perfusion with cryo fixation. eLife 4:e05793. DOI: https://doi.org/10.7554/eLife.05793, PMID: 26259873",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      302.42,
+      565.69,
+      322.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "bib56",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lehrmann",
+    "year": "2003",
+    "title": "Transcriptional profiling in the human prefrontal cortex: evidence for two activational states associated with cocaine abuse"
+   },
+   "text": "Lehrmann E, Oyler J, Vawter MP, Hyde TM, Kolachana B, Kleinman JE, Huestis MA, Becker KG, Freed WJ. 2003. Transcriptional profiling in the human prefrontal cortex: evidence for two activational states associated with cocaine abuse. The Pharmacogenomics Journal 3:27–40. DOI: https://doi.org/10.1038/sj.tpj.6500146, PMID: 12629581",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      322.42,
+      569.77,
+      352.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "bib57",
+   "block": "b1",
+   "fields": {
+    "first_author": "LeVay",
+    "year": "1980",
+    "title": "The development of ocular dominance columns in normal and visually deprived monkeys"
+   },
+   "text": "LeVay S, Wiesel TN, Hubel DH. 1980. The development of ocular dominance columns in normal and visually deprived monkeys. The Journal of Comparative Neurology 191:1–51. DOI: https://doi.org/10.1002/cne. 901910102, PMID: 6772696",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      352.42,
+      556.26,
+      382.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r58",
+   "xml_id": "bib58",
+   "block": "b1",
+   "fields": {
+    "first_author": "Li",
+    "year": "2004",
+    "title": "The induction of behavioural sensitization is associated with cocaine-induced structural plasticity in the core (but not shell) of the nucleus accumbens"
+   },
+   "text": "Li Y, Acerbo MJ, Robinson TE. 2004. The induction of behavioural sensitization is associated with cocaine\u0002induced structural plasticity in the core (but not shell) of the nucleus accumbens. The European Journal of Neuroscience 20:1647–1654. DOI: https://doi.org/10.1111/j.1460-9568.2004.03612.x, PMID: 15355332",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      382.42,
+      554.88,
+      412.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r59",
+   "xml_id": "bib59",
+   "block": "b1",
+   "fields": {
+    "first_author": "Li",
+    "year": "2021",
+    "title": "klab_utils"
+   },
+   "text": "Li H. 2021. klab_utils. 2b99f84. Github. https://github.com/Hanyu-Li/klab_utils",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      412.42,
+      449.47,
+      422.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r60",
+   "xml_id": "bib60",
+   "block": "b1",
+   "fields": {
+    "first_author": "Linker",
+    "year": "2019",
+    "title": "Glial mechanisms underlying substance use disorders"
+   },
+   "text": "Linker KE, Cross SJ, Leslie FM. 2019. Glial mechanisms underlying substance use disorders. The European Journal of Neuroscience 50:2574–2589. DOI: https://doi.org/10.1111/ejn.14163, PMID: 30240518",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      422.42,
+      550.17,
+      442.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r61",
+   "xml_id": "bib61",
+   "block": "b1",
+   "fields": {
+    "first_author": "Liu",
+    "year": "2018",
+    "title": "Dopamine Secretion Is Mediated by Sparse Active Zone-like Release Sites"
+   },
+   "text": "Liu C, Kershberg L, Wang J, Schneeberger S, Kaeser PS. 2018. Dopamine Secretion Is Mediated by Sparse Active Zone-like Release Sites. Cell 172:706-718.. DOI: https://doi.org/10.1016/j.cell.2018.01.008, PMID: 29398114",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      442.42,
+      574.97,
+      462.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r62",
+   "xml_id": "bib62",
+   "block": "b1",
+   "fields": {
+    "first_author": "Liu",
+    "year": "2019",
+    "title": "Mechanisms and regulation of dopamine release"
+   },
+   "text": "Liu C, Kaeser PS. 2019. Mechanisms and regulation of dopamine release. Current Opinion in Neurobiology 57:46–53. DOI: https://doi.org/10.1016/j.conb.2019.01.001, PMID: 30769276",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      462.42,
+      552.3,
+      482.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r63",
+   "xml_id": "bib63",
+   "block": "b1",
+   "fields": {
+    "first_author": "Liu",
+    "year": "2021",
+    "title": "Spatial and temporal scales of dopamine transmission"
+   },
+   "text": "Liu C, Goel P, Kaeser PS. 2021. Spatial and temporal scales of dopamine transmission. Nature Reviews. Neuroscience 22:345–358. DOI: https://doi.org/10.1038/s41583-021-00455-7, PMID: 33837376",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      482.42,
+      536.91,
+      502.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r64",
+   "xml_id": "bib64",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lüscher",
+    "year": "2016",
+    "title": "The Emergence of a Circuit Model for Addiction"
+   },
+   "text": "Lüscher C. 2016. The Emergence of a Circuit Model for Addiction. Annual Review of Neuroscience 39:257–276. DOI: https://doi.org/10.1146/annurev-neuro-070815-013920, PMID: 27145911",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      502.42,
+      569.62,
+      522.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r65",
+   "xml_id": "bib65",
+   "block": "b1",
+   "fields": {
+    "first_author": "MacAskill",
+    "year": "2014",
+    "title": "Cocaine exposure reorganizes cell type- and input-specific connectivity in the nucleus accumbens"
+   },
+   "text": "MacAskill AF, Cassel JM, Carter AG. 2014. Cocaine exposure reorganizes cell type- and input-specific connectivity in the nucleus accumbens. Nature Neuroscience 17:1198–1207. DOI: https://doi.org/10.1038/nn. 3783, PMID: 25108911",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      522.42,
+      568.8,
+      552.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r66",
+   "xml_id": "bib66",
+   "block": "b1",
+   "fields": {
+    "first_author": "Markou",
+    "year": "1999",
+    "title": "Effects of contingent and non-contingent cocaine on drug-seeking behavior measured using a second-order schedule of cocaine reinforcement in rats"
+   },
+   "text": "Markou A, Arroyo M, Everitt BJ. 1999. Effects of contingent and non-contingent cocaine on drug-seeking behavior measured using a second-order schedule of cocaine reinforcement in rats. Neuropsychopharmacology 20:542–555. DOI: https://doi.org/10.1016/S0893-133X(98)00080-3, PMID: 10327424",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      552.42,
+      575.44,
+      582.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r67",
+   "xml_id": "bib67",
+   "block": "b1",
+   "fields": {
+    "first_author": "Martell",
+    "year": "2017",
+    "title": "Electron microscopy using the genetically encoded APEX2 tag in cultured mammalian cells"
+   },
+   "text": "Martell JD, Deerinck TJ, Lam SS, Ellisman MH, Ting AY. 2017. Electron microscopy using the genetically encoded APEX2 tag in cultured mammalian cells. Nature Protocols 12:1792–1816. DOI: https://doi.org/10.1038/nprot. 2017.065, PMID: 28796234",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      582.42,
+      575.04,
+      612.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r68",
+   "xml_id": "bib68",
+   "block": "b1",
+   "fields": {
+    "first_author": "Marx",
+    "year": "2016",
+    "title": "EDISON-WMW: Exact Dynamic Programing Solution of the Wilcoxon-Mann-Whitney Test"
+   },
+   "text": "Marx A, Backes C, Meese E, Lenhof HP, Keller A. 2016. EDISON-WMW: Exact Dynamic Programing Solution of the Wilcoxon-Mann-Whitney Test. Genomics, Proteomics & Bioinformatics 14:55–61. DOI: https://doi.org/10. 1016/j.gpb.2015.11.004, PMID: 26829645",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      612.42,
+      567.21,
+      642.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r69",
+   "xml_id": "bib69",
+   "block": "b1",
+   "fields": {
+    "first_author": "McCutcheon",
+    "year": "2011",
+    "title": "Calcium-permeable AMPA receptors are present in nucleus accumbens synapses after prolonged withdrawal from cocaine self-administration but not experimenter-administered cocaine"
+   },
+   "text": "McCutcheon JE, Wang X, Tseng KY, Wolf ME, Marinelli M. 2011. Calcium-permeable AMPA receptors are present in nucleus accumbens synapses after prolonged withdrawal from cocaine self-administration but not experimenter-administered cocaine. The Journal of Neuroscience 31:5737–5743. DOI: https://doi.org/10.1523/ JNEUROSCI.0350-11.2011, PMID: 21490215",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      642.42,
+      574.27,
+      682.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r70",
+   "xml_id": "bib70",
+   "block": "b1",
+   "fields": {
+    "first_author": "Melchior",
+    "year": "2021",
+    "title": "Cocaine Augments Dopamine Mediated Inhibition of Neuronal Activity in the Dorsal Bed Nucleus of the Stria Terminalis"
+   },
+   "text": "Melchior JR, Perez RE, Salimando GJ, Luchsinger JR, Basu A, Winder DG. 2021. Cocaine Augments Dopamine Mediated Inhibition of Neuronal Activity in the Dorsal Bed Nucleus of the Stria Terminalis. The Journal of Neuroscience 10:JN-RM-0284-21. DOI: https://doi.org/10.1523/JNEUROSCI.0284-21.2021, PMID: 34035141",
+   "regions": [
+    {
+     "page": 28,
+     "box": [
+      168.53,
+      682.42,
+      566.56,
+      712.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r71",
+   "xml_id": "bib71",
+   "block": "b1",
+   "fields": {
+    "first_author": "Micheva",
+    "year": "2007",
+    "title": "Array tomography: a new tool for imaging the molecular architecture and ultrastructure of neural circuits"
+   },
+   "text": "Micheva KD, Smith SJ. 2007. Array tomography: a new tool for imaging the molecular architecture and ultrastructure of neural circuits. Neuron 55:25–36. DOI: https://doi.org/10.1016/j.neuron.2007.06.014, PMID: 17610815",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      52.42,
+      570.53,
+      72.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r72",
+   "xml_id": "bib72",
+   "block": "b1",
+   "fields": {
+    "first_author": "Miguel-Hidalgo",
+    "year": "2009",
+    "title": "The Role of Glial Cells in Drug Abuse"
+   },
+   "text": "Miguel-Hidalgo JJ. 2009. The Role of Glial Cells in Drug Abuse. Current Drug Abuse Reviews 2:76–82. DOI: https://doi.org/10.2174/1874473710902010076, PMID: 19606280",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      72.42,
+      556.98,
+      92.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r73",
+   "xml_id": "bib73",
+   "block": "b1",
+   "fields": {
+    "first_author": "Mingote",
+    "year": "2019",
+    "title": "Dopamine-glutamate neuron projections to the nucleus accumbens medial shell and behavioral switching"
+   },
+   "text": "Mingote S, Amsellem A, Kempf A, Rayport S, Chuhma N. 2019. Dopamine-glutamate neuron projections to the nucleus accumbens medial shell and behavioral switching. Neurochemistry International 129:104482. DOI: https://doi.org/10.1016/j.neuint.2019.104482, PMID: 31170424",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      92.42,
+      569.77,
+      122.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r74",
+   "xml_id": "bib74",
+   "block": "b1",
+   "fields": {
+    "first_author": "Morgan",
+    "year": "2016",
+    "title": "The Fuzzy Logic of Network Connectivity in Mouse Visual Thalamus"
+   },
+   "text": "Morgan JL, Berger DR, Wetzel AW, Lichtman JW. 2016. The Fuzzy Logic of Network Connectivity in Mouse Visual Thalamus. Cell 165:192–206. DOI: https://doi.org/10.1016/j.cell.2016.02.033, PMID: 27015312",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      122.42,
+      553.16,
+      142.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r75",
+   "xml_id": "bib75",
+   "block": "b1",
+   "fields": {
+    "first_author": "Morgan",
+    "year": "2020",
+    "title": "An Individual Interneuron Participates in Many Kinds of Inhibition and Innervates Much of the Mouse Visual Thalamus"
+   },
+   "text": "Morgan JL, Lichtman JW. 2020. An Individual Interneuron Participates in Many Kinds of Inhibition and Innervates Much of the Mouse Visual Thalamus. Neuron 106:468-481.. DOI: https://doi.org/10.1016/j.neuron.2020.02. 001, PMID: 32142646",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      142.42,
+      573.3,
+      172.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r76",
+   "xml_id": "bib76",
+   "block": "b1",
+   "fields": {
+    "first_author": "Moss",
+    "year": "2008",
+    "title": "A dopaminergic axon lattice in the striatum and its relationship with cortical and thalamic terminals"
+   },
+   "text": "Moss J, Bolam JP. 2008. A dopaminergic axon lattice in the striatum and its relationship with cortical and thalamic terminals. The Journal of Neuroscience 28:11221–11230. DOI: https://doi.org/10.1523/JNEUROSCI. 2780-08.2008, PMID: 18971464",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      172.42,
+      567.6,
+      202.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r77",
+   "xml_id": "bib77",
+   "block": "b1",
+   "fields": {
+    "first_author": "Motta",
+    "year": "2019",
+    "title": "Dense connectomic reconstruction in layer 4 of the somatosensory cortex"
+   },
+   "text": "Motta A, Berning M, Boergens KM, Staffler B, Beining M, Loomba S, Hennig P, Wissler H, Helmstaedter M. 2019. Dense connectomic reconstruction in layer 4 of the somatosensory cortex. Science 366:eaay3134. DOI: https:// doi.org/10.1126/science.aay3134, PMID: 31649140",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      202.42,
+      574.78,
+      232.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r78",
+   "xml_id": "bib78",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nadim",
+    "year": "2014",
+    "title": "Neuromodulation of neurons and synapses"
+   },
+   "text": "Nadim F, Bucher D. 2014. Neuromodulation of neurons and synapses. Current Opinion in Neurobiology 29:48–56. DOI: https://doi.org/10.1016/j.conb.2014.05.003, PMID: 24907657",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      232.42,
+      542.41,
+      252.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r79",
+   "xml_id": "bib79",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nasirova",
+    "year": "2021",
+    "title": "Genetically Targeted Connectivity Tracing Excludes Dopaminergic Inputs to the Interpeduncular Nucleus from the Ventral Tegmentum and Substantia Nigra"
+   },
+   "text": "Nasirova N, Quina LA, Novik S, Turner EE. 2021. Genetically Targeted Connectivity Tracing Excludes Dopaminergic Inputs to the Interpeduncular Nucleus from the Ventral Tegmentum and Substantia Nigra. ENeuro 8:ENEURO.0127-21.2021. DOI: https://doi.org/10.1523/ENEURO.0127-21.2021, PMID: 34088738",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      252.42,
+      556.5,
+      282.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r80",
+   "xml_id": "bib80",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nestler",
+    "year": "2001",
+    "title": "Molecular basis of long-term plasticity underlying addiction"
+   },
+   "text": "Nestler EJ. 2001. Molecular basis of long-term plasticity underlying addiction. Nature Reviews. Neuroscience 2:119–128. DOI: https://doi.org/10.1038/35053570, PMID: 11252991",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      282.42,
+      561.19,
+      302.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r81",
+   "xml_id": "bib81",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nguyen",
+    "year": "2020",
+    "title": "Microglial Remodeling of the Extracellular Matrix Promotes Synapse Plasticity"
+   },
+   "text": "Nguyen PT, Dorman LC, Pan S, Vainchtein ID, Han RT, Nakao-Inoue H, Taloma SE, Barron JJ, Molofsky AB, Kheirbek MA, Molofsky AV. 2020. Microglial Remodeling of the Extracellular Matrix Promotes Synapse Plasticity. Cell 182:388-403.. DOI: https://doi.org/10.1016/j.cell.2020.05.050, PMID: 32615087",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      302.42,
+      551.3,
+      332.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r82",
+   "xml_id": "bib82",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nirenberg",
+    "year": "1997",
+    "title": "The dopamine transporter: comparative ultrastructure of dopaminergic axons in limbic and motor compartments of the nucleus accumbens"
+   },
+   "text": "Nirenberg MJ, Chan J, Pohorille A, Vaughan RA, Uhl GR, Kuhar MJ, Pickel VM. 1997. The dopamine transporter: comparative ultrastructure of dopaminergic axons in limbic and motor compartments of the nucleus accumbens. The Journal of Neuroscience 17:6899–6907. DOI: https://doi.org/10.1523/JNEUROSCI.17-18- 06899.1997, PMID: 9278525",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      332.42,
+      574.19,
+      372.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r83",
+   "xml_id": "bib83",
+   "block": "b1",
+   "fields": {
+    "first_author": "Norwood",
+    "year": "2020",
+    "title": "MNRVA"
+   },
+   "text": "Norwood K. 2020. MNRVA. dc5512f. Github. https://github.com/knorwood0/MNRVA",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      372.42,
+      477.66,
+      382.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r84",
+   "xml_id": "bib84",
+   "block": "b1",
+   "fields": {
+    "first_author": "Omelchenko",
+    "year": "2009",
+    "title": "Ultrastructural analysis of local collaterals of rat ventral tegmental area neurons: GABA phenotype and synapses onto dopamine and GABA cells"
+   },
+   "text": "Omelchenko N, Sesack SR. 2009. Ultrastructural analysis of local collaterals of rat ventral tegmental area neurons: GABA phenotype and synapses onto dopamine and GABA cells. Synapse 63:895–906. DOI: https:// doi.org/10.1002/syn.20668, PMID: 19582784",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      382.42,
+      566.86,
+      412.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r85",
+   "xml_id": "bib85",
+   "block": "b1",
+   "fields": {
+    "first_author": "Paolicelli",
+    "year": "2017",
+    "title": "TDP-43 Depletion in Microglia Promotes Amyloid Clearance but Also Induces Synapse Loss"
+   },
+   "text": "Paolicelli RC, Jawaid A, Henstridge CM, Valeri A, Merlini M, Robinson JL, Lee EB, Rose J, Appel S, Lee VM-Y, Trojanowski JQ, Spires-Jones T, Schulz PE, Rajendran L. 2017. TDP-43 Depletion in Microglia Promotes Amyloid Clearance but Also Induces Synapse Loss. Neuron 95:297-308.. DOI: https://doi.org/10.1016/j.neuron. 2017.05.037, PMID: 28669544",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      412.42,
+      574.73,
+      452.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r86",
+   "xml_id": "bib86",
+   "block": "b1",
+   "fields": {
+    "first_author": "Parsons",
+    "year": "1991",
+    "title": "Basal extracellular dopamine is decreased in the rat nucleus accumbens during abstinence from chronic cocaine"
+   },
+   "text": "Parsons LH, Smith AD, Justice JB. 1991. Basal extracellular dopamine is decreased in the rat nucleus accumbens during abstinence from chronic cocaine. Synapse 9:60–65. DOI: https://doi.org/10.1002/syn.890090109, PMID: 1796352",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      452.42,
+      573.41,
+      472.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r87",
+   "xml_id": "bib87",
+   "block": "b1",
+   "fields": {
+    "first_author": "Petralia",
+    "year": "2015",
+    "title": "Structure, Distribution, and Function of Neuronal/Synaptic Spinules and Related Invaginating Projections"
+   },
+   "text": "Petralia RS, Wang YX, Mattson MP, Yao PJ. 2015. Structure, Distribution, and Function of Neuronal/Synaptic Spinules and Related Invaginating Projections. Neuromolecular Medicine 17:211–240. DOI: https://doi.org/10. 1007/s12017-015-8358-6, PMID: 26007200",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      472.42,
+      571.56,
+      502.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r88",
+   "xml_id": "bib88",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pickel",
+    "year": "1981",
+    "title": "Ultrastructural immunocytochemical localization of tyrosine hydroxylase in the neostriatum"
+   },
+   "text": "Pickel VM, Beckley SC, Joh TH, Reis DJ. 1981. Ultrastructural immunocytochemical localization of tyrosine hydroxylase in the neostriatum. Brain Research 225:373–385. DOI: https://doi.org/10.1016/0006-8993(81) 90843-x, PMID: 6118197",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      502.42,
+      554.85,
+      532.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r89",
+   "xml_id": "bib89",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pignatelli",
+    "year": "2015",
+    "title": "Role of Dopamine Neurons in Reward and Aversion: A Synaptic Plasticity Perspective"
+   },
+   "text": "Pignatelli M, Bonci A. 2015. Role of Dopamine Neurons in Reward and Aversion: A Synaptic Plasticity Perspective. Neuron 86:1145–1157. DOI: https://doi.org/10.1016/j.neuron.2015.04.015, PMID: 26050034",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      532.42,
+      553.7,
+      552.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r90",
+   "xml_id": "bib90",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pignatelli",
+    "year": "2017",
+    "title": "Synaptic Plasticity onto Dopamine Neurons Shapes Fear Learning"
+   },
+   "text": "Pignatelli M, Umanah GKE, Ribeiro SP, Chen R, Karuppagounder SS, Yau HJ, Eacker S, Dawson VL, Dawson TM, Bonci A. 2017. Synaptic Plasticity onto Dopamine Neurons Shapes Fear Learning. Neuron 93:425–440. DOI: https://doi.org/10.1016/j.neuron.2016.12.030, PMID: 28103482",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      552.42,
+      570.6,
+      582.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r91",
+   "xml_id": "bib91",
+   "block": "b1",
+   "fields": {
+    "first_author": "Poulin",
+    "year": "2018",
+    "title": "Mapping projections of molecularly defined dopamine neuron subtypes using intersectional genetic approaches"
+   },
+   "text": "Poulin JF, Caronia G, Hofer C, Cui Q, Helm B, Ramakrishnan C, Chan CS, Dombeck DA, Deisseroth K, Awatramani R. 2018. Mapping projections of molecularly defined dopamine neuron subtypes using intersectional genetic approaches. Nature Neuroscience 21:1260–1271. DOI: https://doi.org/10.1038/ s41593-018-0203-4, PMID: 30104732",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      582.42,
+      541.52,
+      622.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r92",
+   "xml_id": "bib92",
+   "block": "b1",
+   "fields": {
+    "first_author": "Reichenbach",
+    "year": "2010",
+    "title": "Morphology and dynamics of perisynaptic glia"
+   },
+   "text": "Reichenbach A, Derouiche A, Kirchhoff F. 2010. Morphology and dynamics of perisynaptic glia. Brain Research Reviews 63:11–25. DOI: https://doi.org/10.1016/j.brainresrev.2010.02.003, PMID: 20176054",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      622.42,
+      565.12,
+      642.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r93",
+   "xml_id": "bib93",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rice",
+    "year": "2008",
+    "title": "Dopamine spillover after quantal release: rethinking dopamine transmission in the nigrostriatal pathway"
+   },
+   "text": "Rice ME, Cragg SJ. 2008. Dopamine spillover after quantal release: rethinking dopamine transmission in the nigrostriatal pathway. Brain Research Reviews 58:303–313. DOI: https://doi.org/10.1016/j.brainresrev.2008.02. 004, PMID: 18433875",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      642.42,
+      570.84,
+      672.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r94",
+   "xml_id": "bib94",
+   "block": "b1",
+   "fields": {
+    "first_author": "Richards",
+    "year": "2005",
+    "title": "Glutamate induces the rapid formation of spine head protrusions in hippocampal slice cultures"
+   },
+   "text": "Richards DA, Mateos JM, Hugel S, de Paola V, Caroni P, Gähwiler BH, McKinney RA. 2005. Glutamate induces the rapid formation of spine head protrusions in hippocampal slice cultures. PNAS 102:6166–6171. DOI: https://doi.org/10.1073/pnas.0501881102, PMID: 15831587",
+   "regions": [
+    {
+     "page": 29,
+     "box": [
+      168.53,
+      672.42,
+      563.27,
+      702.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r95",
+   "xml_id": "bib95",
+   "block": "b1",
+   "fields": {
+    "first_author": "Riley",
+    "year": "1981",
+    "title": "Ultrastructural evidence for axon retraction during the spontaneous elimination of polyneuronal innervation of the rat soleus muscle"
+   },
+   "text": "Riley DA. 1981. Ultrastructural evidence for axon retraction during the spontaneous elimination of polyneuronal innervation of the rat soleus muscle. Journal of Neurocytology 10:425–440. DOI: https://doi.org/10.1007/ BF01262414, PMID: 7310460",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      52.42,
+      570.11,
+      82.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r96",
+   "xml_id": "bib96",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rosenthal",
+    "year": "1977",
+    "title": "Reduction of multiaxonal innervation at the neuromuscular junction of the rat during development"
+   },
+   "text": "Rosenthal JL, Taraskevich PS. 1977. Reduction of multiaxonal innervation at the neuromuscular junction of the rat during development. The Journal of Physiology 270:299–310. DOI: https://doi.org/10.1113/jphysiol.1977. sp011953, PMID: 903896",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      82.42,
+      567.43,
+      112.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r97",
+   "xml_id": "bib97",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rubinstein",
+    "year": "2008",
+    "title": "Simulation and the Monte Carlo Method"
+   },
+   "text": "Rubinstein RY, Kroese DP. 2008. Simulation and the Monte Carlo Method. John Wiley & Sons. DOI: https://doi. org/10.1002/9780470230381",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      112.42,
+      568.94,
+      132.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r98",
+   "xml_id": "bib98",
+   "block": "b1",
+   "fields": {
+    "first_author": "Saal",
+    "year": "2003",
+    "title": "Drugs of abuse and stress trigger a common synaptic adaptation in dopamine neurons"
+   },
+   "text": "Saal D, Dong Y, Bonci A, Malenka RC. 2003. Drugs of abuse and stress trigger a common synaptic adaptation in dopamine neurons. Neuron 37:577–582. DOI: https://doi.org/10.1016/s0896-6273(03)00021-7, PMID: 12597856",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      132.42,
+      561.46,
+      152.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r99",
+   "xml_id": "bib99",
+   "block": "b1",
+   "fields": {
+    "first_author": "Saalfeld",
+    "year": "2012",
+    "title": "Elastic volume reconstruction from series of ultra-thin microscopy sections"
+   },
+   "text": "Saalfeld S, Fetter R, Cardona A, Tomancak P. 2012. Elastic volume reconstruction from series of ultra-thin microscopy sections. Nature Methods 9:717–720. DOI: https://doi.org/10.1038/nmeth.2072, PMID: 22688414",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      152.42,
+      569.41,
+      172.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r100",
+   "xml_id": "bib100",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sampathkumar",
+    "year": "2021a",
+    "title": "An ultrastructural connectomic analysis of a higher-order thalamocortical circuit in the mouse"
+   },
+   "text": "Sampathkumar V, Miller-Hansen A, Murray Sherman S, Kasthuri N. 2021a. An ultrastructural connectomic analysis of a higher-order thalamocortical circuit in the mouse. The European Journal of Neuroscience 53:750–762. DOI: https://doi.org/10.1111/ejn.15092, PMID: 33368722",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      172.42,
+      547.79,
+      202.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r101",
+   "xml_id": "bib101",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sampathkumar",
+    "year": "2021b",
+    "title": "Integration of signals from different cortical areas in higher order thalamic neurons"
+   },
+   "text": "Sampathkumar V, Miller-Hansen A, Sherman SM, Kasthuri N. 2021b. Integration of signals from different cortical areas in higher order thalamic neurons. PNAS 118:e2104137118. DOI: https://doi.org/10.1073/pnas. 2104137118, PMID: 34282018",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      202.42,
+      573.57,
+      232.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r102",
+   "xml_id": "bib102",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sarti",
+    "year": "2007",
+    "title": "Acute cocaine exposure alters spine density and long-term potentiation in the ventral tegmental area"
+   },
+   "text": "Sarti F, Borgland SL, Kharazia VN, Bonci A. 2007. Acute cocaine exposure alters spine density and long-term potentiation in the ventral tegmental area. The European Journal of Neuroscience 26:749–756. DOI: https:// doi.org/10.1111/j.1460-9568.2007.05689.x, PMID: 17686047",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      232.42,
+      564.21,
+      262.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r103",
+   "xml_id": "bib103",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sesack",
+    "year": "1998",
+    "title": "Dopamine axon varicosities in the prelimbic division of the rat prefrontal cortex exhibit sparse immunoreactivity for the dopamine transporter"
+   },
+   "text": "Sesack SR, Hawrylak VA, Matus C, Guido MA, Levey AI. 1998. Dopamine axon varicosities in the prelimbic division of the rat prefrontal cortex exhibit sparse immunoreactivity for the dopamine transporter. The Journal of Neuroscience 18:2697–2708. DOI: https://doi.org/10.1523/JNEUROSCI.18-07-02697.1998, PMID: 9502827",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      262.42,
+      570.3,
+      292.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r104",
+   "xml_id": "bib104",
+   "block": "b1",
+   "fields": {
+    "first_author": "Singer",
+    "year": "2009",
+    "title": "Amphetamine-induced changes in dendritic morphology in rat forebrain correspond to associative drug conditioning rather than nonassociative drug sensitization"
+   },
+   "text": "Singer BF, Tanabe LM, Gorny G, Jake-Matthews C, Li Y, Kolb B, Vezina P. 2009. Amphetamine-induced changes in dendritic morphology in rat forebrain correspond to associative drug conditioning rather than nonassociative drug sensitization. Biological Psychiatry 65:835–840. DOI: https://doi.org/10.1016/j.biopsych.2008.12.020, PMID: 19200535",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      292.42,
+      574.44,
+      332.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r105",
+   "xml_id": "bib105",
+   "block": "b1",
+   "fields": {
+    "first_author": "Skulachev",
+    "year": "2001",
+    "title": "Mitochondrial filaments and clusters as intracellular power-transmitting cables"
+   },
+   "text": "Skulachev VP. 2001. Mitochondrial filaments and clusters as intracellular power-transmitting cables. Trends in Biochemical Sciences 26:23–29. DOI: https://doi.org/10.1016/s0968-0004(00)01735-7, PMID: 11165513",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      332.42,
+      561.12,
+      352.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r106",
+   "xml_id": "bib106",
+   "block": "b1",
+   "fields": {
+    "first_author": "Spacek",
+    "year": "2004",
+    "title": "Trans-endocytosis via spinules in adult rat hippocampus"
+   },
+   "text": "Spacek J, Harris KM. 2004. Trans-endocytosis via spinules in adult rat hippocampus. The Journal of Neuroscience 24:4233–4241. DOI: https://doi.org/10.1523/JNEUROSCI.0287-04.2004, PMID: 15115819",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      352.42,
+      574.42,
+      372.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r107",
+   "xml_id": "bib107",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stevens",
+    "year": "2011",
+    "title": "Vesicle pools: lessons from adrenal chromaffin cells"
+   },
+   "text": "Stevens DR, Schirra C, Becherer U, Rettig J. 2011. Vesicle pools: lessons from adrenal chromaffin cells. Frontiers in Synaptic Neuroscience 3:2. DOI: https://doi.org/10.3389/fnsyn.2011.00002, PMID: 21423410",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      372.42,
+      570.72,
+      392.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r108",
+   "xml_id": "bib108",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sulzer",
+    "year": "1998",
+    "title": "Dopamine neurons make glutamatergic synapses in vitro"
+   },
+   "text": "Sulzer D, Joyce MP, Lin L, Geldwert D, Haber SN, Hattori T, Rayport S. 1998. Dopamine neurons make glutamatergic synapses in vitro. The Journal of Neuroscience 18:4588–4602. DOI: https://doi.org/10.1523/ JNEUROSCI.18-12-04588.1998, PMID: 9614234",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      392.42,
+      558.12,
+      422.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r109",
+   "xml_id": "bib109",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sulzer",
+    "year": "2000",
+    "title": "Dale’s principle and glutamate corelease from ventral midbrain dopamine neurons"
+   },
+   "text": "Sulzer D, Rayport S. 2000. Dale’s principle and glutamate corelease from ventral midbrain dopamine neurons. Amino Acids 19:45–52. DOI: https://doi.org/10.1007/s007260070032, PMID: 11026472",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      422.42,
+      562.93,
+      442.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r110",
+   "xml_id": "bib110",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tao-Cheng",
+    "year": "2009",
+    "title": "Rapid turnover of spinules at synaptic terminals"
+   },
+   "text": "Tao-Cheng JH, Dosemeci A, Gallant PE, Miller S, Galbraith JA, Winters CA, Azzam R, Reese TS. 2009. Rapid turnover of spinules at synaptic terminals. Neuroscience 160:42–50. DOI: https://doi.org/10.1016/j. neuroscience.2009.02.031, PMID: 19248820",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      442.42,
+      556.7,
+      472.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r111",
+   "xml_id": "bib111",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tapia",
+    "year": "2012",
+    "title": "Pervasive synaptic branch removal in the mammalian neuromuscular system at birth"
+   },
+   "text": "Tapia JC, Wylie JD, Kasthuri N, Hayworth KJ, Schalek R, Berger DR, Guatimosim C, Seung HS, Lichtman JW. 2012. Pervasive synaptic branch removal in the mammalian neuromuscular system at birth. Neuron 74:816–829. DOI: https://doi.org/10.1016/j.neuron.2012.04.017, PMID: 22681687",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      472.42,
+      575.01,
+      502.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r112",
+   "xml_id": "bib112",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tarrant",
+    "year": "1977",
+    "title": "The synaptic spinule in the dendritic spine: electron microscopic study of the hippocampal dentate gyrus"
+   },
+   "text": "Tarrant SB, Routtenberg A. 1977. The synaptic spinule in the dendritic spine: electron microscopic study of the hippocampal dentate gyrus. Tissue & Cell 9:461–473. DOI: https://doi.org/10.1016/0040-8166(77)90006-4, PMID: 337572",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      502.42,
+      565.45,
+      532.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r113",
+   "xml_id": "bib113",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tritsch",
+    "year": "2016",
+    "title": "Mechanisms and functions of GABA co-release"
+   },
+   "text": "Tritsch NX, Granger AJ, Sabatini BL. 2016. Mechanisms and functions of GABA co-release. Nature Reviews. Neuroscience 17:139–145. DOI: https://doi.org/10.1038/nrn.2015.21, PMID: 26865019",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      532.42,
+      555.39,
+      552.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r114",
+   "xml_id": "bib114",
+   "block": "b1",
+   "fields": {
+    "first_author": "Tsang",
+    "year": "2018",
+    "title": "High-quality ultrastructural preservation using cryofixation for 3D electron microscopy of genetically labeled tissues"
+   },
+   "text": "Tsang TK, Bushong EA, Boassa D, Hu J, Romoli B, Phan S, Dulcis D, Su CY, Ellisman MH. 2018. High-quality ultrastructural preservation using cryofixation for 3D electron microscopy of genetically labeled tissues. eLife 7:e35524. DOI: https://doi.org/10.7554/eLife.35524, PMID: 29749931",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      552.42,
+      563.95,
+      582.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r115",
+   "xml_id": "bib115",
+   "block": "b1",
+   "fields": {
+    "first_author": "Turaga",
+    "year": "2010",
+    "title": "Convolutional networks can learn to generate affinity graphs for image segmentation"
+   },
+   "text": "Turaga SC, Murray JF, Jain V, Roth F, Helmstaedter M, Briggman K, Denk W, Seung HS. 2010. Convolutional networks can learn to generate affinity graphs for image segmentation. Neural Computation 22:511–538. DOI: https://doi.org/10.1162/neco.2009.10-08-881, PMID: 19922289",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      582.42,
+      572.65,
+      612.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r116",
+   "xml_id": "bib116",
+   "block": "b1",
+   "fields": {
+    "first_author": "Uchigashima",
+    "year": "2016",
+    "title": "Dopamine synapse is a neuroligin-2-mediated contact between dopaminergic presynaptic and GABAergic postsynaptic structures"
+   },
+   "text": "Uchigashima M, Ohtsuka T, Kobayashi K, Watanabe M. 2016. Dopamine synapse is a neuroligin-2-mediated contact between dopaminergic presynaptic and GABAergic postsynaptic structures. PNAS 113:4206–4211. DOI: https://doi.org/10.1073/pnas.1514074113, PMID: 27035941",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      612.42,
+      560.32,
+      642.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r117",
+   "xml_id": "bib117",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ungless",
+    "year": "2001",
+    "title": "Single cocaine exposure in vivo induces long-term potentiation in dopamine neurons"
+   },
+   "text": "Ungless MA, Whistler JL, Malenka RC, Bonci A. 2001. Single cocaine exposure in vivo induces long-term potentiation in dopamine neurons. Nature 411:583–587. DOI: https://doi.org/10.1038/35079077, PMID: 11385572",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      642.42,
+      571.66,
+      662.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r118",
+   "xml_id": "bib118",
+   "block": "b1",
+   "fields": {
+    "first_author": "Vishwanathan",
+    "year": "2017",
+    "title": "Electron Microscopic Reconstruction of Functionally Identified Cells in a Neural Integrator"
+   },
+   "text": "Vishwanathan A, Daie K, Ramirez AD, Lichtman JW, Aksay ERF, Seung HS. 2017. Electron Microscopic Reconstruction of Functionally Identified Cells in a Neural Integrator. Current Biology 27:2137-2147.. DOI: https://doi.org/10.1016/j.cub.2017.06.028, PMID: 28712570",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      662.42,
+      555.45,
+      692.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r119",
+   "xml_id": "bib119",
+   "block": "b1",
+   "fields": {
+    "first_author": "Volkow",
+    "year": "1991",
+    "title": "Changes in brain glucose metabolism in cocaine dependence and withdrawal"
+   },
+   "text": "Volkow ND, Fowler JS, Wolf AP, Hitzemann R, Dewey S, Bendriem B, Alpert R, Hoff A. 1991. Changes in brain glucose metabolism in cocaine dependence and withdrawal. The American Journal of Psychiatry 148:621–626. DOI: https://doi.org/10.1176/ajp.148.5.621, PMID: 2018164",
+   "regions": [
+    {
+     "page": 30,
+     "box": [
+      168.53,
+      692.42,
+      572.02,
+      722.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r120",
+   "xml_id": "bib120",
+   "block": "b1",
+   "fields": {
+    "first_author": "Westrum",
+    "year": "1962",
+    "title": "An electron microscopic study of the stratum radiatum of the rat hippocampus (regio superior, CA 1) with particular emphasis on synaptology"
+   },
+   "text": "Westrum LE, Blackstad TW. 1962. An electron microscopic study of the stratum radiatum of the rat hippocampus (regio superior, CA 1) with particular emphasis on synaptology. The Journal of Comparative Neurology 119:281–309. DOI: https://doi.org/10.1002/cne.901190303, PMID: 14000149",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      168.52,
+      52.42,
+      574.96,
+      82.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r121",
+   "xml_id": "bib121",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wilson",
+    "year": "1980",
+    "title": "Fine structure and synaptic connections of the common spiny neuron of the rat neostriatum: a study employing intracellular inject of horseradish peroxidase"
+   },
+   "text": "Wilson CJ, Groves PM. 1980. Fine structure and synaptic connections of the common spiny neuron of the rat neostriatum: a study employing intracellular inject of horseradish peroxidase. The Journal of Comparative Neurology 194:599–615. DOI: https://doi.org/10.1002/cne.901940308, PMID: 7451684",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      168.52,
+      82.42,
+      559.02,
+      112.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r122",
+   "xml_id": "bib122",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wilton",
+    "year": "2019",
+    "title": "Neuron-Glia Signaling in Synapse Elimination"
+   },
+   "text": "Wilton DK, Dissing-Olesen L, Stevens B. 2019. Neuron-Glia Signaling in Synapse Elimination. Annual Review of Neuroscience 42:107–127. DOI: https://doi.org/10.1146/annurev-neuro-070918-050306, PMID: 31283900",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      168.52,
+      112.42,
+      567.93,
+      132.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r123",
+   "xml_id": "bib123",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wong-Riley",
+    "year": "1983",
+    "title": "The effect of impulse blockage on cytochrome oxidase activity in the cat visual system"
+   },
+   "text": "Wong-Riley M, Riley DA. 1983. The effect of impulse blockage on cytochrome oxidase activity in the cat visual system. Brain Research 261:185–193. DOI: https://doi.org/10.1016/0006-8993(83)90622-4, PMID: 6299464",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      168.52,
+      132.42,
+      564.73,
+      152.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r124",
+   "xml_id": "bib124",
+   "block": "b1",
+   "fields": {
+    "first_author": "Xu",
+    "year": "2017",
+    "title": "Enhanced FIB-SEM systems for large-volume 3D imaging"
+   },
+   "text": "Xu CS, Hayworth KJ, Lu Z, Grob P, Hassan AM, García-Cerdán JG, Niyogi KK, Nogales E, Weinberg RJ, Hess HF. 2017. Enhanced FIB-SEM systems for large-volume 3D imaging. eLife 6:e25916. DOI: https://doi.org/10.7554/ eLife.25916, PMID: 28500755",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      168.53,
+      152.42,
+      570.54,
+      182.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r125",
+   "xml_id": "bib125",
+   "block": "b1",
+   "fields": {
+    "first_author": "Yin",
+    "year": "2020",
+    "title": "A petascale automated imaging pipeline for mapping neuronal circuits with high-throughput transmission electron microscopy"
+   },
+   "text": "Yin W, Brittain D, Borseth J, Scott ME, Williams D, Perkins J, Own CS, Murfitt M, Torres RM, Kapner D, Mahalingam G, Bleckert A, Castelli D, Reid D, Lee WCA, Graham BJ, Takeno M, Bumbarger DJ, Farrell C, Reid RC, et al. 2020. A petascale automated imaging pipeline for mapping neuronal circuits with high\u0002throughput transmission electron microscopy. Nature Communications 11:4949. DOI: https://doi.org/10.1038/ s41467-020-18659-3, PMID: 33009388",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      168.38,
+      182.42,
+      571.03,
+      232.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r126",
+   "xml_id": "bib126",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zaccard",
+    "year": "2020",
+    "title": "Rapid 3D Enhanced Resolution Microscopy Reveals Diversity in Dendritic Spinule Dynamics, Regulation, and Function"
+   },
+   "text": "Zaccard CR, Shapiro L, Martin-de-Saavedra MD, Pratt C, Myczek K, Song A, Forrest MP, Penzes P. 2020. Rapid 3D Enhanced Resolution Microscopy Reveals Diversity in Dendritic Spinule Dynamics, Regulation, and Function. Neuron 107:522-537.. DOI: https://doi.org/10.1016/j.neuron.2020.04.025, PMID: 32464088",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      168.53,
+      232.42,
+      564.07,
+      262.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r127",
+   "xml_id": "bib127",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhuang",
+    "year": "2005",
+    "title": "Targeted gene expression in dopamine and serotonin neurons of the mouse brain"
+   },
+   "text": "Zhuang X, Masson J, Gingrich JA, Rayport S, Hen R. 2005. Targeted gene expression in dopamine and serotonin neurons of the mouse brain. Journal of Neuroscience Methods 143:27–32. DOI: https://doi.org/10.1016/j. jneumeth.2004.09.020, PMID: 15763133",
+   "regions": [
+    {
+     "page": 31,
+     "box": [
+      168.53,
+      262.42,
+      573.48,
+      292.05
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "Alcaro et al., 2007",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      239.46,
+      52.23,
+      318.74,
+      63.28
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "Eskenazi et al., 2021",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      323.45,
+      52.23,
+      411.85,
+      63.28
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "Liu et al., 2021",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      417.13,
+      52.23,
+      481.02,
+      63.28
+     ]
+    }
+   ],
+   "targets": [
+    "r63"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "Berke and Hyman, 2000",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      428.04,
+      76.22,
+      530.26,
+      87.27
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "Alcaro et al., 2007",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      267.58,
+      100.21,
+      346.84,
+      111.27
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "Beeler et al., 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      351.57,
+      100.21,
+      430.95,
+      111.27
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "Berke and Hyman, 2000",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      435.72,
+      100.21,
+      539.1,
+      111.27
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "Liu and Kaeser, 2019",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      544.03,
+      100.21,
+      575.35,
+      111.27
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      112.21,
+      224.7,
+      123.26
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "Liu et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      229.51,
+      112.21,
+      293.83,
+      123.26
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "Hayworth et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      233.24,
+      172.2,
+      326.66,
+      183.25
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "Kasthuri et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      331.39,
+      172.2,
+      418.02,
+      183.25
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "Xu et al., 2017",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      422.89,
+      172.2,
+      486.03,
+      183.25
+     ]
+    }
+   ],
+   "targets": [
+    "r124"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "Yin et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      490.56,
+      172.2,
+      555.09,
+      183.25
+     ]
+    }
+   ],
+   "targets": [
+    "r125"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "Funke et al., 2019",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      171.03,
+      196.19,
+      248.12,
+      207.24
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "Januszewski et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      252.63,
+      196.19,
+      356.16,
+      207.24
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "Saalfeld et al., 2012",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      360.9,
+      196.19,
+      445.63,
+      207.24
+     ]
+    }
+   ],
+   "targets": [
+    "r99"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "Turaga et al., 2010",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      450.34,
+      196.19,
+      529.94,
+      207.24
+     ]
+    }
+   ],
+   "targets": [
+    "r115"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "Liu et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      214.61,
+      232.18,
+      278.07,
+      243.23
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "Rice and Cragg, 2008",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      282.84,
+      232.18,
+      374.64,
+      243.23
+     ]
+    }
+   ],
+   "targets": [
+    "r93"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "Bérubé-Carrière et al., 2012",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      349.19,
+      244.18,
+      469.51,
+      255.23
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "Moss and Bolam, 2008",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      474.67,
+      244.18,
+      572.79,
+      255.23
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "Omelchenko and Sesack, 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      256.18,
+      298.11,
+      267.23
+     ]
+    }
+   ],
+   "targets": [
+    "r84"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "Liu et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      302.46,
+      256.18,
+      365.32,
+      267.23
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "Dos Santos et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      474.78,
+      256.18,
+      572.8,
+      267.23
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "Melchior et al., 2021",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      268.17,
+      257.51,
+      279.22
+     ]
+    }
+   ],
+   "targets": [
+    "r70"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "Mingote et al., 2019",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      262.93,
+      268.17,
+      351.42,
+      279.22
+     ]
+    }
+   ],
+   "targets": [
+    "r73"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "Nasirova et al., 2021",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      356.32,
+      268.17,
+      445.81,
+      279.22
+     ]
+    }
+   ],
+   "targets": [
+    "r79"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "Poulin et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      451.23,
+      268.17,
+      529.68,
+      279.22
+     ]
+    }
+   ],
+   "targets": [
+    "r91"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "Bae et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      449.53,
+      328.16,
+      518.13,
+      339.21
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "Bates et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      523.45,
+      328.16,
+      575.0,
+      339.21
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      340.16,
+      190.2,
+      351.21
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "Briggman et al., 2011",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      194.72,
+      340.16,
+      285.97,
+      351.21
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "Helmstaedter et al., 2013",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      290.85,
+      340.16,
+      399.52,
+      351.21
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "Karimi et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      404.13,
+      340.16,
+      482.24,
+      351.21
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "Kasthuri et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      486.76,
+      340.16,
+      572.73,
+      351.21
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "Morgan and Lichtman, 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      352.15,
+      288.15,
+      363.2
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "Joesch et al., 2016",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      459.85,
+      352.15,
+      539.6,
+      363.2
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "Martell et al., 2017",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      544.5,
+      352.15,
+      575.46,
+      363.2
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      364.15,
+      220.1,
+      375.2
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "Sampathkumar et al., 2021b",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      225.96,
+      364.15,
+      350.65,
+      375.2
+     ]
+    }
+   ],
+   "targets": [
+    "r101"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "Tsang et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      356.91,
+      364.15,
+      436.41,
+      375.2
+     ]
+    }
+   ],
+   "targets": [
+    "r114"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "Calabresi et al., 2007",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      225.86,
+      388.14,
+      315.8,
+      399.2
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "Jay, 2003",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      320.15,
+      388.14,
+      360.48,
+      399.2
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "Pignatelli and Bonci, 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      365.12,
+      388.14,
+      475.41,
+      399.2
+     ]
+    }
+   ],
+   "targets": [
+    "r89"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "Pignatelli et al., 2017",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      480.1,
+      388.14,
+      570.56,
+      399.2
+     ]
+    }
+   ],
+   "targets": [
+    "r90"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "Berke and Hyman, 2000",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      403.33,
+      400.14,
+      508.08,
+      411.19
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "Lüscher, 2016",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      513.42,
+      400.14,
+      572.64,
+      411.19
+     ]
+    }
+   ],
+   "targets": [
+    "r64"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "Nestler, 2001",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.52,
+      412.14,
+      226.29,
+      423.19
+     ]
+    }
+   ],
+   "targets": [
+    "r80"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "Saal et al., 2003",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      231.72,
+      412.14,
+      301.18,
+      423.19
+     ]
+    }
+   ],
+   "targets": [
+    "r98"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "Ungless et al., 2001",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.34,
+      412.14,
+      391.7,
+      423.19
+     ]
+    }
+   ],
+   "targets": [
+    "r117"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "Kasthuri et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      442.02,
+      484.12,
+      528.37,
+      495.17
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "Petralia et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      193.79,
+      544.1,
+      276.43,
+      555.16
+     ]
+    }
+   ],
+   "targets": [
+    "r87"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "Spacek and Harris, 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      280.97,
+      544.1,
+      383.68,
+      555.16
+     ]
+    }
+   ],
+   "targets": [
+    "r106"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "Tao-Cheng et al., 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      388.32,
+      544.1,
+      483.34,
+      555.16
+     ]
+    }
+   ],
+   "targets": [
+    "r110"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "Tarrant and Routten\u0002berg, 1977",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      487.58,
+      544.1,
+      575.15,
+      555.16
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.52,
+      556.1,
+      216.43,
+      567.15
+     ]
+    }
+   ],
+   "targets": [
+    "r112"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "Westrum and Blackstad, 1962",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      221.37,
+      556.1,
+      349.8,
+      567.15
+     ]
+    }
+   ],
+   "targets": [
+    "r120"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "Balice\u0002Gordon et al., 1993",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      547.47,
+      580.1,
+      575.15,
+      591.15
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      168.52,
+      592.09,
+      255.17,
+      603.14
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "Bishop et al., 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      260.97,
+      592.09,
+      343.82,
+      603.14
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "Bixby, 1981",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      349.76,
+      592.09,
+      400.56,
+      603.14
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "Canty et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      406.64,
+      592.09,
+      485.89,
+      603.14
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "Ertürk et al., 2007",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      491.6,
+      592.09,
+      573.06,
+      603.14
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "Johnson et al., 2013",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.51,
+      604.09,
+      253.64,
+      615.14
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "Korneliussen and Jansen, 1976",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      258.09,
+      604.09,
+      388.61,
+      615.14
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "Riley, 1981",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      393.18,
+      604.09,
+      439.36,
+      615.14
+     ]
+    }
+   ],
+   "targets": [
+    "r95"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "Martell et al., 2017",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      199.76,
+      52.23,
+      281.12,
+      63.28
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "Sampathkumar et al., 2021a",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      285.45,
+      52.23,
+      404.36,
+      63.28
+     ]
+    }
+   ],
+   "targets": [
+    "r100"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "Zhuang et al., 2005",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      489.44,
+      64.41,
+      572.72,
+      75.46
+     ]
+    }
+   ],
+   "targets": [
+    "r127"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "Giros et al., 1996",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      171.03,
+      113.16,
+      244.64,
+      124.21
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "Joesch et al., 2016",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      256.94,
+      161.9,
+      337.13,
+      172.95
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "Martell et al., 2017",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      342.16,
+      161.9,
+      424.43,
+      172.95
+     ]
+    }
+   ],
+   "targets": [
+    "r67"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "Hua et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      529.64,
+      186.27,
+      575.01,
+      197.32
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      168.53,
+      198.46,
+      190.06,
+      209.51
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "Beckstead et al., 1979",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      212.43,
+      222.83,
+      307.48,
+      233.88
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "MacAskill et al., 2014",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      253.3,
+      235.02,
+      343.37,
+      246.07
+     ]
+    }
+   ],
+   "targets": [
+    "r65"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "Rubinstein and Kroese, 2008",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      241.01,
+      637.15,
+      367.01,
+      648.21
+     ]
+    }
+   ],
+   "targets": [
+    "r97"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "Petralia et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      439.97,
+      674.79,
+      522.34,
+      685.84
+     ]
+    }
+   ],
+   "targets": [
+    "r87"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "Spacek and Harris, 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      526.82,
+      674.79,
+      575.35,
+      685.84
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      168.53,
+      686.79,
+      221.6,
+      697.84
+     ]
+    }
+   ],
+   "targets": [
+    "r106"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "Tao-Cheng et al., 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      227.23,
+      686.79,
+      325.4,
+      697.84
+     ]
+    }
+   ],
+   "targets": [
+    "r110"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "Tarrant and Routtenberg, 1977",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      330.64,
+      686.79,
+      465.68,
+      697.84
+     ]
+    }
+   ],
+   "targets": [
+    "r112"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "Westrum and Blackstad, 1962",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      470.87,
+      686.79,
+      574.99,
+      697.84
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      168.52,
+      698.78,
+      190.15,
+      709.84
+     ]
+    }
+   ],
+   "targets": [
+    "r120"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "Tao-Cheng et al., 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      474.11,
+      698.78,
+      573.01,
+      709.84
+     ]
+    }
+   ],
+   "targets": [
+    "r110"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "Zaccard et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      168.52,
+      710.78,
+      252.69,
+      721.83
+     ]
+    }
+   ],
+   "targets": [
+    "r126"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "Beeler et al., 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      251.82,
+      158.91,
+      331.78,
+      169.96
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "Li et al., 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      336.73,
+      158.91,
+      396.13,
+      169.96
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "Singer et al., 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      401.48,
+      158.91,
+      481.28,
+      169.96
+     ]
+    }
+   ],
+   "targets": [
+    "r104"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "Benuck et al., 1987",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      223.76,
+      278.88,
+      307.93,
+      289.93
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "Eipper-Mains et al., 2013",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      313.09,
+      278.88,
+      421.64,
+      289.93
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "Grimm et al., 2001",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      427.09,
+      278.88,
+      508.68,
+      289.93
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c86",
+   "text": "Hollander and Carelli, 2007",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      514.41,
+      278.88,
+      575.36,
+      289.93
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      168.53,
+      290.88,
+      222.42,
+      301.93
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c87",
+   "text": "Nestler, 2001",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      226.86,
+      290.88,
+      284.17,
+      301.93
+     ]
+    }
+   ],
+   "targets": [
+    "r80"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c88",
+   "text": "Parsons et al., 1991",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      289.17,
+      290.88,
+      372.96,
+      301.93
+     ]
+    }
+   ],
+   "targets": [
+    "r86"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c89",
+   "text": "Liu and Kaeser, 2019",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      202.31,
+      698.78,
+      291.71,
+      709.83
+     ]
+    }
+   ],
+   "targets": [
+    "r62"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c90",
+   "text": "Bishop et al., 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      245.57,
+      326.89,
+      326.55,
+      337.94
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c91",
+   "text": "Wilton et al., 2019",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      331.92,
+      326.89,
+      412.64,
+      337.94
+     ]
+    }
+   ],
+   "targets": [
+    "r122"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c92",
+   "text": "Fernández-Arjona et al., 2017",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      499.34,
+      374.88,
+      575.14,
+      385.93
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      168.53,
+      386.88,
+      216.75,
+      397.93
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c93",
+   "text": "Heindl et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      221.04,
+      386.88,
+      299.02,
+      397.93
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c94",
+   "text": "Reichenbach et al., 2010",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      303.58,
+      386.88,
+      407.29,
+      397.93
+     ]
+    }
+   ],
+   "targets": [
+    "r92"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c95",
+   "text": "Agnati et al., 1995",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      171.03,
+      409.91,
+      256.25,
+      420.97
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c96",
+   "text": "Bérubé-Carrière et al., 2012",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      262.92,
+      409.91,
+      387.72,
+      420.97
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c97",
+   "text": "Liu et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      394.29,
+      409.91,
+      463.58,
+      420.97
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c98",
+   "text": "Moss and Bolam, 2008",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      470.18,
+      409.91,
+      572.78,
+      420.97
+     ]
+    }
+   ],
+   "targets": [
+    "r76"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c99",
+   "text": "Omelchenko and Sesack, 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      168.52,
+      421.91,
+      298.75,
+      432.96
+     ]
+    }
+   ],
+   "targets": [
+    "r84"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c100",
+   "text": "Rice and Cragg, 2008",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      303.3,
+      421.91,
+      395.15,
+      432.96
+     ]
+    }
+   ],
+   "targets": [
+    "r93"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c101",
+   "text": "Sesack et al., 1998",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      399.93,
+      421.91,
+      479.78,
+      432.96
+     ]
+    }
+   ],
+   "targets": [
+    "r103"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c102",
+   "text": "Hnasko and Edwards, 2012",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      281.3,
+      517.89,
+      399.92,
+      528.94
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c103",
+   "text": "Sulzer et al., 1998",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      405.27,
+      517.89,
+      484.36,
+      528.94
+     ]
+    }
+   ],
+   "targets": [
+    "r108"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c104",
+   "text": "Sulzer and Rayport, 2000",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      489.74,
+      517.89,
+      575.0,
+      528.94
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      168.53,
+      529.88,
+      190.2,
+      540.94
+     ]
+    }
+   ],
+   "targets": [
+    "r109"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c105",
+   "text": "Tritsch et al., 2016",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      194.84,
+      529.88,
+      273.3,
+      540.94
+     ]
+    }
+   ],
+   "targets": [
+    "r113"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c106",
+   "text": "Markou et al., 1999",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      409.61,
+      698.91,
+      492.04,
+      709.97
+     ]
+    }
+   ],
+   "targets": [
+    "r66"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c107",
+   "text": "McCutcheon et al., 2011",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      496.11,
+      698.91,
+      575.0,
+      709.97
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      168.53,
+      710.91,
+      189.84,
+      721.96
+     ]
+    }
+   ],
+   "targets": [
+    "r69"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c108",
+   "text": "Bates et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      349.46,
+      458.84,
+      422.96,
+      469.89
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c109",
+   "text": "Helmstaedter et al., 2013",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      427.22,
+      458.84,
+      535.12,
+      469.89
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c110",
+   "text": "Kasthuri et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      539.5,
+      458.84,
+      575.48,
+      469.89
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      168.52,
+      470.84,
+      216.62,
+      481.89
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c111",
+   "text": "Morgan et al., 2016",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      221.37,
+      470.84,
+      305.34,
+      481.89
+     ]
+    }
+   ],
+   "targets": [
+    "r74"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c112",
+   "text": "Morgan and Lichtman, 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      310.16,
+      470.84,
+      429.51,
+      481.89
+     ]
+    }
+   ],
+   "targets": [
+    "r75"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c113",
+   "text": "Motta et al., 2019",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      434.12,
+      470.84,
+      511.29,
+      481.89
+     ]
+    }
+   ],
+   "targets": [
+    "r77"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c114",
+   "text": "Vishwanathan et al., 2017",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      515.75,
+      470.84,
+      575.03,
+      481.89
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      168.53,
+      482.84,
+      218.02,
+      493.89
+     ]
+    }
+   ],
+   "targets": [
+    "r118"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c115",
+   "text": "Korogod et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      424.22,
+      554.82,
+      516.27,
+      565.87
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c116",
+   "text": "Tsang et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      522.08,
+      554.82,
+      575.0,
+      565.87
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      168.53,
+      566.81,
+      190.14,
+      577.87
+     ]
+    }
+   ],
+   "targets": [
+    "r114"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c117",
+   "text": "Korogod et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      363.2,
+      698.78,
+      451.89,
+      709.83
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c118",
+   "text": "Korogod et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      479.24,
+      204.92,
+      570.23,
+      215.97
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c119",
+   "text": "Korogod et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      256.57,
+      216.92,
+      346.07,
+      227.97
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c120",
+   "text": "Tsang et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      351.13,
+      216.92,
+      426.9,
+      227.97
+     ]
+    }
+   ],
+   "targets": [
+    "r114"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c121",
+   "text": "Avery and Krichmar, 2017",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      331.16,
+      397.92,
+      445.33,
+      408.97
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c122",
+   "text": "Bargmann, 2012",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      450.79,
+      397.92,
+      521.85,
+      408.97
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c123",
+   "text": "Nadim and Bucher, 2014",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      527.56,
+      397.92,
+      575.35,
+      408.97
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      409.92,
+      224.07,
+      420.97
+     ]
+    }
+   ],
+   "targets": [
+    "r78"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c124",
+   "text": "Nirenberg et al., 1997",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      245.94,
+      481.9,
+      340.84,
+      492.95
+     ]
+    }
+   ],
+   "targets": [
+    "r82"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c125",
+   "text": "Pickel et al., 1981",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      345.27,
+      481.9,
+      420.78,
+      492.95
+     ]
+    }
+   ],
+   "targets": [
+    "r88"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c126",
+   "text": "Uchigashima et al., 2016",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      425.79,
+      481.9,
+      529.95,
+      492.95
+     ]
+    }
+   ],
+   "targets": [
+    "r116"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c127",
+   "text": "Edwards, 1998",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      434.51,
+      686.9,
+      501.11,
+      697.95
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c128",
+   "text": "Grabner et al., 2005",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      203.19,
+      710.89,
+      292.34,
+      721.94
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c129",
+   "text": "Stevens et al., 2011",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      297.6,
+      710.89,
+      384.86,
+      721.94
+     ]
+    }
+   ],
+   "targets": [
+    "r107"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c130",
+   "text": "Edwards, 1998",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      415.4,
+      169.92,
+      481.4,
+      180.97
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c131",
+   "text": "Chuhma et al., 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      426.02,
+      193.92,
+      516.66,
+      204.97
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c132",
+   "text": "Hnasko and Edwards, 2012",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      522.84,
+      193.92,
+      575.35,
+      204.97
+     ]
+    },
+    {
+     "page": 16,
+     "box": [
+      168.53,
+      205.91,
+      234.62,
+      216.97
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c133",
+   "text": "Sulzer et al., 1998",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      239.96,
+      205.91,
+      320.35,
+      216.97
+     ]
+    }
+   ],
+   "targets": [
+    "r108"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c134",
+   "text": "Sulzer and Rayport, 2000",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      325.71,
+      205.91,
+      438.13,
+      216.97
+     ]
+    }
+   ],
+   "targets": [
+    "r109"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c135",
+   "text": "Tritsch et al., 2016",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      443.43,
+      205.91,
+      525.51,
+      216.97
+     ]
+    }
+   ],
+   "targets": [
+    "r113"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c136",
+   "text": "Fulton and Briggman, 2021",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      528.17,
+      325.88,
+      575.35,
+      336.94
+     ]
+    },
+    {
+     "page": 16,
+     "box": [
+      168.54,
+      337.88,
+      238.91,
+      348.93
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c137",
+   "text": "Micheva and Smith, 2007",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      244.98,
+      337.88,
+      358.12,
+      348.93
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c138",
+   "text": "Wilson and Groves, 1980",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      276.47,
+      494.9,
+      384.43,
+      505.95
+     ]
+    }
+   ],
+   "targets": [
+    "r121"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c139",
+   "text": "Agnati et al., 1995",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      394.9,
+      530.89,
+      476.19,
+      541.94
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c140",
+   "text": "Liu et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      350.56,
+      662.9,
+      412.75,
+      673.96
+     ]
+    }
+   ],
+   "targets": [
+    "r61"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c141",
+   "text": "Fulton and Briggman, 2021",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      347.57,
+      686.9,
+      462.05,
+      697.95
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c142",
+   "text": "Micheva and Smith, 2007",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      466.67,
+      686.9,
+      573.06,
+      697.95
+     ]
+    }
+   ],
+   "targets": [
+    "r71"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c143",
+   "text": "Petralia et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      542.47,
+      341.31,
+      575.12,
+      352.37
+     ]
+    },
+    {
+     "page": 19,
+     "box": [
+      168.53,
+      353.31,
+      216.65,
+      364.36
+     ]
+    }
+   ],
+   "targets": [
+    "r87"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c144",
+   "text": "Spacek and Harris, 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      221.4,
+      353.31,
+      324.73,
+      364.36
+     ]
+    }
+   ],
+   "targets": [
+    "r106"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c145",
+   "text": "Zaccard et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      329.58,
+      353.31,
+      413.65,
+      364.36
+     ]
+    }
+   ],
+   "targets": [
+    "r126"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c146",
+   "text": "Spacek and Harris, 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      324.05,
+      401.3,
+      430.83,
+      412.35
+     ]
+    }
+   ],
+   "targets": [
+    "r106"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c147",
+   "text": "Tao-Cheng et al., 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      530.41,
+      425.29,
+      575.0,
+      436.34
+     ]
+    },
+    {
+     "page": 19,
+     "box": [
+      168.52,
+      437.29,
+      216.8,
+      448.34
+     ]
+    }
+   ],
+   "targets": [
+    "r110"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c148",
+   "text": "Zaccard et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      221.18,
+      437.29,
+      305.03,
+      448.34
+     ]
+    }
+   ],
+   "targets": [
+    "r126"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c149",
+   "text": "Tao\u0002Cheng et al., 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      557.75,
+      449.32,
+      575.16,
+      460.37
+     ]
+    },
+    {
+     "page": 19,
+     "box": [
+      168.53,
+      461.32,
+      246.84,
+      472.37
+     ]
+    }
+   ],
+   "targets": [
+    "r110"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c150",
+   "text": "Richards et al., 2005",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      345.47,
+      461.32,
+      432.0,
+      472.37
+     ]
+    }
+   ],
+   "targets": [
+    "r94"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c151",
+   "text": "Alcantara et al., 2011",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      286.79,
+      680.3,
+      380.34,
+      691.36
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c152",
+   "text": "Barrientos et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      386.14,
+      680.3,
+      483.63,
+      691.36
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c153",
+   "text": "Li et al., 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      489.14,
+      680.3,
+      549.65,
+      691.36
+     ]
+    }
+   ],
+   "targets": [
+    "r58"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c154",
+   "text": "Sarti et al., 2007",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      555.34,
+      680.3,
+      575.49,
+      691.36
+     ]
+    },
+    {
+     "page": 20,
+     "box": [
+      168.53,
+      52.23,
+      219.94,
+      63.28
+     ]
+    }
+   ],
+   "targets": [
+    "r102"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c155",
+   "text": "Bishop et al., 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      196.06,
+      136.21,
+      278.8,
+      147.26
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c156",
+   "text": "Johnson et al., 2013",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      284.35,
+      136.21,
+      373.85,
+      147.26
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c157",
+   "text": "Rosenthal and Taraskevich, 1977",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      379.26,
+      136.21,
+      523.01,
+      147.26
+     ]
+    }
+   ],
+   "targets": [
+    "r96"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c158",
+   "text": "Hubel et al., 1977",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      229.55,
+      196.19,
+      310.02,
+      207.24
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c159",
+   "text": "LeVay et al., 1980",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      315.43,
+      196.19,
+      396.21,
+      207.24
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c160",
+   "text": "Tapia et al., 2012",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      401.82,
+      196.19,
+      478.83,
+      207.24
+     ]
+    }
+   ],
+   "targets": [
+    "r111"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c161",
+   "text": "Linker et al., 2019",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      492.51,
+      342.22,
+      572.89,
+      353.27
+     ]
+    }
+   ],
+   "targets": [
+    "r60"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c162",
+   "text": "Miguel-Hidalgo, 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      168.53,
+      354.22,
+      262.77,
+      365.27
+     ]
+    }
+   ],
+   "targets": [
+    "r72"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c163",
+   "text": "Bishop et al., 2004",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      432.76,
+      390.21,
+      513.95,
+      401.26
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c164",
+   "text": "Wilton et al., 2019",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      519.03,
+      390.21,
+      575.0,
+      401.26
+     ]
+    },
+    {
+     "page": 20,
+     "box": [
+      168.53,
+      402.21,
+      190.76,
+      413.26
+     ]
+    }
+   ],
+   "targets": [
+    "r122"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c165",
+   "text": "De Luca et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      350.34,
+      414.2,
+      438.56,
+      425.26
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c166",
+   "text": "Nguyen et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      443.81,
+      414.2,
+      531.36,
+      425.26
+     ]
+    }
+   ],
+   "targets": [
+    "r81"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c167",
+   "text": "Paolicelli et al., 2017",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      536.59,
+      414.2,
+      575.49,
+      425.26
+     ]
+    },
+    {
+     "page": 20,
+     "box": [
+      168.53,
+      426.2,
+      219.48,
+      437.25
+     ]
+    }
+   ],
+   "targets": [
+    "r85"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c168",
+   "text": "Dietrich et al., 2005",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      541.49,
+      526.22,
+      575.02,
+      537.27
+     ]
+    },
+    {
+     "page": 20,
+     "box": [
+      168.53,
+      538.21,
+      218.23,
+      549.27
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c169",
+   "text": "Feng et al., 2014",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      223.71,
+      538.21,
+      298.08,
+      549.27
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c170",
+   "text": "Kalivas, 2009",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      303.66,
+      538.21,
+      361.59,
+      549.27
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c171",
+   "text": "Lehrmann et al., 2003",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      366.79,
+      538.21,
+      461.78,
+      549.27
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c172",
+   "text": "Volkow et al., 1991",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      467.22,
+      538.21,
+      551.61,
+      549.27
+     ]
+    }
+   ],
+   "targets": [
+    "r119"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c173",
+   "text": "Glancy et al., 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      260.05,
+      562.21,
+      337.92,
+      573.26
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c174",
+   "text": "Skulachev, 2001",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      342.02,
+      562.21,
+      409.41,
+      573.26
+     ]
+    }
+   ],
+   "targets": [
+    "r105"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c175",
+   "text": "Horton and Hedley-Whyte, 1984",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      339.32,
+      610.2,
+      478.32,
+      621.25
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c176",
+   "text": "Wong-Riley and Riley, 1983",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      483.23,
+      610.2,
+      574.99,
+      621.25
+     ]
+    },
+    {
+     "page": 20,
+     "box": [
+      168.52,
+      622.19,
+      190.1,
+      633.25
+     ]
+    }
+   ],
+   "targets": [
+    "r123"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c177",
+   "text": "Sampathkumar et al., 2021a",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      308.99,
+      103.49,
+      428.56,
+      114.54
+     ]
+    }
+   ],
+   "targets": [
+    "r100"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c178",
+   "text": "Hua et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      459.4,
+      225.49,
+      527.98,
+      236.55
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c179",
+   "text": "Kasthuri et al., 2015",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      341.36,
+      537.45,
+      430.16,
+      548.5
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c180",
+   "text": "Cardona et al., 2012",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      347.43,
+      609.43,
+      433.53,
+      620.48
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c181",
+   "text": "Li, 2021",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      377.16,
+      645.42,
+      410.59,
+      656.47
+     ]
+    }
+   ],
+   "targets": [
+    "r59"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c182",
+   "text": "Marx et al., 2016",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      497.53,
+      115.48,
+      570.18,
+      126.53
+     ]
+    }
+   ],
+   "targets": [
+    "r68"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c183",
+   "text": "Bodian, 1970",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      352.16,
+      271.44,
+      409.0,
+      282.5
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c184",
+   "text": "Norwood, 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      381.46,
+      367.42,
+      449.83,
+      378.47
+     ]
+    }
+   ],
+   "targets": [
+    "r83"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c185",
+   "text": "Norwood, 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      176.48,
+      236.16,
+      187.53
+     ]
+    }
+   ],
+   "targets": [
+    "r83"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c186",
+   "text": "Norwood, 2020",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      275.17,
+      445.49,
+      342.61,
+      456.54
+     ]
+    }
+   ],
+   "targets": [
+    "r83"
+   ],
+   "context": "body"
+  },
+  {
+   "id": "c187",
+   "text": "Berger et al., 2018",
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      368.7,
+      518.49,
+      450.93,
+      529.55
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "context": "body"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 0,
+   "y": 681.15,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      168.53,
+      681.15,
+      249.91,
+      697.99
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 1,
+   "y": 681.46,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      168.53,
+      681.46,
+      215.97,
+      698.3
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Discussion",
+   "level": 1,
+   "page": 10,
+   "y": 356.16,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      168.53,
+      356.16,
+      237.24,
+      373.0
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Limitations",
+   "level": 2,
+   "page": 10,
+   "y": 647.06,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      168.53,
+      647.06,
+      230.75,
+      661.5
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "The nanoscale anatomy of DA connections",
+   "level": 2,
+   "page": 14,
+   "y": 370.06,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      370.06,
+      408.45,
+      384.5
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Varicostiy diversity of DA connections",
+   "level": 2,
+   "page": 14,
+   "y": 575.06,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      168.53,
+      575.06,
+      384.74,
+      589.5
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "The paucity of DA synapses",
+   "level": 2,
+   "page": 16,
+   "y": 383.06,
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      168.53,
+      383.06,
+      325.63,
+      397.5
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Spinules as a possible mechanism of DA transmission",
+   "level": 2,
+   "page": 19,
+   "y": 289.46,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      168.53,
+      289.46,
+      468.29,
+      303.9
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Cocaine-induced DA circuit remodeling",
+   "level": 2,
+   "page": 19,
+   "y": 578.46,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      168.53,
+      578.46,
+      388.78,
+      592.9
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Large-scale DA axon remodeling",
+   "level": 3,
+   "page": 19,
+   "y": 593.86,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      168.53,
+      593.86,
+      343.68,
+      608.36
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Glia and DA axonal remodeling",
+   "level": 3,
+   "page": 20,
+   "y": 303.62,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      168.53,
+      303.62,
+      336.15,
+      317.8
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Cell type and cell compartment-specific mitochondrial remodeling after cocaine exposure",
+   "level": 3,
+   "page": 20,
+   "y": 461.62,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      168.53,
+      461.62,
+      549.25,
+      489.81
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Materials and methods",
+   "level": 1,
+   "page": 21,
+   "y": 51.24,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      168.53,
+      51.24,
+      320.43,
+      68.08
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Animals and AAV",
+   "level": 2,
+   "page": 21,
+   "y": 510.17,
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      168.53,
+      510.17,
+      266.47,
+      524.6
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "AAV injections",
+   "level": 2,
+   "page": 22,
+   "y": 51.64,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      168.53,
+      51.64,
+      251.13,
+      66.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Cocaine sensitization",
+   "level": 2,
+   "page": 22,
+   "y": 136.64,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      168.53,
+      136.64,
+      287.41,
+      151.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Apex2 staining and EM preparation",
+   "level": 2,
+   "page": 22,
+   "y": 209.64,
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      168.53,
+      209.64,
+      370.75,
+      224.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Data analysis",
+   "level": 2,
+   "page": 23,
+   "y": 51.64,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      168.53,
+      51.64,
+      242.76,
+      66.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "DA varicosity vesicle diameter",
+   "level": 2,
+   "page": 23,
+   "y": 412.64,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      168.53,
+      412.64,
+      340.77,
+      427.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "DA axon varicosities",
+   "level": 2,
+   "page": 23,
+   "y": 509.64,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      168.53,
+      509.64,
+      284.3,
+      524.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "DA axon spinules",
+   "level": 2,
+   "page": 23,
+   "y": 570.64,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      168.53,
+      570.64,
+      266.53,
+      585.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Chemical synapse identification",
+   "level": 2,
+   "page": 23,
+   "y": 667.64,
+   "regions": [
+    {
+     "page": 23,
+     "box": [
+      168.53,
+      667.64,
+      346.56,
+      682.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Monte Carlo simulations of DA axon varicosity types",
+   "level": 2,
+   "page": 24,
+   "y": 51.64,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      51.64,
+      467.12,
+      66.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Inter-varicosity distance",
+   "level": 2,
+   "page": 24,
+   "y": 100.64,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      100.64,
+      303.65,
+      115.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Mitochondrial scoring",
+   "level": 2,
+   "page": 24,
+   "y": 197.64,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      197.64,
+      291.85,
+      212.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "DA axon branching",
+   "level": 2,
+   "page": 24,
+   "y": 246.64,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      246.64,
+      276.97,
+      261.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Large DA axon swellings",
+   "level": 2,
+   "page": 24,
+   "y": 295.64,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      295.64,
+      308.53,
+      310.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Glia identification",
+   "level": 2,
+   "page": 24,
+   "y": 356.64,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      356.64,
+      268.56,
+      371.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Mitochondrial length",
+   "level": 2,
+   "page": 24,
+   "y": 405.64,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      405.64,
+      286.97,
+      420.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "3D rendering",
+   "level": 2,
+   "page": 24,
+   "y": 502.64,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      502.64,
+      243.63,
+      517.07
+     ]
+    }
+   ],
+   "context": "body"
+  },
+  {
+   "title": "Additional information",
+   "level": 1,
+   "page": 24,
+   "y": 564.73,
+   "regions": [
+    {
+     "page": 24,
+     "box": [
+      168.53,
+      564.73,
+      318.1,
+      581.57
+     ]
+    }
+   ],
+   "context": "back"
+  },
+  {
+   "title": "Author contributions",
+   "level": 1,
+   "page": 25,
+   "y": 140.94,
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      140.94,
+      256.18,
+      151.64
+     ]
+    }
+   ],
+   "context": "back"
+  },
+  {
+   "title": "Ethics",
+   "level": 1,
+   "page": 25,
+   "y": 282.94,
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.52,
+      282.94,
+      193.36,
+      293.64
+     ]
+    }
+   ],
+   "context": "back"
+  },
+  {
+   "title": "Additional files",
+   "level": 1,
+   "page": 25,
+   "y": 428.65,
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      428.65,
+      268.37,
+      445.49
+     ]
+    }
+   ],
+   "context": "back"
+  },
+  {
+   "title": "Data availability",
+   "level": 1,
+   "page": 25,
+   "y": 498.54,
+   "regions": [
+    {
+     "page": 25,
+     "box": [
+      168.53,
+      498.54,
+      235.9,
+      509.24
+     ]
+    }
+   ],
+   "context": "back"
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 26,
+   "y": 51.24,
+   "regions": [
+    {
+     "page": 26,
+     "box": [
+      168.53,
+      51.24,
+      241.63,
+      68.08
+     ]
+    }
+   ],
+   "context": "back"
+  }
+ ],
+ "crossrefs": []
+}

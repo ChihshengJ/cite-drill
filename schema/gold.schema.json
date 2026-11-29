@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ChihshengJ/cite-drill/schema/gold.schema.json",
+  "title": "cite-drill gold data",
+  "description": "Gold data for one paper. Coordinates: 0-based page index, PDF points, origin at the top left of the page's CropBox as displayed (/Rotate applied), boxes as [x0, y0, x1, y1] with y growing downwards.",
+  "type": "object",
+  "required": ["schema", "id", "pages", "coverage", "provenance", "metadata", "blocks", "references", "citations", "outline", "crossrefs"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "cite-drill/gold@0.1"},
+    "id": {"type": "string", "pattern": "^[a-z]+-[A-Za-z0-9._-]+$"},
+    "pages": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "required": ["w", "h"], "additionalProperties": false,
+      "properties": {"w": {"type": "number", "exclusiveMinimum": 0}, "h": {"type": "number", "exclusiveMinimum": 0}}}},
+    "coverage": {
+      "description": "Which tasks the gold data is complete for. Partial gold only gets recall-style metrics.",
+      "type": "object", "additionalProperties": false,
+      "required": ["references", "citations", "outline", "crossrefs", "metadata"],
+      "properties": {
+        "references": {"$ref": "#/$defs/coverage"}, "citations": {"$ref": "#/$defs/coverage"},
+        "outline": {"$ref": "#/$defs/coverage"}, "crossrefs": {"$ref": "#/$defs/coverage"},
+        "metadata": {"$ref": "#/$defs/coverage"}}},
+    "provenance": {
+      "type": "object", "required": ["source", "builder", "alignment"],
+      "properties": {
+        "source": {"enum": ["jats", "tei", "bookmarks", "s2", "dataset"]},
+        "builder": {"type": "string"},
+        "passed_quality_filter": {"type": "boolean"},
+        "alignment": {"type": "object", "additionalProperties": {"type": ["number", "null"]}},
+        "sha256": {"type": "object", "properties": {"pdf": {"$ref": "#/$defs/sha256"}, "xml": {"$ref": "#/$defs/sha256"}}}}},
+    "metadata": {
+      "type": "object", "required": ["title", "authors", "lang"],
+      "properties": {
+        "title": {"type": "string"},
+        "authors": {"type": "array", "items": {"type": "string"}},
+        "doi": {"type": ["string", "null"]},
+        "arxiv": {"type": ["string", "null"]},
+        "lang": {"type": ["string", "null"]},
+        "journal": {"type": ["string", "null"]}}},
+    "tags": {
+      "type": "object",
+      "properties": {
+        "style": {"oneOf": [{"$ref": "#/$defs/style"}, {"type": "null"}]},
+        "link_annotations": {"type": "boolean"},
+        "groups": {"type": "array", "items": {"enum": ["layout", "multiblock", "ssh", "multilingual", "nolinks", "easy", "footnote"]}}}},
+    "blocks": {"type": "array", "items": {
+      "description": "One reference section (a ref-list). Multi-block documents have several.",
+      "type": "object", "required": ["id", "regions"], "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^b[0-9]+$"},
+        "heading": {"type": ["string", "null"]},
+        "regions": {"$ref": "#/$defs/regions"}}}},
+    "references": {"type": "array", "items": {
+      "type": "object", "required": ["id", "block", "fields", "text", "regions"], "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^r[0-9]+$"},
+        "xml_id": {"type": "string"},
+        "block": {"type": "string", "pattern": "^b[0-9]+$"},
+        "label": {"type": "string"},
+        "fields": {"type": "object", "additionalProperties": false, "properties": {
+          "first_author": {"type": "string"}, "year": {"type": "string"}, "title": {"type": "string"}}},
+        "text": {"type": "string", "description": "The entry as extracted from the PDF (whitespace collapsed)."},
+        "regions": {"$ref": "#/$defs/regions", "minItems": 1}}}},
+    "citations": {"type": "array", "items": {
+      "type": "object", "required": ["id", "text", "style", "regions", "targets"], "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^c[0-9]+$"},
+        "text": {"type": "string", "description": "The marker as extracted from the PDF. Its extent is the JATS <xref> extent (e.g. only the year in 'Ewing (2021)' when only the year is tagged)."},
+        "style": {"$ref": "#/$defs/style"},
+        "regions": {"$ref": "#/$defs/regions", "minItems": 1},
+        "targets": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^r[0-9]+$"},
+                    "description": "A numeric range such as [3–5] is one citation with every target in between."},
+        "targets_unplaced": {"type": "array", "items": {"type": "string"},
+                             "description": "Targets whose reference entry could not be placed in the PDF."},
+        "context": {"enum": ["abstract", "body", "back", "float"]}}}},
+    "outline": {"type": "array", "items": {
+      "type": "object", "required": ["title", "level", "page", "y"], "additionalProperties": false,
+      "properties": {
+        "title": {"type": "string"},
+        "level": {"type": "integer", "minimum": 1},
+        "page": {"type": "integer", "minimum": 0},
+        "y": {"type": "number"},
+        "regions": {"$ref": "#/$defs/regions"},
+        "context": {"enum": ["body", "back"]}}}},
+    "crossrefs": {"type": "array", "items": {
+      "type": "object", "required": ["text", "kind", "regions", "target"],
+      "properties": {
+        "text": {"type": "string"},
+        "kind": {"enum": ["fig", "table", "disp-formula", "sec", "supplementary-material", "other"]},
+        "regions": {"$ref": "#/$defs/regions"},
+        "target": {"$ref": "#/$defs/region"}}}}
+  },
+  "$defs": {
+    "coverage": {"enum": ["complete", "partial", "none"]},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "style": {"enum": ["numeric-bracket", "numeric", "superscript", "author-year", "alpha", "footnote"]},
+    "box": {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4},
+    "region": {"type": "object", "required": ["page", "box"], "additionalProperties": false,
+               "properties": {"page": {"type": "integer", "minimum": 0}, "box": {"$ref": "#/$defs/box"}}},
+    "regions": {"type": "array", "items": {"$ref": "#/$defs/region"}}
+  }
+}
