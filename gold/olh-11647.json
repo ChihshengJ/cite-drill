@@ -1,0 +1,5405 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "olh-11647",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  },
+  {
+   "w": 595.28,
+   "h": 841.89
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "43e86fc669f035d4520a02eb283e6314ddadf06a1cb462b4c79fa34e99fd5ac6",
+   "pdf": "890c33392d79c2a5efca0d779ee79e0d8be170d837340f864ad546078e416e9d"
+  }
+ },
+ "metadata": {
+  "title": "Exile and Exodus: Dante, Wilde, Joyce",
+  "authors": [
+   "James Green"
+  ],
+  "doi": "10.16995/olh.11647",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Open Library of Humanities"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "ssh",
+   "multiblock"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b2",
+   "heading": "Abbreviated Texts",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      85.03,
+      513.39,
+      510.43,
+      717.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "heading": "Other References",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      139.03,
+      510.47,
+      715.42
+     ]
+    },
+    {
+     "page": 22,
+     "box": [
+      84.69,
+      120.36,
+      510.81,
+      635.08
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "B1",
+   "block": "b2",
+   "fields": {
+    "first_author": "Alighieri",
+    "year": "1995",
+    "title": "‘Inferno’"
+   },
+   "text": "Inf. – Alighieri, Dante 1995 Inferno, The Divine Comedy. Mandelbaum, A (trans.) New York: Everyman.",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      85.04,
+      513.39,
+      510.19,
+      540.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "B2",
+   "block": "b2",
+   "fields": {
+    "first_author": "Joyce",
+    "year": "1966",
+    "title": "Letters"
+   },
+   "text": "LII – Joyce, J 1966 Letters, vol. 2. Ellmann, R (ed.). New York: Viking.",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      85.04,
+      545.06,
+      377.28,
+      558.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "B3",
+   "block": "b2",
+   "fields": {
+    "first_author": "Joyce",
+    "year": "2000",
+    "title": "Occasional, Critical and Political Writing"
+   },
+   "text": "OCPW – Joyce, J 2000 Occasional, Critical and Political Writing. Barry, K (ed.) Oxford: Oxford University Press.",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      85.04,
+      563.73,
+      510.22,
+      590.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "B4",
+   "block": "b2",
+   "fields": {
+    "first_author": "Joyce",
+    "year": "2000",
+    "title": "A Portrait of the Artist as a Young Man"
+   },
+   "text": "P – Joyce, J 2000 A Portrait of the Artist as a Young Man. Johnson, J (ed.). Oxford: Oxford University Press.",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      85.04,
+      595.4,
+      510.43,
+      622.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "B5",
+   "block": "b2",
+   "fields": {
+    "first_author": "Alighieri",
+    "year": "1995",
+    "title": "Purgatorio"
+   },
+   "text": "Purg. – Alighieri, Dante 1995 Purgatorio, The Divine Comedy. trans. Allen Mandelbaum. New York: Everyman.",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      85.04,
+      627.07,
+      510.21,
+      653.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "B6",
+   "block": "b2",
+   "fields": {
+    "first_author": "Aquinas",
+    "year": "2017",
+    "title": "Summa Theologiae"
+   },
+   "text": "Summa Theologiae – S. Thomas Aquinas 2017 Summa Theologiae. Knight, K (ed.) <newadvent.org/ summa>.",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      85.03,
+      658.74,
+      510.22,
+      685.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "B7",
+   "block": "b2",
+   "fields": {
+    "first_author": "Joyce",
+    "year": "2008",
+    "title": "Ulysses"
+   },
+   "text": "U – Joyce, J 2008 Ulysses. Gabler, H G (ed.). Oxford: Bodley Head. DOI: https://doi.org/10.1093/ owc/9780192855107.001.0001",
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      85.04,
+      690.41,
+      510.22,
+      717.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "B8",
+   "block": "b3",
+   "fields": {
+    "first_author": "Bateman",
+    "year": "2018",
+    "title": "The Modernist Art of Queer Survival"
+   },
+   "text": "Bateman, B 2018 The Modernist Art of Queer Survival. Oxford: Oxford University Press. DOI: https:// doi.org/10.1093/oso/9780190676537.001.0001",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      139.03,
+      510.23,
+      165.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "B9",
+   "block": "b3",
+   "fields": {
+    "first_author": "Beckson",
+    "year": "1970",
+    "title": "Oscar Wilde: The Critical Heritage"
+   },
+   "text": "Beckson, K (ed.) 1970 Oscar Wilde: The Critical Heritage. London: Routledge & Kegan Paul.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      170.7,
+      474.28,
+      184.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "B10",
+   "block": "b3",
+   "fields": {
+    "first_author": "Boldrini",
+    "year": "2004",
+    "title": "Joyce, Dante, and the Poetics of Literary Relations"
+   },
+   "text": "Boldrini, L 2004 Joyce, Dante, and the Poetics of Literary Relations. Cambridge: Cambridge University Press.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      189.37,
+      510.47,
+      216.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "B11",
+   "block": "b3",
+   "fields": {
+    "first_author": "Bristow",
+    "year": "2004",
+    "title": "Biographies"
+   },
+   "text": "Bristow, J 2004 Biographies. In: Roden, F S (ed.) Palgrave Advances in Oscar Wilde Studies. Basingstoke: Palgrave Macmillan.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      221.03,
+      510.24,
+      247.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "B12",
+   "block": "b3",
+   "fields": {
+    "first_author": "Castle",
+    "year": "2017",
+    "title": "“Terrible queer creatures at the latter end of the world”: A Portrait and the Global Bildungsroman"
+   },
+   "text": "Castle, G 2017 “Terrible queer creatures at the latter end of the world”: A Portrait and the Global Bildungsroman. Dublin James Joyce Journal, 9: 1–29. DOI: https://doi.org/10.1353/djj.2016.0001",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      252.7,
+      510.23,
+      279.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "B13",
+   "block": "b3",
+   "fields": {
+    "first_author": "Cixous",
+    "year": "1976",
+    "title": "The Exile of James Joyce"
+   },
+   "text": "Cixous, H 1976 The Exile of James Joyce. Purcell S A J (trans.). London: John Calder.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      284.37,
+      442.27,
+      298.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "B14",
+   "block": "b3",
+   "fields": {
+    "first_author": "Cohen",
+    "year": "1979",
+    "title": "The Moral Vision of Oscar Wilde"
+   },
+   "text": "Cohen, P K 1979 The Moral Vision of Oscar Wilde. Cranbury, NJ: Fairleigh Dickinson University Press.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      303.04,
+      510.45,
+      329.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "B15",
+   "block": "b3",
+   "fields": {
+    "first_author": "D’Arcy",
+    "year": "2014",
+    "title": "Joyce and the Trecento"
+   },
+   "text": "D’Arcy, A M 2014 Joyce and the Trecento: Marsh’s Library Exhibits. https://www.marshlibrary.ie/ digi2/exhibits/show/joyce#626 [Last Accessed 1 February 2024].",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      334.71,
+      510.21,
+      361.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "B16",
+   "block": "b3",
+   "fields": {
+    "first_author": "de Brémont",
+    "year": "1911",
+    "title": "Oscar Wilde and his Mother: A Memoir"
+   },
+   "text": "de Brémont, A Comtesse. 1911 Oscar Wilde and his Mother: A Memoir. London: Everett & Co.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      366.38,
+      486.58,
+      380.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "B17",
+   "block": "b3",
+   "fields": {
+    "first_author": "Dollimore",
+    "year": "1991",
+    "title": "Sexual Dissidence: Augustine to Wilde, Freud to Foucault"
+   },
+   "text": "Dollimore, J 1991 Sexual Dissidence: Augustine to Wilde, Freud to Foucault. Oxford: Oxford University Press. DOI: https://doi.org/10.1093/acprof:oso/9780198112259.001.0001",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      385.05,
+      510.45,
+      411.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "B18",
+   "block": "b3",
+   "fields": {
+    "first_author": "Ellis",
+    "year": "1988",
+    "title": "Dante and English Poetry: Shelley to T.S. Eliot"
+   },
+   "text": "Ellis, S 1988 Dante and English Poetry: Shelley to T.S. Eliot. Cambridge: Cambridge University Press.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      416.72,
+      507.9,
+      430.57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "B19",
+   "block": "b3",
+   "fields": {
+    "first_author": "Ellmann",
+    "year": "1987",
+    "title": "Oscar Wilde"
+   },
+   "text": "Ellmann, R 1987 Oscar Wilde. London: Hamish Hamilton.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      435.39,
+      331.55,
+      449.24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "B20",
+   "block": "b3",
+   "fields": {
+    "first_author": "Fogarty",
+    "year": "2023",
+    "title": "Henry Flower, Esq. and the Uses of History for Life in Ulysses"
+   },
+   "text": "Fogarty, M 2023 Henry Flower, Esq. and the Uses of History for Life in Ulysses. James Joyce Quarterly, 60(3): 357–77. DOI: https://doi.org/10.1353/jjq.2023.a905374",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      454.06,
+      510.22,
+      480.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "B21",
+   "block": "b3",
+   "fields": {
+    "first_author": "Fraser",
+    "year": "2016",
+    "title": "Joyce & Betrayal"
+   },
+   "text": "Fraser, J A 2016 Joyce & Betrayal. Basingstoke: Palgrave Macmillan. DOI: https://doi. org/10.1057/978-1-137-59588-1",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      485.73,
+      510.23,
+      512.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "B22",
+   "block": "b3",
+   "fields": {
+    "first_author": "Froula",
+    "year": "2009",
+    "title": "Sex"
+   },
+   "text": "Froula, C 2009 Sex. In: McCourt, J (ed.) James Joyce in Context.Cambridge: Cambridge University Press. pp. 366–77. DOI: https://doi.org/10.1017/CBO9780511576072.033",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      517.4,
+      510.46,
+      544.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "B23",
+   "block": "b3",
+   "fields": {
+    "first_author": "Green",
+    "year": "2023",
+    "title": "The Philological Experience in Finnegans Wake"
+   },
+   "text": "Green, J 2023 The Philological Experience in Finnegans Wake. Modernist Cultures, 18(2): 136–55. DOI: https://doi.org/10.3366/mod.2023.0395",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      549.07,
+      510.24,
+      575.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "B24",
+   "block": "b3",
+   "fields": {
+    "first_author": "Hanson",
+    "year": "2003",
+    "title": "Wilde’s Exquisite Pain"
+   },
+   "text": "Hanson, E 2003 Wilde’s Exquisite Pain. In: Bristow, J (ed.) Wilde Writings: Contextual Conditions. Toronto: University of Toronto Press. pp. 101–123. DOI: https://doi.org/10.3138/9781442683501- 007",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      580.74,
+      510.22,
+      620.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "B25",
+   "block": "b3",
+   "fields": {
+    "first_author": "Holland",
+    "year": "2000",
+    "title": "The Complete Letters of Oscar Wilde"
+   },
+   "text": "Holland, M and Hart-Davis R (eds.) 2000 The Complete Letters of Oscar Wilde. New York: Henry Holt.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      625.4,
+      510.47,
+      652.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "B26",
+   "block": "b3",
+   "fields": {
+    "first_author": "Killeen",
+    "year": "2007",
+    "title": "The Fairy Tales of Oscar Wilde"
+   },
+   "text": "Killeen, J 2007 The Fairy Tales of Oscar Wilde. Aldershot: Ashgate.",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      657.07,
+      366.7,
+      670.92
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "B27",
+   "block": "b3",
+   "fields": {
+    "first_author": "Kriesel",
+    "year": "2018",
+    "title": "Allegories of the Corpus"
+   },
+   "text": "Kriesel, J C 2018 Allegories of the Corpus. In: Barański, Z G and Gilson, S (eds.) The Cambridge Companion to Dante’s ‘Commedia’. Cambridge: Cambridge University Press. pp. 110–126. DOI: https://doi.org/10.1017/9781108367769.010",
+   "regions": [
+    {
+     "page": 21,
+     "box": [
+      85.04,
+      675.74,
+      510.22,
+      715.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "B28",
+   "block": "b3",
+   "fields": {
+    "first_author": "Leland",
+    "year": "2014",
+    "title": "An Abode of Bliss: Plumtree’s Potted Meat and the Allegory of the Theologians"
+   },
+   "text": "Leland, B 2014 An Abode of Bliss: Plumtree’s Potted Meat and the Allegory of the Theologians. James Joyce Quarterly, 52(1): 37–53. DOI: https://doi.org/10.1353/jjq.2014.0033",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      84.87,
+      120.36,
+      510.2,
+      147.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "B29",
+   "block": "b3",
+   "fields": {
+    "first_author": "Lundberg",
+    "year": "2011",
+    "title": "Tonus Peregrinus: The History of a Psalm-tone and Its Use in Polyphonic Music"
+   },
+   "text": "Lundberg, M 2011 Tonus Peregrinus: The History of a Psalm-tone and Its Use in Polyphonic Music. Farnham: Ashgate.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      152.03,
+      510.24,
+      178.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "B30",
+   "block": "b3",
+   "fields": {
+    "first_author": "Mazzotta",
+    "year": "2014",
+    "title": "Reading Dante"
+   },
+   "text": "Mazzotta, G 2014 Reading Dante. New Haven: Yale University Press.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      183.7,
+      381.24,
+      197.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "B31",
+   "block": "b3",
+   "fields": {
+    "first_author": "O’Malley",
+    "year": "2004",
+    "title": "‘Religion’"
+   },
+   "text": "O’Malley, P R 2004 ‘Religion’. In: Boden, F S (ed.) Palgrave Advances in Oscar Wilde Studies. Basingstoke: Palgrave Macmillan. DOI: https://doi.org/10.1057/9780230524309_8",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      202.37,
+      510.24,
+      229.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "B32",
+   "block": "b3",
+   "fields": {
+    "first_author": "Pater",
+    "year": "1892",
+    "title": "Introduction"
+   },
+   "text": "Pater, W 1892 Introduction. In: Shadwell, C L (ed.) The Purgatory of Dante Alighieri: An Experiment in Literal Verse Translation. London: Macmillan. pp. xiii–xxviii.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      234.03,
+      510.19,
+      260.71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "B33",
+   "block": "b3",
+   "fields": {
+    "first_author": "Pater",
+    "year": "2010",
+    "title": "Studies in the History of the Renaissance"
+   },
+   "text": "Pater, W 2010 Studies in the History of the Renaissance. Beaumont, M (ed.). Oxford: Oxford World’s Classics. DOI: https://doi.org/10.1093/owc/9780199535071.001.0001",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      265.7,
+      510.21,
+      292.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "B34",
+   "block": "b3",
+   "fields": {
+    "first_author": "Reynolds",
+    "year": "1968",
+    "title": "Joyce’s Planetary Music: His Debt to Dante"
+   },
+   "text": "Reynolds, M T 1968 Joyce’s Planetary Music: His Debt to Dante. Sewanee Review, 76(3): 450–77.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      297.37,
+      507.57,
+      311.22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "B35",
+   "block": "b3",
+   "fields": {
+    "first_author": "Robinson",
+    "year": "2016",
+    "title": "Joyce’s Dante: Exile, Memory and Community"
+   },
+   "text": "Robinson, J 2016 Joyce’s Dante: Exile, Memory and Community. Cambridge: Cambridge University Press. DOI: https://doi.org/10.1017/CBO9781316711682",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      316.04,
+      510.46,
+      342.72
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "B36",
+   "block": "b3",
+   "fields": {
+    "first_author": "Schramm",
+    "year": "2013",
+    "title": "Wilde and Christ"
+   },
+   "text": "Schramm, J 2013 Wilde and Christ. In: Powell, K and Raby, P (eds.) Oscar Wilde in Context. Cambridge: Cambridge University Press. pp. 253–260. DOI: https://doi.org/10.1017/CBO9781139060103.028",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      347.71,
+      510.23,
+      374.39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "B37",
+   "block": "b3",
+   "fields": {
+    "first_author": "Small",
+    "year": "2003",
+    "title": "Love-Letter, Spiritual Autobiography, or Prison Writing?: Identity and Value in De Profundis"
+   },
+   "text": "Small, I 2003 Love-Letter, Spiritual Autobiography, or Prison Writing?: Identity and Value in De Profundis. In: Bristow, J (ed.) Wilde Writings: Contextual Conditions. Toronto: University of Toronto Press. pp. 86–100. DOI: https://doi.org/10.3138/9781442683501-006",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      379.38,
+      510.23,
+      419.06
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "B38",
+   "block": "b3",
+   "fields": {
+    "first_author": "Stetz",
+    "year": "2013",
+    "title": "Oscar Wilde and the New Woman"
+   },
+   "text": "Stetz, M D 2013 Oscar Wilde and the New Woman. In: Powell, K and Raby, P (eds.) Oscar Wilde in Context. Cambridge: Cambridge University Press. DOI: https://doi.org/10.1017/ CBO9781139060103.026",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      424.05,
+      510.56,
+      463.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "B39",
+   "block": "b3",
+   "fields": {
+    "first_author": "Straub",
+    "year": "2009",
+    "title": "A Victorian Muse: The Afterlife of Dante’s Beatrice in Nineteenth-Century Literature"
+   },
+   "text": "Straub, J 2009 A Victorian Muse: The Afterlife of Dante’s Beatrice in Nineteenth-Century Literature. London: Continuum.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      468.72,
+      510.24,
+      495.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "B40",
+   "block": "b3",
+   "fields": {
+    "first_author": "Valente",
+    "year": "2012",
+    "title": "Thrilled by His Touch: Homosexual Panic and the Will to Artistry"
+   },
+   "text": "Valente, J 2012 Thrilled by His Touch: Homosexual Panic and the Will to Artistry in A Portrait of the Artist as a Young Man. James Joyce Quarterly, 50(1): 223–244. DOI: https://doi.org/10.1353/ jjq.2012.0101",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      84.69,
+      500.39,
+      510.81,
+      540.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "B41",
+   "block": "b3",
+   "fields": {
+    "first_author": "Wilde",
+    "year": "1991",
+    "title": "The English Renaissance of Art"
+   },
+   "text": "Wilde, O 1991 The English Renaissance of Art. In: Jackson, J W (ed.) Aristotle at Afternoon Tea: The Rare Oscar Wilde. London: Fourth Estate.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      545.06,
+      510.21,
+      571.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "B42",
+   "block": "b3",
+   "fields": {
+    "first_author": "Wilde",
+    "year": "2018a",
+    "title": "Clemency Petition to the Home Secretary"
+   },
+   "text": "Wilde, O 2018a Clemency Petition to the Home Secretary. In: Frankel, N (ed.) The Annotated Prison Writings of Oscar Wilde. Cambridge, MA: Harvard University Press. pp. 41–53.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      576.73,
+      510.23,
+      603.41
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "B43",
+   "block": "b3",
+   "fields": {
+    "first_author": "Wilde",
+    "year": "2018b",
+    "title": "De Profundis"
+   },
+   "text": "Wilde, O 2018b De Profundis. In: Frankel, N (ed.) The Annotated Prison Writings of Oscar Wilde. Cambridge, MA: Harvard University Press. pp 53–291.",
+   "regions": [
+    {
+     "page": 22,
+     "box": [
+      85.04,
+      608.4,
+      510.19,
+      635.08
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(Holland and Hart Davis, 2000: 166)",
+   "core": {
+    "text": "Holland and Hart Davis, 2000: 166",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       180.52,
+       221.25,
+       352.74,
+       234.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2000",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       303.4,
+       221.25,
+       328.67,
+       234.52
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      176.22,
+      221.25,
+      357.04,
+      234.52
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "(Wilde, 1991: 20)",
+   "core": {
+    "text": "Wilde, 1991: 20",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       331.56,
+       317.25,
+       407.55,
+       330.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1991",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       366.55,
+       317.25,
+       388.55,
+       330.52
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      327.44,
+      317.25,
+      411.85,
+      330.52
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(D’Arcy, 2014: 2)",
+   "core": {
+    "text": "D’Arcy, 2014: 2",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       290.8,
+       381.25,
+       368.3,
+       394.52
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       331.76,
+       381.25,
+       355.01,
+       394.52
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      286.5,
+      381.25,
+      372.6,
+      394.52
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(de Brémont, 1911: 161)",
+   "core": {
+    "text": "de Brémont, 1911: 161",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       395.82,
+       122.6,
+       503.28,
+       135.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1911",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       461.21,
+       122.6,
+       481.01,
+       135.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      391.52,
+      122.6,
+      507.58,
+      135.87
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(de Brémont, 1911: 199)",
+   "core": {
+    "text": "de Brémont, 1911: 199",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       309.33,
+       170.6,
+       419.79,
+       183.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1911",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       375.28,
+       170.6,
+       395.08,
+       183.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      305.03,
+      170.6,
+      424.09,
+      183.87
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(de Brémont, 1911: 162)",
+   "core": {
+    "text": "de Brémont, 1911: 162",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       325.36,
+       234.6,
+       431.34,
+       247.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1911",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       388.71,
+       234.6,
+       408.51,
+       247.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      321.06,
+      234.6,
+      435.64,
+      247.87
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(OCPW: 151)",
+   "core": {
+    "text": "OCPW: 151",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       235.08,
+       317.43,
+       282.95,
+       330.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "OCPW: 151",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       235.08,
+       317.43,
+       282.95,
+       330.71
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      230.78,
+      317.43,
+      287.25,
+      330.71
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "(OCPW: 148–150)",
+   "core": {
+    "text": "OCPW: 148–150",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       426.76,
+       461.43,
+       503.29,
+       474.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "OCPW: 148–150",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       426.76,
+       461.43,
+       503.29,
+       474.71
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      422.46,
+      461.43,
+      507.59,
+      474.71
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "(OCPW: 151)",
+   "core": {
+    "text": "OCPW: 151",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       436.51,
+       493.43,
+       486.43,
+       506.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "OCPW: 151",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       436.51,
+       493.43,
+       486.43,
+       506.71
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      432.17,
+      493.43,
+      490.73,
+      506.71
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(Cixous, 1976: 452)",
+   "core": {
+    "text": "Cixous, 1976: 452",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       162.21,
+       621.43,
+       253.2,
+       634.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1976",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       203.35,
+       621.43,
+       226.87,
+       634.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      157.91,
+      621.43,
+      257.5,
+      634.7
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "(Small, 2003: 88)",
+   "core": {
+    "text": "Small, 2003: 88",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       153.01,
+       449.27,
+       230.86,
+       462.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2003",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       187.42,
+       449.27,
+       211.86,
+       462.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      148.71,
+      449.27,
+      235.16,
+      462.54
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "(Wilde, 2018a: 47)",
+   "core": {
+    "text": "Wilde, 2018a: 47",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       376.24,
+       218.63,
+       453.27,
+       231.24
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018a",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       408.74,
+       218.63,
+       436.05,
+       231.24
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      372.32,
+      218.63,
+      457.36,
+      231.24
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(Wilde, 2018b: 143)",
+   "core": {
+    "text": "Wilde, 2018b: 143",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       478.42,
+       342.12,
+       510.26,
+       355.39
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       85.04,
+       358.12,
+       137.73,
+       371.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       85.04,
+       358.12,
+       114.25,
+       371.39
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      474.3,
+      342.12,
+      510.26,
+      355.39
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      85.04,
+      358.12,
+      142.03,
+      371.39
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "(Hanson, 2003: 103)",
+   "core": {
+    "text": "Hanson, 2003: 103",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       262.03,
+       520.96,
+       350.71,
+       534.23
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2003",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       305.04,
+       520.96,
+       329.03,
+       534.23
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      257.88,
+      520.96,
+      354.86,
+      534.23
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "(Wilde, 2018b: 171)",
+   "core": {
+    "text": "Wilde, 2018b: 171",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       478.4,
+       205.43,
+       510.24,
+       218.7
+      ]
+     },
+     {
+      "page": 5,
+      "box": [
+       85.04,
+       221.43,
+       136.52,
+       234.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       85.04,
+       221.43,
+       114.25,
+       234.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      474.28,
+      205.43,
+      510.24,
+      218.7
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      85.04,
+      221.43,
+      140.82,
+      234.7
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "(Ellmann, 1987: 484)",
+   "core": {
+    "text": "Ellmann, 1987: 484",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       165.03,
+       416.27,
+       259.51,
+       429.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1987",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       212.02,
+       416.27,
+       235.23,
+       429.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      160.73,
+      416.27,
+      263.81,
+      429.54
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "(O’Malley, 2004: 175)",
+   "core": {
+    "text": "O’Malley, 2004: 175",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       281.35,
+       480.27,
+       381.82,
+       493.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       332.97,
+       480.27,
+       358.25,
+       493.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      277.05,
+      480.27,
+      386.12,
+      493.54
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "(Wilde, 2018b: 191)",
+   "core": {
+    "text": "Wilde, 2018b: 191",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       179.73,
+       576.27,
+       264.76,
+       589.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       214.14,
+       576.27,
+       243.35,
+       589.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      175.61,
+      576.27,
+      269.06,
+      589.54
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "(Holland and Hart Davis, 2000: 682n2)",
+   "core": {
+    "text": "Holland and Hart Davis, 2000: 682n2",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       146.98,
+       672.27,
+       331.49,
+       685.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2000",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       268.58,
+       672.27,
+       293.85,
+       685.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      142.68,
+      672.27,
+      335.79,
+      685.54
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "(Ellmann, 1987: 465)",
+   "core": {
+    "text": "Ellmann, 1987: 465",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       464.87,
+       154.6,
+       510.23,
+       167.87
+      ]
+     },
+     {
+      "page": 6,
+      "box": [
+       85.04,
+       170.6,
+       135.26,
+       183.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1987",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       85.04,
+       170.6,
+       108.25,
+       183.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      460.57,
+      154.6,
+      510.23,
+      167.87
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      85.04,
+      170.6,
+      139.56,
+      183.87
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "(Mazzotta, 2014: 216)",
+   "core": {
+    "text": "Mazzotta, 2014: 216",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       324.01,
+       202.6,
+       422.23,
+       215.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       376.15,
+       202.6,
+       399.4,
+       215.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      319.71,
+      202.6,
+      426.53,
+      215.87
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "(Wilde, 2018b: 181–183)",
+   "core": {
+    "text": "Wilde, 2018b: 181–183",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       272.91,
+       508.81,
+       376.3,
+       521.42
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       305.41,
+       508.81,
+       333.16,
+       521.42
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      269.0,
+      508.81,
+      380.39,
+      521.42
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "(Purg: 23.81)",
+   "core": {
+    "text": "Purg: 23.81",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       255.95,
+       664.3,
+       309.72,
+       677.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "Purg: 23.81",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       255.95,
+       664.3,
+       309.72,
+       677.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      251.65,
+      664.3,
+      314.02,
+      677.58
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "Inferno",
+   "core": {
+    "text": "Inferno",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       102.81,
+       154.66,
+       137.19,
+       167.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "Inferno",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       102.81,
+       154.66,
+       137.19,
+       167.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      102.81,
+      154.66,
+      137.19,
+      167.88
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "(Pater, 2010: 45)",
+   "core": {
+    "text": "Pater, 2010: 45",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       403.65,
+       400.27,
+       478.31,
+       413.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       436.22,
+       400.27,
+       459.46,
+       413.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      399.35,
+      400.27,
+      482.61,
+      413.54
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "(Pater, 2010: 48–50)",
+   "core": {
+    "text": "Pater, 2010: 48–50",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       243.6,
+       528.27,
+       337.84,
+       541.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       275.51,
+       528.27,
+       298.75,
+       541.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      239.3,
+      528.27,
+      342.14,
+      541.54
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "(Pater, 2010: 10)",
+   "core": {
+    "text": "Pater, 2010: 10",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       155.73,
+       643.1,
+       226.96,
+       656.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       187.36,
+       643.1,
+       210.6,
+       656.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      151.43,
+      643.1,
+      231.26,
+      656.37
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "(Straub, 2009: 109–110)",
+   "core": {
+    "text": "Straub, 2009: 109–110",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       133.1,
+       691.1,
+       245.8,
+       704.37
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       172.58,
+       691.1,
+       198.02,
+       704.37
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      128.8,
+      691.1,
+      250.1,
+      704.37
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "(Pater, 2010: 16)",
+   "core": {
+    "text": "Pater, 2010: 16",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       261.67,
+       138.6,
+       336.75,
+       151.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       295.12,
+       138.6,
+       318.36,
+       151.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      257.37,
+      138.6,
+      341.05,
+      151.87
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "(Pater, 2010: 146n17)",
+   "core": {
+    "text": "Pater, 2010: 146n17",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       89.34,
+       253.43,
+       184.6,
+       266.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       121.2,
+       253.43,
+       144.44,
+       266.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      85.04,
+      253.43,
+      188.9,
+      266.7
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "(Wilde, 2018b: 141)",
+   "core": {
+    "text": "Wilde, 2018b: 141",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       225.8,
+       381.43,
+       310.27,
+       394.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       260.01,
+       381.43,
+       289.22,
+       394.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      221.68,
+      381.43,
+      314.57,
+      394.7
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "(Straub, 2009: 11)",
+   "core": {
+    "text": "Straub, 2009: 11",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       475.19,
+       464.27,
+       510.23,
+       477.54
+      ]
+     },
+     {
+      "page": 8,
+      "box": [
+       85.04,
+       480.27,
+       125.49,
+       493.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       85.04,
+       480.27,
+       110.48,
+       493.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      471.04,
+      464.27,
+      510.23,
+      477.54
+     ]
+    },
+    {
+     "page": 8,
+     "box": [
+      85.04,
+      480.27,
+      129.79,
+      493.54
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "(Killeen, 2007: 43, 133)",
+   "core": {
+    "text": "Killeen, 2007: 43, 133",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       283.77,
+       560.27,
+       388.0,
+       573.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       324.21,
+       560.27,
+       348.93,
+       573.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      279.47,
+      560.27,
+      392.3,
+      573.54
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "(Pater, 1892: xx)",
+   "core": {
+    "text": "Pater, 1892: xx",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       112.18,
+       154.6,
+       186.09,
+       167.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1892",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       144.58,
+       154.6,
+       167.89,
+       167.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      107.88,
+      154.6,
+      190.39,
+      167.87
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "(O’Malley, 2004: 167–175)",
+   "core": {
+    "text": "O’Malley, 2004: 167–175",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       430.8,
+       333.43,
+       510.18,
+       346.7
+      ]
+     },
+     {
+      "page": 9,
+      "box": [
+       85.04,
+       349.43,
+       126.32,
+       362.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       481.46,
+       333.43,
+       506.74,
+       346.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      426.5,
+      333.43,
+      510.18,
+      346.7
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      85.04,
+      349.43,
+      130.62,
+      362.7
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "(Dollimore, 1991: 95",
+   "core": {
+    "text": "Dollimore, 1991: 95",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       246.25,
+       429.43,
+       342.42,
+       442.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1991",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       301.87,
+       429.43,
+       323.87,
+       442.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      241.95,
+      429.43,
+      342.42,
+      442.7
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "Cohen, 1979: 235",
+   "core": {
+    "text": "Cohen, 1979: 235",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       348.43,
+       429.43,
+       432.64,
+       442.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1979",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       385.63,
+       429.43,
+       409.11,
+       442.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      348.43,
+      429.43,
+      432.64,
+      442.7
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "(Wilde, 2018b: 179, 173)",
+   "core": {
+    "text": "Wilde, 2018b: 179, 173",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       338.16,
+       493.43,
+       446.44,
+       506.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       372.56,
+       493.43,
+       401.77,
+       506.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      334.04,
+      493.43,
+      450.74,
+      506.7
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "(Schramm, 2013: 255)",
+   "core": {
+    "text": "Schramm, 2013: 255",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       266.64,
+       605.43,
+       367.87,
+       618.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       320.95,
+       605.43,
+       343.36,
+       618.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      262.34,
+      605.43,
+      372.17,
+      618.7
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "(Bateman, 2018: 47)",
+   "core": {
+    "text": "Bateman, 2018: 47",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       411.77,
+       269.43,
+       503.32,
+       282.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       461.85,
+       269.43,
+       484.99,
+       282.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      407.47,
+      269.43,
+      507.62,
+      282.7
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "(Wilde, 2018b: 219)",
+   "core": {
+    "text": "Wilde, 2018b: 219",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       279.32,
+       445.43,
+       366.89,
+       458.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       314.21,
+       445.43,
+       343.42,
+       458.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      275.2,
+      445.43,
+      371.19,
+      458.7
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "(Beckson, 1970: 249, 244)",
+   "core": {
+    "text": "Beckson, 1970: 249, 244",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       362.3,
+       122.6,
+       487.18,
+       135.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1970",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       410.96,
+       122.6,
+       434.27,
+       135.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      358.0,
+      122.6,
+      491.48,
+      135.87
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "(Wilde, 2018b: 109)",
+   "core": {
+    "text": "Wilde, 2018b: 109",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       478.45,
+       202.6,
+       510.29,
+       215.87
+      ]
+     },
+     {
+      "page": 11,
+      "box": [
+       85.04,
+       218.6,
+       137.42,
+       231.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       85.04,
+       218.6,
+       114.25,
+       231.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      474.33,
+      202.6,
+      510.29,
+      215.87
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      85.04,
+      218.6,
+      141.72,
+      231.87
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "(Inf: 16.124)",
+   "core": {
+    "text": "Inf: 16.124",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       425.23,
+       250.6,
+       475.63,
+       263.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "Inf: 16.124",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       425.23,
+       250.6,
+       475.63,
+       263.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      420.91,
+      250.6,
+      479.93,
+      263.88
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "(Wilde, 2018b: 181)",
+   "core": {
+    "text": "Wilde, 2018b: 181",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       407.83,
+       282.6,
+       492.19,
+       295.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       442.04,
+       282.6,
+       471.25,
+       295.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      403.71,
+      282.6,
+      496.49,
+      295.87
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "(Wilde, 2018b: 207)",
+   "core": {
+    "text": "Wilde, 2018b: 207",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       105.96,
+       409.98,
+       189.11,
+       422.58
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       138.46,
+       409.98,
+       166.21,
+       422.58
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      102.05,
+      409.98,
+      193.19,
+      422.58
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "(Wilde, 2018b: 207–9)",
+   "core": {
+    "text": "Wilde, 2018b: 207–9",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       463.0,
+       546.02,
+       493.25,
+       558.62
+      ]
+     },
+     {
+      "page": 11,
+      "box": [
+       102.05,
+       562.02,
+       166.69,
+       574.62
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018b",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       102.05,
+       562.02,
+       129.8,
+       574.62
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      459.09,
+      546.02,
+      493.25,
+      558.62
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      102.05,
+      562.02,
+      170.78,
+      574.62
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "(Hanson, 2003: 118)",
+   "core": {
+    "text": "Hanson, 2003: 118",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       167.96,
+       138.6,
+       257.36,
+       151.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2003",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       211.98,
+       138.6,
+       236.42,
+       151.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      163.66,
+      138.6,
+      261.66,
+      151.87
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "(OCPW: 150)",
+   "core": {
+    "text": "OCPW: 150",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       347.48,
+       337.27,
+       399.14,
+       350.55
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "OCPW: 150",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       347.48,
+       337.27,
+       399.14,
+       350.55
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      343.17,
+      337.27,
+      403.44,
+      350.55
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "(P: 208)",
+   "core": {
+    "text": "P: 208",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       500.62,
+       484.11,
+       510.24,
+       497.39
+      ]
+     },
+     {
+      "page": 12,
+      "box": [
+       85.04,
+       500.11,
+       103.78,
+       513.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "P: 208",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       500.62,
+       484.11,
+       510.24,
+       497.39
+      ]
+     },
+     {
+      "page": 12,
+      "box": [
+       85.04,
+       500.11,
+       103.78,
+       513.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      496.34,
+      484.11,
+      510.24,
+      497.39
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      85.04,
+      500.11,
+      108.08,
+      513.38
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "(Boldrini, 2004: 136, 160–1)",
+   "core": {
+    "text": "Boldrini, 2004: 136, 160–1",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       218.14,
+       564.11,
+       346.67,
+       577.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       263.88,
+       564.11,
+       289.16,
+       577.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      213.84,
+      564.11,
+      350.97,
+      577.38
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "(D’Arcy, 2014: passim)",
+   "core": {
+    "text": "D’Arcy, 2014: passim",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       399.71,
+       612.11,
+       503.28,
+       625.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       439.06,
+       612.11,
+       462.31,
+       625.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      395.41,
+      612.11,
+      507.58,
+      625.38
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "(Robinson, 2016: 9–10)",
+   "core": {
+    "text": "Robinson, 2016: 9–10",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       250.01,
+       692.11,
+       359.59,
+       705.38
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       303.71,
+       692.11,
+       327.16,
+       705.38
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      245.71,
+      692.11,
+      363.89,
+      705.38
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "(Robinson, 2016: 86)",
+   "core": {
+    "text": "Robinson, 2016: 86",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       224.6,
+       186.6,
+       319.48,
+       199.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       277.25,
+       186.6,
+       300.7,
+       199.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      220.3,
+      186.6,
+      323.78,
+      199.87
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "(Robinson, 2016: 89)",
+   "core": {
+    "text": "Robinson, 2016: 89",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       430.34,
+       429.43,
+       510.21,
+       442.7
+      ]
+     },
+     {
+      "page": 13,
+      "box": [
+       85.04,
+       445.43,
+       97.97,
+       458.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       483.32,
+       429.43,
+       506.77,
+       442.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      426.04,
+      429.43,
+      510.21,
+      442.7
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      85.04,
+      445.43,
+      102.27,
+      458.7
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "(Reynolds, 1968: passim)",
+   "core": {
+    "text": "Reynolds, 1968: passim",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       267.72,
+       608.27,
+       385.04,
+       621.54
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1968",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       319.47,
+       608.27,
+       343.44,
+       621.54
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      263.42,
+      608.27,
+      389.34,
+      621.54
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "(U: 7.713–725)",
+   "core": {
+    "text": "U: 7.713–725",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       359.47,
+       234.63,
+       419.36,
+       247.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "U: 7.713–725",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       359.47,
+       234.63,
+       419.36,
+       247.25
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      355.39,
+      234.63,
+      423.44,
+      247.25
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "(Reynolds, 1968: 454)",
+   "core": {
+    "text": "Reynolds, 1968: 454",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       227.63,
+       390.12,
+       327.88,
+       403.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1968",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       279.07,
+       390.12,
+       303.04,
+       403.39
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      223.33,
+      390.12,
+      332.18,
+      403.39
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "(Boldrini, 2004: 146–7)",
+   "core": {
+    "text": "Boldrini, 2004: 146–7",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       250.03,
+       438.12,
+       359.83,
+       451.39
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       296.67,
+       438.12,
+       321.95,
+       451.39
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      245.73,
+      438.12,
+      364.13,
+      451.39
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "(U: 7.215)",
+   "core": {
+    "text": "U: 7.215",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       436.74,
+       218.6,
+       475.63,
+       231.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "U: 7.215",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       436.74,
+       218.6,
+       475.63,
+       231.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      432.45,
+      218.6,
+      479.93,
+      231.88
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "(U: 7.175)",
+   "core": {
+    "text": "U: 7.175",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       226.97,
+       250.6,
+       264.91,
+       263.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "U: 7.175",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       226.97,
+       250.6,
+       264.91,
+       263.88
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      222.65,
+      250.6,
+      269.21,
+      263.88
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "(U: 7.1026)",
+   "core": {
+    "text": "U: 7.1026",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       256.52,
+       301.43,
+       301.21,
+       314.71
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "U: 7.1026",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       256.52,
+       301.43,
+       301.21,
+       314.71
+      ]
+     }
+    ]
+   },
+   "style": "numeric",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      252.23,
+      301.43,
+      305.51,
+      314.71
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "(Fogarty, 2023: 372–3)",
+   "core": {
+    "text": "Fogarty, 2023: 372–3",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       468.59,
+       349.43,
+       510.26,
+       362.7
+      ]
+     },
+     {
+      "page": 17,
+      "box": [
+       85.04,
+       365.43,
+       147.27,
+       378.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       85.04,
+       365.43,
+       109.03,
+       378.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      464.29,
+      349.43,
+      510.26,
+      362.7
+     ]
+    },
+    {
+     "page": 17,
+     "box": [
+      85.04,
+      365.43,
+      151.57,
+      378.7
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "(Leland, 2014: 42)",
+   "core": {
+    "text": "Leland, 2014: 42",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       89.34,
+       413.43,
+       173.07,
+       426.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       130.11,
+       413.43,
+       153.36,
+       426.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      85.04,
+      413.43,
+      177.37,
+      426.7
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "(Valente, 2012: 232)",
+   "core": {
+    "text": "Valente, 2012: 232",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       306.44,
+       509.43,
+       396.56,
+       522.7
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       349.97,
+       509.43,
+       372.76,
+       522.7
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      302.29,
+      509.43,
+      400.86,
+      522.7
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "(Purg: 2.46-8, trans. Mandelbaum)",
+   "core": {
+    "text": "Purg: 2.46-8",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       249.12,
+       228.63,
+       308.15,
+       241.25
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "Purg: 2.46-8",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       249.12,
+       228.63,
+       308.15,
+       241.25
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      245.04,
+      228.63,
+      408.91,
+      241.25
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "(Bristow, 2004: 12)",
+   "core": {
+    "text": "Bristow, 2004: 12",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       437.4,
+       256.09,
+       510.2,
+       269.36
+      ]
+     },
+     {
+      "page": 19,
+      "box": [
+       85.04,
+       272.09,
+       95.42,
+       285.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       481.48,
+       256.09,
+       506.76,
+       269.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      433.1,
+      256.09,
+      510.2,
+      269.36
+     ]
+    },
+    {
+     "page": 19,
+     "box": [
+      85.04,
+      272.09,
+      99.72,
+      285.36
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "(Green, 2023: passim)",
+   "core": {
+    "text": "Green, 2023: passim",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       402.4,
+       402.92,
+       503.34,
+       416.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2023",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       438.02,
+       402.92,
+       461.89,
+       416.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      398.14,
+      402.92,
+      507.6,
+      416.19
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "(Kriesel, 2018: 111)",
+   "core": {
+    "text": "Kriesel, 2018: 111",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       89.34,
+       450.92,
+       171.5,
+       464.19
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       129.42,
+       450.92,
+       152.56,
+       464.19
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      85.04,
+      450.92,
+      175.8,
+      464.19
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "Stetz (2013: 239)",
+   "core": {
+    "text": "2013: 239",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       270.23,
+       661.95,
+       306.76,
+       672.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       270.23,
+       661.95,
+       288.79,
+       672.73
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      248.37,
+      661.95,
+      308.9,
+      672.73
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c71",
+   "text": "Fraser (2016: 72–74)",
+   "core": {
+    "text": "2016: 72–74",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       125.0,
+       673.95,
+       170.98,
+       684.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       125.0,
+       673.95,
+       143.56,
+       684.73
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      99.22,
+      673.95,
+      173.11,
+      684.73
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c72",
+   "text": "Froula (2009)",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       453.56,
+       673.95,
+       472.12,
+       684.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       453.56,
+       673.95,
+       472.12,
+       684.73
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      427.43,
+      673.95,
+      474.26,
+      684.73
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c73",
+   "text": "Inf 7.121–22",
+   "core": {
+    "text": "Inf 7.121–22",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       187.61,
+       697.95,
+       232.58,
+       708.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "Inf 7.121–22",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       187.61,
+       697.95,
+       232.58,
+       708.73
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      187.61,
+      697.95,
+      232.58,
+      708.73
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c74",
+   "text": "(LIII: 150)",
+   "core": {
+    "text": "LIII: 150",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       145.72,
+       682.75,
+       174.51,
+       693.53
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "LIII: 150",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       145.72,
+       682.75,
+       174.51,
+       693.53
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      143.58,
+      682.75,
+      176.64,
+      693.53
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c75",
+   "text": "Ellis, 1988: 102–34",
+   "core": {
+    "text": "Ellis, 1988: 102–34",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       109.58,
+       694.75,
+       177.64,
+       705.53
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1988",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       127.19,
+       694.75,
+       145.75,
+       705.53
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      109.58,
+      694.75,
+      177.64,
+      705.53
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c76",
+   "text": "(De Profundis: 163)",
+   "core": {
+    "text": "De Profundis: 163",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       285.83,
+       689.86,
+       346.53,
+       700.64
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "De Profundis: 163",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       285.83,
+       689.86,
+       346.53,
+       700.64
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      283.68,
+      689.86,
+      348.66,
+      700.64
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "targets_source": "corrected",
+   "context": "float"
+  },
+  {
+   "id": "c77",
+   "text": "Joyce (2008: 114)",
+   "core": {
+    "text": "2008: 114",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       123.01,
+       697.95,
+       159.53,
+       708.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2008",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       123.01,
+       697.95,
+       141.57,
+       708.73
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      99.22,
+      697.95,
+      161.66,
+      708.73
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c78",
+   "text": "Castle 2017",
+   "core": {
+    "text": "Castle 2017",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       449.12,
+       685.95,
+       491.63,
+       696.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       473.07,
+       685.95,
+       491.63,
+       696.73
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 17,
+     "box": [
+      449.12,
+      685.95,
+      491.63,
+      696.73
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  },
+  {
+   "id": "c79",
+   "text": "Lundberg (2011)",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       136.36,
+       709.95,
+       154.92,
+       720.73
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       136.36,
+       709.95,
+       154.92,
+       720.73
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 18,
+     "box": [
+      99.21,
+      709.95,
+      157.06,
+      720.73
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "float"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction: ‘A single Florentine’",
+   "level": 1,
+   "page": 1,
+   "y": 119.77,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      85.04,
+      119.77,
+      258.92,
+      136.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "The New Life: Exile and De Profundis",
+   "level": 1,
+   "page": 3,
+   "y": 363.79,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      85.04,
+      363.79,
+      278.11,
+      380.41
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "A View of Dublin: Exodus and Ulysses",
+   "level": 1,
+   "page": 12,
+   "y": 168.96,
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      84.98,
+      168.96,
+      281.97,
+      185.58
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusion: il pertrattato nodo",
+   "level": 1,
+   "page": 19,
+   "y": 119.77,
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      85.04,
+      119.77,
+      242.52,
+      136.39
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 20,
+   "y": 120.36,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      84.99,
+      120.36,
+      172.75,
+      134.21
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Competing Interests",
+   "level": 1,
+   "page": 20,
+   "y": 421.71,
+   "regions": [
+    {
+     "page": 20,
+     "box": [
+      85.04,
+      421.71,
+      175.32,
+      435.56
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  }
+ ],
+ "crossrefs": []
+}

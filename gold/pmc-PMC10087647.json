@@ -1,0 +1,6102 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC10087647",
+ "pages": [
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  },
+  {
+   "w": 484.72,
+   "h": 697.32
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "f80bc5cfda4764659fdfd18e69e53cb1fe167ff4464c41054d63b1e6ccfde2c1",
+   "pdf": "469652f90a56fec4510890dbcbb0c9d13cee60466cea9bb8d98909fa4d9c5612"
+  }
+ },
+ "metadata": {
+  "title": "Syntactic prediction during self‐paced reading is age invariant",
+  "authors": [
+   "Michael G. Cutter",
+   "Kevin B. Paterson",
+   "Ruth Filik"
+  ],
+  "doi": "10.1111/bjop.12594",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "British Journal of Psychology"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "multiblock"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "REFERENCES",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.49,
+      586.84,
+      444.21,
+      657.19
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      39.86,
+      43.46,
+      445.17,
+      653.81
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      40.49,
+      43.41,
+      445.96,
+      583.87
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "bjop12594-bib-0001",
+   "block": "b1",
+   "fields": {
+    "first_author": "Allopenna",
+    "year": "1998",
+    "title": "Tracking the time course of spoken word recognition using eye movements: Evidence for continuous mapping models"
+   },
+   "text": "Allopenna, P. D., Magnuson, J. S., & Tanenhaus, M. K. (1998). Tracking the time course of spoken word recognition using eye movements: Evidence for continuous mapping models. Journal of Memory and Language, 38, 419–439.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.49,
+      586.84,
+      444.19,
+      607.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "bjop12594-bib-0002",
+   "block": "b1",
+   "fields": {
+    "first_author": "Anwyl‐Irvine",
+    "year": "2020",
+    "title": "Gorilla in our midst: An online behavioural experiment builder"
+   },
+   "text": "Anwyl-Irvine, A. L., Massonié, J., Flitton, A., Kirkham, N., & Evershed, J. K. (2020). Gorilla in our midst: An online be\u0002havioural experiment builder. Behavior Research Methods, 52, 388–407. https://doi.org/10.3758/s13428-019-01237-x",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.49,
+      606.84,
+      444.19,
+      627.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "bjop12594-bib-0003",
+   "block": "b1",
+   "fields": {
+    "first_author": "Baltaretu",
+    "year": "2018",
+    "title": "Proceedings of the 40th annual meeting of the cognitive science society"
+   },
+   "text": "Baltaretu, A., & Chambers, C. G. (2018). When criminals blow up … balloons. Associative and combinatorial information in the generation of on-line predictions. In Proceedings of the 40th annual meeting of the cognitive science society (pp. 124–129). Cognitive Science Society Austin, TX.",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.54,
+      626.84,
+      444.21,
+      657.19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "bjop12594-bib-0004",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bridges",
+    "year": "2020",
+    "title": "The timing mega‐study: Comparing a range of experiment generators, both lab‐based and online"
+   },
+   "text": "Bridges, D., Pitiot, A., MacAskill, M. R., & Peirce, J. W. (2020). The timing mega-study: Comparing a range of experiment generators, both lab-based and online. PeerJ, 8, e9414. https://doi.org/10.7717/peerj.9414",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      43.46,
+      444.22,
+      63.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "bjop12594-bib-0005",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bürkner",
+    "year": "2018",
+    "title": "Advanced Bayesian multilevel modeling with the R Package brms"
+   },
+   "text": "Bürkner, P. C. (2018). Advanced Bayesian multilevel modeling with the R Package brms. The R Journal, 10, 395–411. https://doi. org/10.32614/RJ-2018-017",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      63.41,
+      444.18,
+      83.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "bjop12594-bib-0006",
+   "block": "b1",
+   "fields": {
+    "first_author": "Choi",
+    "year": "2017",
+    "title": "Effects of word predictability and preview lexicality on eye movements during reading: A comparison between young and older adults"
+   },
+   "text": "Choi, W., Lowder, M. W., Ferreira, F., Swaab, T. Y., & Henderson, J. M. (2017). Effects of word predictability and preview lexi\u0002cality on eye movements during reading: A comparison between young and older adults. Psycholog y and Aging, 32, 232–242. https://doi.org/10.1037/pag0000160",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.53,
+      83.46,
+      444.19,
+      113.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "bjop12594-bib-0007",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cooper",
+    "year": "1974",
+    "title": "The control of eye fixation by the meaning of spoken language: A new methodology for the real‐time investigation of speech perception, memory, and language processing"
+   },
+   "text": "Cooper, R. M. (1974). The control of eye fixation by the meaning of spoken language: A new methodology for the real-time investigation of speech perception, memory, and language processing. Cognitive Psycholog y, 6, 84–107.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      113.46,
+      444.19,
+      133.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "bjop12594-bib-0008",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cutter",
+    "year": "2020",
+    "title": "The activation of contextually predictable words in syntactically illegal positions"
+   },
+   "text": "Cutter, M. G., Martin, A. E., & Sturt, P. (2020). The activation of contextually predictable words in syntactically illegal positions. Quarterly Journal of Experimental Psycholog y, 73, 1423–1430. https://doi.org/10.1177/1747021820911021",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      133.46,
+      444.23,
+      153.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "bjop12594-bib-0057",
+   "block": "b1",
+   "fields": {
+    "first_author": "Cutter",
+    "year": "2021",
+    "title": "Online representations of non‐canonical sentences are more than good‐enough"
+   },
+   "text": "Cutter, M. G., Paterson, K. B., & Filik, R. (2021). Online representations of non-canonical sentences are more than good\u0002enough. Quarterly Journal of Experimental Psycholog y, 75(1), 30–42. https://doi.org/10.1177/17470218211032043",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      153.46,
+      444.2,
+      173.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "bjop12594-bib-0009",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dave",
+    "year": "2018",
+    "title": "Electrophysiological evidence for preserved primacy of lexical prediction in aging"
+   },
+   "text": "Dave, S., Brothers, T. A., Traxler, M. J., Ferreira, F., Henderson, J. M., & Swaab, T. Y. (2018). Electrophysiological evidence for preserved primacy of lexical prediction in aging. Neuropsychologia, 117, 135–147. https://doi.org/10.1016/j.neuropsych ologia.2018.05.023",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.55,
+      173.46,
+      444.22,
+      203.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "bjop12594-bib-0010",
+   "block": "b1",
+   "fields": {
+    "first_author": "Dell",
+    "year": "2014",
+    "title": "The P‐chain: Relating sentence production and its disorders to comprehension and acquisition"
+   },
+   "text": "Dell, G. S., & Chang, F. (2014). The P-chain: Relating sentence production and its disorders to comprehension and acquisition. Philosophical Transactions of the Royal Society of London. Series B, Biological Sciences, 369(1634), 20120394. https://doi.org/10.1098/ rstb.2012.0394",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      203.46,
+      444.2,
+      233.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "bjop12594-bib-0011",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ehrlich",
+    "year": "1981",
+    "title": "Contextual effects on word perception and eye movements during reading"
+   },
+   "text": "Ehrlich, S. F., & Rayner, K. (1981). Contextual effects on word perception and eye movements during reading. Journal of Verbal Learning and Verbal Behavior, 20, 641–655. https://doi.org/10.1016/S0022-5371(81)90220-6",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.55,
+      233.41,
+      445.17,
+      253.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "bjop12594-bib-0012",
+   "block": "b1",
+   "fields": {
+    "first_author": "Federmeier",
+    "year": "2010",
+    "title": "Age‐related and individual differences in the use of prediction during language comprehension"
+   },
+   "text": "Federmeier, K. D., Kutas, M., & Schul, R. (2010). Age-related and individual differences in the use of prediction during language comprehension. Brain and Language, 115, 149–161. https://doi.org/10.1016/j.bandl.2010.07.006",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.55,
+      253.46,
+      444.2,
+      273.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "bjop12594-bib-0013",
+   "block": "b1",
+   "fields": {
+    "first_author": "Fine",
+    "year": "2013",
+    "title": "Rapid expectation adaptation during syntactic comprehension"
+   },
+   "text": "Fine, A. B., Jaeger, T. F., Farmer, T. A., & Qian, T. (2013). Rapid expectation adaptation during syntactic comprehension. PLoS One, 8, e77661. https://doi.org/10.1371/journal.pone.0077661",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.55,
+      273.41,
+      444.42,
+      293.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "bjop12594-bib-0014",
+   "block": "b1",
+   "fields": {
+    "first_author": "Friedman",
+    "year": "2017",
+    "title": "Unity and diversity of executive functions: Individual differences as a window on cognitive structure"
+   },
+   "text": "Friedman, N. P., & Miyake, A. (2017). Unity and diversity of executive functions: Individual differences as a window on cogni\u0002tive structure. Cortex, 86, 186–204. https://doi.org/10.1016/j.cortex.2016.04.023",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      293.46,
+      444.2,
+      313.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "bjop12594-bib-0015",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gordon",
+    "year": "2016",
+    "title": "Cognition, language and aging"
+   },
+   "text": "Gordon, P. C., Lowder, M. W., & Hoedemaker, R. S. (2016). Reading in normally aging adults. In H. H. Wright (Ed.), Cognition, language and aging (pp. 165–191). John Benjamins Publishing Company.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      313.41,
+      444.17,
+      333.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "bjop12594-bib-0016",
+   "block": "b1",
+   "fields": {
+    "first_author": "Harrington Stack",
+    "year": "2018",
+    "title": "A failure to replicate rapid syntactic adaptation in comprehension"
+   },
+   "text": "Harrington Stack, C. M., James, A. N., & Watson, D. G. (2018). A failure to replicate rapid syntactic adaptation in comprehen\u0002sion. Memory & Cognition, 46, 864–877. https://doi.org/10.3758/s13421-018-0808-6",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      333.46,
+      444.2,
+      353.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "bjop12594-bib-0017",
+   "block": "b1",
+   "fields": {
+    "first_author": "Hedge",
+    "year": "2018",
+    "title": "The mapping between transformed reaction time costs and model of processing in aging and cognition"
+   },
+   "text": "Hedge, C., Powell, G., & Sumner, P. (2018). The mapping between transformed reaction time costs and model of processing in aging and cognition. Psycholog y and Aging, 33, 1093–1104. https://doi.org/10.1037/pag0000298",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      353.46,
+      444.18,
+      373.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "bjop12594-bib-0018",
+   "block": "b1",
+   "fields": {
+    "first_author": "Huettig",
+    "year": "2016",
+    "title": "Individual differences in working memory and processing speed predict anticipatory spoken language processing in the visual world"
+   },
+   "text": "Huettig, F., & Janse, E. (2016). Individual differences in working memory and processing speed predict anticipatory spoken language processing in the visual world. Language, Cognition and Neuroscience, 31(1), 80–93. https://doi.org/10.1080/23273798.2015.1047459",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      373.46,
+      444.18,
+      393.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "bjop12594-bib-0019",
+   "block": "b1",
+   "fields": {
+    "first_author": "Jeffreys",
+    "year": "1961",
+    "title": "The theory of probability"
+   },
+   "text": "Jeffreys, H. (1961). The theory of probability. Oxford University Press.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      39.86,
+      393.41,
+      251.32,
+      403.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "bjop12594-bib-0020",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kass",
+    "year": "1995",
+    "title": "Bayes factors"
+   },
+   "text": "Kass, R. E., & Raftery, A. E. (1995). Bayes factors. Journal of the American Statistical Association, 90, 773–795. https://doi. org/10.1080/01621459.1995.10476572",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.53,
+      403.41,
+      444.19,
+      423.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "bjop12594-bib-0056",
+   "block": "b1",
+   "fields": {
+    "first_author": "Klaus",
+    "year": "2016",
+    "title": "Measuring verbal working memory capacity: A reading span task for laboratory and web‐based use"
+   },
+   "text": "Klaus, J., & Schriefers, H. (2016). Measuring verbal working memory capacity: A reading span task for laboratory and web-based use. https://doi.org/10.31219/osf.io/nj48x",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      423.46,
+      444.19,
+      443.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "bjop12594-bib-0021",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kliegl",
+    "year": "2004",
+    "title": "Length, frequency, and predictability effects of words on eye movements in reading"
+   },
+   "text": "Kliegl, R., Grabner, E., Rolfs, M., & Engbert, E. (2004). Length, frequency, and predictability effects of words on eye move\u0002ments in reading. European Journal of Cognitive Psycholog y, 16, 262–284. https://doi.org/10.1080/09541440340000213",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      443.46,
+      444.19,
+      463.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "bjop12594-bib-0022",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kuperberg",
+    "year": "2016",
+    "title": "What do we mean by prediction in language comprehension?"
+   },
+   "text": "Kuperberg, G. R., & Jaeger, T. F. (2016). What do we mean by prediction in language comprehension? Language, Cognition, and Neuroscience, 31, 32–59. https://doi.org/10.1080/23273798.2015.1102299",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      463.41,
+      445.01,
+      483.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "bjop12594-bib-0023",
+   "block": "b1",
+   "fields": {
+    "first_author": "Kutas",
+    "year": "1984",
+    "title": "Brain potentials during reading reflect word expectancy and semantic association"
+   },
+   "text": "Kutas, M., & Hillyard, S. A. (1984). Brain potentials during reading reflect word expectancy and semantic association. Nature, 307, 161–163. https://doi.org/10.1038/307161a0",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.54,
+      483.41,
+      444.19,
+      503.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "bjop12594-bib-0024",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lau",
+    "year": "2006",
+    "title": "The role of structural prediction in rapid syntactic analysis"
+   },
+   "text": "Lau, E., Stroud, C., Plesch, S., & Phillips, C. (2006). The role of structural prediction in rapid syntactic analysis. Brain and Languages, 98, 74–88. https://doi.org/10.1016/j.bandl.2006.02.003",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.53,
+      503.41,
+      445.03,
+      523.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "bjop12594-bib-0025",
+   "block": "b1",
+   "fields": {
+    "first_author": "Lee",
+    "year": "2013",
+    "title": "Bayesian cognitive modelling: A practical course"
+   },
+   "text": "Lee, M. D., & Wagenmakers, E.-J. (2013). Bayesian cognitive modelling: A practical course. Cambridge University Press.",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.52,
+      523.41,
+      399.01,
+      533.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "xml_id": "bjop12594-bib-0026",
+   "block": "b1",
+   "fields": {
+    "first_author": "Levy",
+    "year": "2008",
+    "title": "Expectation‐based syntactic comprehension"
+   },
+   "text": "Levy, R. (2008). Expectation-based syntactic comprehension. Cognition, 106, 1126–1177. https://doi.org/10.1016/j.cogni tion.2007.05.006",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.52,
+      533.41,
+      444.17,
+      553.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r29",
+   "xml_id": "bjop12594-bib-0027",
+   "block": "b1",
+   "fields": {
+    "first_author": "McKoon",
+    "year": "2018",
+    "title": "Adults with poor reading skills, older adults, and college students: The meanings the understand during reading using a diffusion model analysis"
+   },
+   "text": "McKoon, G., & Ratcliff, R. (2018). Adults with poor reading skills, older adults, and college students: The meanings the understand during reading using a diffusion model analysis. Journal of Memory and Language, 102, 115–129. https://doi. org/10.1016/j.jml.2018.05.005",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.51,
+      553.46,
+      444.17,
+      583.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r30",
+   "xml_id": "bjop12594-bib-0028",
+   "block": "b1",
+   "fields": {
+    "first_author": "Miller",
+    "year": "2006",
+    "title": "Contextual knowledge reduces demands on working memory during reading"
+   },
+   "text": "Miller, L. M., Cohen, J. A., & Wingfield, A. B. (2006). Contextual knowledge reduces demands on working memory during reading. Memory and Cognition, 34, 1355–1367. https://doi.org/10.3758/BF03193277",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.5,
+      583.46,
+      444.25,
+      603.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r31",
+   "xml_id": "bjop12594-bib-0029",
+   "block": "b1",
+   "fields": {
+    "first_author": "Morey",
+    "year": "2018",
+    "title": "BayesFactor: Computations of Bayes factors for common designs. R package Version 0.9.12‐4.2"
+   },
+   "text": "Morey, R. D., & Rouder J. N. (2018). BayesFactor: Computations of Bayes factors for common designs. R package Version 0.9.12-4.2. https://CRAN.R-project.org/package=BayesFactor",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.51,
+      603.46,
+      444.18,
+      623.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r32",
+   "xml_id": "bjop12594-bib-0030",
+   "block": "b1",
+   "fields": {
+    "first_author": "Neville",
+    "year": "1991",
+    "title": "Syntactical based sentence processing classes: Evidence from event‐related brain potentials"
+   },
+   "text": "Neville, H., Nicol, J. L., Barss, A., Forster, K. I., & Garrett, M. F. (1991). Syntactical based sentence processing classes: Evidence from event-related brain potentials. Journal of Cognitive Neuroscience, 3, 151–165. https://doi.org/10.1162/ jocn.1991.3.2.151",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      40.51,
+      623.46,
+      444.22,
+      653.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r33",
+   "xml_id": "bjop12594-bib-0054",
+   "block": "b1",
+   "fields": {
+    "first_author": "Nicenboim",
+    "year": "2016",
+    "title": "Statistical methods for linguistic research: Foundational Ideas‐Part II"
+   },
+   "text": "Nicenboim, B., & Vasishth, S. (2016). Statistical methods for linguistic research: Foundational Ideas-Part II. Language and Linguistics Compass, 10(11), 591–613. https://doi.org/10.1111/lnc3.12207",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.54,
+      43.41,
+      445.02,
+      63.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r34",
+   "xml_id": "bjop12594-bib-0031",
+   "block": "b1",
+   "fields": {
+    "first_author": "Paterson",
+    "year": "2020",
+    "title": "Effects of normative aging on eye movements during reading"
+   },
+   "text": "Paterson, K. B., McGowan, V. A., Warrington, K. L., Li, L., Li, S., Xie, F., Chang, M., Zhao, S., Pagan, A., White, S. J., & Wang, J. (2020). Effects of normative aging on eye movements during reading. Vision, 4(1), 7. https://doi.org/10.3390/visio n4010007",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.54,
+      63.46,
+      444.19,
+      93.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r35",
+   "xml_id": "bjop12594-bib-0032",
+   "block": "b1",
+   "fields": {
+    "first_author": "Payne",
+    "year": "2019",
+    "title": "Aging, context processing, and comprehension"
+   },
+   "text": "Payne, B. R., & Silcox, J. W. (2019). Aging, context processing, and comprehension. Psycholog y of Learning and Motivation, 71, 215– 264. https://doi.org/10.1016/bs.plm.2019.07.001",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.54,
+      93.41,
+      444.24,
+      113.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r36",
+   "xml_id": "bjop12594-bib-0033",
+   "block": "b1",
+   "fields": {
+    "first_author": "Pickering",
+    "year": "2018",
+    "title": "Predicting while comprehending language: A theory and review"
+   },
+   "text": "Pickering, M. J., & Gambi, C. (2018). Predicting while comprehending language: A theory and review. Psychological Bulletin, 144, 1002–1044. https://doi.org/10.1037/bul0000158",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.54,
+      113.41,
+      444.19,
+      133.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r37",
+   "xml_id": "bjop12594-bib-0034",
+   "block": "b1",
+   "fields": {
+    "first_author": "Prasad",
+    "year": "2021",
+    "title": "Rapid syntactic adaptation in self‐paced reading: detectable, but only with many participants"
+   },
+   "text": "Prasad, G., & Linzen, T. (2021). Rapid syntactic adaptation in self-paced reading: detectable, but only with many participants. Journal of Experimental Psycholog y: Learning, Memory, and Cognition, 47, 1156–1172.",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.54,
+      133.46,
+      444.2,
+      153.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r38",
+   "xml_id": "bjop12594-bib-0035",
+   "block": "b1",
+   "fields": {
+    "first_author": "R Core Team",
+    "year": "2020",
+    "title": "R: A language and environment for statistical computing"
+   },
+   "text": "R Core Team. (2020). R: A language and environment for statistical computing. R Foundation for Statistical Computing. http://www. Rproject.org/",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.53,
+      153.41,
+      444.18,
+      173.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r39",
+   "xml_id": "bjop12594-bib-0055",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rayner",
+    "year": "1975",
+    "title": "The perceptual span and peripheral cues in reading"
+   },
+   "text": "Rayner, K. (1975). The perceptual span and peripheral cues in reading. Cognitive Psycholog y, 7(1), 65–81. https://doi.org/110.101 6/0010-0285(75)90005-5",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.53,
+      173.41,
+      444.19,
+      193.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r40",
+   "xml_id": "bjop12594-bib-0036",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rayner",
+    "year": "2006",
+    "title": "The effect of word frequency, word predictability, and font difficulty on the eye movements of young and older readers"
+   },
+   "text": "Rayner, K., Reichle, E. D., Stroud, M. J., Williams, C. C., & Pollatsek, A. (2006). The effect of word frequency, word predict\u0002ability, and font difficulty on the eye movements of young and older readers. Psycholog y and Aging, 21, 448–465. https://doi. org/10.1037/0882-7974.21.3.448",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.54,
+      193.46,
+      444.19,
+      223.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r41",
+   "xml_id": "bjop12594-bib-0037",
+   "block": "b1",
+   "fields": {
+    "first_author": "Rouder",
+    "year": "2012",
+    "title": "Default Bayes factors for ANOVA designs"
+   },
+   "text": "Rouder, J. N., Morey, R. D., Speckman, P. L., & Province, J. M. (2012). Default Bayes factors for ANOVA designs. Journal of Mathematical Psycholog y, 56, 356–374. https://doi.org/10.1016/j.jmp.2012.08.001",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.54,
+      223.41,
+      445.96,
+      243.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r42",
+   "xml_id": "bjop12594-bib-0038",
+   "block": "b1",
+   "fields": {
+    "first_author": "Ryskin",
+    "year": "2020",
+    "title": "Do domain‐general executive resources play a role in linguistic prediction? Re‐evaluation of the evidence and a path forward"
+   },
+   "text": "Ryskin, R., Levy, R. P., & Fedorenko, E. (2020). Do domain-general executive resources play a role in linguistic prediction? Re-evaluation of the evidence and a path forward. Neuropsychologia, 136, 107258. https://doi.org/10.1016/j.neuropsych ologia.2019.107258",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.54,
+      243.46,
+      444.21,
+      273.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r43",
+   "xml_id": "bjop12594-bib-0039",
+   "block": "b1",
+   "fields": {
+    "first_author": "Salthouse",
+    "year": "1996",
+    "title": "The processing‐speed theory of adult age differences in cognition"
+   },
+   "text": "Salthouse, T. A. (1996). The processing-speed theory of adult age differences in cognition. Psychological Review, 103, 403–428.",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.54,
+      273.41,
+      434.02,
+      283.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r44",
+   "xml_id": "bjop12594-bib-0040",
+   "block": "b1",
+   "fields": {
+    "first_author": "Schwanenflugel",
+    "year": "1985",
+    "title": "The influence of sentence constraint on the scope of facilitation for upcoming words"
+   },
+   "text": "Schwanenflugel, P. J., & Shoben, E. J. (1985). The influence of sentence constraint on the scope of facilitation for upcoming words. Journal of Memory and Language, 24, 232–252. https://doi.org/10.1016/0749-596X(85)90026-9",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.54,
+      283.46,
+      444.29,
+      303.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r45",
+   "xml_id": "bjop12594-bib-0041",
+   "block": "b1",
+   "fields": {
+    "first_author": "Staub",
+    "year": "2006",
+    "title": "Syntactic prediction in language comprehension: Evidence from either…or"
+   },
+   "text": "Staub, A., & Clifton, C., Jr. (2006). Syntactic prediction in language comprehension: Evidence from either…or. Journal of Experimental Psycholog y: Learning, Memory, and Cognition, 32(2), 425–436. https://doi.org/10.1037/0278-7393.32.2.425",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.55,
+      303.41,
+      445.92,
+      323.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r46",
+   "xml_id": "bjop12594-bib-0042",
+   "block": "b1",
+   "fields": {
+    "first_author": "Steen‐Baker",
+    "year": "2017",
+    "title": "The effects of context on processing words during sentence reading among adults varying in age and literacy skill"
+   },
+   "text": "Steen-Baker, A. A., Ng, S., Payne, B. R., Anderson, C. J., Federmeier, K. D., & Stine-Morrow, E. A. L. (2017). The effects of context on processing words during sentence reading among adults varying in age and literacy skill. Psycholog y and Aging, 32, 460–472. https://doi.org/10.1037/pag0000184",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.55,
+      323.46,
+      444.85,
+      353.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r47",
+   "xml_id": "bjop12594-bib-0043",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stine‐Morrow",
+    "year": "1996",
+    "title": "Resource allocation in on‐line reading by younger and older adults"
+   },
+   "text": "Stine-Morrow, E. A. L., Loveless, M. K., & Soederberg, L. M. (1996). Resource allocation in on-line reading by younger and older adults. Psycholog y and Aging, 11, 475–486. https://doi.org/10.1037/0882-7974.11.3.475",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.56,
+      353.46,
+      444.21,
+      373.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r48",
+   "xml_id": "bjop12594-bib-0044",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stine‐Morrow",
+    "year": "1999",
+    "title": "The effect of context and feedback on age differences in spoken word recognition"
+   },
+   "text": "Stine-Morrow, E. A. L., Miller, L. M. S., & Nevin, J. A. (1999). The effect of context and feedback on age differences in spoken word recognition. The Journal of Gerontolog y: Series B, 54, 125–134. https://doi.org/10.1093/geronb/54B.2.P125",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.55,
+      373.46,
+      444.22,
+      393.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r49",
+   "xml_id": "bjop12594-bib-0045",
+   "block": "b1",
+   "fields": {
+    "first_author": "Sturt",
+    "year": "2005",
+    "title": "Processing coordinated structures: Incrementality and connectedness"
+   },
+   "text": "Sturt, P., & Lombardo, V. (2005). Processing coordinated structures: Incrementality and connectedness. Cognitive Science, 29, 291–305. https://doi.org/10.1207/s15516709cog0000_8",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.55,
+      393.41,
+      444.21,
+      413.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r50",
+   "xml_id": "bjop12594-bib-0046",
+   "block": "b1",
+   "fields": {
+    "first_author": "Valencia‐Laver",
+    "year": "2000",
+    "title": "The occurrence of causal bridging and predictive inferences in young and older adults"
+   },
+   "text": "Valencia-Laver, D. L., & Light, L. L. (2000). The occurrence of causal bridging and predictive inferences in young and older adults. Discourse Processes, 30, 27–56. https://doi.org/10.1207/S15326950dp3001_02",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.5,
+      413.46,
+      444.17,
+      433.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r51",
+   "xml_id": "bjop12594-bib-0047",
+   "block": "b1",
+   "fields": {
+    "first_author": "Vehtari",
+    "year": "2020",
+    "title": "Loo: Efficient leave‐one‐out cross‐validation and WAIC for Bayesian models. R package version 2.3.1"
+   },
+   "text": "Vehtari, A., Gabry, J., Magnusson, M., Yao, Y., Bürkner, P., Paananen, T., & Gelman, A. (2020). Loo: Efficient leave-one-out cross-validation and WAIC for Bayesian models. R package version 2.3.1. https://mc-stan.org/loo",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.5,
+      433.46,
+      444.24,
+      453.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r52",
+   "xml_id": "bjop12594-bib-0048",
+   "block": "b1",
+   "fields": {
+    "first_author": "Vehtari",
+    "year": "2017",
+    "title": "Practical Bayesian model evaluation using leave‐one‐out cross‐validation and WAIC"
+   },
+   "text": "Vehtari, A., Gelman, A., & Gabry, J. (2017). Practical Bayesian model evaluation using leave-one-out cross-validation and WAIC. Statistics and Computing, 27, 1413–1432. https://doi.org/10.1007/s11222-016-9696-4",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.5,
+      453.46,
+      444.21,
+      473.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r53",
+   "xml_id": "bjop12594-bib-0049",
+   "block": "b1",
+   "fields": {
+    "first_author": "Warren",
+    "year": "2016",
+    "title": "Structural prediction in aphasia: Evidence from either"
+   },
+   "text": "Warren, T., Dickey, M. W., & Lei, C. M. (2016). Structural prediction in aphasia: Evidence from either. Journal of Neurolinguistics, 39, 38–48. https://doi.org/10.1016/j.jneuroling.2016.01.001",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.49,
+      473.41,
+      444.22,
+      493.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r54",
+   "xml_id": "bjop12594-bib-0050",
+   "block": "b1",
+   "fields": {
+    "first_author": "Wlotko",
+    "year": "2012",
+    "title": "Age‐related changes in the impact of contextual strength on multiple aspects of sentence comprehension"
+   },
+   "text": "Wlotko, E. W., & Federmeier, K. D. (2012). Age-related changes in the impact of contextual strength on multiple aspects of sentence comprehension. Psychophysiolog y, 49, 770–785. https://doi.org/10.1111/j.1469-8986.2012.01366.x",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.49,
+      493.46,
+      444.86,
+      513.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r55",
+   "xml_id": "bjop12594-bib-0051",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhang",
+    "year": "2022",
+    "title": "Are older adults more risky readers? Evidence from meta‐analysis"
+   },
+   "text": "Zhang, J., Warrington, K. L., Li, L., Pagán, A., Paterson, K. B., White, S. J., & McGowan, V. A. (2022). Are older adults more risky readers? Evidence from meta-analysis. Psycholog y and Aging, 37, 239–259. https://doi.org/10.1037/pag0000522",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.56,
+      513.46,
+      444.18,
+      533.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r56",
+   "xml_id": "bjop12594-bib-0052",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhao",
+    "year": "2021",
+    "title": "A further look at ageing and word predictability effects in Chinese reading: Evidence from one‐character words"
+   },
+   "text": "Zhao, S., Li, L., Chang, M., Wang, J., & Paterson, K. B. (2021). A further look at ageing and word predictability effects in Chinese reading: Evidence from one-character words. Quarterly Journal of Experimental Psycholog y, 74, 68–76. https://doi. org/10.1177/1747021820951131",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.57,
+      533.46,
+      444.23,
+      563.81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r57",
+   "xml_id": "bjop12594-bib-0053",
+   "block": "b1",
+   "fields": {
+    "first_author": "Zhao",
+    "year": "2019",
+    "title": "Older adults make greater use of word predictability in Chinese reading"
+   },
+   "text": "Zhao, S., Li, L., Chang, M., Xu, T., Zhang, K., Wang, J., & Paterson, K. B. (2019). Older adults make greater use of word pre\u0002dictability in Chinese reading. Psycholog y and Aging, 34, 780–790. https://doi.org/10.1037/pag0000382",
+   "regions": [
+    {
+     "page": 12,
+     "box": [
+      40.58,
+      563.46,
+      444.23,
+      583.87
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "Gordon et al., 2016",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       166.81,
+       116.87,
+       185.27,
+       129.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       166.81,
+       116.87,
+       185.27,
+       129.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      107.72,
+      116.87,
+      185.27,
+      129.8
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "Paterson et al., 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       252.23,
+       116.87,
+       271.55,
+       129.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       252.23,
+       116.87,
+       271.55,
+       129.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      190.57,
+      116.87,
+      271.55,
+      129.8
+     ]
+    }
+   ],
+   "targets": [
+    "r34"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "Dell & Chang, 2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       372.09,
+       200.87,
+       390.47,
+       213.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       372.09,
+       200.87,
+       390.47,
+       213.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      308.97,
+      200.87,
+      390.47,
+      213.8
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "Pickering & Gambi, 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       73.39,
+       212.87,
+       91.91,
+       225.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       73.39,
+       212.87,
+       91.91,
+       225.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      396.21,
+      200.87,
+      444.19,
+      213.8
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      40.54,
+      212.87,
+      91.91,
+      225.8
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "Kuperberg & Jaeger, 2016",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       372.3,
+       272.87,
+       390.76,
+       285.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       372.3,
+       272.87,
+       390.76,
+       285.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      286.31,
+      272.87,
+      390.76,
+      285.8
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "Pickering & Gambi, 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       73.32,
+       284.87,
+       91.84,
+       297.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       73.32,
+       284.87,
+       91.84,
+       297.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      396.37,
+      272.87,
+      444.2,
+      285.8
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      40.55,
+      284.87,
+      91.84,
+      297.8
+     ]
+    }
+   ],
+   "targets": [
+    "r36"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "Schwanenflugel & Shoben, 1985",
+   "core": {
+    "text": "1985",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       420.76,
+       320.87,
+       439.1,
+       333.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1985",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       420.76,
+       320.87,
+       439.1,
+       333.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      313.04,
+      320.87,
+      439.1,
+      333.8
+     ]
+    }
+   ],
+   "targets": [
+    "r44"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "Cutter et al., 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       141.49,
+       344.87,
+       160.82,
+       357.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       141.49,
+       344.87,
+       160.82,
+       357.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      87.18,
+      344.87,
+      160.82,
+      357.8
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "Ehrlich & Rayner, 1981",
+   "core": {
+    "text": "1981",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       244.83,
+       344.87,
+       263.07,
+       357.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1981",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       244.83,
+       344.87,
+       263.07,
+       357.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      166.8,
+      344.87,
+      263.07,
+      357.8
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(Kutas & Hillyard, 1984)",
+   "core": {
+    "text": "1984",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       362.4,
+       356.87,
+       381.01,
+       369.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1984",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       362.4,
+       356.87,
+       381.01,
+       369.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      284.59,
+      356.87,
+      383.97,
+      369.8
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "Stine-Morrow et al., 1999",
+   "core": {
+    "text": "1999",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       363.96,
+       380.87,
+       382.48,
+       393.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1999",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       363.96,
+       380.87,
+       382.48,
+       393.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      283.0,
+      380.87,
+      382.48,
+      393.8
+     ]
+    }
+   ],
+   "targets": [
+    "r48"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "Zhao et al., 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       202.02,
+       392.87,
+       220.53,
+       405.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       202.02,
+       392.87,
+       220.53,
+       405.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      154.26,
+      392.87,
+      220.53,
+      405.8
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       225.16,
+       392.87,
+       244.14,
+       405.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       225.16,
+       392.87,
+       244.14,
+       405.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      225.16,
+      392.87,
+      244.14,
+      405.8
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "Federmeier et al., 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       390.89,
+       392.87,
+       409.51,
+       405.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       390.89,
+       392.87,
+       409.51,
+       405.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      319.84,
+      392.87,
+      409.51,
+      405.8
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "Payne & Silcox, 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       176.46,
+       404.87,
+       194.98,
+       417.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       176.46,
+       404.87,
+       194.98,
+       417.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      111.01,
+      404.87,
+      194.98,
+      417.8
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "Rayner et al., 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       115.36,
+       464.87,
+       134.93,
+       477.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       115.36,
+       464.87,
+       134.93,
+       477.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      59.47,
+      464.87,
+      134.93,
+      477.8
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "Federmeier et al., 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       383.65,
+       464.87,
+       402.27,
+       477.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       383.65,
+       464.87,
+       402.27,
+       477.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      310.84,
+      464.87,
+      402.27,
+      477.8
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "Choi et al., 2017",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       309.22,
+       512.87,
+       327.53,
+       525.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       309.22,
+       512.87,
+       327.53,
+       525.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      265.45,
+      512.87,
+      327.53,
+      525.8
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "Dave et al., 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       376.87,
+       512.87,
+       395.39,
+       525.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       376.87,
+       512.87,
+       395.39,
+       525.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      331.41,
+      512.87,
+      395.39,
+      525.8
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "Federmeier et al., 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       64.41,
+       524.87,
+       83.03,
+       537.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       64.41,
+       524.87,
+       83.03,
+       537.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      399.76,
+      512.87,
+      444.22,
+      525.8
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      40.57,
+      524.87,
+      83.03,
+      537.8
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "Kliegl et al., 2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       138.71,
+       524.87,
+       158.3,
+       537.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       138.71,
+       524.87,
+       158.3,
+       537.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      88.06,
+      524.87,
+      158.3,
+      537.8
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "Rayner et al., 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       217.37,
+       524.87,
+       236.93,
+       537.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       217.37,
+       524.87,
+       236.93,
+       537.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      163.23,
+      524.87,
+      236.93,
+      537.8
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "Steen-Baker et al., 2017",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       315.86,
+       524.87,
+       334.17,
+       537.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       315.86,
+       524.87,
+       334.17,
+       537.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      241.88,
+      524.87,
+      334.17,
+      537.8
+     ]
+    }
+   ],
+   "targets": [
+    "r46"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "Zhao et al., 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       386.38,
+       524.87,
+       404.89,
+       537.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       386.38,
+       524.87,
+       404.89,
+       537.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      338.63,
+      524.87,
+      404.89,
+      537.8
+     ]
+    }
+   ],
+   "targets": [
+    "r57"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       409.52,
+       524.87,
+       428.5,
+       537.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       409.52,
+       524.87,
+       428.5,
+       537.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      409.52,
+      524.87,
+      428.5,
+      537.8
+     ]
+    }
+   ],
+   "targets": [
+    "r56"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "McKoon & Ratcliff, 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       397.29,
+       536.87,
+       415.81,
+       549.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       397.29,
+       536.87,
+       415.81,
+       549.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      316.26,
+      536.87,
+      415.81,
+      549.8
+     ]
+    }
+   ],
+   "targets": [
+    "r29"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "Miller et al., 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       64.36,
+       548.87,
+       83.92,
+       561.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       64.36,
+       548.87,
+       83.92,
+       561.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      420.24,
+      536.87,
+      444.22,
+      549.8
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      40.57,
+      548.87,
+      83.92,
+      561.8
+     ]
+    }
+   ],
+   "targets": [
+    "r30"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "Stine-Morrow et al., 1996",
+   "core": {
+    "text": "1996",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       170.69,
+       548.87,
+       189.15,
+       561.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1996",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       170.69,
+       548.87,
+       189.15,
+       561.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      88.84,
+      548.87,
+      189.15,
+      561.8
+     ]
+    }
+   ],
+   "targets": [
+    "r47"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "Valencia-Laver & Light, 2000",
+   "core": {
+    "text": "2000",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       291.37,
+       548.87,
+       311.08,
+       561.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2000",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       291.37,
+       548.87,
+       311.08,
+       561.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      194.01,
+      548.87,
+      311.08,
+      561.8
+     ]
+    }
+   ],
+   "targets": [
+    "r50"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "(Allopenna et al., 1998",
+   "core": {
+    "text": "1998",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       355.38,
+       560.87,
+       373.86,
+       573.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1998",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       355.38,
+       560.87,
+       373.86,
+       573.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      285.21,
+      560.87,
+      373.86,
+      573.8
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "Cooper, 1974",
+   "core": {
+    "text": "1974",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       412.85,
+       560.87,
+       430.7,
+       573.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1974",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       412.85,
+       560.87,
+       430.7,
+       573.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      378.59,
+      560.87,
+      430.7,
+      573.8
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c32",
+   "text": "(Baltaretu & Chambers, 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       85.93,
+       596.87,
+       104.45,
+       609.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       85.93,
+       596.87,
+       104.45,
+       609.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      394.99,
+      584.87,
+      444.22,
+      597.8
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      40.55,
+      596.87,
+      107.41,
+      609.8
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c33",
+   "text": "(Huettig & Janse, 2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       351.88,
+       596.87,
+       370.34,
+       609.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       351.88,
+       596.87,
+       370.34,
+       609.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      279.88,
+      596.87,
+      373.5,
+      609.8
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c34",
+   "text": "Staub and Clifton Jr. (2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       138.98,
+       140.87,
+       158.72,
+       153.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       138.98,
+       140.87,
+       158.72,
+       153.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      52.53,
+      140.87,
+      161.92,
+      153.8
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c35",
+   "text": "Sturt & Lombardo, 2005",
+   "core": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       377.24,
+       188.87,
+       396.77,
+       201.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       377.24,
+       188.87,
+       396.77,
+       201.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      297.45,
+      188.87,
+      396.77,
+      201.8
+     ]
+    }
+   ],
+   "targets": [
+    "r49"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c36",
+   "text": "Staub and Clifton Jr. (2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       213.48,
+       200.87,
+       233.22,
+       213.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       213.48,
+       200.87,
+       233.22,
+       213.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      125.42,
+      200.87,
+      236.42,
+      213.8
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c37",
+   "text": "(Staub & Clifton Jr., 2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       269.81,
+       344.87,
+       289.38,
+       357.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       269.81,
+       344.87,
+       289.38,
+       357.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      187.4,
+      344.87,
+      292.52,
+      357.8
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c38",
+   "text": "(Warren et al., 2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       420.56,
+       344.87,
+       439.02,
+       357.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       420.56,
+       344.87,
+       439.02,
+       357.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      361.28,
+      344.87,
+      442.16,
+      357.8
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c39",
+   "text": "Ryskin et al. (2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       421.35,
+       476.87,
+       441.12,
+       489.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       421.35,
+       476.87,
+       441.12,
+       489.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      365.21,
+      476.87,
+      444.21,
+      489.8
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c40",
+   "text": "Friedman & Miyake, 2017",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       86.87,
+       536.87,
+       105.63,
+       549.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       86.87,
+       536.87,
+       105.63,
+       549.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      404.96,
+      524.87,
+      444.2,
+      537.8
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      40.55,
+      536.87,
+      105.63,
+      549.8
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c41",
+   "text": "Salthouse, 1996",
+   "core": {
+    "text": "1996",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       344.61,
+       560.87,
+       363.52,
+       573.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1996",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       344.61,
+       560.87,
+       363.52,
+       573.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      300.37,
+      560.87,
+      363.52,
+      573.8
+     ]
+    }
+   ],
+   "targets": [
+    "r43"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c42",
+   "text": "Huettig & Janse, 2016",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       67.52,
+       572.87,
+       86.43,
+       585.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       67.52,
+       572.87,
+       86.43,
+       585.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      402.97,
+      560.87,
+      444.2,
+      573.8
+     ]
+    },
+    {
+     "page": 2,
+     "box": [
+      39.72,
+      572.87,
+      86.43,
+      585.8
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c43",
+   "text": "Staub and Clifton Jr. (2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       89.83,
+       272.87,
+       109.93,
+       285.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       89.83,
+       272.87,
+       109.93,
+       285.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      403.78,
+      260.87,
+      444.16,
+      273.8
+     ]
+    },
+    {
+     "page": 3,
+     "box": [
+      40.53,
+      272.87,
+      113.25,
+      285.8
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c44",
+   "text": "Warren et al. (2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       122.97,
+       284.87,
+       141.97,
+       297.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       122.97,
+       284.87,
+       141.97,
+       297.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      65.09,
+      284.87,
+      145.28,
+      297.8
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c45",
+   "text": "Wlotko & Federmeier, 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       317.39,
+       320.87,
+       336.74,
+       333.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       317.39,
+       320.87,
+       336.74,
+       333.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      222.0,
+      320.87,
+      336.74,
+      333.8
+     ]
+    }
+   ],
+   "targets": [
+    "r54"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c46",
+   "text": "Warren et al. (2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       66.66,
+       368.87,
+       85.12,
+       381.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       66.66,
+       368.87,
+       85.12,
+       381.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      415.09,
+      356.87,
+      444.18,
+      369.8
+     ]
+    },
+    {
+     "page": 3,
+     "box": [
+      40.53,
+      368.87,
+      88.26,
+      381.8
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c47",
+   "text": "Fine et al., 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       215.94,
+       416.87,
+       234.65,
+       429.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       215.94,
+       416.87,
+       234.65,
+       429.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      173.12,
+      416.87,
+      234.65,
+      429.8
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c48",
+   "text": "Harrington Stack et al., 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       203.99,
+       428.87,
+       222.51,
+       441.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       203.99,
+       428.87,
+       222.51,
+       441.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      110.44,
+      428.87,
+      222.51,
+      441.8
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c49",
+   "text": "Prasad & Linzen, 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       297.34,
+       428.87,
+       316.32,
+       441.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       297.34,
+       428.87,
+       316.32,
+       441.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      227.02,
+      428.87,
+      316.32,
+      441.8
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c50",
+   "text": "Cutter, Paterson, and Filik (2022)",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       154.08,
+       308.87,
+       173.65,
+       321.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       154.08,
+       308.87,
+       173.65,
+       321.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      40.55,
+      308.87,
+      176.72,
+      321.8
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c51",
+   "text": "(Anwyl-Irvine et al., 2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       122.67,
+       404.87,
+       142.0,
+       417.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       122.67,
+       404.87,
+       142.0,
+       417.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      40.54,
+      404.87,
+      144.93,
+      417.8
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c52",
+   "text": "Bridges et al., 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       335.99,
+       404.87,
+       355.32,
+       417.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       335.99,
+       404.87,
+       355.32,
+       417.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      280.43,
+      404.87,
+      355.32,
+      417.8
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c53",
+   "text": "Nicenboim & Vasishth, 2016",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       152.83,
+       368.87,
+       171.29,
+       381.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       152.83,
+       368.87,
+       171.29,
+       381.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      57.79,
+      368.87,
+      171.29,
+      381.8
+     ]
+    }
+   ],
+   "targets": [
+    "r33"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c54",
+   "text": "(Bürkner, 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       118.84,
+       452.87,
+       137.81,
+       465.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       118.84,
+       452.87,
+       137.81,
+       465.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      76.21,
+      452.87,
+      140.92,
+      465.8
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c55",
+   "text": "Core Team, 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       228.68,
+       452.87,
+       248.46,
+       465.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       228.68,
+       452.87,
+       248.46,
+       465.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      177.94,
+      452.87,
+      248.46,
+      465.8
+     ]
+    }
+   ],
+   "targets": [
+    "r38"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c56",
+   "text": "Jeffreys, 1961",
+   "core": {
+    "text": "1961",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       386.05,
+       80.87,
+       404.45,
+       93.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1961",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       386.05,
+       80.87,
+       404.45,
+       93.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      346.67,
+      80.87,
+      404.45,
+      93.8
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c57",
+   "text": "Kass & Raftery, 1995",
+   "core": {
+    "text": "1995",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       75.27,
+       92.87,
+       93.99,
+       105.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1995",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       75.27,
+       92.87,
+       93.99,
+       105.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      411.86,
+      80.87,
+      444.2,
+      93.8
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      40.54,
+      92.87,
+      93.99,
+      105.8
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "Rouder et al., 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       154.94,
+       92.87,
+       174.2,
+       105.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       154.94,
+       92.87,
+       174.2,
+       105.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      98.83,
+      92.87,
+      174.2,
+      105.8
+     ]
+    }
+   ],
+   "targets": [
+    "r41"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c59",
+   "text": "Lee & Wagenmakers, 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       102.44,
+       176.87,
+       121.6,
+       189.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       102.44,
+       176.87,
+       121.6,
+       189.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      415.36,
+      164.87,
+      444.26,
+      177.8
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      40.45,
+      176.87,
+      121.6,
+      189.8
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c60",
+   "text": "(Morey & Rouder, 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       75.83,
+       224.87,
+       94.8,
+       237.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       75.83,
+       224.87,
+       94.8,
+       237.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      402.02,
+      212.87,
+      444.18,
+      225.8
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      40.54,
+      224.87,
+      97.91,
+      237.8
+     ]
+    }
+   ],
+   "targets": [
+    "r31"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c61",
+   "text": "Hedge et al., 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       94.55,
+       560.87,
+       113.52,
+       573.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       94.55,
+       560.87,
+       113.52,
+       573.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      40.53,
+      560.87,
+      113.52,
+      573.8
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c62",
+   "text": "Vehtari et al., 2017",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       64.38,
+       260.87,
+       82.68,
+       273.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       64.38,
+       260.87,
+       82.68,
+       273.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      415.49,
+      248.87,
+      444.19,
+      261.8
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      40.54,
+      260.87,
+      82.68,
+      273.8
+     ]
+    }
+   ],
+   "targets": [
+    "r52"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c63",
+   "text": "(Vehtari et al., 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       404.31,
+       260.87,
+       423.63,
+       273.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       404.31,
+       260.87,
+       423.63,
+       273.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      345.53,
+      260.87,
+      423.63,
+      273.8
+     ]
+    }
+   ],
+   "targets": [
+    "r51"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c64",
+   "text": "(2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       138.78,
+       416.87,
+       157.24,
+       429.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       138.78,
+       416.87,
+       157.24,
+       429.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      135.83,
+      416.87,
+      160.37,
+      429.8
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c65",
+   "text": "(Payne & Silcox, 2019)",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       271.47,
+       620.87,
+       290.43,
+       633.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       271.47,
+       620.87,
+       290.43,
+       633.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      200.23,
+      620.87,
+      293.46,
+      633.8
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c66",
+   "text": "(Baltaretu & Chambers, 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       142.27,
+       68.87,
+       161.24,
+       81.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       142.27,
+       68.87,
+       161.24,
+       81.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      40.54,
+      68.87,
+      161.24,
+      81.8
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c67",
+   "text": "Huettig & Janse, 2016",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       238.61,
+       68.87,
+       257.52,
+       81.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       238.61,
+       68.87,
+       257.52,
+       81.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      166.89,
+      68.87,
+      257.52,
+      81.8
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c68",
+   "text": "(Ryskin et al., 2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       374.72,
+       104.87,
+       394.49,
+       117.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       374.72,
+       104.87,
+       394.49,
+       117.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      314.64,
+      104.87,
+      397.58,
+      117.8
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c69",
+   "text": "Ryskin et al. (2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       332.06,
+       188.87,
+       351.38,
+       201.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       332.06,
+       188.87,
+       351.38,
+       201.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      275.68,
+      188.87,
+      354.32,
+      201.8
+     ]
+    }
+   ],
+   "targets": [
+    "r42"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c70",
+   "text": "Warren et al. (2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       244.37,
+       404.87,
+       262.83,
+       417.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       244.37,
+       404.87,
+       262.83,
+       417.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      186.09,
+      404.87,
+      265.96,
+      417.8
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c71",
+   "text": "Harrington Stack et al., 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       233.99,
+       536.87,
+       252.51,
+       549.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       233.99,
+       536.87,
+       252.51,
+       549.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      138.92,
+      536.87,
+      252.51,
+      549.8
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c72",
+   "text": "Prasad & Linzen, 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       346.19,
+       536.87,
+       365.18,
+       549.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       346.19,
+       536.87,
+       365.18,
+       549.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      274.73,
+      536.87,
+      365.18,
+      549.8
+     ]
+    }
+   ],
+   "targets": [
+    "r37"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c73",
+   "text": "Payne & Silcox, 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       69.36,
+       116.87,
+       87.87,
+       129.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       69.36,
+       116.87,
+       87.87,
+       129.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      411.24,
+      104.87,
+      444.16,
+      117.8
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      40.54,
+      116.87,
+      87.87,
+      129.8
+     ]
+    }
+   ],
+   "targets": [
+    "r35"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c74",
+   "text": "Federmeier et al., 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       113.2,
+       164.87,
+       131.82,
+       177.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       113.2,
+       164.87,
+       131.82,
+       177.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      40.54,
+      164.87,
+      131.82,
+      177.8
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c75",
+   "text": "Lau et al. (2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       113.11,
+       176.87,
+       132.67,
+       189.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       113.11,
+       176.87,
+       132.67,
+       189.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      70.3,
+      176.87,
+      132.67,
+      189.8
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c76",
+   "text": "Neville et al., 1991",
+   "core": {
+    "text": "1991",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       227.18,
+       176.87,
+       245.51,
+       189.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1991",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       227.18,
+       176.87,
+       245.51,
+       189.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      171.25,
+      176.87,
+      245.51,
+      189.8
+     ]
+    }
+   ],
+   "targets": [
+    "r32"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c77",
+   "text": "Rayner et al., 2006",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       392.92,
+       296.87,
+       412.48,
+       309.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       392.92,
+       296.87,
+       412.48,
+       309.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      336.67,
+      296.87,
+      412.48,
+      309.8
+     ]
+    }
+   ],
+   "targets": [
+    "r40"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c78",
+   "text": "Zhang et al., 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       64.72,
+       308.87,
+       84.02,
+       321.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       64.72,
+       308.87,
+       84.02,
+       321.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      418.16,
+      296.87,
+      444.31,
+      309.8
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      40.53,
+      308.87,
+      84.02,
+      321.8
+     ]
+    }
+   ],
+   "targets": [
+    "r55"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c79",
+   "text": "Staub and Clifton Jr. (2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       190.81,
+       380.87,
+       210.37,
+       393.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       190.81,
+       380.87,
+       210.37,
+       393.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      103.35,
+      380.87,
+      213.51,
+      393.8
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c80",
+   "text": "Staub and Clifton Jr. (2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       127.42,
+       476.87,
+       146.98,
+       489.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       127.42,
+       476.87,
+       146.98,
+       489.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      40.53,
+      476.87,
+      150.12,
+      489.8
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c81",
+   "text": "Levy, 2008",
+   "core": {
+    "text": "2008",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       63.07,
+       608.87,
+       82.19,
+       621.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2008",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       63.07,
+       608.87,
+       82.19,
+       621.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 9,
+     "box": [
+      40.53,
+      608.87,
+      82.19,
+      621.8
+     ]
+    }
+   ],
+   "targets": [
+    "r28"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c82",
+   "text": "(2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       233.9,
+       44.87,
+       251.91,
+       57.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       233.9,
+       44.87,
+       251.91,
+       57.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      231.1,
+      44.87,
+      254.9,
+      57.8
+     ]
+    }
+   ],
+   "targets": [
+    "r53"
+   ],
+   "tier": "contextual",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c83",
+   "text": "Staub and Clifton Jr. (2006)",
+   "core": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       123.57,
+       56.87,
+       142.68,
+       69.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2006",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       123.57,
+       56.87,
+       142.68,
+       69.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.54,
+      56.87,
+      145.67,
+      69.8
+     ]
+    }
+   ],
+   "targets": [
+    "r45"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c84",
+   "text": "(Rayner, 1975)",
+   "core": {
+    "text": "1975",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       167.67,
+       128.87,
+       185.37,
+       141.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1975",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       167.67,
+       128.87,
+       185.37,
+       141.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      133.12,
+      128.87,
+      188.31,
+      141.8
+     ]
+    }
+   ],
+   "targets": [
+    "r39"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c85",
+   "text": "Klaus and Schriefers (2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       102.58,
+       512.87,
+       121.04,
+       525.8
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       102.58,
+       512.87,
+       121.04,
+       525.8
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      421.07,
+      500.87,
+      444.17,
+      513.8
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      40.49,
+      512.87,
+      124.17,
+      525.8
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "back"
+  }
+ ],
+ "outline": [
+  {
+   "title": "BACKGROUND",
+   "level": 1,
+   "page": 1,
+   "y": 42.78,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      40.54,
+      42.78,
+      138.11,
+      59.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "METHOD",
+   "level": 1,
+   "page": 3,
+   "y": 534.78,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      40.54,
+      534.78,
+      103.67,
+      551.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Participants",
+   "level": 2,
+   "page": 3,
+   "y": 558.78,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      40.54,
+      558.78,
+      101.86,
+      575.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Materials and design",
+   "level": 2,
+   "page": 4,
+   "y": 90.78,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      40.54,
+      90.78,
+      147.62,
+      107.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Procedure",
+   "level": 2,
+   "page": 4,
+   "y": 354.78,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      40.54,
+      354.78,
+      92.73,
+      371.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "RESULTS",
+   "level": 1,
+   "page": 5,
+   "y": 162.78,
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      40.54,
+      162.78,
+      102.0,
+      179.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Additional analyses",
+   "level": 2,
+   "page": 7,
+   "y": 138.78,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      40.39,
+      138.78,
+      140.13,
+      155.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "DISCUSSION",
+   "level": 1,
+   "page": 7,
+   "y": 450.78,
+   "regions": [
+    {
+     "page": 7,
+     "box": [
+      40.54,
+      450.78,
+      124.6,
+      467.19
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "AUTHOR CONTRIBUTIONS",
+   "level": 1,
+   "page": 10,
+   "y": 236.77,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.42,
+      236.77,
+      195.19,
+      250.45
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "CONFLICT OF INTEREST",
+   "level": 1,
+   "page": 10,
+   "y": 356.77,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.53,
+      356.77,
+      186.58,
+      370.45
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "OPEN RESEARCH BADGES",
+   "level": 2,
+   "page": 10,
+   "y": 440.77,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.53,
+      440.77,
+      192.15,
+      454.45
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "ACKNOWLEDGEMENTS",
+   "level": 1,
+   "page": 10,
+   "y": 320.77,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.41,
+      320.77,
+      175.36,
+      334.45
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "DATA AVAILABILITY STATEMENT",
+   "level": 1,
+   "page": 10,
+   "y": 392.77,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.53,
+      392.77,
+      235.9,
+      406.45
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "REFERENCES",
+   "level": 1,
+   "page": 10,
+   "y": 572.77,
+   "regions": [
+    {
+     "page": 10,
+     "box": [
+      40.53,
+      572.77,
+      120.9,
+      586.45
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  },
+  {
+   "title": "Stroop task and inhibitory control",
+   "level": 2,
+   "page": 13,
+   "y": 152.77,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      40.42,
+      152.77,
+      226.76,
+      166.45
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Reading span and working memory",
+   "level": 2,
+   "page": 13,
+   "y": 428.77,
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      40.38,
+      428.77,
+      237.63,
+      442.45
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  }
+ ],
+ "crossrefs": []
+}

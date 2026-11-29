@@ -1,0 +1,2514 @@
+{
+ "schema": "cite-drill/gold@0.2",
+ "id": "pmc-PMC11664319",
+ "pages": [
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  },
+  {
+   "w": 595.28,
+   "h": 782.36
+  }
+ ],
+ "coverage": {
+  "references": "complete",
+  "citations": "complete",
+  "outline": "complete",
+  "crossrefs": "none",
+  "metadata": "complete"
+ },
+ "provenance": {
+  "source": "jats",
+  "builder": "cite-drill 0.1.0.dev0",
+  "passed_quality_filter": true,
+  "alignment": {
+   "refs": 1.0,
+   "xrefs": 1.0,
+   "labels": null,
+   "headings": 1.0,
+   "headings_in_order": 1.0
+  },
+  "sha256": {
+   "xml": "977245d844ad7490fcce286da265a2a886320798b2f1fc190efd583e643e8d56",
+   "pdf": "64ab3926dccea78a46aa862f4e1170255bd75f1db0963890933defc6b2075180"
+  }
+ },
+ "metadata": {
+  "title": "Nocturnal Cleaning Interactions Between the Giant Moray (Gymnothorax javanicus) and the Clear Cleaner Shrimp (Urocaridella antonbruunii)",
+  "authors": [
+   "Daniel M. Cryan",
+   "Kelsey M. Vaughn",
+   "Eleanor M. Caves"
+  ],
+  "doi": "10.1002/ece3.70589",
+  "arxiv": null,
+  "lang": "en",
+  "journal": "Ecology and Evolution"
+ },
+ "tags": {
+  "style": "author-year",
+  "link_annotations": true,
+  "groups": [
+   "multiblock"
+  ]
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "heading": "References",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      699.55,
+      549.94,
+      730.91
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      45.11,
+      30.9,
+      550.49,
+      722.26
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "r1",
+   "xml_id": "ece370589-bib-0001",
+   "block": "b1",
+   "fields": {
+    "first_author": "Adam",
+    "year": "2012",
+    "title": "Patterns of Resource‐Use and Competition for Mutualistic Partners Between Two Species of Obligate Cleaner Fish"
+   },
+   "text": "Adam, T. C., and S. S. Horii. 2012. “Patterns of Resource-Use and Competition for Mutualistic Partners Between Two Species of Obligate Cleaner Fish.” Coral Reefs 31: 1149–1154.",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      699.55,
+      549.94,
+      730.91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "xml_id": "ece370589-bib-0002",
+   "block": "b1",
+   "fields": {
+    "first_author": "Adam",
+    "year": "2012",
+    "title": "Mutualistic Cleaner Fish Initiate Trait‐Mediated Indirect Interactions by Influencing the Behaviour of Coral Predators"
+   },
+   "text": "Adam, T. C. 2012. “Mutualistic Cleaner Fish Initiate Trait-Mediated Indirect Interactions by Influencing the Behaviour of Coral Predators.” Journal of Animal Ecology 81, no. 3: 692–700.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.11,
+      30.9,
+      289.16,
+      62.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "xml_id": "ece370589-bib-0003",
+   "block": "b1",
+   "fields": {
+    "first_author": "Becker",
+    "year": "2005",
+    "title": "Client Fish Ectoparasite Loads and Cleaner Shrimp Urocaridella Sp. c Hunger Levels Affect Cleaning Behaviour"
+   },
+   "text": "Becker, J. H. A., and A. S. Grutter. 2005. “Client Fish Ectoparasite Loads and Cleaner Shrimp Urocaridella Sp. c Hunger Levels Affect Cleaning Behaviour.” Animal Behaviour 70, no. 5: 991–996.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      65.9,
+      289.15,
+      97.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "xml_id": "ece370589-bib-0004",
+   "block": "b1",
+   "fields": {
+    "first_author": "Binning",
+    "year": "2018",
+    "title": "Cleaner Wrasse Indirectly Affect the Cognitive Performance of a Damselfish Through Ectoparasite Removal"
+   },
+   "text": "Binning, S. A., D. G. Roche, A. S. Grutter, et al. 2018. “Cleaner Wrasse Indirectly Affect the Cognitive Performance of a Damselfish Through Ectoparasite Removal.” Proceedings of the Royal Society B: Biological Sciences 285, no. 1874: 20172447.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      100.9,
+      289.16,
+      142.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "xml_id": "ece370589-bib-0005",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bos",
+    "year": "2018",
+    "title": "Nocturnal Cleaning of Sleeping Rabbitfish, Siganus canaliculatus , by the Cleaner Shrimp, Urocaridella antonbruunii (Decapoda, Palaemonidae)"
+   },
+   "text": "Bos, A. R., and C. H. J. M. Fransen. 2018. “Nocturnal Cleaning of Sleeping Rabbitfish, Siganus canaliculatus, by the Cleaner Shrimp, Urocaridella antonbruunii (Decapoda, Palaemonidae).” Crustaceana 91, no. 2: 239–241.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      145.9,
+      289.69,
+      187.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "xml_id": "ece370589-bib-0006",
+   "block": "b1",
+   "fields": {
+    "first_author": "Bshary",
+    "year": "2001",
+    "title": "Cleaner Fish Labroides dimidiatus Manipulate Client Reef Fish by Providing Tactile Stimulation"
+   },
+   "text": "Bshary, R., and M. Würth. 2001. “Cleaner Fish Labroides dimidia\u0002tus Manipulate Client Reef Fish by Providing Tactile Stimulation.” Proceedings of the Royal Society of London. Series B: Biological Sciences 268, no. 1475: 1495–1501.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.29,
+      190.9,
+      289.15,
+      232.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "xml_id": "ece370589-bib-0007",
+   "block": "b1",
+   "fields": {
+    "first_author": "Caves",
+    "year": "2021",
+    "title": "The Behavioural Ecology of Marine Cleaning Mutualisms"
+   },
+   "text": "Caves, E. M. 2021. “The Behavioural Ecology of Marine Cleaning Mutualisms.” Biological Reviews 96, no. 6: 2584–2601.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      235.9,
+      289.12,
+      257.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "xml_id": "ece370589-bib-0008",
+   "block": "b1",
+   "fields": {
+    "first_author": "Caves",
+    "year": "2016",
+    "title": "Spectral Sensitivity, Spatial Resolution and Temporal Resolution and Their Implications for Conspecific Signalling in Cleaner Shrimp"
+   },
+   "text": "Caves, E. M., T. M. Frank, and S. Johnsen. 2016. “Spectral Sensitivity, Spatial Resolution and Temporal Resolution and Their Implications for Conspecific Signalling in Cleaner Shrimp.” Journal of Experimental Biology 219, no. 4: 597–608.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.26,
+      260.9,
+      289.15,
+      302.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "xml_id": "ece370589-bib-0009",
+   "block": "b1",
+   "fields": {
+    "first_author": "Caves",
+    "year": "2018",
+    "title": "Mutual Visual Signalling Between the Cleaner Shrimp Ancylomenes Pedersoni and Its Client Fish"
+   },
+   "text": "Caves, E. M., P. A. Green, and S. Johnsen. 2018. “Mutual Visual Signalling Between the Cleaner Shrimp Ancylomenes Pedersoni and Its Client Fish.” Proceedings of the Royal Society B 285, no. 1881: 20180800.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      305.9,
+      289.12,
+      337.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "xml_id": "ece370589-bib-0010",
+   "block": "b1",
+   "fields": {
+    "first_author": "Chapuis",
+    "year": "2010",
+    "title": "Signalling by the Cleaner Shrimp Periclimenes longicarpus"
+   },
+   "text": "Chapuis, L., and R. Bshary. 2010. “Signalling by the Cleaner Shrimp Periclimenes longicarpus.” Animal Behaviour 79, no. 3: 645–647.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.29,
+      340.9,
+      289.11,
+      362.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "xml_id": "ece370589-bib-0011",
+   "block": "b1",
+   "fields": {
+    "first_author": "Clague",
+    "year": "2011",
+    "title": "Long‐Term Cleaner Fish Presence Affects Growth of a Coral Reef Fish"
+   },
+   "text": "Clague, G. E., K. L. Cheney, A. W. Goldizen, M. I. McCormick, P. A. Waldie, and A. S. Grutter. 2011. “Long-Term Cleaner Fish Presence Affects Growth of a Coral Reef Fish.” Biology Letters 7, no. 6: 863–865.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.28,
+      365.9,
+      289.15,
+      397.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "xml_id": "ece370589-bib-0012",
+   "block": "b1",
+   "fields": {
+    "first_author": "Côté",
+    "year": "1998",
+    "title": "Variation in Posing Behaviour Among Fish Species Visiting Cleaning Stations"
+   },
+   "text": "Côté, I. M., C. Arnal, and J. D. Reynolds. 1998. “Variation in Posing Behaviour Among Fish Species Visiting Cleaning Stations.” Journal of Fish Biology 53: 256–266.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.26,
+      400.9,
+      290.3,
+      432.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "xml_id": "ece370589-bib-0013",
+   "block": "b1",
+   "fields": {
+    "first_author": "Côté",
+    "year": "2021",
+    "title": "Functional Niches of Cleanerfish Species Are Mediated by Habitat Use, Cleaning Intensity and Client Selectivity"
+   },
+   "text": "Côté, I. M., and S. J. Brandl. 2021. “Functional Niches of Cleanerfish Species Are Mediated by Habitat Use, Cleaning Intensity and Client Selectivity.” Journal of Animal Ecology 90, no. 12: 2834–2847.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      435.9,
+      289.14,
+      467.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "xml_id": "ece370589-bib-0028",
+   "block": "b1",
+   "fields": {
+    "year": "2024",
+    "title": "Giant moray nocturnal foraging ethogram"
+   },
+   "text": "Cryan, D. M., K. M. Vaughn, and E. M. Caves. 2024. “Giant moray nocturnal foraging ethogram.” [Unpublished Dataset]. University of Georgia.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      470.9,
+      289.69,
+      502.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "xml_id": "ece370589-bib-0014",
+   "block": "b1",
+   "fields": {
+    "first_author": "Gingins",
+    "year": "2017",
+    "title": "Mutualistic Cleaner Fish Maintains High Escape Performance Despite Privileged Relationship With Predators"
+   },
+   "text": "Gingins, S., D. G. Roche, and R. Bshary. 2017. “Mutualistic Cleaner Fish Maintains High Escape Performance Despite Privileged Relationship With Predators.” Proceedings of the Royal Society B: Biological Sciences 284, no. 1853: 20162469.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.28,
+      505.9,
+      289.14,
+      547.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "xml_id": "ece370589-bib-0015",
+   "block": "b1",
+   "fields": {
+    "first_author": "Grutter",
+    "year": "2002",
+    "title": "Cleaner Fish Labroides dimidiatus Reduce ‘temporary’ Parasitic Corallanid Isopods on the Coral Reef Fish Hemigymnus melapterus"
+   },
+   "text": "Grutter, A. S., and R. J. G. Lester. 2002. “Cleaner Fish Labroides dim\u0002idiatus Reduce ‘temporary’ Parasitic Corallanid Isopods on the Coral Reef Fish Hemigymnus melapterus.” Marine Ecology Progress Series 234: 247–255.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      550.9,
+      289.15,
+      592.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "xml_id": "ece370589-bib-0016",
+   "block": "b1",
+   "fields": {
+    "first_author": "Grutter",
+    "year": "1999",
+    "title": "Cleaner Fish Really Do Clean"
+   },
+   "text": "Grutter, A. S. 1999. “Cleaner Fish Really Do Clean.” Nature 398, no. 6729: 672–673.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      595.9,
+      289.14,
+      617.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "xml_id": "ece370589-bib-0017",
+   "block": "b1",
+   "fields": {
+    "first_author": "Grutter",
+    "year": "2004",
+    "title": "Cleaner Fish Use Tactile Dancing Behavior as a Preconflict Management Strategy"
+   },
+   "text": "Grutter, A. S. 2004. “Cleaner Fish Use Tactile Dancing Behavior as a Preconflict Management Strategy.” Current Biology 14, no. 12: 1080–1083.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      620.9,
+      289.14,
+      652.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "xml_id": "ece370589-bib-0019",
+   "block": "b1",
+   "fields": {
+    "first_author": "Moura",
+    "year": "2019",
+    "title": "A Dark Side of Cleaning Symbiosis: Manned Submersible Observations"
+   },
+   "text": "Moura, R. L., F. C. Moraes, G. M. Amado-Filho, et al. 2019. “A Dark Side of Cleaning Symbiosis: Manned Submersible Observations.” Marine Biodiversity 49: 1037–1041.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.26,
+      655.9,
+      289.12,
+      687.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "xml_id": "ece370589-bib-0027",
+   "block": "b1",
+   "fields": {
+    "year": "1973",
+    "title": "The ethology of Labroides dimidiatus (cuv. & val.) (Labridae, Pisces) on Aldabra"
+   },
+   "text": "Potts, G. W. 1973. “The ethology of Labroides dimidiatus (cuv. & val.) (Labridae, Pisces) on Aldabra.” Animal Behaviour 21, no. 2: 250–291. https://doi.org/10.1016/s0003-3472(73)80068-5",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      45.35,
+      690.9,
+      289.14,
+      722.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "xml_id": "ece370589-bib-0020",
+   "block": "b1",
+   "fields": {
+    "first_author": "Oates",
+    "year": "2010",
+    "title": "Roving and Service Quality in the Cleaner Wrasse Labroides bicolor"
+   },
+   "text": "Oates, J., A. Manica, and R. Bshary. 2010. “Roving and Service Quality in the Cleaner Wrasse Labroides bicolor.” Ethology 116, no. 4: 309–315.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.14,
+      30.9,
+      550.01,
+      52.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "xml_id": "ece370589-bib-0021",
+   "block": "b1",
+   "fields": {
+    "first_author": "Quimbayo",
+    "year": "2018",
+    "title": "The Global Structure of Marine Cleaning Mutualistic Networks"
+   },
+   "text": "Quimbayo, J. P., M. Cantor, M. S. Dias, et al. 2018. “The Global Structure of Marine Cleaning Mutualistic Networks.” Global Ecology and Biogeography 27, no. 10: 1238–1250.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.04,
+      55.9,
+      549.95,
+      87.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "xml_id": "ece370589-bib-0026",
+   "block": "b1",
+   "fields": {
+    "first_author": "C",
+    "year": "2010",
+    "title": "What makes a species central in a cleaning mutualism network?"
+   },
+   "text": "Sazima, C, P. R. Guimarães, S. F. Dos Reis, and I. Sazima. 2010. “What makes a species central in a cleaning mutualism network?.” Oikos 119, no. 8: 1319–1325. https://doi.org/10.1111/j.1600-0706.2009.18222.x",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.14,
+      90.9,
+      549.93,
+      122.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "xml_id": "ece370589-bib-0022",
+   "block": "b1",
+   "fields": {
+    "first_author": "Soares",
+    "year": "2011",
+    "title": "Tactile Stimulation Lowers Stress in Fish"
+   },
+   "text": "Soares, M. C., R. F. Oliveira, A. F. H. Ros, A. S. Grutter, and R. Bshary. 2011. “Tactile Stimulation Lowers Stress in Fish.” Nature Communications 2, no. 1: 534.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.14,
+      125.9,
+      549.92,
+      157.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "xml_id": "ece370589-bib-0023",
+   "block": "b1",
+   "fields": {
+    "first_author": "Stummer",
+    "year": "2004",
+    "title": "Size and Stripes: How Fish Clients Recognize Cleaners"
+   },
+   "text": "Stummer, L. E., J. A. Weller, M. L. Johnson, and I. M. Côté. 2004. “Size and Stripes: How Fish Clients Recognize Cleaners.” Animal Behaviour 68, no. 1: 145–150.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.14,
+      160.9,
+      550.2,
+      192.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "xml_id": "ece370589-bib-0024",
+   "block": "b1",
+   "fields": {
+    "first_author": "Titus",
+    "year": "2015",
+    "title": "Fine‐Scale Phylogeography Reveals Cryptic Biodiversity in Pederson's Cleaner Shrimp, Ancylomenes Pedersoni (Crustacea: Caridea: Palaemonidae), along the Florida Reef Tract"
+   },
+   "text": "Titus, B. M., and M. Daly. 2015. “Fine-Scale Phylogeography Reveals Cryptic Biodiversity in Pederson's Cleaner Shrimp, Ancylomenes Pedersoni (Crustacea: Caridea: Palaemonidae), along the Florida Reef Tract.” Marine Ecology 36, no. 4: 1379–1390.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.14,
+      195.9,
+      550.49,
+      237.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "xml_id": "ece370589-bib-0025",
+   "block": "b1",
+   "fields": {
+    "first_author": "Vaughan",
+    "year": "2017",
+    "title": "Cleaner Fishes and Shrimp Diversity and a Re‐Evaluation of Cleaning Symbioses"
+   },
+   "text": "Vaughan, D. B., A. S. Grutter, M. J. Costello, and K. S. Hutson. 2017. “Cleaner Fishes and Shrimp Diversity and a Re-Evaluation of Cleaning Symbioses.” Fish and Fisheries 18, no. 4: 698–716.",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      306.07,
+      240.9,
+      549.95,
+      272.26
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "id": "c1",
+   "text": "(Grutter 1999",
+   "core": {
+    "text": "1999",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       102.49,
+       593.68,
+       120.56,
+       606.46
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1999",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       102.49,
+       593.68,
+       120.56,
+       606.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      68.28,
+      593.68,
+      120.56,
+      606.46
+     ]
+    }
+   ],
+   "targets": [
+    "r17"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "Grutter and Lester 2002",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       201.23,
+       593.68,
+       219.81,
+       606.46
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       201.23,
+       593.68,
+       219.81,
+       606.46
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      125.68,
+      593.68,
+      219.81,
+      606.46
+     ]
+    }
+   ],
+   "targets": [
+    "r16"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c3",
+   "text": "(Soares et al. 2011)",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       128.91,
+       605.18,
+       146.78,
+       617.96
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       128.91,
+       605.18,
+       146.78,
+       617.96
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      75.58,
+      605.18,
+      149.35,
+      617.96
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c4",
+   "text": "(Clague et al. 2011)",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       214.08,
+       616.69,
+       231.95,
+       629.47
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       214.08,
+       616.69,
+       231.95,
+       629.47
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      162.46,
+      616.69,
+      234.52,
+      629.47
+     ]
+    }
+   ],
+   "targets": [
+    "r11"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c5",
+   "text": "(Binning et al. 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       191.81,
+       628.19,
+       209.65,
+       640.97
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       191.81,
+       628.19,
+       209.65,
+       640.97
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      134.2,
+      628.19,
+      212.3,
+      640.97
+     ]
+    }
+   ],
+   "targets": [
+    "r4"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c6",
+   "text": "(Gingins, Roche, and Bshary 2017)",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       337.56,
+       536.19,
+       355.11,
+       548.97
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       337.56,
+       536.19,
+       355.11,
+       548.97
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      207.09,
+      662.69,
+      289.09,
+      675.47
+     ]
+    },
+    {
+     "page": 0,
+     "box": [
+      306.12,
+      536.19,
+      358.11,
+      548.97
+     ]
+    }
+   ],
+   "targets": [
+    "r15"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c7",
+   "text": "(Adam and Horii 2012)",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       393.08,
+       662.71,
+       411.13,
+       675.49
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       393.08,
+       662.71,
+       411.13,
+       675.49
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      323.86,
+      662.71,
+      413.85,
+      675.49
+     ]
+    }
+   ],
+   "targets": [
+    "r1"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c8",
+   "text": "(Sazima et al. 2010)",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       245.9,
+       53.51,
+       263.63,
+       66.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       245.9,
+       53.51,
+       263.63,
+       66.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      188.74,
+      53.51,
+      266.39,
+      66.29
+     ]
+    }
+   ],
+   "targets": [
+    "r23"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c9",
+   "text": "(Côté and Brandl 2021)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       91.19,
+       122.52,
+       109.36,
+       135.3
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       91.19,
+       122.52,
+       109.36,
+       135.3
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      268.71,
+      111.02,
+      289.13,
+      123.8
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      45.35,
+      122.52,
+      111.93,
+      135.3
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c10",
+   "text": "(Oates, Manica, and Bshary 2010)",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       191.48,
+       157.03,
+       209.2,
+       169.81
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       191.48,
+       157.03,
+       209.2,
+       169.81
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      74.83,
+      157.03,
+      211.98,
+      169.81
+     ]
+    }
+   ],
+   "targets": [
+    "r21"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c11",
+   "text": "(Caves, Green, and Johnsen 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       193.14,
+       283.55,
+       210.98,
+       296.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       193.14,
+       283.55,
+       210.98,
+       296.33
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      79.88,
+      283.55,
+      213.64,
+      296.33
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "(Côté, Arnal, and Reynolds 1998)",
+   "core": {
+    "text": "1998",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       266.26,
+       318.06,
+       284.25,
+       330.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1998",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       266.26,
+       318.06,
+       284.25,
+       330.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      156.15,
+      318.06,
+      286.91,
+      330.84
+     ]
+    }
+   ],
+   "targets": [
+    "r12"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c13",
+   "text": "(Caves, Green, and Johnsen 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       226.94,
+       352.56,
+       244.78,
+       365.34
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       226.94,
+       352.56,
+       244.78,
+       365.34
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      115.71,
+      352.56,
+      247.43,
+      365.34
+     ]
+    }
+   ],
+   "targets": [
+    "r9"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c14",
+   "text": "(Potts 1973)",
+   "core": {
+    "text": "1973",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       239.21,
+       375.57,
+       257.07,
+       388.35
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "1973",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       239.21,
+       375.57,
+       257.07,
+       388.35
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      212.65,
+      375.57,
+      259.69,
+      388.35
+     ]
+    }
+   ],
+   "targets": [
+    "r20"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c15",
+   "text": "(Becker and Grutter 2005",
+   "core": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       93.05,
+       444.58,
+       111.5,
+       457.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       93.05,
+       444.58,
+       111.5,
+       457.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      259.75,
+      433.08,
+      289.14,
+      445.86
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      45.35,
+      444.58,
+      111.5,
+      457.36
+     ]
+    }
+   ],
+   "targets": [
+    "r3"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c16",
+   "text": "Chapuis and Bshary 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       196.64,
+       444.58,
+       214.36,
+       457.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       196.64,
+       444.58,
+       214.36,
+       457.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      115.92,
+      444.58,
+      214.36,
+      457.36
+     ]
+    }
+   ],
+   "targets": [
+    "r10"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c17",
+   "text": "Caves, Frank, and Johnsen 2016",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       80.63,
+       456.08,
+       98.32,
+       468.86
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       80.63,
+       456.08,
+       98.32,
+       468.86
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      218.98,
+      444.58,
+      289.12,
+      457.36
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      45.35,
+      456.08,
+      98.32,
+      468.86
+     ]
+    }
+   ],
+   "targets": [
+    "r8"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c18",
+   "text": "(Bos and Fransen 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       142.46,
+       467.58,
+       160.3,
+       480.36
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       142.46,
+       467.58,
+       160.3,
+       480.36
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      72.64,
+      467.58,
+      162.96,
+      480.36
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c19",
+   "text": "(Adam 2012)",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       160.4,
+       53.51,
+       178.45,
+       66.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       160.4,
+       53.51,
+       178.45,
+       66.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      131.56,
+      53.51,
+      181.16,
+      66.29
+     ]
+    }
+   ],
+   "targets": [
+    "r2"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c20",
+   "text": "(Quimbayo et al. 2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       67.94,
+       283.55,
+       85.78,
+       296.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       67.94,
+       283.55,
+       85.78,
+       296.33
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      246.2,
+      272.05,
+      289.12,
+      284.83
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      45.35,
+      283.55,
+      85.78,
+      296.33
+     ]
+    }
+   ],
+   "targets": [
+    "r22"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c21",
+   "text": "Côté and Brandl 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       158.51,
+       283.55,
+       176.68,
+       296.33
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       158.51,
+       283.55,
+       176.68,
+       296.33
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      90.97,
+      283.55,
+      176.68,
+      296.33
+     ]
+    }
+   ],
+   "targets": [
+    "r13"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c22",
+   "text": "(Titus and Daly 2015)",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       199.56,
+       341.06,
+       217.52,
+       353.84
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       199.56,
+       341.06,
+       217.52,
+       353.84
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      134.82,
+      341.06,
+      220.4,
+      353.84
+     ]
+    }
+   ],
+   "targets": [
+    "r26"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c23",
+   "text": "Caves 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       120.61,
+       479.09,
+       138.78,
+       491.87
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       120.61,
+       479.09,
+       138.78,
+       491.87
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      95.48,
+      479.09,
+      138.78,
+      491.87
+     ]
+    }
+   ],
+   "targets": [
+    "r7"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c24",
+   "text": "(Stummer et al. 2004)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       155.33,
+       548.1,
+       174.12,
+       560.88
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       155.33,
+       548.1,
+       174.12,
+       560.88
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      90.37,
+      548.1,
+      176.8,
+      560.88
+     ]
+    }
+   ],
+   "targets": [
+    "r25"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c25",
+   "text": "(Bshary and Würth 2001",
+   "core": {
+    "text": "2001",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       236.93,
+       674.62,
+       255.27,
+       687.4
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2001",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       236.93,
+       674.62,
+       255.27,
+       687.4
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      156.79,
+      674.62,
+      255.27,
+      687.4
+     ]
+    }
+   ],
+   "targets": [
+    "r6"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c26",
+   "text": "Grutter 2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       45.33,
+       686.12,
+       64.11,
+       698.9
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       45.33,
+       686.12,
+       64.11,
+       698.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      260.63,
+      674.62,
+      289.11,
+      687.4
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      45.33,
+      686.12,
+      64.11,
+      698.9
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c27",
+   "text": "Soares et al. 2011",
+   "core": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       121.61,
+       686.12,
+       139.48,
+       698.9
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2011",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       121.61,
+       686.12,
+       139.48,
+       698.9
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      69.69,
+      686.12,
+      139.48,
+      698.9
+     ]
+    }
+   ],
+   "targets": [
+    "r24"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c28",
+   "text": "(Moura et al. 2019)",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       215.61,
+       720.63,
+       233.47,
+       733.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       215.61,
+       720.63,
+       233.47,
+       733.41
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      163.88,
+      720.63,
+      236.14,
+      733.41
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c29",
+   "text": "(Bos and Fransen 2018)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       488.0,
+       76.51,
+       505.67,
+       89.29
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       488.0,
+       76.51,
+       505.67,
+       89.29
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      418.63,
+      76.51,
+      508.27,
+      89.29
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c30",
+   "text": "(Vaughan et al. 2017)",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       519.23,
+       203.04,
+       536.62,
+       215.82
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       519.23,
+       203.04,
+       536.62,
+       215.82
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      459.16,
+      203.04,
+      539.57,
+      215.82
+     ]
+    }
+   ],
+   "targets": [
+    "r27"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c31",
+   "text": "Cryan et al. 2024",
+   "core": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       378.75,
+       651.05,
+       395.34,
+       662.41
+      ]
+     }
+    ]
+   },
+   "key": {
+    "text": "2024",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       378.75,
+       651.05,
+       395.34,
+       662.41
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      336.88,
+      651.05,
+      395.34,
+      662.41
+     ]
+    }
+   ],
+   "targets": [
+    "r14"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "back"
+  }
+ ],
+ "outline": [
+  {
+   "title": "Introduction",
+   "level": 1,
+   "page": 0,
+   "y": 535.13,
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      45.35,
+      535.13,
+      128.3,
+      549.94
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Methods",
+   "level": 1,
+   "page": 1,
+   "y": 546.96,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      45.35,
+      546.96,
+      109.0,
+      561.77
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Nocturnal Foraging Observations of Gymnothorax javanicus",
+   "level": 2,
+   "page": 1,
+   "y": 569.96,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      45.35,
+      569.96,
+      230.53,
+      596.27
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Results",
+   "level": 1,
+   "page": 1,
+   "y": 270.96,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      328.66,
+      270.96,
+      363.15,
+      285.77
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Nocturnal Cleaning by Urocaridella antonbruunii",
+   "level": 2,
+   "page": 1,
+   "y": 592.96,
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      306.14,
+      592.96,
+      502.32,
+      619.2
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Conclusion",
+   "level": 1,
+   "page": 3,
+   "y": 679.39,
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      45.35,
+      679.39,
+      120.82,
+      694.2
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": false
+  },
+  {
+   "title": "Author Contributions",
+   "level": 1,
+   "page": 4,
+   "y": 346.05,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      346.05,
+      387.74,
+      357.9
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "Conflicts of Interest",
+   "level": 1,
+   "page": 4,
+   "y": 586.05,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      586.05,
+      381.05,
+      597.9
+     ]
+    }
+   ],
+   "context": "body",
+   "optional": true
+  },
+  {
+   "title": "Acknowledgements",
+   "level": 1,
+   "page": 4,
+   "y": 486.05,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      486.05,
+      380.57,
+      497.9
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "Data Availability Statement",
+   "level": 1,
+   "page": 4,
+   "y": 626.05,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      626.05,
+      409.26,
+      637.9
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true
+  },
+  {
+   "title": "References",
+   "level": 1,
+   "page": 4,
+   "y": 684.05,
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      306.14,
+      684.05,
+      347.39,
+      695.9
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": false
+  }
+ ],
+ "crossrefs": []
+}

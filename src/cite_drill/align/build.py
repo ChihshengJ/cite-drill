@@ -886,6 +886,8 @@ def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report
     ref_id = {s.ref.id: f"r{k + 1}" for k, s in enumerate(states)}
     blocks = []
     for rl in jp.ref_lists:
+        if not any(s.ref.ref_list == rl.index for s in states):
+            continue  # a ref-list that only wraps others (Primary / Secondary sources) holds no entries itself
         members = [s for s in states if s.ref.ref_list == rl.index and s.ok]
         per_page: dict[int, list[float]] = {}
         for s in members:
