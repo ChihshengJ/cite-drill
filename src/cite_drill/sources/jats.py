@@ -36,6 +36,23 @@ NESTED_BLOCK_TAGS = UNIT_TAGS | {"sec", "fig", "table-wrap", "list", "disp-quote
 UNPRINTED_PUB_IDS = {"pmid", "pmcid", "pmc", "publisher-id", "medline", "pii", "arxiv-hidden"}
 DASHES = {"-", "–", "—", "‒", "−"}
 
+# Back matter (acknowledgements, funding, contributions, data statements, supplements…).
+# Their headings are optional in the outline gold (decided 2026-11-29): JATS often omits
+# them, names them differently from the printed page or nests them differently.
+BACK_SEC_TYPES = {"acknowledgment", "acknowledgments", "acknowledgement", "acknowledgements", "funding",
+                  "funding-information", "author-contributions", "data-availability", "ethics-statement",
+                  "COI-statement", "supplementary-material", "additional-information", "abbreviations",
+                  "conflict", "conflicts-of-interest", "competing-interests", "declarations", "notes",
+                  "author-notes", "display-objects", "transparent-reporting"}
+BACK_TITLE = re.compile(
+    r"^\W*(acknowledge?ments?|agradecimentos?|agradecimientos?|danksagung|remerciements|funding|financ|"
+    r"f[oô]rderung|author'?s?’?\s+contributions?|contribui[cç][aã]o|contribuci[oó]n|colaborador|"
+    r"conflicts?\s+of\s+interests?|competing\s+interests?|conflitos?\s+de\s+interesses?|conflictos?\s+de\s+inter|"
+    r"declarations?|ethics|data\s+(and\s+code\s+)?availability|availability\s+of|disponibilidade|"
+    r"supplementary|supporting\s+information|additional\s+(information|files)|informa[cç](ões|iones)\s+adicionales?|"
+    r"publisher[’']?s\s+note|abbreviations|nota\s+do\s+editor|reporting\s+summary)",
+    re.IGNORECASE)
+
 
 def local(tag) -> str:
     if not isinstance(tag, str):
@@ -92,6 +109,7 @@ class Heading:
     level: int
     context: str
     next_unit: int  # index of the first unit after the heading
+    optional: bool = False  # back matter: optional in the outline gold
 
 
 @dataclass
@@ -249,7 +267,7 @@ class _Walker:
         self.dangling_xrefs = 0
 
     # -- headings
-    def heading(self, el, context: str, level: int) -> bool:
+    def heading(self, el, context: str, level: int, tag: str = "sec") -> bool:
         title_el = next((c for c in el if local(c.tag) == "title"), None)
         if title_el is None:
             return False
@@ -258,14 +276,19 @@ class _Walker:
             return False
         label_el = next((c for c in el if local(c.tag) == "label"), None)
         label = clean_ws("".join(label_el.itertext())) if label_el is not None else None
-        self.headings.append(Heading(len(self.headings), title, label or None, level, context, len(self.units)))
+        parent_optional = bool(self.sec_stack) and self.headings[self.sec_stack[-1]].optional
+        optional = tag != "ref-list" and (
+            context == "back" or tag in ("ack", "fn-group", "notes") or parent_optional
+            or (el.get("sec-type") or "") in BACK_SEC_TYPES or bool(BACK_TITLE.match(title)))
+        self.headings.append(Heading(len(self.headings), title, label or None, level, context, len(self.units),
+                                     optional))
         return True
 
     # -- containers
     def container(self, el, context: str, level: int = 0) -> None:
         tag = local(el.tag)
         if tag == "ref-list":
-            self.heading(el, context, max(level, 1))
+            self.heading(el, context, max(level, 1), tag)
             return
         if tag in SKIP_TAGS:
             return
@@ -275,7 +298,7 @@ class _Walker:
         pushed = False
         if tag in ("sec", "ack", "app", "glossary", "notes") or (tag == "fn-group" and context == "back"):
             lvl = level + 1 if tag == "sec" else 1
-            if self.heading(el, context, lvl):
+            if self.heading(el, context, lvl, tag):
                 self.sec_stack.append(self.headings[-1].index)
                 pushed = True
             level = lvl

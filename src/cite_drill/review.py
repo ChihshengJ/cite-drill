@@ -31,9 +31,8 @@ from . import manifest
 from .align import pdfchars
 from .align.regions import char_regions, visible
 from .fetch import cached
-from .paths import REPO, RUNS_DIR
+from .paths import ANN_DIR, RUNS_DIR
 
-ANN_DIR = REPO / "annotations"
 PAGES_DIR = RUNS_DIR / "pages"
 APP_HTML = Path(__file__).with_name("review.html")
 SCALE = 1.5
@@ -252,6 +251,7 @@ def paper_payload(pid: str) -> dict:
         },
         "entry": {k: e.get(k) for k in ("id", "source", "pdf_url", "xml_url", "lang", "tags")},
         "annotations": load_annotations(pid)["annotations"],
+        "annotation_status": report.get("annotations", []),
     }
 
 

@@ -1,0 +1,28 @@
+{
+ "paper": "plos-pone.0270000",
+ "annotations": [
+  {
+   "id": "a1",
+   "kind": "add",
+   "type": "heading",
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      319.69,
+      320.06,
+      330.7
+     ]
+    }
+   ],
+   "text": "Author Contributions",
+   "level": 1,
+   "created": "2026-11-29T05:51:30+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "fa637235bedf92476bff24e309b2507fe9ab06de5efb5daf5b97b95629d2cd4a"
+   }
+  }
+ ]
+}

@@ -16,12 +16,12 @@ from rapidfuzz import fuzz
 
 from .. import __version__
 from ..sources import jats
-from . import pdfchars
+from . import cites, pdfchars
 from .matcher import Matcher
 from .normalize import norm, normalize
 from .regions import Line, build_lines, char_regions, visible
 
-SCHEMA = "cite-drill/gold@0.1"
+SCHEMA = "cite-drill/gold@0.2"
 
 
 @dataclass
@@ -33,6 +33,9 @@ class Thresholds:
     headings_found: float = 0.90
     headings_in_order: float = 0.95
     marker_similarity: float = 80  # rapidfuzz ratio between xref text and the PDF span
+    # name+year mentions of a known reference that the publisher left untagged, as a share of
+    # all citations; above this the paper's citation gold is too incomplete (2026-11-29)
+    untagged_max: float = 0.05
     # "gold-text" (decided in P0, 2026-11-29): only text the gold data is read from counts;
     # "page" is the stricter reading (any bad glyph on a page holding gold data)
     unicode_scope: str = "gold-text"
@@ -68,10 +71,21 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
     M = Matcher(N)
     lines = build_lines(pdf)
 
+    keys = {r.id: cites.ref_key(r) for r in jp.references}
+
+    # ------------------------------------------------------------ untagged mentions
+    mentions: dict[int, list[cites.Mention]] = {}
+    ambiguous_mentions = 0
+    for u in jp.units:
+        ms, amb = cites.untagged_mentions(u, list(keys.values()))
+        ambiguous_mentions += amb
+        if ms:
+            mentions[u.index] = ms
+
     # ------------------------------------------------------------ text units
     unit_align: dict[int, tuple[str, list[int], object]] = {}
     for u in jp.units:
-        need = bool(u.xrefs) or u.direct_in_sec
+        need = bool(u.xrefs) or u.direct_in_sec or u.index in mentions
         un, u2x = normalize(u.text)
         if not need or len(un) < 12:
             continue
@@ -81,13 +95,13 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
     numeric_votes = []
     citations, cit_report = [], []
     for u in jp.units:
-        for x in u.xrefs:
+        for k, x in enumerate(u.xrefs):
             numeric_votes.append(_is_numeric_marker(x, jp))
             rec = {"unit": u.index, "xml_text": x.xml_text, "rids": x.rids, "context": u.context}
             found = None
             if u.index in unit_align:
                 un, u2x, al = unit_align[u.index]
-                found = _place_xref(pdf, n2p, un, u2x, al, x, th)
+                found = _place_xref(pdf, n2p, un, u2x, al, x.start, x.end, x.xml_text, th)
             if found is None:
                 rec["status"] = "unit-unaligned" if u.index not in unit_align else "not-found"
                 rec["unit_score"] = round(unit_align[u.index][2].score, 3) if u.index in unit_align else None
@@ -95,10 +109,52 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
                 cit_report.append(rec)
                 continue
             chars, text, sim = found
-            rec.update(status="ok", similarity=sim, pdf_text=text)
+            is_num = _is_numeric_marker(x, jp)
+            fs, fe = cites.full_span(u, k, [keys[r] for r in x.rids if r in keys], is_num)
+            full = _place_full(pdf, n2p, un, u2x, al, u.text, fs, fe, chars, th)
+            rec.update(status="ok", similarity=sim, pdf_text=text, full_xml=u.text[fs:fe], full_pdf=full[1])
+            rids, targets_source = x.rids, None
+            ks = [keys[r] for r in x.rids if r in keys]
+            if not is_num and ks and cites.tier(u.text[fs:fe], ks, False,
+                                                 u.text[cites.group_start(u.text, fs):fs]) == "contextual":
+                named = cites.named_refs(u.text[fs:fe], list(keys.values()))
+                if len(named) == 1 and named != x.rids:
+                    # the marker names exactly one other entry: the publisher's rid is wrong
+                    rids, targets_source = named, "corrected"
+                    rec["corrected_rids"] = named
             cit_report.append(rec)
-            citations.append({"chars": chars, "text": text, "xref": x, "unit": u})
+            citations.append({"chars": chars, "text": text, "full_chars": full[0], "full_text": full[1],
+                              "rids": rids, "targets_source": targets_source,
+                              "numeric": is_num, "unit": u, "full_xml": u.text[fs:fe],
+                              "group_xml": u.text[cites.group_start(u.text, fs):fs],
+                              "pos": x.start, "source": "xml"})
     numeric = bool(numeric_votes) and sum(numeric_votes) / len(numeric_votes) >= 0.8
+
+    # name+year mentions nobody tagged: added as "inferred" citations
+    mention_report = []
+    for uidx, ms in mentions.items():
+        u = jp.units[uidx]
+        for mt in ms:
+            rec = {"unit": uidx, "xml_text": u.text[mt.start:mt.end], "rids": [mt.ref], "context": u.context}
+            found = None
+            if uidx in unit_align:
+                un, u2x, al = unit_align[uidx]
+                found = _place_xref(pdf, n2p, un, u2x, al, mt.start, mt.end, rec["xml_text"], th)
+            if found is None:
+                rec["status"] = "not-found"
+                mention_report.append(rec)
+                continue
+            chars, text, sim = found
+            fs = cites.extend_back(u.text, mt.start, 0, [keys[mt.ref]])
+            fe = cites.extend_forward(u.text, fs, mt.end, len(u.text))
+            full = _place_full(pdf, n2p, un, u2x, al, u.text, fs, fe, chars, th)
+            rec.update(status="ok", similarity=sim, pdf_text=text, full_pdf=full[1])
+            mention_report.append(rec)
+            citations.append({"chars": chars, "text": text, "full_chars": full[0], "full_text": full[1],
+                              "rids": [mt.ref], "numeric": False, "unit": u, "pos": mt.start,
+                              "full_xml": u.text[fs:fe], "group_xml": "",
+                              "source": "inferred"})
+    citations.sort(key=lambda c: (c["unit"].index, c["pos"]))
 
     # ------------------------------------------------------------ references
     states = [_align_ref(M, n2p, r) for r in jp.references]
@@ -115,8 +171,9 @@ def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = N
     head_states = _align_headings(jp, pdf, N, n2p, M, lines, unit_align)
 
     # ------------------------------------------------------------ quality filter
-    report = _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, unit_align, th)
-    gold = _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry)
+    report = _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, unit_align, th,
+                      mention_report, ambiguous_mentions)
+    gold = _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry, keys)
     return gold, report
 
 
@@ -137,13 +194,13 @@ def _is_numeric_marker(x: jats.XrefRun, jp: jats.JatsPaper) -> bool:
     return m.group(1) in want
 
 
-def _place_xref(pdf, n2p, un, u2x, al, x: jats.XrefRun, th: Thresholds):
-    """PDF characters of one citation marker, or None.
+def _place_xref(pdf, n2p, un, u2x, al, start: int, end: int, raw: str, th: Thresholds):
+    """PDF characters of the unit text [start, end) (one citation marker), or None.
 
     Built from the marker's own aligned characters (plus the spaces and punctuation
     directly between them), so a marker broken by a page or column change — with a
     figure caption or a footer in between — yields its two pieces, not the insertion."""
-    idxs = [t for t in range(len(un)) if x.start <= u2x[t] < x.end]
+    idxs = [t for t in range(len(un)) if start <= u2x[t] < end]
     if not idxs:
         return None
     mapped = [n2p[al.mapping[t]] for t in idxs if al.mapping[t] >= 0]
@@ -156,7 +213,6 @@ def _place_xref(pdf, n2p, un, u2x, al, x: jats.XrefRun, th: Thresholds):
             chars.extend(range(a + 1, b + 1))
         else:
             chars.append(b)
-    raw = x.xml_text
     lead = re.match(r"^[^\w]*", raw).group(0).strip()
     trail = re.search(r"[^\w]*$", raw).group(0).strip()
     # the xref's own leading / trailing punctuation (e.g. "[12]" or "2015: 9)")
@@ -183,6 +239,18 @@ def _place_xref(pdf, n2p, un, u2x, al, x: jats.XrefRun, th: Thresholds):
     return chars, text, round(sim, 1)
 
 
+def _place_full(pdf, n2p, un, u2x, al, text: str, fs: int, fe: int, core: list[int], th: Thresholds):
+    """PDF characters of a citation's full extent; falls back to the core when it can't be placed
+    or doesn't contain the core."""
+    found = _place_xref(pdf, n2p, un, u2x, al, fs, fe, text[fs:fe], th)
+    if found is None or not set(core) <= set(found[0]) | {c for c in core if pdf.chars[c].isspace()}:
+        return core, _chars_text(pdf, core)
+    return found[0], found[1]
+
+
+SOFT_HYPHENS = "\x02\ufffe\xad"
+
+
 def _chars_text(pdf, chars: list[int]) -> str:
     out, prev = [], None
     for c in chars:
@@ -190,7 +258,8 @@ def _chars_text(pdf, chars: list[int]) -> str:
             out.append(" ")
         out.append(pdf.chars[c])
         prev = c
-    return re.sub(r"\s+", " ", "".join(out)).strip()
+    text = re.sub(f"[{SOFT_HYPHENS}]\\s*", "", "".join(out))
+    return re.sub(r"\s+", " ", text).strip()
 
 
 # ====================================================================== references
@@ -296,7 +365,7 @@ def _uniqueness(M: Matcher, states: list[_RefState]) -> None:
     if prev < len(M.s):
         outside.append((prev, len(M.s)))
     order = sorted(range(len(states)), key=lambda k: states[k].nspan or (1 << 60, 0))
-    for k, st in enumerate(states):
+    for st in states:
         if not st.nspan:
             continue
         alt = 0.0
@@ -528,13 +597,28 @@ def _align_headings(jp, pdf, N, n2p, M: Matcher, lines, unit_align) -> list[dict
         def inside(c):
             return (prv is None or c[0] >= prv - 5) and (nxt is None or c[1] <= nxt + 5)
 
+        def starts_line(c):
+            # a heading starts its line, after at most a label ("2.1", "IV.")
+            ps = n2p[c[0]]
+            ln = lines.get(pdf.line[ps])
+            if ln is None:
+                return True
+            prefix = pdf.text(ln.start, ps)
+            return bool(re.fullmatch(r"[\W\d_]*|[\W\d_]*[IVXivx]{1,4}[.)][\W\d_]*", prefix))
+
         def key(c):
             dist = abs(nxt - c[1]) if nxt is not None else c[0]
-            return (not inside(c), dominance(c) < 0.6, dist)
+            return (not starts_line(c), not inside(c), dominance(c) < 0.6, dist)
 
         best = min(cands, key=key)
         dom = dominance(best)
-        if h.context != "body" and dom < 0.6:
+        if (h.context != "body" or h.optional) and dom < 0.6:
+            out.append(rec)
+            continue
+        if not starts_line(best):
+            # e.g. Nature Communications prints no "Introduction" heading: the word is found
+            # only inside running text
+            rec["status"] = "not-printed"
             out.append(rec)
             continue
         ps, pe = n2p[best[0]], n2p[best[1] - 1] + 1
@@ -564,12 +648,13 @@ def _bad_glyph(pdf, i: int) -> bool:
     return bool(pdf.map_error[i]) or c == "\ufffd" or 0xE000 <= ord(c) <= 0xF8FF
 
 
-def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, unit_align, th) -> dict:
+def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, unit_align, th,
+             mention_report=(), ambiguous_mentions=0) -> dict:
     n_refs = len(states)
     refs_ok = sum(s.ok for s in states)
     n_x = len(cit_report)
     x_ok = sum(r["status"] == "ok" for r in cit_report)
-    body_heads = [h for h in head_states if h["heading"].context == "body"]
+    body_heads = [h for h in head_states if h["heading"].context == "body" and not h["heading"].optional]
     found_heads = [h for h in body_heads if h["status"] == "ok"]
     heads_found = len(found_heads) / len(body_heads) if body_heads else 1.0
     in_order = _lis_len([h["n_pos"] for h in found_heads]) / len(found_heads) if found_heads else 1.0
@@ -624,6 +709,10 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
         "units_aligned": len(unit_scores),
         "unit_score_median": round(statistics.median(unit_scores), 4) if unit_scores else None,
         "link_annotations": pdf.n_link_annots,
+        "untagged_mentions": len(mention_report),
+        "untagged_share": round(len(mention_report) / (n_x + len(mention_report)), 4) if n_x + len(mention_report) else 0.0,
+        "ambiguous_mentions": ambiguous_mentions,
+        "corrected_targets": sum(1 for c in cit_report if c.get("corrected_rids")),
     }
     checks = {
         "refs_aligned": metrics["refs_aligned"] >= th.refs_aligned,
@@ -631,6 +720,7 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
         "labels_ok": labels is None or labels >= th.labels_ok,
         "headings_found": heads_found >= th.headings_found,
         "headings_in_order": in_order >= th.headings_in_order,
+        "untagged": metrics["untagged_share"] <= th.untagged_max,
         "unicode": (page_bad == 0) if th.unicode_scope == "page" else (map_errors == 0 and bad_glyphs == 0),
     }
     return {
@@ -645,8 +735,10 @@ def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, u
             for s in states
         ],
         "citations": cit_report,
+        "untagged": list(mention_report),
         "headings": [
             {"title": h["heading"].title, "level": h["heading"].level, "status": h["status"],
+             "optional": h["heading"].optional,
              **({"dominance": h["dominance"], "n_candidates": h["n_candidates"]} if h["status"] == "ok" else {})}
             for h in head_states
         ],
@@ -680,7 +772,7 @@ def _style(pdf, ps: int, pe: int, numeric_marker: bool) -> str:
     return "numeric"
 
 
-def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry) -> dict:
+def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry, keys) -> dict:
     ref_id = {s.ref.id: f"r{k + 1}" for k, s in enumerate(states)}
     blocks = []
     for rl in jp.ref_lists:
@@ -711,16 +803,19 @@ def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report
 
     cits = []
     for n, c in enumerate(citations, 1):
-        x: jats.XrefRun = c["xref"]
         ps, pe = c["chars"][0], c["chars"][-1] + 1
-        is_num = _is_numeric_marker(x, jp)
+        rids = [r for r in c["rids"] if r in ref_id]
         cits.append({
             "id": f"c{n}",
-            "text": c["text"],
-            "style": _style(pdf, ps, pe, is_num),
-            "regions": char_regions(pdf, c["chars"], merge=False),
-            "targets": [ref_id[r] for r in x.rids if r in ref_id],
-            "targets_unplaced": [ref_id[r] for r in x.rids if r in ref_id and r not in ok_refs] or None,
+            "text": c["full_text"],
+            "core": {"text": c["text"], "regions": char_regions(pdf, c["chars"], merge=False)},
+            "style": _style(pdf, ps, pe, c["numeric"]),
+            "regions": char_regions(pdf, c["full_chars"], merge=False),
+            "targets": [ref_id[r] for r in rids],
+            "targets_unplaced": [ref_id[r] for r in rids if r not in ok_refs] or None,
+            "tier": cites.tier(c["full_xml"], [keys[r] for r in rids], c["numeric"], c["group_xml"]),
+            "source": c["source"],
+            **({"targets_source": c["targets_source"]} if c.get("targets_source") else {}),
             "context": c["unit"].context,
         })
     for c in cits:
@@ -736,7 +831,7 @@ def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report
         if not regs:
             continue
         outline.append({"title": hd.title, "level": hd.level, "page": regs[0]["page"],
-                        "y": regs[0]["box"][1], "regions": regs, "context": hd.context})
+                        "y": regs[0]["box"][1], "regions": regs, "context": hd.context, "optional": hd.optional})
 
     m = report["metrics"]
     passed = report["passed"]

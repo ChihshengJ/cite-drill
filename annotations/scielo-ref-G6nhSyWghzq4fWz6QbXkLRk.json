@@ -1,0 +1,630 @@
+{
+ "paper": "scielo-ref-G6nhSyWghzq4fWz6QbXkLRk",
+ "annotations": [
+  {
+   "id": "a1",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      209.38,
+      717.14,
+      267.22,
+      727.92
+     ]
+    }
+   ],
+   "text": "GUERRA, 2008",
+   "targets": [
+    {
+     "id": "r50",
+     "xml_id": "B50",
+     "text": "GUERRA, Lucía. Mujer y escritura: fundamentos teóricos de la crítica feminista. Santiago: Cuarto Propio, 2008."
+    }
+   ],
+   "created": "2026-11-29T07:11:50+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a2",
+   "kind": "flag",
+   "item": {
+    "type": "citation",
+    "id": "c4",
+    "text": "Montero (1999",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       146.52,
+       271.89,
+       206.39,
+       282.66
+      ]
+     }
+    ],
+    "targets": [
+     {
+      "id": "r63",
+      "xml_id": "B63",
+      "text": "MONTERO, Susana. “De la conquista de la escritura o evolución de la literatura femenina cubana hasta el presente”. Lectora: Revista de dones i textualitat [online], Barcelona, n. 5-6, p. 5-17, 1999-20"
+     }
+    ]
+   },
+   "problem": "wrong-extent",
+   "note": "box does not include \"-2000\"",
+   "created": "2026-11-29T07:13:00+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a3",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      189.0,
+      425.89,
+      247.59,
+      436.66
+     ]
+    }
+   ],
+   "text": "Hormilla (2011",
+   "targets": [
+    {
+     "id": "r51",
+     "xml_id": "B51",
+     "text": "HERNÁNDEZ HORMILLA, Helen. Mujeres en crisis. Aproximaciones a lo femenino en las narradoras cubanas de los noventa. La Habana: Publicaciones Acuario; Centro Félix Varela, 2011."
+    }
+   ],
+   "created": "2026-11-29T07:14:43+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a4",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      148.88,
+      447.89,
+      236.28,
+      458.66
+     ]
+    }
+   ],
+   "text": "Montero (1999-2000)",
+   "targets": [
+    {
+     "id": "r63",
+     "xml_id": "B63",
+     "text": "MONTERO, Susana. “De la conquista de la escritura o evolución de la literatura femenina cubana hasta el presente”. Lectora: Revista de dones i textualitat [online], Barcelona, n. 5-6, p. 5-17, 1999-20"
+    }
+   ],
+   "created": "2026-11-29T07:15:08+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a5",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      344.81,
+      232.22,
+      403.62,
+      242.99
+     ]
+    }
+   ],
+   "text": "Hormilla (2011",
+   "targets": [
+    {
+     "id": "r51",
+     "xml_id": "B51",
+     "text": "HERNÁNDEZ HORMILLA, Helen. Mujeres en crisis. Aproximaciones a lo femenino en las narradoras cubanas de los noventa. La Habana: Publicaciones Acuario; Centro Félix Varela, 2011."
+    }
+   ],
+   "created": "2026-11-29T07:16:08+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a6",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      339.88,
+      482.12,
+      398.92,
+      492.9
+     ]
+    }
+   ],
+   "text": "Hormilla (2011",
+   "targets": [
+    {
+     "id": "r51",
+     "xml_id": "B51",
+     "text": "HERNÁNDEZ HORMILLA, Helen. Mujeres en crisis. Aproximaciones a lo femenino en las narradoras cubanas de los noventa. La Habana: Publicaciones Acuario; Centro Félix Varela, 2011."
+    }
+   ],
+   "created": "2026-11-29T07:17:00+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a7",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      280.15,
+      570.12,
+      396.48,
+      580.9
+     ]
+    }
+   ],
+   "text": "HERNÁNDEZ HORMILLA, 2011",
+   "targets": [
+    {
+     "id": "r51",
+     "xml_id": "B51",
+     "text": "HERNÁNDEZ HORMILLA, Helen. Mujeres en crisis. Aproximaciones a lo femenino en las narradoras cubanas de los noventa. La Habana: Publicaciones Acuario; Centro Félix Varela, 2011."
+    }
+   ],
+   "created": "2026-11-29T07:17:26+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a8",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 2,
+     "box": [
+      166.05,
+      636.12,
+      226.23,
+      646.9
+     ]
+    }
+   ],
+   "text": "Hormilla (2011",
+   "targets": [
+    {
+     "id": "r51",
+     "xml_id": "B51",
+     "text": "HERNÁNDEZ HORMILLA, Helen. Mujeres en crisis. Aproximaciones a lo femenino en las narradoras cubanas de los noventa. La Habana: Publicaciones Acuario; Centro Félix Varela, 2011."
+    }
+   ],
+   "created": "2026-11-29T07:17:49+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a10",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 4,
+     "box": [
+      354.14,
+      555.19,
+      376.88,
+      565.97
+     ]
+    }
+   ],
+   "text": "(2010",
+   "targets": [
+    {
+     "id": "r29",
+     "xml_id": "B29",
+     "text": "CAMPUZANO, Luisa. Las muchachas de La Habana no tienen temor de Dios... Escritoras cubanas (S. XVIII-XXI). La Habana: Unión, 2010."
+    }
+   ],
+   "note": "It's not supposed to be parsed since it's context sensitive, and a parser can't be context sensitive, just flagging it for correctness",
+   "created": "2026-11-29T07:22:03+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a11",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      281.2,
+      289.04,
+      341.76,
+      299.82
+     ]
+    }
+   ],
+   "text": "Hormilla (2011",
+   "targets": [
+    {
+     "id": "r51",
+     "xml_id": "B51",
+     "text": "HERNÁNDEZ HORMILLA, Helen. Mujeres en crisis. Aproximaciones a lo femenino en las narradoras cubanas de los noventa. La Habana: Publicaciones Acuario; Centro Félix Varela, 2011."
+    }
+   ],
+   "created": "2026-11-29T07:22:40+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a12",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      180.61,
+      520.95,
+      266.1,
+      531.72
+     ]
+    }
+   ],
+   "text": "Montero (1999-2000)",
+   "targets": [
+    {
+     "id": "r63",
+     "xml_id": "B63",
+     "text": "MONTERO, Susana. “De la conquista de la escritura o evolución de la literatura femenina cubana hasta el presente”. Lectora: Revista de dones i textualitat [online], Barcelona, n. 5-6, p. 5-17, 1999-20"
+    }
+   ],
+   "created": "2026-11-29T07:23:08+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a13",
+   "kind": "flag",
+   "item": {
+    "type": "citation",
+    "id": "c53",
+    "text": "1977",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       125.41,
+       619.95,
+       146.01,
+       630.72
+      ]
+     }
+    ],
+    "targets": [
+     {
+      "id": "r10",
+      "xml_id": "B10",
+      "text": "ALONSO, Dora. Gente de mar. La Habana: Gente Nueva, 1977a."
+     }
+    ]
+   },
+   "problem": "wrong-extent",
+   "note": "\"a\" not included in the box",
+   "created": "2026-11-29T07:23:50+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a14",
+   "kind": "flag",
+   "item": {
+    "type": "citation",
+    "id": "c54",
+    "text": "1977",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       157.41,
+       619.95,
+       178.0,
+       630.72
+      ]
+     }
+    ],
+    "targets": [
+     {
+      "id": "r11",
+      "xml_id": "B11",
+      "text": "ALONSO, Dora. Una. La Habana: Arte y Literatura, 1977b."
+     }
+    ]
+   },
+   "problem": "wrong-extent",
+   "note": "b not included in the box",
+   "created": "2026-11-29T07:23:59+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a15",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      437.11,
+      619.95,
+      493.5,
+      630.72
+     ]
+    }
+   ],
+   "text": "Llanillo (1966)",
+   "targets": [
+    {
+     "id": "r38",
+     "xml_id": "B38",
+     "text": "DÍAZ LLANILLO, Esther. El castigo. La Habana: R, 1966."
+    }
+   ],
+   "created": "2026-11-29T07:24:21+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a16",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      159.72,
+      674.95,
+      205.71,
+      685.72
+     ]
+    }
+   ],
+   "text": "Cruz (1996)",
+   "targets": [
+    {
+     "id": "r30",
+     "xml_id": "B30",
+     "text": "CAPOTE CRUZ, Zaida. “La doncella y el minotauro”. Temas, La Habana, n. 5, p. 122-125, ene./ mar. 1996."
+    }
+   ],
+   "created": "2026-11-29T07:24:44+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a17",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 3,
+     "box": [
+      267.27,
+      597.86,
+      315.53,
+      608.63
+     ]
+    }
+   ],
+   "text": "Cruz (1996)",
+   "targets": [
+    {
+     "id": "r30",
+     "xml_id": "B30",
+     "text": "CAPOTE CRUZ, Zaida. “La doncella y el minotauro”. Temas, La Habana, n. 5, p. 122-125, ene./ mar. 1996."
+    }
+   ],
+   "created": "2026-11-29T07:25:29+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a18",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      288.3,
+      718.95,
+      374.09,
+      729.72
+     ]
+    }
+   ],
+   "text": "Montero (1999-2000",
+   "targets": [
+    {
+     "id": "r63",
+     "xml_id": "B63",
+     "text": "MONTERO, Susana. “De la conquista de la escritura o evolución de la literatura femenina cubana hasta el presente”. Lectora: Revista de dones i textualitat [online], Barcelona, n. 5-6, p. 5-17, 1999-20"
+    }
+   ],
+   "created": "2026-11-29T07:25:51+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a19",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 5,
+     "box": [
+      354.53,
+      520.95,
+      461.99,
+      531.72
+     ]
+    }
+   ],
+   "text": "Hernández Hormilla (2011)",
+   "targets": [
+    {
+     "id": "r51",
+     "xml_id": "B51",
+     "text": "HERNÁNDEZ HORMILLA, Helen. Mujeres en crisis. Aproximaciones a lo femenino en las narradoras cubanas de los noventa. La Habana: Publicaciones Acuario; Centro Félix Varela, 2011."
+    }
+   ],
+   "created": "2026-11-29T07:26:24+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a20",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      243.46,
+      212.04,
+      264.05,
+      222.82
+     ]
+    }
+   ],
+   "text": "1994",
+   "targets": [
+    {
+     "id": "r79",
+     "xml_id": "B79",
+     "text": "REDONET COOK, Salvador. “Entre paréntesis (1983-1987)”. In: REDONET COOK, Salvador. Vivir del cuento. La Habana: Unión, 1994. p. 103-113."
+    }
+   ],
+   "created": "2026-11-29T07:26:52+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a21",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      449.83,
+      432.04,
+      493.48,
+      442.81
+     ]
+    }
+   ],
+   "text": "Cruz (1996",
+   "targets": [
+    {
+     "id": "r30",
+     "xml_id": "B30",
+     "text": "CAPOTE CRUZ, Zaida. “La doncella y el minotauro”. Temas, La Habana, n. 5, p. 122-125, ene./ mar. 1996."
+    }
+   ],
+   "created": "2026-11-29T07:28:03+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  },
+  {
+   "id": "a22",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      314.7,
+      652.04,
+      335.29,
+      662.81
+     ]
+    }
+   ],
+   "text": "2015",
+   "targets": [
+    {
+     "id": "r68",
+     "xml_id": "B68",
+     "text": "ORLANDI, Eni P. As formas do silêncio: no movimento dos sentidos. Campinas: Editora da Unicamp, 2015."
+    }
+   ],
+   "created": "2026-11-29T07:31:56+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "b64c1ede846749dcbba2b7ce84ad9713766265f0257d2baba0474ed355936c57"
+   }
+  }
+ ]
+}

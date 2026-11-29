@@ -4,46 +4,310 @@
   "title": "cite-drill prediction",
   "description": "What an extractor produced for one paper, in the gold data's shape. Omit what the extractor does not produce; the scorer skips those tasks. Coordinates as in gold.schema.json (0-based pages, PDF points, top-left origin, [x0, y0, x1, y1]).",
   "type": "object",
-  "required": ["schema", "id", "adapter"],
+  "required": [
+    "schema",
+    "id",
+    "adapter"
+  ],
   "properties": {
-    "schema": {"const": "cite-drill/prediction@0.1"},
-    "id": {"type": "string", "description": "The paper id from the manifest."},
-    "adapter": {"type": "object", "required": ["name", "version"],
-                "properties": {"name": {"type": "string"}, "version": {"type": "string"}, "config": {"type": "object"}}},
-    "metadata": {"type": "object", "properties": {
-      "title": {"type": "string"}, "authors": {"type": "array", "items": {"type": "string"}},
-      "doi": {"type": ["string", "null"]}, "arxiv": {"type": ["string", "null"]},
-      "resolver": {"type": "object", "description": "T7 lookup chain, one entry per step (see PLAN 7.3)."}}},
-    "blocks": {"type": "array", "items": {"type": "object", "required": ["id"], "properties": {
-      "id": {"type": "string"}, "heading": {"type": ["string", "null"]}, "regions": {"$ref": "#/$defs/regions"}}}},
-    "references": {"type": "array", "items": {
-      "description": "Matched to gold by region overlap, or by text for extractors without positions.",
-      "type": "object", "required": ["id"], "anyOf": [{"required": ["regions"]}, {"required": ["text"]}],
+    "schema": {
+      "const": "cite-drill/prediction@0.2"
+    },
+    "id": {
+      "type": "string",
+      "description": "The paper id from the manifest."
+    },
+    "adapter": {
+      "type": "object",
+      "required": [
+        "name",
+        "version"
+      ],
       "properties": {
-        "id": {"type": "string"}, "block": {"type": "string"}, "label": {"type": "string"}, "text": {"type": "string"},
-        "fields": {"type": "object", "properties": {"first_author": {"type": "string"}, "year": {"type": "string"}, "title": {"type": "string"}}},
-        "regions": {"$ref": "#/$defs/regions"}}}},
-    "citations": {"type": "array", "items": {
-      "type": "object", "anyOf": [{"required": ["regions"]}, {"required": ["text"]}],
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "config": {
+          "type": "object"
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
       "properties": {
-        "id": {"type": "string"}, "text": {"type": "string"},
-        "style": {"type": "string"},
-        "regions": {"$ref": "#/$defs/regions"},
-        "targets": {"type": "array", "items": {"type": "string"}, "description": "Predicted reference ids (this file's own ids)."},
-        "landing": {"type": "object", "required": ["page", "x", "y"], "description": "Where a click on the citation jumps to.",
-                    "properties": {"page": {"type": "integer", "minimum": 0}, "x": {"type": "number"}, "y": {"type": "number"}}},
-        "paragraph": {"type": "integer", "description": "Paragraph index, for matching citations without positions."}}}},
-    "outline": {"type": "array", "items": {"type": "object", "required": ["title"], "properties": {
-      "title": {"type": "string"}, "level": {"type": "integer", "minimum": 1},
-      "page": {"type": "integer", "minimum": 0}, "y": {"type": "number"}, "regions": {"$ref": "#/$defs/regions"}}}},
-    "crossrefs": {"type": "array", "items": {"type": "object", "properties": {
-      "text": {"type": "string"}, "kind": {"type": "string"}, "regions": {"$ref": "#/$defs/regions"},
-      "target": {"$ref": "#/$defs/region"}}}}
+        "title": {
+          "type": "string"
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "doi": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "arxiv": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "resolver": {
+          "type": "object",
+          "description": "T7 lookup chain, one entry per step (see PLAN 7.3)."
+        }
+      }
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "heading": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "regions": {
+            "$ref": "#/$defs/regions"
+          }
+        }
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "description": "Matched to gold by region overlap, or by text for extractors without positions.",
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "anyOf": [
+          {
+            "required": [
+              "regions"
+            ]
+          },
+          {
+            "required": [
+              "text"
+            ]
+          }
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "block": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "fields": {
+            "type": "object",
+            "properties": {
+              "first_author": {
+                "type": "string"
+              },
+              "year": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              }
+            }
+          },
+          "regions": {
+            "$ref": "#/$defs/regions"
+          }
+        }
+      }
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "anyOf": [
+          {
+            "required": [
+              "regions"
+            ]
+          },
+          {
+            "required": [
+              "text"
+            ]
+          }
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "style": {
+            "type": "string"
+          },
+          "regions": {
+            "$ref": "#/$defs/regions"
+          },
+          "targets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Predicted reference ids (this file's own ids). Several ids mean the citation cites all of them (e.g. a range)."
+          },
+          "landing": {
+            "type": "object",
+            "required": [
+              "page",
+              "x",
+              "y"
+            ],
+            "description": "Where a click on the citation jumps to.",
+            "properties": {
+              "page": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              }
+            }
+          },
+          "paragraph": {
+            "type": "integer",
+            "description": "Paragraph index, for matching citations without positions."
+          },
+          "candidates": {
+            "type": "array",
+            "description": "For a marker the parser cannot resolve on its own (e.g. a bare year): the references it could point to, one of which is meant. Scored 1/len(candidates) when the gold target is among them. Use either targets or candidates.",
+            "items": {
+              "type": "object",
+              "required": [
+                "ref"
+              ],
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "score": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        },
+        "not": {
+          "required": [
+            "targets",
+            "candidates"
+          ]
+        }
+      }
+    },
+    "outline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "y": {
+            "type": "number"
+          },
+          "regions": {
+            "$ref": "#/$defs/regions"
+          }
+        }
+      }
+    },
+    "crossrefs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "regions": {
+            "$ref": "#/$defs/regions"
+          },
+          "target": {
+            "$ref": "#/$defs/region"
+          }
+        }
+      }
+    }
   },
   "$defs": {
-    "box": {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4},
-    "region": {"type": "object", "required": ["page", "box"],
-               "properties": {"page": {"type": "integer", "minimum": 0}, "box": {"$ref": "#/$defs/box"}}},
-    "regions": {"type": "array", "items": {"$ref": "#/$defs/region"}}
+    "box": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "region": {
+      "type": "object",
+      "required": [
+        "page",
+        "box"
+      ],
+      "properties": {
+        "page": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "box": {
+          "$ref": "#/$defs/box"
+        }
+      }
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/region"
+      }
+    }
   }
 }

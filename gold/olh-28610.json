@@ -1,5 +1,5 @@
 {
- "schema": "cite-drill/gold@0.1",
+ "schema": "cite-drill/gold@0.2",
  "id": "olh-28610",
  "pages": [
   {
@@ -132,6 +132,9 @@
   "sha256": {
    "xml": "577d41b425e73e6ad546490e608f9af0740832be28527887a3a9cc9ddfb88de8",
    "pdf": "7cd5393ea2dfeb4de54c21010a3344a4e2c772b596992979b6d6caf7bd900f7f"
+  },
+  "annotations": {
+   "applied": 2
   }
  },
  "metadata": {
@@ -644,15 +647,65 @@
  "citations": [
   {
    "id": "c1",
-   "text": "1854",
+   "text": "1855",
+   "core": {
+    "text": "1855",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       87.62,
+       362.56,
+       110.82,
+       375.75
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 0,
      "box": [
-      319.71,
+      87.62,
+      362.56,
+      110.82,
+      375.75
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "contextual",
+   "source": "human",
+   "context": "body"
+  },
+  {
+   "id": "c2",
+   "text": "(1854)",
+   "core": {
+    "text": "1854",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       319.71,
+       349.56,
+       342.91,
+       362.75
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      317.13,
       349.56,
-      342.91,
+      345.49,
       362.75
      ]
     }
@@ -660,19 +713,35 @@
    "targets": [
     "r4"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "abstract"
   },
   {
-   "id": "c2",
-   "text": "Dickens, 1854: 71",
+   "id": "c3",
+   "text": "(Dickens, 1854: 71)",
+   "core": {
+    "text": "Dickens, 1854: 71",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       339.65,
+       453.56,
+       420.59,
+       466.75
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 0,
      "box": [
-      339.65,
+      337.07,
       453.56,
-      420.59,
+      423.17,
       466.75
      ]
     }
@@ -680,19 +749,35 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "abstract"
   },
   {
-   "id": "c3",
-   "text": "Gaskell, 1906: 65–66",
+   "id": "c4",
+   "text": "(Gaskell, 1906: 65–66)",
+   "core": {
+    "text": "Gaskell, 1906: 65–66",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       220.33,
+       492.56,
+       316.05,
+       505.75
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 0,
      "box": [
-      220.33,
+      217.97,
       492.56,
-      316.05,
+      318.63,
       505.75
      ]
     }
@@ -700,19 +785,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "abstract"
   },
   {
-   "id": "c4",
-   "text": "Gaskell, 1906: 118",
+   "id": "c5",
+   "text": "(Gaskell, 1906: 118)",
+   "core": {
+    "text": "Gaskell, 1906: 118",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       144.96,
+       505.56,
+       228.9,
+       518.75
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 0,
      "box": [
-      144.96,
+      142.6,
       505.56,
-      228.9,
+      231.48,
       518.75
      ]
     }
@@ -720,19 +821,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "abstract"
   },
   {
-   "id": "c5",
-   "text": "1854",
+   "id": "c6",
+   "text": "(1854)",
+   "core": {
+    "text": "1854",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       209.65,
+       205.25,
+       232.76,
+       218.52
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      209.65,
+      205.35,
       205.25,
-      232.76,
+      237.06,
       218.52
      ]
     }
@@ -740,19 +857,35 @@
    "targets": [
     "r4"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c6",
-   "text": "Burke, 1823: 45–46",
+   "id": "c7",
+   "text": "(Burke, 1823: 45–46)",
+   "core": {
+    "text": "Burke, 1823: 45–46",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       229.66,
+       400.09,
+       331.55,
+       413.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      229.66,
+      225.36,
       400.09,
-      331.55,
+      335.85,
       413.36
      ]
     }
@@ -760,19 +893,35 @@
    "targets": [
     "r2"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c7",
-   "text": "Kant, 1914",
+   "id": "c8",
+   "text": "(Kant, 1914)",
+   "core": {
+    "text": "Kant, 1914",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       89.34,
+       464.09,
+       142.3,
+       477.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      89.34,
+      85.04,
       464.09,
-      142.3,
+      146.6,
       477.36
      ]
     }
@@ -780,19 +929,35 @@
    "targets": [
     "r9"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c8",
-   "text": "1994: xiii",
+   "id": "c9",
+   "text": "(1994: xiii)",
+   "core": {
+    "text": "1994: xiii",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       230.92,
+       512.09,
+       276.43,
+       525.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      230.92,
+      226.62,
       512.09,
-      276.43,
+      280.73,
       525.36
      ]
     }
@@ -800,19 +965,35 @@
    "targets": [
     "r14"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c9",
-   "text": "2011: 373",
+   "id": "c10",
+   "text": "(2011: 373)",
+   "core": {
+    "text": "2011: 373",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       293.19,
+       690.92,
+       336.83,
+       704.19
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      293.19,
+      288.89,
       690.92,
-      336.83,
+      341.13,
       704.19
      ]
     }
@@ -820,19 +1001,71 @@
    "targets": [
     "r15"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c10",
-   "text": "2011: 373",
+   "id": "c11",
+   "text": "1855",
+   "core": {
+    "text": "1855",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       438.77,
+       205.25,
+       461.38,
+       218.52
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      438.77,
+      205.25,
+      461.38,
+      218.52
+     ]
+    }
+   ],
+   "targets": [
+    "r5"
+   ],
+   "tier": "contextual",
+   "source": "human",
+   "context": "body"
+  },
+  {
+   "id": "c12",
+   "text": "(2011: 373)",
+   "core": {
+    "text": "2011: 373",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       403.12,
+       154.6,
+       449.84,
+       167.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      403.12,
+      398.82,
       154.6,
-      449.84,
+      454.14,
       167.87
      ]
     }
@@ -840,19 +1073,35 @@
    "targets": [
     "r15"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c11",
-   "text": "2011: 375",
+   "id": "c13",
+   "text": "(2011: 375)",
+   "core": {
+    "text": "2011: 375",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       168.7,
+       234.6,
+       214.54,
+       247.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      168.7,
+      164.4,
       234.6,
-      214.54,
+      218.84,
       247.87
      ]
     }
@@ -860,19 +1109,35 @@
    "targets": [
     "r15"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c12",
-   "text": "2011: 374",
+   "id": "c14",
+   "text": "(2011: 374)",
+   "core": {
+    "text": "2011: 374",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       114.72,
+       298.6,
+       159.38,
+       311.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      114.72,
+      110.42,
       298.6,
-      159.38,
+      163.68,
       311.87
      ]
     }
@@ -880,19 +1145,35 @@
    "targets": [
     "r15"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c13",
-   "text": "2016: 14",
+   "id": "c15",
+   "text": "(2016: 14)",
+   "core": {
+    "text": "2016: 14",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       415.47,
+       397.43,
+       456.9,
+       410.7
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      415.47,
+      411.17,
       397.43,
-      456.9,
+      461.2,
       410.7
      ]
     }
@@ -900,19 +1181,35 @@
    "targets": [
     "r21"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c14",
-   "text": "2024: 2",
+   "id": "c16",
+   "text": "(2024: 2)",
+   "core": {
+    "text": "2024: 2",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       329.86,
+       592.27,
+       369.07,
+       605.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      329.86,
+      325.56,
       592.27,
-      369.07,
+      373.37,
       605.54
      ]
     }
@@ -920,19 +1217,35 @@
    "targets": [
     "r11"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c15",
-   "text": "2025",
+   "id": "c17",
+   "text": "(2025)",
+   "core": {
+    "text": "2025",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       153.41,
+       688.27,
+       177.74,
+       701.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      153.41,
+      149.11,
       688.27,
-      177.74,
+      182.04,
       701.54
      ]
     }
@@ -940,19 +1253,35 @@
    "targets": [
     "r7"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c16",
-   "text": "2011: 2",
+   "id": "c18",
+   "text": "(2011: 2)",
+   "core": {
+    "text": "2011: 2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       405.61,
+       189.43,
+       439.35,
+       202.7
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      405.61,
+      401.31,
       189.43,
-      439.35,
+      443.65,
       202.7
      ]
     }
@@ -960,19 +1289,35 @@
    "targets": [
     "r13"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c17",
-   "text": "2011: 373",
+   "id": "c19",
+   "text": "(2011: 373)",
+   "core": {
+    "text": "2011: 373",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       282.68,
+       336.27,
+       328.77,
+       349.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      282.68,
+      278.38,
       336.27,
-      328.77,
+      333.07,
       349.54
      ]
     }
@@ -980,19 +1325,35 @@
    "targets": [
     "r15"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c18",
-   "text": "2010: 2",
+   "id": "c20",
+   "text": "(2010: 2)",
+   "core": {
+    "text": "2010: 2",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       89.34,
+       499.1,
+       126.21,
+       512.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      89.34,
+      85.04,
       499.1,
-      126.21,
+      130.51,
       512.37
      ]
     }
@@ -1000,19 +1361,35 @@
    "targets": [
     "r1"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c19",
-   "text": "2014: 1",
+   "id": "c21",
+   "text": "(2014: 1)",
+   "core": {
+    "text": "2014: 1",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       390.46,
+       611.1,
+       426.78,
+       624.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      390.46,
+      386.16,
       611.1,
-      426.78,
+      431.08,
       624.37
      ]
     }
@@ -1020,19 +1397,35 @@
    "targets": [
     "r8"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c20",
-   "text": "1999: 380",
+   "id": "c22",
+   "text": "(1999: 380)",
+   "core": {
+    "text": "1999: 380",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       395.21,
+       154.6,
+       445.94,
+       167.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      395.21,
+      390.91,
       154.6,
-      445.94,
+      450.24,
       167.87
      ]
     }
@@ -1040,17 +1433,42 @@
    "targets": [
     "r20"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c21",
-   "text": "2023: 3–4",
+   "id": "c23",
+   "text": "(2023: 3–4)",
+   "core": {
+    "text": "2023: 3–4",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       482.81,
+       317.43,
+       510.24,
+       330.7
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       85.04,
+       333.43,
+       105.22,
+       346.7
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      482.81,
+      478.51,
       317.43,
       510.24,
       330.7
@@ -1061,7 +1479,7 @@
      "box": [
       85.04,
       333.43,
-      105.22,
+      109.52,
       346.7
      ]
     }
@@ -1069,19 +1487,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c22",
-   "text": "2018: 176",
+   "id": "c24",
+   "text": "(2018: 176)",
+   "core": {
+    "text": "2018: 176",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       341.55,
+       416.27,
+       387.16,
+       429.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      341.55,
+      337.25,
       416.27,
-      387.16,
+      391.46,
       429.54
      ]
     }
@@ -1089,19 +1523,35 @@
    "targets": [
     "r10"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c23",
-   "text": "2015: 718",
+   "id": "c25",
+   "text": "(2015: 718)",
+   "core": {
+    "text": "2015: 718",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       425.98,
+       560.27,
+       471.36,
+       573.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      425.98,
+      421.68,
       560.27,
-      471.36,
+      475.66,
       573.54
      ]
     }
@@ -1109,19 +1559,35 @@
    "targets": [
     "r6"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c24",
-   "text": "Dickens, 1854: 19",
+   "id": "c26",
+   "text": "(Dickens, 1854: 19)",
+   "core": {
+    "text": "Dickens, 1854: 19",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       341.46,
+       314.63,
+       422.03,
+       327.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      341.46,
+      337.37,
       314.63,
-      422.03,
+      426.11,
       327.24
      ]
     }
@@ -1129,17 +1595,42 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c25",
-   "text": "2016: 5",
+   "id": "c27",
+   "text": "(2016: 5)",
+   "core": {
+    "text": "2016: 5",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       483.35,
+       600.96,
+       510.24,
+       614.23
+      ]
+     },
+     {
+      "page": 5,
+      "box": [
+       85.04,
+       616.96,
+       90.98,
+       630.23
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      483.35,
+      479.05,
       600.96,
       510.24,
       614.23
@@ -1150,7 +1641,7 @@
      "box": [
       85.04,
       616.96,
-      90.98,
+      95.28,
       630.23
      ]
     }
@@ -1158,19 +1649,35 @@
    "targets": [
     "r21"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c26",
-   "text": "2011: 382",
+   "id": "c28",
+   "text": "(2011: 382)",
+   "core": {
+    "text": "2011: 382",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       458.88,
+       154.6,
+       503.3,
+       167.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 6,
      "box": [
-      458.88,
+      454.58,
       154.6,
-      503.3,
+      507.6,
       167.87
      ]
     }
@@ -1178,19 +1685,35 @@
    "targets": [
     "r15"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c27",
-   "text": "Dickens, 1854: 71",
+   "id": "c29",
+   "text": "(Dickens, 1854: 71)",
+   "core": {
+    "text": "Dickens, 1854: 71",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       106.13,
+       396.81,
+       186.02,
+       409.42
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 6,
      "box": [
-      106.13,
+      102.05,
       396.81,
-      186.02,
+      190.1,
       409.42
      ]
     }
@@ -1198,19 +1721,35 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c28",
-   "text": "Dickens, 1854: 244",
+   "id": "c30",
+   "text": "(Dickens, 1854: 244)",
+   "core": {
+    "text": "Dickens, 1854: 244",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       106.13,
+       428.81,
+       194.17,
+       441.42
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      106.13,
+      102.05,
       428.81,
-      194.17,
+      198.25,
       441.42
      ]
     }
@@ -1218,17 +1757,42 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c29",
-   "text": "Dickens, 1854: 244–45",
+   "id": "c31",
+   "text": "(Dickens, 1854: 244–45)",
+   "core": {
+    "text": "Dickens, 1854: 244–45",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       467.7,
+       667.14,
+       510.22,
+       680.41
+      ]
+     },
+     {
+      "page": 7,
+      "box": [
+       85.04,
+       683.14,
+       153.51,
+       696.41
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      467.7,
+      463.4,
       667.14,
       510.22,
       680.41
@@ -1239,7 +1803,7 @@
      "box": [
       85.04,
       683.14,
-      153.51,
+      157.81,
       696.41
      ]
     }
@@ -1247,17 +1811,42 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c30",
-   "text": "Dickens, 1854: 99",
+   "id": "c32",
+   "text": "(Dickens, 1854: 99)",
+   "core": {
+    "text": "Dickens, 1854: 99",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       452.86,
+       380.81,
+       493.26,
+       393.42
+      ]
+     },
+     {
+      "page": 8,
+      "box": [
+       102.05,
+       396.81,
+       142.06,
+       409.42
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 8,
      "box": [
-      452.86,
+      448.78,
       380.81,
       493.26,
       393.42
@@ -1268,7 +1857,7 @@
      "box": [
       102.05,
       396.81,
-      142.06,
+      146.15,
       409.42
      ]
     }
@@ -1276,19 +1865,35 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c31",
-   "text": "Dickens, 1854: 100",
+   "id": "c33",
+   "text": "(Dickens, 1854: 100)",
+   "core": {
+    "text": "Dickens, 1854: 100",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       170.28,
+       284.81,
+       256.79,
+       297.42
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 9,
      "box": [
-      170.28,
+      166.19,
       284.81,
-      256.79,
+      260.88,
       297.42
      ]
     }
@@ -1296,17 +1901,42 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c32",
-   "text": "Dickens, 1854: 134",
+   "id": "c34",
+   "text": "(Dickens, 1854: 134)",
+   "core": {
+    "text": "Dickens, 1854: 134",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       452.81,
+       441.98,
+       493.2,
+       454.58
+      ]
+     },
+     {
+      "page": 10,
+      "box": [
+       102.05,
+       457.98,
+       145.14,
+       470.58
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      452.81,
+      448.72,
       441.98,
       493.2,
       454.58
@@ -1317,7 +1947,7 @@
      "box": [
       102.05,
       457.98,
-      145.14,
+      149.22,
       470.58
      ]
     }
@@ -1325,19 +1955,35 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c33",
-   "text": "Dickens, 1854: 135",
+   "id": "c35",
+   "text": "(Dickens, 1854: 135)",
+   "core": {
+    "text": "Dickens, 1854: 135",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       106.13,
+       511.65,
+       191.39,
+       524.25
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 11,
      "box": [
-      106.13,
+      102.05,
       511.65,
-      191.39,
+      195.48,
       524.25
      ]
     }
@@ -1345,19 +1991,35 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c34",
-   "text": "Dickens, 1854: 136",
+   "id": "c36",
+   "text": "(Dickens, 1854: 136)",
+   "core": {
+    "text": "Dickens, 1854: 136",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       171.23,
+       624.27,
+       262.36,
+       637.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 12,
      "box": [
-      171.23,
+      166.93,
       624.27,
-      262.36,
+      266.66,
       637.54
      ]
     }
@@ -1365,19 +2027,35 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c35",
-   "text": "2010",
+   "id": "c37",
+   "text": "(2010)",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       189.79,
+       494.44,
+       213.03,
+       507.71
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      189.79,
+      185.49,
       494.44,
-      213.03,
+      217.33,
       507.71
      ]
     }
@@ -1385,19 +2063,35 @@
    "targets": [
     "r3"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c36",
-   "text": "2020",
+   "id": "c38",
+   "text": "(2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       159.99,
+       542.44,
+       184.81,
+       555.71
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      159.99,
+      155.69,
       542.44,
-      184.81,
+      189.11,
       555.71
      ]
     }
@@ -1405,17 +2099,42 @@
    "targets": [
     "r19"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c37",
-   "text": "Gaskell, 1906: 50",
+   "id": "c39",
+   "text": "(Gaskell, 1906: 50)",
+   "core": {
+    "text": "Gaskell, 1906: 50",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       455.68,
+       122.63,
+       493.21,
+       135.24
+      ]
+     },
+     {
+      "page": 14,
+      "box": [
+       102.05,
+       138.63,
+       142.18,
+       151.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 14,
      "box": [
-      455.68,
+      451.59,
       122.63,
       493.21,
       135.24
@@ -1426,7 +2145,7 @@
      "box": [
       102.05,
       138.63,
-      142.18,
+      146.27,
       151.24
      ]
     }
@@ -1434,19 +2153,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c38",
-   "text": "2013",
+   "id": "c40",
+   "text": "(2013)",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       191.55,
+       568.96,
+       213.96,
+       582.23
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 14,
      "box": [
-      191.55,
+      187.25,
       568.96,
-      213.96,
+      218.26,
       582.23
      ]
     }
@@ -1454,19 +2189,35 @@
    "targets": [
     "r16"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c39",
-   "text": "Gaskell, 1906: 65–66",
+   "id": "c41",
+   "text": "(Gaskell, 1906: 65–66)",
+   "core": {
+    "text": "Gaskell, 1906: 65–66",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       270.32,
+       234.63,
+       370.79,
+       247.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 15,
      "box": [
-      270.32,
+      266.24,
       234.63,
-      370.79,
+      374.88,
       247.24
      ]
     }
@@ -1474,17 +2225,42 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c40",
-   "text": "Taylor, 2016: 14",
+   "id": "c42",
+   "text": "(Taylor, 2016: 14)",
+   "core": {
+    "text": "Taylor, 2016: 14",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       445.54,
+       440.96,
+       510.24,
+       454.23
+      ]
+     },
+     {
+      "page": 15,
+      "box": [
+       85.04,
+       456.96,
+       95.88,
+       470.23
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 15,
      "box": [
-      445.54,
+      441.24,
       440.96,
       510.24,
       454.23
@@ -1495,7 +2271,7 @@
      "box": [
       85.04,
       456.96,
-      95.88,
+      100.18,
       470.23
      ]
     }
@@ -1503,17 +2279,42 @@
    "targets": [
     "r21"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c41",
-   "text": "Gaskell, 1906: 113",
+   "id": "c43",
+   "text": "(Gaskell, 1906: 113)",
+   "core": {
+    "text": "Gaskell, 1906: 113",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       470.74,
+       253.43,
+       510.25,
+       266.7
+      ]
+     },
+     {
+      "page": 16,
+      "box": [
+       85.04,
+       269.43,
+       130.41,
+       282.7
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 16,
      "box": [
-      470.74,
+      466.44,
       253.43,
       510.25,
       266.7
@@ -1524,7 +2325,7 @@
      "box": [
       85.04,
       269.43,
-      130.41,
+      134.71,
       282.7
      ]
     }
@@ -1532,19 +2333,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c42",
-   "text": "Gaskell, 1906: 66",
+   "id": "c44",
+   "text": "(Gaskell, 1906: 66)",
+   "core": {
+    "text": "Gaskell, 1906: 66",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       140.66,
+       481.27,
+       229.78,
+       494.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 16,
      "box": [
-      140.66,
+      136.36,
       481.27,
-      229.78,
+      234.08,
       494.54
      ]
     }
@@ -1552,19 +2369,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c43",
-   "text": "Gaskell, 1906: 73",
+   "id": "c45",
+   "text": "(Gaskell, 1906: 73)",
+   "core": {
+    "text": "Gaskell, 1906: 73",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       161.87,
+       186.6,
+       245.57,
+       199.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 17,
      "box": [
-      161.87,
+      157.57,
       186.6,
-      245.57,
+      249.87,
       199.87
      ]
     }
@@ -1572,19 +2405,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c44",
-   "text": "2013",
+   "id": "c46",
+   "text": "(2013)",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       267.84,
+       282.6,
+       290.25,
+       295.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 17,
      "box": [
-      267.84,
+      263.54,
       282.6,
-      290.25,
+      294.55,
       295.87
      ]
     }
@@ -1592,19 +2441,35 @@
    "targets": [
     "r17"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c45",
-   "text": "Gaskell, 1906: 94",
+   "id": "c47",
+   "text": "(Gaskell, 1906: 94)",
+   "core": {
+    "text": "Gaskell, 1906: 94",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       106.13,
+       652.81,
+       186.69,
+       665.42
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 17,
      "box": [
-      106.13,
+      102.05,
       652.81,
-      186.69,
+      190.78,
       665.42
      ]
     }
@@ -1612,19 +2477,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c46",
-   "text": "Gaskell, 1906: 94–95",
+   "id": "c48",
+   "text": "(Gaskell, 1906: 94–95)",
+   "core": {
+    "text": "Gaskell, 1906: 94–95",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       220.25,
+       186.63,
+       320.45,
+       199.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      220.25,
+      216.16,
       186.63,
-      320.45,
+      324.54,
       199.24
      ]
     }
@@ -1632,19 +2513,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c47",
-   "text": "2020",
+   "id": "c49",
+   "text": "(2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       478.43,
+       294.12,
+       503.25,
+       307.39
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      478.43,
+      474.13,
       294.12,
-      503.25,
+      507.55,
       307.39
      ]
     }
@@ -1652,19 +2549,35 @@
    "targets": [
     "r19"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c48",
-   "text": "Gaskell, 1906: 118",
+   "id": "c50",
+   "text": "(Gaskell, 1906: 118)",
+   "core": {
+    "text": "Gaskell, 1906: 118",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       128.95,
+       659.21,
+       211.5,
+       671.82
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      128.95,
+      124.87,
       659.21,
-      211.5,
+      215.58,
       671.82
      ]
     }
@@ -1672,19 +2585,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c49",
-   "text": "Alaimo, 2010: 2",
+   "id": "c51",
+   "text": "(Alaimo, 2010: 2)",
+   "core": {
+    "text": "Alaimo, 2010: 2",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       236.11,
+       202.6,
+       314.68,
+       215.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 19,
      "box": [
-      236.11,
+      231.93,
       202.6,
-      314.68,
+      318.98,
       215.87
      ]
     }
@@ -1692,17 +2621,42 @@
    "targets": [
     "r1"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c50",
-   "text": "2010: 63",
+   "id": "c52",
+   "text": "(2010: 63)",
+   "core": {
+    "text": "2010: 63",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       483.52,
+       298.6,
+       510.2,
+       311.87
+      ]
+     },
+     {
+      "page": 19,
+      "box": [
+       85.04,
+       314.6,
+       97.28,
+       327.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 19,
      "box": [
-      483.52,
+      479.22,
       298.6,
       510.2,
       311.87
@@ -1713,7 +2667,7 @@
      "box": [
       85.04,
       314.6,
-      97.28,
+      101.58,
       327.87
      ]
     }
@@ -1721,19 +2675,35 @@
    "targets": [
     "r1"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c51",
-   "text": "Reeder, 2013",
+   "id": "c53",
+   "text": "(Reeder, 2013)",
+   "core": {
+    "text": "Reeder, 2013",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       164.39,
+       413.43,
+       227.37,
+       426.7
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 19,
      "box": [
-      164.39,
+      160.09,
       413.43,
-      227.37,
+      231.67,
       426.7
      ]
     }
@@ -1741,19 +2711,35 @@
    "targets": [
     "r17"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c52",
-   "text": "2010: 278",
+   "id": "c54",
+   "text": "(2010: 278)",
+   "core": {
+    "text": "2010: 278",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       379.92,
+       445.43,
+       428.42,
+       458.7
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 19,
      "box": [
-      379.92,
+      375.62,
       445.43,
-      428.42,
+      432.72,
       458.7
      ]
     }
@@ -1761,19 +2747,35 @@
    "targets": [
     "r12"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c53",
-   "text": "Gaskell, 1906: 119",
+   "id": "c55",
+   "text": "(Gaskell, 1906: 119)",
+   "core": {
+    "text": "Gaskell, 1906: 119",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       199.15,
+       707.1,
+       287.27,
+       720.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 19,
      "box": [
-      199.15,
+      194.85,
       707.1,
-      287.27,
+      291.57,
       720.37
      ]
     }
@@ -1781,19 +2783,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c54",
-   "text": "Gaskell, 1906: 119",
+   "id": "c56",
+   "text": "(Gaskell, 1906: 119)",
+   "core": {
+    "text": "Gaskell, 1906: 119",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       89.34,
+       285.43,
+       177.54,
+       298.7
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 20,
      "box": [
-      89.34,
+      85.04,
       285.43,
-      177.54,
+      181.84,
       298.7
      ]
     }
@@ -1801,19 +2819,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c55",
-   "text": "Gaskell, 1906: 119",
+   "id": "c57",
+   "text": "(Gaskell, 1906: 119)",
+   "core": {
+    "text": "Gaskell, 1906: 119",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       359.7,
+       559.65,
+       442.5,
+       572.25
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 20,
      "box": [
-      359.7,
+      355.61,
       559.65,
-      442.5,
+      446.58,
       572.25
      ]
     }
@@ -1821,19 +2855,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c56",
-   "text": "1999: 382",
+   "id": "c58",
+   "text": "(1999: 382)",
+   "core": {
+    "text": "1999: 382",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       253.17,
+       122.6,
+       301.98,
+       135.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 21,
      "box": [
-      253.17,
+      248.87,
       122.6,
-      301.98,
+      306.28,
       135.87
      ]
     }
@@ -1841,19 +2891,35 @@
    "targets": [
     "r20"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c57",
-   "text": "Schroeder, 2020",
+   "id": "c59",
+   "text": "(Schroeder, 2020)",
+   "core": {
+    "text": "Schroeder, 2020",
+    "regions": [
+     {
+      "page": 21,
+      "box": [
+       155.02,
+       643.1,
+       238.73,
+       656.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 21,
      "box": [
-      155.02,
+      150.72,
       643.1,
-      238.73,
+      243.03,
       656.37
      ]
     }
@@ -1861,19 +2927,35 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c58",
-   "text": "Gaskell, 1906: 498",
+   "id": "c60",
+   "text": "(Gaskell, 1906: 498)",
+   "core": {
+    "text": "Gaskell, 1906: 498",
+    "regions": [
+     {
+      "page": 22,
+      "box": [
+       106.13,
+       444.81,
+       192.71,
+       457.42
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 22,
      "box": [
-      106.13,
+      102.05,
       444.81,
-      192.71,
+      196.79,
       457.42
      ]
     }
@@ -1881,6 +2963,8 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   }
  ],
@@ -1901,7 +2985,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "2. Industrial Monuments and Ethical Distance in Hard Times",
@@ -1919,7 +3004,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "3. Dickens and the Politics of Class",
@@ -1937,7 +3023,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "4. Atmospheric Sublimity and Bodily Attrition in North and South",
@@ -1955,7 +3042,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "5. Smoke, Infrastructure and Domestic Life",
@@ -1973,7 +3061,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "6. Conclusion: The Aesthetic and Political Persistence of Industrial Harm",
@@ -1991,7 +3080,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Competing Interests",
@@ -2009,7 +3099,8 @@
      ]
     }
    ],
-   "context": "back"
+   "context": "back",
+   "optional": true
   }
  ],
  "crossrefs": []

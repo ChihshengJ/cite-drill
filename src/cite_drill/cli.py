@@ -7,7 +7,7 @@ import json
 import sys
 
 from . import manifest
-from .paths import GOLD_DIR, RUNS_DIR
+from .paths import ANN_DIR, GOLD_DIR, RUNS_DIR
 
 
 def cmd_fetch(args) -> int:
@@ -45,6 +45,10 @@ def cmd_align(args) -> int:
         gold, report = align_paper(e["id"], files.xml, files.pdf, entry=e,
                                    th=Thresholds(unicode_scope=args.unicode_scope))
         gold["provenance"]["sha256"] = files.sha256
+        ann_path = ANN_DIR / f"{e['id']}.json"
+        if ann_path.exists():
+            from .patch import apply
+            gold, report["annotations"] = apply(gold, json.loads(ann_path.read_text())["annotations"])
         check(gold, "gold")
         (out_dir / f"{e['id']}.gold.json").write_text(json.dumps(gold, ensure_ascii=False, indent=1))
         (out_dir / f"{e['id']}.report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
@@ -66,7 +70,16 @@ def _print_row(r: dict) -> None:
     print(f"{'PASS' if r['passed'] else 'FAIL'} {r['id']:<36} refs {m['refs_aligned']:.3f}{mark('refs_aligned'):<2}"
           f"({m['refs']:>3})  xrefs {m['xrefs_found']:.3f}{mark('xrefs_found'):<2}({m['xrefs']:>3})  "
           f"labels {lab}{mark('labels_ok'):<2} heads {m['headings_found']:.2f}{mark('headings_found'):<1}/"
-          f"{m['headings_in_order']:.2f}{mark('headings_in_order'):<2} unicode page {m['bad_glyphs_on_pages']} / text {m['unicode_map_errors'] + m['bad_glyphs']}{mark('unicode')}")
+          f"{m['headings_in_order']:.2f}{mark('headings_in_order'):<2} untagged {m['untagged_share']:.3f}{mark('untagged'):<2}"
+          f"unicode {m['unicode_map_errors'] + m['bad_glyphs']}{mark('unicode')}")
+    if r.get("annotations"):
+        counts: dict[str, int] = {}
+        for a in r["annotations"]:
+            counts[a["status"]] = counts.get(a["status"], 0) + 1
+        print("     annotations: " + ", ".join(f"{v} {k}" for k, v in sorted(counts.items())))
+        for a in r["annotations"]:
+            if a["status"] in ("open", "conflict", "stale"):
+                print(f"       {a['id']} {a['status']}: {a.get('why', '')}")
 
 
 def _summary(rows: list[dict]) -> None:

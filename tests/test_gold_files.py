@@ -22,6 +22,9 @@ def test_gold_file(path):
         assert r["block"] in blocks
     for c in g["citations"]:
         assert set(c["targets"]) - set(c.get("targets_unplaced", [])) <= refs
+        assert (c["tier"] == "unlinked") == (not c["targets"])
+        assert c["source"] == "human" or set(map(str, c["core"]["regions"])) <= set(map(str, c["regions"])) \
+            or len(c["core"]["text"]) <= len(c["text"])
     for item in g["references"] + g["citations"] + g["outline"]:
         for reg in item.get("regions", []):
             x0, y0, x1, y1 = reg["box"]

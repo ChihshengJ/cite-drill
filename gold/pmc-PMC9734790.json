@@ -1,5 +1,5 @@
 {
- "schema": "cite-drill/gold@0.1",
+ "schema": "cite-drill/gold@0.2",
  "id": "pmc-PMC9734790",
  "pages": [
   {
@@ -120,6 +120,9 @@
   "sha256": {
    "xml": "df65f2a352d819d1a965511efe65b866f225641b1ac41e8e9459a4317ba0a44f",
    "pdf": "f8cd5b4bbeb06130b59e6141e5fc647a0ad9c2b30664a66778c60281c6b6b511"
+  },
+  "annotations": {
+   "covered": 1
   }
  },
  "metadata": {
@@ -1471,13 +1474,63 @@
  "citations": [
   {
    "id": "c1",
-   "text": "2021",
+   "text": "(Geels 2004)",
+   "core": {
+    "text": "Geels 2004",
+    "regions": [
+     {
+      "page": 0,
+      "box": [
+       54.35,
+       297.92,
+       101.24,
+       307.08
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      51.0,
+      297.92,
+      104.6,
+      307.08
+     ]
+    }
+   ],
+   "targets": [
+    "r18"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "abstract"
+  },
+  {
+   "id": "c2",
+   "text": "Bork-Hüffer et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       346.68,
+       381.56,
+       366.8,
+       390.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      346.68,
+      269.91,
       381.56,
       366.8,
       390.72
@@ -1487,17 +1540,42 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c2",
-   "text": "2020",
+   "id": "c3",
+   "text": "Gurukkal 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       78.96,
+       393.56,
+       99.08,
+       402.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      78.96,
+      372.84,
+      381.56,
+      388.41,
+      390.72
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      51.0,
       393.56,
       99.08,
       402.72
@@ -1507,17 +1585,33 @@
    "targets": [
     "r20"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c3",
-   "text": "2021",
+   "id": "c4",
+   "text": "Horváth et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       161.28,
+       393.56,
+       181.4,
+       402.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      161.28,
+      104.28,
       393.56,
       181.4,
       402.72
@@ -1527,17 +1621,33 @@
    "targets": [
     "r23"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c4",
-   "text": "2021",
+   "id": "c5",
+   "text": "Vargo et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       101.04,
+       417.44,
+       121.16,
+       426.6
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      101.04,
+      51.0,
       417.44,
       121.16,
       426.6
@@ -1547,17 +1657,33 @@
    "targets": [
     "r57"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c5",
-   "text": "2020",
+   "id": "c6",
+   "text": "Zhu und Liu 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       105.0,
+       441.32,
+       125.12,
+       450.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      105.0,
+      51.0,
       441.32,
       125.12,
       450.48
@@ -1567,17 +1693,33 @@
    "targets": [
     "r60"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c6",
-   "text": "2020",
+   "id": "c7",
+   "text": "Neuwirth et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       271.56,
+       441.32,
+       291.68,
+       450.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      271.56,
+      207.84,
       441.32,
       291.68,
       450.48
@@ -1587,17 +1729,33 @@
    "targets": [
     "r39"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c7",
-   "text": "2021",
+   "id": "c8",
+   "text": "Ewing 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       140.28,
+       489.2,
+       160.4,
+       498.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      140.28,
+      111.73,
       489.2,
       160.4,
       498.36
@@ -1607,19 +1765,35 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c8",
-   "text": "2021",
+   "id": "c9",
+   "text": "(Horváth et al. 2021, S. 9)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       207.96,
+       501.2,
+       228.08,
+       510.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      207.96,
+      146.27,
       501.2,
-      228.08,
+      252.69,
       510.36
      ]
     }
@@ -1627,19 +1801,35 @@
    "targets": [
     "r23"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c9",
-   "text": "2020",
+   "id": "c10",
+   "text": "(Gurukkal 2020, S. 93 f.)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       152.28,
+       513.08,
+       172.4,
+       522.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      152.28,
+      107.53,
       513.08,
-      172.4,
+      210.55,
       522.24
      ]
     }
@@ -1647,37 +1837,78 @@
    "targets": [
     "r20"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c10",
-   "text": "2021",
+   "id": "c11",
+   "text": "(Eringfeld 2021, S. 147)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       365.88,
+       525.08,
+       386.0,
+       534.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      365.88,
+      321.6,
       525.08,
-      386.0,
+      388.54,
       534.24
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      51.0,
+      537.08,
+      80.69,
+      546.24
      ]
     }
    ],
    "targets": [
     "r12"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c11",
-   "text": "2020",
+   "id": "c12",
+   "text": "Arnove 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       84.24,
+       548.96,
+       104.36,
+       558.12
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      84.24,
+      51.0,
       548.96,
       104.36,
       558.12
@@ -1687,17 +1918,33 @@
    "targets": [
     "r1"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c12",
-   "text": "2020",
+   "id": "c13",
+   "text": "Neuwirth et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       210.48,
+       548.96,
+       230.6,
+       558.12
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      210.48,
+      145.18,
       548.96,
       230.6,
       558.12
@@ -1707,19 +1954,35 @@
    "targets": [
     "r39"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c13",
-   "text": "2021",
+   "id": "c14",
+   "text": "(2021, S. 1)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       297.6,
+       560.96,
+       317.72,
+       570.12
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      297.6,
+      294.25,
       560.96,
-      317.72,
+      341.97,
       570.12
      ]
     }
@@ -1727,19 +1990,35 @@
    "targets": [
     "r10"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c14",
-   "text": "2022",
+   "id": "c15",
+   "text": "(Lübcke et al. 2022, S. 6)",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       330.0,
+       70.76,
+       350.12,
+       79.92
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      330.0,
+      270.79,
       70.76,
-      350.12,
+      374.97,
       79.92
      ]
     }
@@ -1747,17 +2026,33 @@
    "targets": [
     "r35"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c15",
-   "text": "2004",
+   "id": "c16",
+   "text": "Geels 2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       170.76,
+       106.64,
+       190.88,
+       115.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      170.76,
+      143.61,
       106.64,
       190.88,
       115.8
@@ -1767,17 +2062,33 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c16",
-   "text": "2002",
+   "id": "c17",
+   "text": "(Geels 2002",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       113.4,
+       142.52,
+       133.52,
+       151.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      113.4,
+      83.61,
       142.52,
       133.52,
       151.68
@@ -1787,11 +2098,27 @@
    "targets": [
     "r17"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c17",
+   "id": "c18",
    "text": "2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       139.56,
+       142.52,
+       159.68,
+       151.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -1807,17 +2134,33 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c18",
-   "text": "2007",
+   "id": "c19",
+   "text": "Geels und Schot 2007",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       237.36,
+       142.52,
+       257.48,
+       151.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      237.36,
+      165.96,
       142.52,
       257.48,
       151.68
@@ -1827,19 +2170,35 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c19",
-   "text": "2004",
+   "id": "c20",
+   "text": "(Geels 2004, S. 899)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       332.76,
+       202.28,
+       352.88,
+       211.44
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      332.76,
+      303.19,
       202.28,
-      352.88,
+      388.41,
       211.44
      ]
     }
@@ -1847,19 +2206,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c20",
-   "text": "2013",
+   "id": "c21",
+   "text": "(2013)",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       54.36,
+       345.68,
+       74.48,
+       354.84
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      54.36,
+      51.0,
       345.68,
-      74.48,
+      77.85,
       354.84
      ]
     }
@@ -1867,19 +2242,35 @@
    "targets": [
     "r33"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c21",
-   "text": "2002",
+   "id": "c22",
+   "text": "Geels (2002)",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       80.76,
+       453.32,
+       100.88,
+       462.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      80.76,
+      51.0,
       453.32,
-      100.88,
+      104.25,
       462.48
      ]
     }
@@ -1887,19 +2278,35 @@
    "targets": [
     "r17"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c22",
-   "text": "2007",
+   "id": "c23",
+   "text": "Schot (Geels und Schot 2007)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       254.28,
+       453.32,
+       274.4,
+       462.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      254.28,
+      153.23,
       453.32,
-      274.4,
+      277.77,
       462.48
      ]
     }
@@ -1907,17 +2314,33 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c23",
-   "text": "1998",
+   "id": "c24",
+   "text": "Rip und Kemp 1998",
+   "core": {
+    "text": "1998",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       237.24,
+       489.2,
+       257.36,
+       498.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      237.24,
+      172.24,
       489.2,
       257.36,
       498.36
@@ -1927,17 +2350,33 @@
    "targets": [
     "r44"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c24",
-   "text": "2010",
+   "id": "c25",
+   "text": "Smith et al. 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       177.36,
+       513.08,
+       197.48,
+       522.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      177.36,
+      127.49,
       513.08,
       197.48,
       522.24
@@ -1947,19 +2386,35 @@
    "targets": [
     "r50"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c25",
-   "text": "2004",
+   "id": "c26",
+   "text": "(Geels 2004, S. 899)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       292.68,
+       537.08,
+       312.8,
+       546.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      292.68,
+      263.88,
       537.08,
-      312.8,
+      346.99,
       546.24
      ]
     }
@@ -1967,19 +2422,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c26",
-   "text": "2004",
+   "id": "c27",
+   "text": "(Geels 2004, S. 899)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       112.56,
+       58.76,
+       132.68,
+       67.92
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      112.56,
+      82.29,
       58.76,
-      132.68,
+      169.84,
       67.92
      ]
     }
@@ -1987,13 +2458,38 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c27",
-   "text": "2004",
+   "id": "c28",
+   "text": "(Geels 2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       51.0,
+       106.64,
+       71.12,
+       115.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
+    {
+     "page": 3,
+     "box": [
+      362.17,
+      94.64,
+      388.32,
+      103.8
+     ]
+    },
     {
      "page": 3,
      "box": [
@@ -2007,11 +2503,27 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c28",
+   "id": "c29",
    "text": "2002",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       126.36,
+       106.64,
+       146.48,
+       115.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -2027,17 +2539,33 @@
    "targets": [
     "r17"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c29",
-   "text": "2007",
+   "id": "c30",
+   "text": "Geels und Schot 2007",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       294.6,
+       106.64,
+       314.72,
+       115.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      294.6,
+      224.98,
       106.64,
       314.72,
       115.8
@@ -2047,17 +2575,33 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c30",
-   "text": "2020",
+   "id": "c31",
+   "text": "(Ebner et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       307.8,
+       250.04,
+       327.92,
+       259.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      307.8,
+      255.48,
       250.04,
       327.92,
       259.2
@@ -2067,17 +2611,33 @@
    "targets": [
     "r11"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c31",
-   "text": "2021",
+   "id": "c32",
+   "text": "Rowies 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       365.88,
+       250.04,
+       386.0,
+       259.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      365.88,
+      333.36,
       250.04,
       386.0,
       259.2
@@ -2087,17 +2647,33 @@
    "targets": [
     "r45"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c32",
-   "text": "2001",
+   "id": "c33",
+   "text": "Hamann et al. 2001",
+   "core": {
+    "text": "2001",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       252.84,
+       285.92,
+       272.96,
+       295.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      252.84,
+      189.33,
       285.92,
       272.96,
       295.08
@@ -2107,17 +2683,33 @@
    "targets": [
     "r22"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c33",
-   "text": "2020",
+   "id": "c34",
+   "text": "Kim 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       71.76,
+       297.92,
+       91.88,
+       307.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      71.76,
+      51.0,
       297.92,
       91.88,
       307.08
@@ -2127,17 +2719,33 @@
    "targets": [
     "r28"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c34",
-   "text": "2007",
+   "id": "c35",
+   "text": "Geels und Schot 2007",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       267.96,
+       333.8,
+       288.08,
+       342.96
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      267.96,
+      198.36,
       333.8,
       288.08,
       342.96
@@ -2147,19 +2755,35 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c35",
-   "text": "2004",
+   "id": "c36",
+   "text": "(Geels 2004, S. 914 ff.)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       112.32,
+       369.68,
+       132.44,
+       378.84
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      112.32,
+      83.25,
       369.68,
-      132.44,
+      177.2,
       378.84
      ]
     }
@@ -2167,17 +2791,33 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c36",
-   "text": "2002",
+   "id": "c37",
+   "text": "(Geels 2002",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       148.8,
+       441.32,
+       168.92,
+       450.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      148.8,
+      119.21,
       441.32,
       168.92,
       450.48
@@ -2187,11 +2827,27 @@
    "targets": [
     "r17"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c37",
+   "id": "c38",
    "text": "2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       211.8,
+       441.32,
+       231.92,
+       450.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -2207,17 +2863,33 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c38",
-   "text": "2017",
+   "id": "c39",
+   "text": "(Flick et al. 2017",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       228.96,
+       154.4,
+       249.08,
+       163.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      228.96,
+      175.89,
       154.4,
       249.08,
       163.56
@@ -2227,17 +2899,33 @@
    "targets": [
     "r15"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c39",
-   "text": "1996",
+   "id": "c40",
+   "text": "Strauss und Corbin 1996",
+   "core": {
+    "text": "1996",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       339.84,
+       154.4,
+       359.96,
+       163.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      339.84,
+      255.84,
       154.4,
       359.96,
       163.56
@@ -2247,17 +2935,42 @@
    "targets": [
     "r52"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c40",
-   "text": "2014",
+   "id": "c41",
+   "text": "Przyborski und Wohlrab-Sahr 2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       156.0,
+       166.4,
+       176.12,
+       175.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      156.0,
+      366.72,
+      154.4,
+      388.41,
+      163.56
+     ]
+    },
+    {
+     "page": 4,
+     "box": [
+      51.0,
       166.4,
       176.12,
       175.56
@@ -2267,19 +2980,35 @@
    "targets": [
     "r43"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c41",
-   "text": "2016",
+   "id": "c42",
+   "text": "Kuckartz (2016, S. 101 ff.)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       174.72,
+       333.8,
+       194.84,
+       342.96
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      174.72,
+      132.38,
       333.8,
-      194.84,
+      239.12,
       342.96
      ]
     }
@@ -2287,17 +3016,33 @@
    "targets": [
     "r29"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c42",
-   "text": "2013",
+   "id": "c43",
+   "text": "(Lösch 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       210.12,
+       489.2,
+       230.24,
+       498.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      210.12,
+      178.34,
       489.2,
       230.24,
       498.36
@@ -2307,17 +3052,33 @@
    "targets": [
     "r33"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c43",
-   "text": "2021",
+   "id": "c44",
+   "text": "Lösch et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       290.52,
+       489.2,
+       310.64,
+       498.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      290.52,
+      237.0,
       489.2,
       310.64,
       498.36
@@ -2327,19 +3088,35 @@
    "targets": [
     "r34"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c44",
-   "text": "2013",
+   "id": "c45",
+   "text": "(Lösch 2013, S. 12)",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       139.2,
+       70.76,
+       159.32,
+       79.92
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      139.2,
+      108.13,
       70.76,
-      159.32,
+      189.63,
       79.92
      ]
     }
@@ -2347,19 +3124,35 @@
    "targets": [
     "r33"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c45",
-   "text": "2021",
+   "id": "c46",
+   "text": "(Lösch et al. 2021, S. 338)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       287.64,
+       118.64,
+       307.76,
+       127.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      287.64,
+      234.75,
       118.64,
-      307.76,
+      342.04,
       127.8
      ]
     }
@@ -2367,19 +3160,35 @@
    "targets": [
     "r34"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c46",
-   "text": "2009",
+   "id": "c47",
+   "text": "Jasanoff und Kim (2009)",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       128.76,
+       142.52,
+       148.88,
+       151.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      128.76,
+      51.0,
       142.52,
-      148.88,
+      152.25,
       151.68
      ]
     }
@@ -2387,17 +3196,33 @@
    "targets": [
     "r26"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c47",
-   "text": "2013",
+   "id": "c48",
+   "text": "(Lösch 2013",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       251.52,
+       154.4,
+       271.64,
+       163.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      251.52,
+      220.98,
       154.4,
       271.64,
       163.56
@@ -2407,17 +3232,42 @@
    "targets": [
     "r33"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c48",
-   "text": "2009",
+   "id": "c49",
+   "text": "Jasanoff und Kim 2009",
+   "core": {
+    "text": "2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       89.76,
+       166.4,
+       109.88,
+       175.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      89.76,
+      355.35,
+      154.4,
+      388.96,
+      163.56
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      51.0,
       166.4,
       109.88,
       175.56
@@ -2427,19 +3277,35 @@
    "targets": [
     "r26"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c49",
-   "text": "2021",
+   "id": "c50",
+   "text": "(Lösch et al. 2021, S. 337)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       243.0,
+       190.28,
+       263.12,
+       199.44
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      243.0,
+      189.91,
       190.28,
-      263.12,
+      297.52,
       199.44
      ]
     }
@@ -2447,19 +3313,35 @@
    "targets": [
     "r34"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c50",
-   "text": "2013",
+   "id": "c51",
+   "text": "(Lösch 2013, S. 11)",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       310.44,
+       214.28,
+       330.56,
+       223.44
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      310.44,
+      277.66,
       214.28,
-      330.56,
+      364.26,
       223.44
      ]
     }
@@ -2467,19 +3349,35 @@
    "targets": [
     "r33"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c51",
-   "text": "2021",
+   "id": "c52",
+   "text": "(Lösch et al. 2021, S. 339)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       328.2,
+       226.16,
+       348.32,
+       235.32
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      328.2,
+      270.23,
       226.16,
-      348.32,
+      386.01,
       235.32
      ]
     }
@@ -2487,19 +3385,35 @@
    "targets": [
     "r34"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c52",
-   "text": "2021",
+   "id": "c53",
+   "text": "(Lösch et al. 2021, S. 342)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       118.68,
+       250.04,
+       138.8,
+       259.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      118.68,
+      64.2,
       250.04,
-      138.8,
+      174.06,
       259.2
      ]
     }
@@ -2507,19 +3421,35 @@
    "targets": [
     "r34"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c53",
-   "text": "2021",
+   "id": "c54",
+   "text": "(Eringfeld 2021, S. 148)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       303.84,
+       489.2,
+       323.96,
+       498.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      303.84,
+      258.91,
       489.2,
-      323.96,
+      360.43,
       498.36
      ]
     }
@@ -2527,37 +3457,87 @@
    "targets": [
     "r12"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c54",
-   "text": "2021",
+   "id": "c55",
+   "text": "(Horváth et al. 2021, S. 12)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       365.88,
+       525.08,
+       386.0,
+       534.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      365.88,
+      303.57,
       525.08,
-      386.0,
+      388.54,
       534.24
+     ]
+    },
+    {
+     "page": 5,
+     "box": [
+      51.0,
+      537.08,
+      75.45,
+      546.24
      ]
     }
    ],
    "targets": [
     "r23"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c55",
-   "text": "2020",
+   "id": "c56",
+   "text": "Ebner et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       72.96,
+       130.52,
+       93.08,
+       139.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 6,
      "box": [
-      72.96,
+      364.44,
+      118.64,
+      388.44,
+      127.8
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      51.0,
       130.52,
       93.08,
       139.68
@@ -2567,39 +3547,116 @@
    "targets": [
     "r11"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c56",
-   "text": "2004",
+   "id": "c57",
+   "text": "Geels 2007",
+   "core": {
+    "text": "Geels 2007",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       173.29,
+       130.52,
+       218.76,
+       139.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 6,
      "box": [
-      365.88,
+      173.29,
+      130.52,
+      218.76,
+      139.68
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "inferred",
+   "context": "body"
+  },
+  {
+   "id": "c58",
+   "text": "(Geels 2004, S. 911)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       365.88,
+       190.28,
+       386.0,
+       199.44
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      336.65,
       190.28,
-      386.0,
+      388.54,
       199.44
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      51.0,
+      202.28,
+      80.21,
+      211.44
      ]
     }
    ],
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c57",
-   "text": "2016",
+   "id": "c59",
+   "text": "(Bratengeyer et al. 2016, S. 15)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       293.16,
+       250.04,
+       313.28,
+       259.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 6,
      "box": [
-      293.16,
+      216.73,
       250.04,
-      313.28,
+      342.09,
       259.2
      ]
     }
@@ -2607,17 +3664,33 @@
    "targets": [
     "r7"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c58",
-   "text": "2008",
+   "id": "c60",
+   "text": "Weyer 2008",
+   "core": {
+    "text": "2008",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       100.2,
+       297.92,
+       120.32,
+       307.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 6,
      "box": [
-      100.2,
+      71.97,
       297.92,
       120.32,
       307.08
@@ -2627,13 +3700,38 @@
    "targets": [
     "r58"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c59",
-   "text": "2021",
+   "id": "c61",
+   "text": "(Universität Graz 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       51.0,
+       393.56,
+       71.12,
+       402.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
+    {
+     "page": 6,
+     "box": [
+      318.77,
+      381.56,
+      388.38,
+      390.72
+     ]
+    },
     {
      "page": 6,
      "box": [
@@ -2647,17 +3745,33 @@
    "targets": [
     "r56"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c60",
-   "text": "2020",
+   "id": "c62",
+   "text": "Technische Universität Graz 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       235.8,
+       393.56,
+       255.92,
+       402.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 6,
      "box": [
-      235.8,
+      114.48,
       393.56,
       255.92,
       402.72
@@ -2667,17 +3781,42 @@
    "targets": [
     "r54"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c61",
-   "text": "2020",
+   "id": "c63",
+   "text": "Montanuniversität Leoben 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       68.76,
+       405.56,
+       88.88,
+       414.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 6,
      "box": [
-      68.76,
+      292.19,
+      393.56,
+      388.43,
+      402.72
+     ]
+    },
+    {
+     "page": 6,
+     "box": [
+      51.0,
       405.56,
       88.88,
       414.72
@@ -2687,17 +3826,33 @@
    "targets": [
     "r37"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c62",
-   "text": "2021",
+   "id": "c64",
+   "text": "Kunstuniversität Graz 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       213.84,
+       405.56,
+       233.96,
+       414.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 6,
      "box": [
-      213.84,
+      122.15,
       405.56,
       233.96,
       414.72
@@ -2707,17 +3862,33 @@
    "targets": [
     "r30"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c63",
-   "text": "2022",
+   "id": "c65",
+   "text": "Lübcke et al. 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 6,
+      "box": [
+       109.2,
+       489.2,
+       129.32,
+       498.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 6,
      "box": [
-      109.2,
+      51.0,
       489.2,
       129.32,
       498.36
@@ -2727,19 +3898,35 @@
    "targets": [
     "r35"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c64",
-   "text": "2004",
+   "id": "c66",
+   "text": "(2004, S. 904 f.)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       54.36,
+       58.76,
+       74.48,
+       67.92
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      54.36,
+      51.0,
       58.76,
-      74.48,
+      117.02,
       67.92
      ]
     }
@@ -2747,19 +3934,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c65",
-   "text": "2004",
+   "id": "c67",
+   "text": "(Geels 2004, S. 989)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       79.56,
+       94.64,
+       99.68,
+       103.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      79.56,
+      51.0,
       94.64,
-      99.68,
+      133.48,
       103.8
      ]
     }
@@ -2767,19 +3970,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c66",
-   "text": "2004",
+   "id": "c68",
+   "text": "(Geels 2004, S. 902)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       238.8,
+       118.64,
+       258.92,
+       127.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      238.8,
+      209.28,
       118.64,
-      258.92,
+      294.53,
       127.8
      ]
     }
@@ -2787,19 +4006,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c67",
-   "text": "2004",
+   "id": "c69",
+   "text": "(Geels 2004, S. 903)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       295.2,
+       130.52,
+       315.32,
+       139.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      295.2,
+      266.02,
       130.52,
-      315.32,
+      350.13,
       139.68
      ]
     }
@@ -2807,19 +4042,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c68",
-   "text": "2004",
+   "id": "c70",
+   "text": "(Geels 2004, S. 904)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       257.16,
+       202.28,
+       277.28,
+       211.44
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      257.16,
+      227.6,
       202.28,
-      277.28,
+      312.91,
       211.44
      ]
     }
@@ -2827,19 +4078,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c69",
-   "text": "2002",
+   "id": "c71",
+   "text": "(Geels 2002, S. 1262)",
+   "core": {
+    "text": "2002",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       314.28,
+       321.8,
+       334.4,
+       330.96
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      314.28,
+      285.28,
       321.8,
-      334.4,
+      374.02,
       330.96
      ]
     }
@@ -2847,17 +4114,33 @@
    "targets": [
     "r17"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c70",
-   "text": "2021",
+   "id": "c72",
+   "text": "(Technische Universität Graz 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       365.88,
+       429.44,
+       386.0,
+       438.6
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      365.88,
+      244.1,
       429.44,
       386.0,
       438.6
@@ -2867,17 +4150,33 @@
    "targets": [
     "r55"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c71",
-   "text": "2022",
+   "id": "c73",
+   "text": "Karl-Franzens-Universität Graz 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       205.44,
+       441.32,
+       225.56,
+       450.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      205.44,
+      76.63,
       441.32,
       225.56,
       450.48
@@ -2887,19 +4186,35 @@
    "targets": [
     "r27"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c72",
-   "text": "2004",
+   "id": "c74",
+   "text": "(Geels 2004, S. 904)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       300.36,
+       82.76,
+       320.48,
+       91.92
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 8,
      "box": [
-      300.36,
+      271.15,
       82.76,
-      320.48,
+      355.41,
       91.92
      ]
     }
@@ -2907,19 +4222,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c73",
-   "text": "2020",
+   "id": "c75",
+   "text": "(Technische Universität Graz 2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       362.52,
+       166.4,
+       382.64,
+       175.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 8,
      "box": [
-      362.52,
+      242.13,
       166.4,
-      382.64,
+      386.01,
       175.56
      ]
     }
@@ -2927,17 +4258,33 @@
    "targets": [
     "r54"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c74",
-   "text": "2022",
+   "id": "c76",
+   "text": "Lübcke et al. 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       209.88,
+       250.04,
+       230.0,
+       259.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 8,
      "box": [
-      209.88,
+      151.74,
       250.04,
       230.0,
       259.2
@@ -2947,19 +4294,35 @@
    "targets": [
     "r35"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c75",
-   "text": "2007",
+   "id": "c77",
+   "text": "Geels und Schot (2007)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       125.52,
+       393.56,
+       145.64,
+       402.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 8,
      "box": [
-      125.52,
+      51.0,
       393.56,
-      145.64,
+      149.01,
       402.72
      ]
     }
@@ -2967,19 +4330,35 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c76",
-   "text": "2007",
+   "id": "c78",
+   "text": "Geels und Schot (2007)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       311.64,
+       154.4,
+       331.76,
+       163.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 9,
      "box": [
-      311.64,
+      240.26,
       154.4,
-      331.76,
+      335.13,
       163.56
      ]
     }
@@ -2987,19 +4366,44 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c77",
-   "text": "2007",
+   "id": "c79",
+   "text": "(Geels und Schot 2007, S. 409 ff.)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       76.8,
+       238.16,
+       96.92,
+       247.32
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 9,
      "box": [
-      76.8,
+      343.73,
+      226.16,
+      388.46,
+      235.32
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      51.0,
       238.16,
-      96.92,
+      142.05,
       247.32
      ]
     }
@@ -3007,17 +4411,42 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c78",
-   "text": "2021",
+   "id": "c80",
+   "text": "BorkHüffer et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       104.64,
+       345.68,
+       124.76,
+       354.84
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 9,
      "box": [
-      104.64,
+      365.09,
+      333.8,
+      388.55,
+      342.96
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      51.0,
       345.68,
       124.76,
       354.84
@@ -3027,17 +4456,33 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c79",
-   "text": "2021",
+   "id": "c81",
+   "text": "Horváth et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       202.56,
+       381.56,
+       222.68,
+       390.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 9,
      "box": [
-      202.56,
+      140.3,
       381.56,
       222.68,
       390.72
@@ -3047,17 +4492,33 @@
    "targets": [
     "r23"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c80",
-   "text": "2020",
+   "id": "c82",
+   "text": "Brannen et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       268.68,
+       405.56,
+       288.8,
+       414.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 9,
      "box": [
-      268.68,
+      208.79,
       405.56,
       288.8,
       414.72
@@ -3067,19 +4528,44 @@
    "targets": [
     "r6"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c81",
-   "text": "2016",
+   "id": "c83",
+   "text": "Cunningham und Walton (2016)",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       87.24,
+       465.32,
+       107.36,
+       474.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 9,
      "box": [
-      87.24,
+      318.2,
+      453.32,
+      388.43,
+      462.48
+     ]
+    },
+    {
+     "page": 9,
+     "box": [
+      51.0,
       465.32,
-      107.36,
+      110.73,
       474.48
      ]
     }
@@ -3087,17 +4573,33 @@
    "targets": [
     "r8"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c82",
-   "text": "2021",
+   "id": "c84",
+   "text": "Bork-Hüffer et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       245.28,
+       501.2,
+       265.4,
+       510.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 9,
      "box": [
-      245.28,
+      171.55,
       501.2,
       265.4,
       510.36
@@ -3107,17 +4609,33 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c83",
-   "text": "2021",
+   "id": "c85",
+   "text": "Ewing 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       365.88,
+       501.2,
+       386.0,
+       510.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 9,
      "box": [
-      365.88,
+      337.41,
       501.2,
       386.0,
       510.36
@@ -3127,17 +4645,33 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c84",
-   "text": "2021",
+   "id": "c86",
+   "text": "(Universität Graz 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       186.84,
+       285.92,
+       206.96,
+       295.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      186.84,
+      113.27,
       285.92,
       206.96,
       295.08
@@ -3147,17 +4681,33 @@
    "targets": [
     "r56"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c85",
-   "text": "2020",
+   "id": "c87",
+   "text": "Technische Universität Graz 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       365.88,
+       285.92,
+       386.0,
+       295.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      365.88,
+      247.44,
       285.92,
       386.0,
       295.08
@@ -3167,17 +4717,33 @@
    "targets": [
     "r54"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c86",
-   "text": "2020",
+   "id": "c88",
+   "text": "Montanuniversität Leoben 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       188.88,
+       297.92,
+       209.0,
+       307.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      188.88,
+      78.95,
       297.92,
       209.0,
       307.08
@@ -3187,17 +4753,33 @@
    "targets": [
     "r37"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c87",
-   "text": "2021",
+   "id": "c89",
+   "text": "Kunstuniversität Graz 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       334.92,
+       297.92,
+       355.04,
+       307.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      334.92,
+      242.87,
       297.92,
       355.04,
       307.08
@@ -3207,17 +4789,33 @@
    "targets": [
     "r30"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c88",
-   "text": "2021",
+   "id": "c90",
+   "text": "Eringfeld 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       184.8,
+       345.68,
+       204.92,
+       354.84
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      184.8,
+      143.38,
       345.68,
       204.92,
       354.84
@@ -3227,17 +4825,33 @@
    "targets": [
     "r12"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c89",
-   "text": "2021",
+   "id": "c91",
+   "text": "European University Association 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       209.04,
+       369.68,
+       229.16,
+       378.84
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      209.04,
+      72.56,
       369.68,
       229.16,
       378.84
@@ -3247,17 +4861,33 @@
    "targets": [
     "r13"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c90",
-   "text": "2021",
+   "id": "c92",
+   "text": "Ewing 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       292.56,
+       369.68,
+       312.68,
+       378.84
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      292.56,
+      263.52,
       369.68,
       312.68,
       378.84
@@ -3267,17 +4897,33 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c91",
-   "text": "2021",
+   "id": "c93",
+   "text": "Eringfeld 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       276.72,
+       417.44,
+       296.84,
+       426.6
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      276.72,
+      234.5,
       417.44,
       296.84,
       426.6
@@ -3287,17 +4933,42 @@
    "targets": [
     "r12"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c92",
-   "text": "2021",
+   "id": "c94",
+   "text": "Bork-Hüffer et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       75.72,
+       429.44,
+       95.84,
+       438.6
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      75.72,
+      338.63,
+      417.44,
+      388.68,
+      426.6
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
+      51.0,
       429.44,
       95.84,
       438.6
@@ -3307,19 +4978,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c93",
-   "text": "2020",
+   "id": "c95",
+   "text": "(Brannen et al. 2020, S. 14)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       171.12,
+       441.32,
+       191.24,
+       450.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      171.12,
+      105.46,
       441.32,
-      191.24,
+      222.78,
       450.48
      ]
     }
@@ -3327,17 +5014,33 @@
    "targets": [
     "r6"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c94",
-   "text": "2020",
+   "id": "c96",
+   "text": "(Gurukkal 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       202.8,
+       453.32,
+       222.92,
+       462.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      202.8,
+      158.54,
       453.32,
       222.92,
       462.48
@@ -3347,17 +5050,33 @@
    "targets": [
     "r20"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c95",
-   "text": "2021",
+   "id": "c97",
+   "text": "St. Onge et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       325.32,
+       453.32,
+       345.44,
+       462.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      325.32,
+      262.91,
       453.32,
       345.44,
       462.48
@@ -3367,19 +5086,44 @@
    "targets": [
     "r51"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c96",
-   "text": "2021",
+   "id": "c98",
+   "text": "(Pagliarini 2021, S. 408)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       51.0,
+       477.2,
+       71.12,
+       486.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
+      346.42,
+      465.32,
+      388.48,
+      474.48
+     ]
+    },
+    {
+     "page": 10,
+     "box": [
       51.0,
       477.2,
-      71.12,
+      105.76,
       486.36
      ]
     }
@@ -3387,19 +5131,35 @@
    "targets": [
     "r42"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c97",
-   "text": "2021",
+   "id": "c99",
+   "text": "(Woicolesco et al. 2021, S. 3)",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       325.92,
+       477.2,
+       346.04,
+       486.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      325.92,
+      250.44,
       477.2,
-      346.04,
+      370.53,
       486.36
      ]
     }
@@ -3407,17 +5167,33 @@
    "targets": [
     "r59"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c98",
-   "text": "2020",
+   "id": "c100",
+   "text": "(Brannen et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       338.04,
+       489.2,
+       358.16,
+       498.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      338.04,
+      273.66,
       489.2,
       358.16,
       498.36
@@ -3427,17 +5203,33 @@
    "targets": [
     "r6"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c99",
-   "text": "2021",
+   "id": "c101",
+   "text": "Eringfeld 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       91.8,
+       501.2,
+       111.92,
+       510.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      91.8,
+      51.0,
       501.2,
       111.92,
       510.36
@@ -3447,17 +5239,33 @@
    "targets": [
     "r12"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c100",
-   "text": "2020",
+   "id": "c102",
+   "text": "Gurukkal 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       197.04,
+       501.2,
+       217.16,
+       510.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      197.04,
+      156.24,
       501.2,
       217.16,
       510.36
@@ -3467,17 +5275,33 @@
    "targets": [
     "r20"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c101",
-   "text": "2021",
+   "id": "c103",
+   "text": "Horváth et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       315.12,
+       501.2,
+       335.24,
+       510.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 10,
      "box": [
-      315.12,
+      256.44,
       501.2,
       335.24,
       510.36
@@ -3487,17 +5311,33 @@
    "targets": [
     "r23"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c102",
-   "text": "2022",
+   "id": "c104",
+   "text": "Lübcke et al. 2022",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       108.12,
+       58.76,
+       128.24,
+       67.92
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 11,
      "box": [
-      108.12,
+      51.0,
       58.76,
       128.24,
       67.92
@@ -3507,19 +5347,35 @@
    "targets": [
     "r35"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c103",
-   "text": "2007",
+   "id": "c105",
+   "text": "(2007)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       219.84,
+       106.64,
+       239.96,
+       115.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 11,
      "box": [
-      219.84,
+      216.48,
       106.64,
-      239.96,
+      243.33,
       115.8
      ]
     }
@@ -3527,19 +5383,35 @@
    "targets": [
     "r19"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c104",
-   "text": "2007",
+   "id": "c106",
+   "text": "(Geels und Schot 2007, S. 406 ff.)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       289.92,
+       130.52,
+       310.04,
+       139.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 11,
      "box": [
-      289.92,
+      215.4,
       130.52,
-      310.04,
+      356.37,
       139.68
      ]
     }
@@ -3547,17 +5419,33 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c105",
-   "text": "2020",
+   "id": "c107",
+   "text": "Brannen et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       150.36,
+       465.32,
+       170.48,
+       474.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 11,
      "box": [
-      150.36,
+      87.22,
       465.32,
       170.48,
       474.48
@@ -3567,17 +5455,33 @@
    "targets": [
     "r6"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c106",
-   "text": "2021",
+   "id": "c108",
+   "text": "Dumulescu et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       280.92,
+       465.32,
+       301.04,
+       474.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 11,
      "box": [
-      280.92,
+      206.04,
       465.32,
       301.04,
       474.48
@@ -3587,17 +5491,42 @@
    "targets": [
     "r10"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c107",
-   "text": "2021",
+   "id": "c109",
+   "text": "Bork-Hüffer et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       74.64,
+       477.2,
+       94.76,
+       486.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 11,
      "box": [
-      74.64,
+      338.64,
+      465.32,
+      388.65,
+      474.48
+     ]
+    },
+    {
+     "page": 11,
+     "box": [
+      51.0,
       477.2,
       94.76,
       486.36
@@ -3607,17 +5536,33 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c108",
-   "text": "2021",
+   "id": "c110",
+   "text": "Eringfeld 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       272.64,
+       525.08,
+       292.76,
+       534.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 11,
      "box": [
-      272.64,
+      231.85,
       525.08,
       292.76,
       534.24
@@ -3627,17 +5572,33 @@
    "targets": [
     "r12"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c109",
-   "text": "2010",
+   "id": "c111",
+   "text": "Leydesdorff 2010",
+   "core": {
+    "text": "2010",
+    "regions": [
+     {
+      "page": 11,
+      "box": [
+       125.4,
+       584.84,
+       145.52,
+       594.0
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 11,
      "box": [
-      125.4,
+      73.19,
       584.84,
       145.52,
       594.0
@@ -3647,17 +5608,42 @@
    "targets": [
     "r32"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c110",
-   "text": "2015",
+   "id": "c112",
+   "text": "De Freitas et al. 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       73.92,
+       70.76,
+       94.04,
+       79.92
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 12,
      "box": [
-      73.92,
+      346.67,
+      58.76,
+      388.27,
+      67.92
+     ]
+    },
+    {
+     "page": 12,
+     "box": [
+      51.0,
       70.76,
       94.04,
       79.92
@@ -3667,19 +5653,35 @@
    "targets": [
     "r9"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c111",
-   "text": "2007",
+   "id": "c113",
+   "text": "(2007)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       215.76,
+       309.92,
+       235.88,
+       319.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 12,
      "box": [
-      215.76,
+      212.38,
       309.92,
-      235.88,
+      239.25,
       319.08
      ]
     }
@@ -3687,19 +5689,35 @@
    "targets": [
     "r19"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c112",
-   "text": "2007",
+   "id": "c114",
+   "text": "(Geels und Schot 2007, S. 411 ff.)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       274.92,
+       381.56,
+       295.04,
+       390.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 12,
      "box": [
-      274.92,
+      198.0,
       381.56,
-      295.04,
+      342.82,
       390.72
      ]
     }
@@ -3707,17 +5725,33 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c113",
-   "text": "2007",
+   "id": "c115",
+   "text": "Geels und Schot 2007",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 12,
+      "box": [
+       283.92,
+       501.2,
+       304.04,
+       510.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 12,
      "box": [
-      283.92,
+      214.36,
       501.2,
       304.04,
       510.36
@@ -3727,17 +5761,33 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c114",
-   "text": "2021",
+   "id": "c116",
+   "text": "(Universität Graz 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       126.24,
+       393.56,
+       146.36,
+       402.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      126.24,
+      51.0,
       393.56,
       146.36,
       402.72
@@ -3747,17 +5797,33 @@
    "targets": [
     "r56"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c115",
-   "text": "2020",
+   "id": "c117",
+   "text": "Technische Universität Graz 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       310.2,
+       393.56,
+       330.32,
+       402.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      310.2,
+      189.24,
       393.56,
       330.32,
       402.72
@@ -3767,17 +5833,42 @@
    "targets": [
     "r54"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c116",
-   "text": "2020",
+   "id": "c118",
+   "text": "Montanuniversität Leoben 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       141.72,
+       405.56,
+       161.84,
+       414.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      141.72,
+      366.12,
+      393.56,
+      388.41,
+      402.72
+     ]
+    },
+    {
+     "page": 13,
+     "box": [
+      51.0,
       405.56,
       161.84,
       414.72
@@ -3787,17 +5878,33 @@
    "targets": [
     "r37"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c117",
-   "text": "2021",
+   "id": "c119",
+   "text": "Kunstuniversität Graz 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       286.92,
+       405.56,
+       307.04,
+       414.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      286.92,
+      195.11,
       405.56,
       307.04,
       414.72
@@ -3807,17 +5914,33 @@
    "targets": [
     "r30"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c118",
-   "text": "2015",
+   "id": "c120",
+   "text": "French 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       298.2,
+       429.44,
+       318.32,
+       438.6
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      298.2,
+      266.68,
       429.44,
       318.32,
       438.6
@@ -3827,17 +5950,33 @@
    "targets": [
     "r16"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c119",
-   "text": "2015",
+   "id": "c121",
+   "text": "French 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       246.12,
+       477.2,
+       266.24,
+       486.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      246.12,
+      215.63,
       477.2,
       266.24,
       486.36
@@ -3847,13 +5986,38 @@
    "targets": [
     "r16"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c120",
-   "text": "2012",
+   "id": "c122",
+   "text": "Mohamed 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       51.0,
+       489.2,
+       71.12,
+       498.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
+    {
+     "page": 13,
+     "box": [
+      347.76,
+      477.2,
+      388.4,
+      486.36
+     ]
+    },
     {
      "page": 13,
      "box": [
@@ -3867,17 +6031,33 @@
    "targets": [
     "r36"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c121",
-   "text": "2015",
+   "id": "c123",
+   "text": "French 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       365.88,
+       513.08,
+       386.0,
+       522.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      365.88,
+      335.22,
       513.08,
       386.0,
       522.24
@@ -3887,17 +6067,33 @@
    "targets": [
     "r16"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c122",
-   "text": "2019",
+   "id": "c124",
+   "text": "Olamo et al. 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       190.2,
+       525.08,
+       210.32,
+       534.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      190.2,
+      133.25,
       525.08,
       210.32,
       534.24
@@ -3907,17 +6103,33 @@
    "targets": [
     "r41"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c123",
-   "text": "2012",
+   "id": "c125",
+   "text": "Mohamed 2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 13,
+      "box": [
+       203.88,
+       548.96,
+       224.0,
+       558.12
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 13,
      "box": [
-      203.88,
+      159.94,
       548.96,
       224.0,
       558.12
@@ -3927,17 +6139,33 @@
    "targets": [
     "r36"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c124",
-   "text": "2020",
+   "id": "c126",
+   "text": "Saichaie 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       327.36,
+       154.4,
+       347.48,
+       163.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 14,
      "box": [
-      327.36,
+      289.7,
       154.4,
       347.48,
       163.56
@@ -3947,19 +6175,44 @@
    "targets": [
     "r47"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c125",
-   "text": "2007",
+   "id": "c127",
+   "text": "Geels und Schot (2007, S. 411 ff.)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       54.36,
+       274.04,
+       74.48,
+       283.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 14,
      "box": [
-      54.36,
+      321.15,
+      262.04,
+      388.36,
+      271.2
+     ]
+    },
+    {
+     "page": 14,
+     "box": [
+      51.0,
       274.04,
-      74.48,
+      118.39,
       283.2
      ]
     }
@@ -3967,19 +6220,35 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c126",
-   "text": "2007",
+   "id": "c128",
+   "text": "(Geels und Schot 2007, S. 411)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       310.08,
+       321.8,
+       330.2,
+       330.96
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 14,
      "box": [
-      310.08,
+      235.73,
       321.8,
-      330.2,
+      366.21,
       330.96
      ]
     }
@@ -3987,19 +6256,35 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c127",
-   "text": "2007",
+   "id": "c129",
+   "text": "(Geels und Schot 2007, S. 411 ff.)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 14,
+      "box": [
+       165.12,
+       453.32,
+       185.24,
+       462.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 14,
      "box": [
-      165.12,
+      92.29,
       453.32,
-      185.24,
+      230.38,
       462.48
      ]
     }
@@ -4007,17 +6292,33 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c128",
-   "text": "2021",
+   "id": "c130",
+   "text": "Ewing 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       365.88,
+       178.4,
+       386.0,
+       187.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 15,
      "box": [
-      365.88,
+      335.68,
       178.4,
       386.0,
       187.56
@@ -4027,17 +6328,33 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c129",
-   "text": "2021",
+   "id": "c131",
+   "text": "(Bangerl und Gürtl 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       298.2,
+       537.08,
+       318.32,
+       546.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 15,
      "box": [
-      298.2,
+      213.72,
       537.08,
       318.32,
       546.24
@@ -4047,17 +6364,33 @@
    "targets": [
     "r2"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c130",
-   "text": "2020",
+   "id": "c132",
+   "text": "Neuwirth et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       114.24,
+       548.96,
+       134.36,
+       558.12
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 15,
      "box": [
-      114.24,
+      51.0,
       548.96,
       134.36,
       558.12
@@ -4067,37 +6400,87 @@
    "targets": [
     "r39"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c131",
-   "text": "2018",
+   "id": "c133",
+   "text": "(Sun et al. 2018, S. 77 f.)",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 15,
+      "box": [
+       365.88,
+       584.84,
+       386.0,
+       594.0
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 15,
      "box": [
-      365.88,
+      320.93,
       584.84,
-      386.0,
+      388.54,
       594.0
+     ]
+    },
+    {
+     "page": 15,
+     "box": [
+      51.0,
+      596.84,
+      82.75,
+      606.0
      ]
     }
    ],
    "targets": [
     "r53"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c132",
-   "text": "2021",
+   "id": "c134",
+   "text": "Dumulescu et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       110.28,
+       94.64,
+       130.4,
+       103.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 16,
      "box": [
-      110.28,
+      372.91,
+      82.76,
+      388.48,
+      91.92
+     ]
+    },
+    {
+     "page": 16,
+     "box": [
+      51.0,
       94.64,
       130.4,
       103.8
@@ -4107,19 +6490,35 @@
    "targets": [
     "r10"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c133",
-   "text": "2007",
+   "id": "c135",
+   "text": "Geels und Schot (2007)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       171.24,
+       285.92,
+       191.36,
+       295.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 16,
      "box": [
-      171.24,
+      95.31,
       285.92,
-      191.36,
+      194.73,
       295.08
      ]
     }
@@ -4127,57 +6526,123 @@
    "targets": [
     "r19"
    ],
-   "context": "body"
-  },
-  {
-   "id": "c134",
-   "text": "2007",
-   "style": "author-year",
-   "regions": [
-    {
-     "page": 16,
-     "box": [
-      365.88,
-      309.92,
-      386.0,
-      319.08
-     ]
-    }
-   ],
-   "targets": [
-    "r19"
-   ],
-   "context": "body"
-  },
-  {
-   "id": "c135",
-   "text": "2007",
-   "style": "author-year",
-   "regions": [
-    {
-     "page": 16,
-     "box": [
-      365.88,
-      429.44,
-      386.0,
-      438.6
-     ]
-    }
-   ],
-   "targets": [
-    "r19"
-   ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c136",
-   "text": "2020",
+   "text": "(Geels und Schot 2007, S. 406 ff.)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       365.88,
+       309.92,
+       386.0,
+       319.08
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      292.0,
+      309.92,
+      388.54,
+      319.08
+     ]
+    },
+    {
+     "page": 16,
+     "box": [
+      51.0,
+      321.8,
+      90.57,
+      330.96
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c137",
+   "text": "(Geels und Schot 2007, S. 406 ff.)",
+   "core": {
+    "text": "2007",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       365.88,
+       429.44,
+       386.0,
+       438.6
+      ]
+     }
+    ]
+   },
+   "style": "author-year",
+   "regions": [
+    {
+     "page": 16,
+     "box": [
+      292.61,
+      429.44,
+      388.54,
+      438.6
+     ]
+    },
+    {
+     "page": 16,
+     "box": [
+      51.0,
+      441.32,
+      90.4,
+      450.48
+     ]
+    }
+   ],
+   "targets": [
+    "r19"
+   ],
+   "tier": "explicit",
+   "source": "xml",
+   "context": "body"
+  },
+  {
+   "id": "c138",
+   "text": "Saichaie 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       301.44,
+       58.76,
+       321.56,
+       67.92
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 17,
      "box": [
-      301.44,
+      264.68,
       58.76,
       321.56,
       67.92
@@ -4187,13 +6652,38 @@
    "targets": [
     "r47"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c137",
-   "text": "2017",
+   "id": "c139",
+   "text": "Santos und Serpa 2017",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       51.0,
+       82.76,
+       71.12,
+       91.92
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
+    {
+     "page": 17,
+     "box": [
+      317.08,
+      70.76,
+      388.37,
+      79.92
+     ]
+    },
     {
      "page": 17,
      "box": [
@@ -4207,17 +6697,33 @@
    "targets": [
     "r48"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c138",
-   "text": "2021",
+   "id": "c140",
+   "text": "St. Onge et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       252.48,
+       166.4,
+       272.6,
+       175.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 17,
      "box": [
-      252.48,
+      186.82,
       166.4,
       272.6,
       175.56
@@ -4227,17 +6733,33 @@
    "targets": [
     "r51"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c139",
-   "text": "2014",
+   "id": "c141",
+   "text": "Morris 2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       310.56,
+       166.4,
+       330.68,
+       175.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 17,
      "box": [
-      310.56,
+      279.24,
       166.4,
       330.68,
       175.56
@@ -4247,17 +6769,33 @@
    "targets": [
     "r38"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c140",
-   "text": "2021",
+   "id": "c142",
+   "text": "Eringfeld 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       163.08,
+       202.28,
+       183.2,
+       211.44
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 17,
      "box": [
-      163.08,
+      122.29,
       202.28,
       183.2,
       211.44
@@ -4267,17 +6805,33 @@
    "targets": [
     "r12"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c141",
-   "text": "2021",
+   "id": "c143",
+   "text": "Ewing 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       302.04,
+       202.28,
+       322.16,
+       211.44
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 17,
      "box": [
-      302.04,
+      272.98,
       202.28,
       322.16,
       211.44
@@ -4287,17 +6841,33 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c142",
-   "text": "2021",
+   "id": "c144",
+   "text": "Dumulescu et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 17,
+      "box": [
+       325.2,
+       513.08,
+       345.32,
+       522.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 17,
      "box": [
-      325.2,
+      254.09,
       513.08,
       345.32,
       522.24
@@ -4307,19 +6877,44 @@
    "targets": [
     "r10"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c143",
-   "text": "2020",
+   "id": "c145",
+   "text": "(Saichaie 2020, S. 97 f.)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       51.0,
+       106.64,
+       71.12,
+       115.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
+      351.15,
+      94.64,
+      388.36,
+      103.8
+     ]
+    },
+    {
+     "page": 18,
+     "box": [
       51.0,
       106.64,
-      71.12,
+      107.61,
       115.8
      ]
     }
@@ -4327,17 +6922,33 @@
    "targets": [
     "r47"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c144",
-   "text": "2015",
+   "id": "c146",
+   "text": "Byrne und Pythash 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       302.28,
+       142.52,
+       322.4,
+       151.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      302.28,
+      222.22,
       142.52,
       322.4,
       151.68
@@ -4347,17 +6958,33 @@
    "targets": [
     "r40"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c145",
-   "text": "2021",
+   "id": "c147",
+   "text": "Ewing 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       130.2,
+       202.28,
+       150.32,
+       211.44
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      130.2,
+      100.69,
       202.28,
       150.32,
       211.44
@@ -4367,17 +6994,33 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c146",
-   "text": "2019",
+   "id": "c148",
+   "text": "Rubichi und Francescone 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       213.72,
+       238.16,
+       233.84,
+       247.32
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      213.72,
+      107.62,
       238.16,
       233.84,
       247.32
@@ -4387,13 +7030,38 @@
    "targets": [
     "r46"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c147",
-   "text": "2020",
+   "id": "c149",
+   "text": "Neuwirth et al. 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       51.0,
+       250.04,
+       71.12,
+       259.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
+    {
+     "page": 18,
+     "box": [
+      327.36,
+      238.16,
+      388.31,
+      247.32
+     ]
+    },
     {
      "page": 18,
      "box": [
@@ -4407,17 +7075,33 @@
    "targets": [
     "r39"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c148",
-   "text": "2020",
+   "id": "c150",
+   "text": "Saichaie 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       115.68,
+       250.04,
+       135.8,
+       259.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      115.68,
+      77.76,
       250.04,
       135.8,
       259.2
@@ -4427,17 +7111,33 @@
    "targets": [
     "r47"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c149",
-   "text": "2021",
+   "id": "c151",
+   "text": "Bork-Hüffer et al. 2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       249.48,
+       250.04,
+       269.6,
+       259.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      249.48,
+      170.85,
       250.04,
       269.6,
       259.2
@@ -4447,19 +7147,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c150",
-   "text": "2004",
+   "id": "c152",
+   "text": "Geels (2004)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       247.56,
+       381.56,
+       267.68,
+       390.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      247.56,
+      216.79,
       381.56,
-      267.68,
+      271.05,
       390.72
      ]
     }
@@ -4467,19 +7183,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c151",
-   "text": "2004",
+   "id": "c153",
+   "text": "(Geels 2004, S. 900, 913)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       163.2,
+       118.64,
+       183.32,
+       127.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 19,
      "box": [
-      163.2,
+      134.13,
       118.64,
-      183.32,
+      238.7,
       127.8
      ]
     }
@@ -4487,13 +7219,38 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c152",
-   "text": "2004",
+   "id": "c154",
+   "text": "Geels 2004",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       51.0,
+       58.76,
+       71.12,
+       67.92
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
+    {
+     "page": 19,
+     "box": [
+      365.5,
+      537.08,
+      388.27,
+      546.24
+     ]
+    },
     {
      "page": 20,
      "box": [
@@ -4507,19 +7264,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c153",
-   "text": "1995",
+   "id": "c155",
+   "text": "(1995)",
+   "core": {
+    "text": "1995",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       86.52,
+       178.4,
+       106.64,
+       187.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 20,
      "box": [
-      86.52,
+      83.15,
       178.4,
-      106.64,
+      110.01,
       187.56
      ]
     }
@@ -4527,19 +7300,35 @@
    "targets": [
     "r3"
    ],
+   "tier": "contextual",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c154",
-   "text": "2013",
+   "id": "c156",
+   "text": "(Lösch 2013)",
+   "core": {
+    "text": "2013",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       252.72,
+       202.28,
+       272.84,
+       211.44
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 20,
      "box": [
-      252.72,
+      221.02,
       202.28,
-      272.84,
+      276.21,
       211.44
      ]
     }
@@ -4547,17 +7336,33 @@
    "targets": [
     "r33"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c155",
-   "text": "2019",
+   "id": "c157",
+   "text": "Lafont 2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       320.52,
+       250.04,
+       340.64,
+       259.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 20,
      "box": [
-      320.52,
+      291.15,
       250.04,
       340.64,
       259.2
@@ -4567,17 +7372,33 @@
    "targets": [
     "r31"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c156",
-   "text": "1981",
+   "id": "c158",
+   "text": "Habermas 1981",
+   "core": {
+    "text": "1981",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       94.56,
+       262.04,
+       114.68,
+       271.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 20,
      "box": [
-      94.56,
+      51.0,
       262.04,
       114.68,
       271.2
@@ -4587,17 +7408,33 @@
    "targets": [
     "r21"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c157",
-   "text": "2005",
+   "id": "c159",
+   "text": "Jasanoff 2005",
+   "core": {
+    "text": "2005",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       174.48,
+       262.04,
+       194.6,
+       271.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 20,
      "box": [
-      174.48,
+      138.36,
       262.04,
       194.6,
       271.2
@@ -4607,11 +7444,27 @@
    "targets": [
     "r24"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c158",
+   "id": "c160",
    "text": "2012",
+   "core": {
+    "text": "2012",
+    "regions": [
+     {
+      "page": 20,
+      "box": [
+       199.92,
+       262.04,
+       220.04,
+       271.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4627,19 +7480,35 @@
    "targets": [
     "r25"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
-   "id": "c159",
-   "text": "2004",
+   "id": "c161",
+   "text": "(Geels 2004, S. 904)",
+   "core": {
+    "text": "2004",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       158.88,
+       598.26,
+       174.75,
+       605.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      158.88,
+      136.09,
       598.26,
-      174.75,
+      201.74,
       605.56
      ]
     }
@@ -4647,17 +7516,33 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
-   "id": "c160",
-   "text": "2020",
+   "id": "c162",
+   "text": "(Saichaie 2020",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       311.52,
+       522.54,
+       327.39,
+       529.84
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 16,
      "box": [
-      311.52,
+      280.19,
       522.54,
       327.39,
       529.84
@@ -4667,17 +7552,33 @@
    "targets": [
     "r47"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
-   "id": "c161",
-   "text": "2015",
+   "id": "c163",
+   "text": "Byrne und Pythash 2015",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       122.16,
+       532.02,
+       138.03,
+       539.32
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 16,
      "box": [
-      122.16,
+      59.36,
       532.02,
       138.03,
       539.32
@@ -4687,19 +7588,35 @@
    "targets": [
     "r40"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
-   "id": "c162",
-   "text": "2020",
+   "id": "c164",
+   "text": "(Saichaie 2020, S. 98 f.)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       116.76,
+       569.82,
+       132.63,
+       577.12
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 16,
      "box": [
-      116.76,
+      85.46,
       569.82,
-      132.63,
+      160.69,
       577.12
      ]
     }
@@ -4707,19 +7624,35 @@
    "targets": [
     "r47"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
-   "id": "c163",
-   "text": "2015",
+   "id": "c165",
+   "text": "(Shea et al. 2015, S. 539)",
+   "core": {
+    "text": "2015",
+    "regions": [
+     {
+      "page": 16,
+      "box": [
+       152.16,
+       598.26,
+       168.03,
+       605.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 16,
      "box": [
-      152.16,
+      114.42,
       598.26,
-      168.03,
+      195.02,
       605.56
      ]
     }
@@ -4727,19 +7660,35 @@
    "targets": [
     "r49"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
-   "id": "c164",
-   "text": "2020",
+   "id": "c166",
+   "text": "(Saichaie 2020, S. 98)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       196.56,
+       529.98,
+       212.43,
+       537.28
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      196.56,
+      164.84,
       529.98,
-      212.43,
+      235.46,
       537.28
      ]
     }
@@ -4747,19 +7696,35 @@
    "targets": [
     "r47"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
-   "id": "c165",
-   "text": "2020",
+   "id": "c167",
+   "text": "Arnove (2020)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       79.68,
+       550.86,
+       95.55,
+       558.16
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      79.68,
+      51.0,
       550.86,
-      95.55,
+      98.17,
       558.16
      ]
     }
@@ -4767,19 +7732,44 @@
    "targets": [
     "r1"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
-   "id": "c166",
-   "text": "2020",
+   "id": "c168",
+   "text": "(Arnove 2020, S. 43)",
+   "core": {
+    "text": "2020",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       51.0,
+       579.3,
+       66.86,
+       586.6
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
+      362.14,
+      569.82,
+      388.24,
+      577.12
+     ]
+    },
+    {
+     "page": 18,
+     "box": [
       51.0,
       579.3,
-      66.86,
+      90.13,
       586.6
      ]
     }
@@ -4787,19 +7777,35 @@
    "targets": [
     "r1"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
-   "id": "c167",
-   "text": "2003",
+   "id": "c169",
+   "text": "Blass (2003)",
+   "core": {
+    "text": "2003",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       131.4,
+       579.3,
+       147.26,
+       586.6
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      131.4,
+      109.32,
       579.3,
-      147.26,
+      149.89,
       586.6
      ]
     }
@@ -4807,19 +7813,35 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
-   "id": "c168",
-   "text": "2003",
+   "id": "c170",
+   "text": "(Blass 2003, S. 1047 f.)",
+   "core": {
+    "text": "2003",
+    "regions": [
+     {
+      "page": 18,
+      "box": [
+       207.72,
+       588.78,
+       223.58,
+       596.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 18,
      "box": [
-      207.72,
+      185.06,
       588.78,
-      223.58,
+      261.56,
       596.08
      ]
     }
@@ -4827,19 +7849,35 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
-   "id": "c169",
-   "text": "2022",
+   "id": "c171",
+   "text": "Lübcke et al. (2022, S. 30 ff.)",
+   "core": {
+    "text": "2022",
+    "regions": [
+     {
+      "page": 19,
+      "box": [
+       95.76,
+       588.78,
+       111.63,
+       596.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 19,
      "box": [
-      95.76,
+      51.0,
       588.78,
-      111.63,
+      141.85,
       596.08
      ]
     }
@@ -4847,6 +7885,8 @@
    "targets": [
     "r35"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   }
  ],
@@ -4867,7 +7907,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Konzeptualisierung soziotechnischen Wandels",
@@ -4885,7 +7926,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Methode",
@@ -4903,7 +7945,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Adaptionsfähigkeit und dauerhafter Wandel",
@@ -4921,7 +7964,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Kognitive Regeln",
@@ -4939,7 +7983,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Regulativer Rahmen",
@@ -4957,7 +8002,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Normative Überzeugungen",
@@ -4975,7 +8021,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Zukunftsszenarien",
@@ -4993,7 +8040,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Die Fernuniversität",
@@ -5011,7 +8059,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Die traditionelle Präsenzuniversität",
@@ -5029,7 +8078,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Die modulare Universität",
@@ -5047,7 +8097,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Die ressourcenoptimierte Universität",
@@ -5065,7 +8116,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Die digitalisierte Präsenzuniversität",
@@ -5083,7 +8135,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Schlussfolgerungen",
@@ -5101,7 +8154,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Literatur",
@@ -5119,7 +8173,8 @@
      ]
     }
    ],
-   "context": "back"
+   "context": "back",
+   "optional": false
   }
  ],
  "crossrefs": []

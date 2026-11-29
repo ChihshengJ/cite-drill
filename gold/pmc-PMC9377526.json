@@ -1,5 +1,5 @@
 {
- "schema": "cite-drill/gold@0.1",
+ "schema": "cite-drill/gold@0.2",
  "id": "pmc-PMC9377526",
  "pages": [
   {
@@ -96,6 +96,9 @@
   "sha256": {
    "xml": "28ac4d9b6ca0179978b2144f9d9b4396b43bbb16e54a6633b587479e9bf4f5a6",
    "pdf": "16d9ef6ca3ad0089ca2d841a957b1937e6297bd39aace3fb23eb4fb118462b39"
+  },
+  "annotations": {
+   "applied": 1
   }
  },
  "metadata": {
@@ -2981,6 +2984,20 @@
   {
    "id": "c1",
    "text": "Drew and Couper-Kuhlen’s (2014)",
+   "core": {
+    "text": "Drew and Couper-Kuhlen’s (2014)",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       156.22,
+       108.64,
+       291.71,
+       117.97
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -2996,11 +3013,36 @@
    "targets": [
     "r21"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c2",
    "text": "Curl and Drew, 2008",
+   "core": {
+    "text": "Curl and Drew, 2008",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       256.47,
+       120.1,
+       291.71,
+       129.43
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       44.98,
+       131.56,
+       91.09,
+       140.89
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3025,11 +3067,27 @@
    "targets": [
     "r12"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c3",
    "text": "Rossi, 2015",
+   "core": {
+    "text": "Rossi, 2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       97.92,
+       131.56,
+       143.21,
+       140.89
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3045,11 +3103,27 @@
    "targets": [
     "r103"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c4",
    "text": "Kendrick and Drew, 2016",
+   "core": {
+    "text": "Kendrick and Drew, 2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       150.04,
+       131.56,
+       255.3,
+       140.89
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3065,11 +3139,36 @@
    "targets": [
     "r60"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c5",
    "text": "Zinken, 2016",
+   "core": {
+    "text": "Zinken, 2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       262.13,
+       131.56,
+       291.71,
+       140.89
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       44.98,
+       143.01,
+       63.22,
+       152.34
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3094,17 +3193,33 @@
    "targets": [
     "r127"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c6",
-   "text": "Fox and Heinemann, 2016",
+   "text": "(Fox and Heinemann, 2016",
+   "core": {
+    "text": "Fox and Heinemann, 2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       125.07,
+       177.39,
+       225.89,
+       186.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      125.07,
+      121.78,
       177.39,
       225.89,
       186.72
@@ -3114,11 +3229,27 @@
    "targets": [
     "r29"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c7",
    "text": "Mondada, 2018",
+   "core": {
+    "text": "Mondada, 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       230.14,
+       177.39,
+       289.55,
+       186.72
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3134,11 +3265,27 @@
    "targets": [
     "r81"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c8",
    "text": "2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       44.98,
+       188.84,
+       63.22,
+       198.17
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3154,17 +3301,42 @@
    "targets": [
     "r82"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c9",
-   "text": "Streeck et al., 2011",
+   "text": "(Streeck et al., 2011)",
+   "core": {
+    "text": "Streeck et al., 2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       240.63,
+       234.67,
+       291.71,
+       244.0
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       44.98,
+       246.13,
+       63.22,
+       255.46
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      240.63,
+      237.35,
       234.67,
       291.71,
       244.0
@@ -3175,7 +3347,7 @@
      "box": [
       44.98,
       246.13,
-      63.22,
+      66.51,
       255.46
      ]
     }
@@ -3183,17 +3355,42 @@
    "targets": [
     "r120"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c10",
-   "text": "Selting and Couper-Kuhlen, 2001",
+   "text": "(Selting and Couper-Kuhlen, 2001",
+   "core": {
+    "text": "Selting and Couper-Kuhlen, 2001",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       183.13,
+       246.13,
+       291.71,
+       255.49
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       44.98,
+       257.59,
+       63.22,
+       266.91
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      183.13,
+      179.84,
       246.13,
       291.71,
       255.49
@@ -3212,11 +3409,27 @@
    "targets": [
     "r111"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c11",
    "text": "Couper-Kuhlen and Selting, 2018",
+   "core": {
+    "text": "Couper-Kuhlen and Selting, 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       68.27,
+       257.59,
+       197.8,
+       266.94
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3232,11 +3445,27 @@
    "targets": [
     "r11"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c12",
    "text": "Mondada, 2014",
+   "core": {
+    "text": "Mondada, 2014",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       370.72,
+       311.48,
+       430.2,
+       320.8
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3252,17 +3481,33 @@
    "targets": [
     "r79"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c13",
-   "text": "Deppermann, 2015",
+   "text": "(Deppermann, 2015",
+   "core": {
+    "text": "Deppermann, 2015",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       306.95,
+       532.58,
+       381.39,
+       541.91
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      306.95,
+      303.67,
       532.58,
       381.39,
       541.91
@@ -3272,11 +3517,27 @@
    "targets": [
     "r13"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c14",
    "text": "2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       386.71,
+       532.58,
+       404.95,
+       541.91
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3292,17 +3553,33 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c15",
-   "text": "Schegloff, 2005",
+   "text": "(Schegloff, 2005",
+   "core": {
+    "text": "Schegloff, 2005",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       489.92,
+       532.58,
+       548.23,
+       541.94
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      489.92,
+      486.63,
       532.58,
       548.23,
       541.94
@@ -3312,11 +3589,27 @@
    "targets": [
     "r109"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c16",
    "text": "Heinemann and Traverso, 2009",
+   "core": {
+    "text": "Heinemann and Traverso, 2009",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       303.67,
+       544.04,
+       432.57,
+       553.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3332,17 +3625,42 @@
    "targets": [
     "r44"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c17",
-   "text": "Goodwin, 2006",
+   "text": "(Goodwin, 2006",
+   "core": {
+    "text": "Goodwin, 2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       512.48,
+       544.04,
+       550.4,
+       553.37
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       303.67,
+       555.49,
+       321.91,
+       564.82
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      512.48,
+      509.2,
       544.04,
       550.4,
       553.37
@@ -3361,11 +3679,27 @@
    "targets": [
     "r37"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c18",
    "text": "Cekaite, 2010",
+   "core": {
+    "text": "Cekaite, 2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       327.52,
+       555.49,
+       380.09,
+       564.82
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3381,11 +3715,27 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c19",
    "text": "Craven and Potter, 2010",
+   "core": {
+    "text": "Craven and Potter, 2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       385.7,
+       555.49,
+       481.85,
+       564.82
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3401,11 +3751,27 @@
    "targets": [
     "r7"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c20",
    "text": "Mondada, 2011",
+   "core": {
+    "text": "Mondada, 2011",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       487.46,
+       555.49,
+       548.23,
+       564.82
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3421,11 +3787,27 @@
    "targets": [
     "r76"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c21",
    "text": "2013b",
+   "core": {
+    "text": "2013b",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       303.67,
+       566.95,
+       326.73,
+       576.28
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3441,11 +3823,27 @@
    "targets": [
     "r78"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c22",
    "text": "2017",
+   "core": {
+    "text": "2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       331.05,
+       566.95,
+       349.29,
+       576.28
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3461,17 +3859,33 @@
    "targets": [
     "r80"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c23",
-   "text": "Mondada, 2013a",
+   "text": "(Mondada, 2013a",
+   "core": {
+    "text": "Mondada, 2013a",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       394.17,
+       566.95,
+       457.82,
+       576.28
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      394.17,
+      390.88,
       566.95,
       457.82,
       576.28
@@ -3481,11 +3895,27 @@
    "targets": [
     "r77"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c24",
    "text": "b",
+   "core": {
+    "text": "b",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       462.14,
+       566.95,
+       466.96,
+       576.28
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3501,11 +3931,27 @@
    "targets": [
     "r78"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c25",
-   "text": "Schegloff (2007",
+   "text": "Schegloff (2007, p. xiv)",
+   "core": {
+    "text": "Schegloff (2007",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       489.79,
+       566.95,
+       548.23,
+       576.31
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3513,25 +3959,59 @@
      "box": [
       489.79,
       566.95,
-      548.23,
+      550.39,
       576.31
+     ]
+    },
+    {
+     "page": 1,
+     "box": [
+      303.67,
+      578.41,
+      328.4,
+      587.74
      ]
     }
    ],
    "targets": [
     "r110"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c26",
-   "text": "Kent and Kendrick, 2016",
+   "text": "(Kent and Kendrick, 2016)",
+   "core": {
+    "text": "Kent and Kendrick, 2016",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       515.08,
+       635.69,
+       550.4,
+       645.02
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       303.67,
+       647.15,
+       362.31,
+       656.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      515.08,
+      511.79,
       635.69,
       550.4,
       645.02
@@ -3542,7 +4022,7 @@
      "box": [
       303.67,
       647.15,
-      362.31,
+      365.6,
       656.48
      ]
     }
@@ -3550,19 +4030,35 @@
    "targets": [
     "r61"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c27",
-   "text": "Skogmyr Marian, 2018",
+   "text": "(Skogmyr Marian, 2018)",
+   "core": {
+    "text": "Skogmyr Marian, 2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       306.95,
+       670.06,
+       398.66,
+       679.42
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      306.95,
+      303.67,
       670.06,
-      398.66,
+      401.94,
       679.42
      ]
     }
@@ -3570,17 +4066,33 @@
    "targets": [
     "r115"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c28",
-   "text": "Vinkhuyzen and Szymanski, 2005",
+   "text": "(Vinkhuyzen and Szymanski, 2005",
+   "core": {
+    "text": "Vinkhuyzen and Szymanski, 2005",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       416.9,
+       681.52,
+       548.23,
+       690.88
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      416.9,
+      413.61,
       681.52,
       548.23,
       690.88
@@ -3590,11 +4102,27 @@
    "targets": [
     "r125"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c29",
    "text": "Rønneberg and Svennevig, 2010",
+   "core": {
+    "text": "Rønneberg and Svennevig, 2010",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       303.67,
+       692.98,
+       428.26,
+       702.33
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3610,19 +4138,35 @@
    "targets": [
     "r102"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c30",
-   "text": "Levinson, 2013",
+   "text": "(Levinson, 2013, p. 127)",
+   "core": {
+    "text": "Levinson, 2013",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       178.27,
+       85.75,
+       235.64,
+       95.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      178.27,
+      174.99,
       85.75,
-      235.64,
+      266.01,
       95.08
      ]
     }
@@ -3630,11 +4174,36 @@
    "targets": [
     "r67"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c31",
    "text": "Schegloff, 2007",
+   "core": {
+    "text": "Schegloff, 2007",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       254.8,
+       97.21,
+       291.71,
+       106.57
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       108.67,
+       63.22,
+       118.0
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3659,11 +4228,27 @@
    "targets": [
     "r110"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c32",
    "text": "Rossi, 2018",
+   "core": {
+    "text": "Rossi, 2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       95.24,
+       108.67,
+       139.68,
+       118.0
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3679,17 +4264,33 @@
    "targets": [
     "r104"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c33",
-   "text": "Levinson, 2013",
+   "text": "(Levinson, 2013",
+   "core": {
+    "text": "Levinson, 2013",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       197.6,
+       120.13,
+       255.27,
+       129.46
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      197.6,
+      194.31,
       120.13,
       255.27,
       129.46
@@ -3699,11 +4300,36 @@
    "targets": [
     "r67"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c34",
-   "text": "Couper\u0002Kuhlen, 2014",
+   "text": "CouperKuhlen, 2014",
+   "core": {
+    "text": "CouperKuhlen, 2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       259.8,
+       120.13,
+       291.71,
+       129.46
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       131.58,
+       95.69,
+       140.91
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3728,11 +4354,27 @@
    "targets": [
     "r8"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c35",
    "text": "Sidnell, 2017",
+   "core": {
+    "text": "Sidnell, 2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       100.01,
+       131.58,
+       148.68,
+       140.91
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3748,11 +4390,27 @@
    "targets": [
     "r113"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c36",
    "text": "Enfield and Sidnell, 2017",
+   "core": {
+    "text": "Enfield and Sidnell, 2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       153.0,
+       131.58,
+       247.5,
+       140.91
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3768,19 +4426,35 @@
    "targets": [
     "r24"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c37",
-   "text": "Sacks et al., 1974",
+   "text": "(Sacks et al., 1974)",
+   "core": {
+    "text": "Sacks et al., 1974",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       164.1,
+       177.41,
+       229.37,
+       186.74
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      164.1,
+      160.81,
       177.41,
-      229.37,
+      232.65,
       186.74
      ]
     }
@@ -3788,17 +4462,33 @@
    "targets": [
     "r108"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c38",
-   "text": "Heritage, 2012",
+   "text": "(Heritage, 2012",
+   "core": {
+    "text": "Heritage, 2012",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       93.27,
+       200.33,
+       149.59,
+       209.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      93.27,
+      89.98,
       200.33,
       149.59,
       209.68
@@ -3808,11 +4498,27 @@
    "targets": [
     "r47"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c39",
    "text": "Levinson, 2013",
+   "core": {
+    "text": "Levinson, 2013",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       211.78,
+       104.5,
+       221.11
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3828,11 +4534,27 @@
    "targets": [
     "r67"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c40",
    "text": "Deppermann and Haugh, 2022",
+   "core": {
+    "text": "Deppermann and Haugh, 2022",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       110.87,
+       211.78,
+       235.0,
+       221.14
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3848,11 +4570,27 @@
    "targets": [
     "r16"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c41",
    "text": "Heritage (2012)",
+   "core": {
+    "text": "Heritage (2012)",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       223.24,
+       106.85,
+       232.6
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3868,11 +4606,27 @@
    "targets": [
     "r47"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c42",
    "text": "Lindwall et al., 2016",
+   "core": {
+    "text": "Lindwall et al., 2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       104.67,
+       246.15,
+       187.08,
+       255.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3888,11 +4642,27 @@
    "targets": [
     "r71"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c43",
    "text": "Heinemann, 2006",
+   "core": {
+    "text": "Heinemann, 2006",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       124.36,
+       326.35,
+       192.48,
+       335.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3908,11 +4678,27 @@
    "targets": [
     "r43"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c44",
    "text": "Craven and Potter, 2010",
+   "core": {
+    "text": "Craven and Potter, 2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       196.91,
+       326.35,
+       289.55,
+       335.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3928,11 +4714,27 @@
    "targets": [
     "r7"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c45",
    "text": "Antaki and Kent, 2012",
+   "core": {
+    "text": "Antaki and Kent, 2012",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       337.81,
+       130.91,
+       347.14
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3948,19 +4750,35 @@
    "targets": [
     "r1"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c46",
-   "text": "Nevile, 2015",
+   "text": "(Nevile, 2015)",
+   "core": {
+    "text": "Nevile, 2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       95.17,
+       360.72,
+       145.19,
+       370.05
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      95.17,
+      91.88,
       360.72,
-      145.19,
+      148.47,
       370.05
      ]
     }
@@ -3968,11 +4786,27 @@
    "targets": [
     "r88"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c47",
    "text": "Kärkkäinen and Keisanen, 2012",
+   "core": {
+    "text": "Kärkkäinen and Keisanen, 2012",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       164.71,
+       383.64,
+       291.71,
+       392.97
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -3988,11 +4822,27 @@
    "targets": [
     "r56"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c48",
    "text": "Skogmyr Marian, 2021",
+   "core": {
+    "text": "Skogmyr Marian, 2021",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       85.74,
+       395.09,
+       174.48,
+       404.45
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4008,11 +4858,36 @@
    "targets": [
     "r116"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c49",
    "text": "Sorjonen and Raevaara, 2014",
+   "core": {
+    "text": "Sorjonen and Raevaara, 2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       239.53,
+       395.09,
+       291.71,
+       404.45
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       406.55,
+       104.45,
+       415.88
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4037,17 +4912,42 @@
    "targets": [
     "r117"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c50",
-   "text": "Pekarek Doehler, 2016",
+   "text": "(Pekarek Doehler, 2016",
+   "core": {
+    "text": "Pekarek Doehler, 2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       224.22,
+       532.58,
+       291.71,
+       541.91
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       544.04,
+       63.22,
+       553.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      224.22,
+      220.93,
       532.58,
       291.71,
       541.91
@@ -4066,11 +4966,27 @@
    "targets": [
     "r97"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c51",
    "text": "2019",
+   "core": {
+    "text": "2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       67.55,
+       544.04,
+       85.79,
+       553.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4086,11 +5002,27 @@
    "targets": [
     "r98"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c52",
    "text": "Couper-Kuhlen, 2018",
+   "core": {
+    "text": "Couper-Kuhlen, 2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       90.12,
+       544.04,
+       172.76,
+       553.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4106,11 +5038,27 @@
    "targets": [
     "r9"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c53",
    "text": "Keevallik, 2018",
+   "core": {
+    "text": "Keevallik, 2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       177.1,
+       544.04,
+       234.85,
+       553.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4126,11 +5074,27 @@
    "targets": [
     "r59"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c54",
    "text": "Streeck, 2018",
+   "core": {
+    "text": "Streeck, 2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       239.18,
+       544.04,
+       289.55,
+       553.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4146,11 +5110,27 @@
    "targets": [
     "r119"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c55",
    "text": "Maschler et al., 2020",
+   "core": {
+    "text": "Maschler et al., 2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       555.49,
+       122.56,
+       564.82
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4166,17 +5146,33 @@
    "targets": [
     "r73"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c56",
-   "text": "Merritt, 1976",
+   "text": "(Merritt, 1976",
+   "core": {
+    "text": "Merritt, 1976",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       99.51,
+       624.24,
+       156.82,
+       633.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      99.51,
+      96.22,
       624.24,
       156.82,
       633.56
@@ -4186,11 +5182,27 @@
    "targets": [
     "r75"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c57",
    "text": "Aston, 1988",
+   "core": {
+    "text": "Aston, 1988",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       168.02,
+       624.24,
+       220.29,
+       633.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4206,11 +5218,36 @@
    "targets": [
     "r3"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c58",
    "text": "Félix-Brasdefer, 2015",
+   "core": {
+    "text": "Félix-Brasdefer, 2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       231.49,
+       624.24,
+       291.71,
+       633.56
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       635.69,
+       63.22,
+       645.02
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4235,17 +5272,33 @@
    "targets": [
     "r26"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c59",
-   "text": "Sorjonen and Raevaara, 2014",
+   "text": "(Sorjonen and Raevaara, 2014",
+   "core": {
+    "text": "Sorjonen and Raevaara, 2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       74.33,
+       647.15,
+       189.99,
+       656.51
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      74.33,
+      71.04,
       647.15,
       189.99,
       656.51
@@ -4255,11 +5308,36 @@
    "targets": [
     "r117"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c60",
    "text": "Mondada and Sorjonen, 2016",
+   "core": {
+    "text": "Mondada and Sorjonen, 2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       195.96,
+       647.15,
+       291.71,
+       656.51
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       658.61,
+       63.22,
+       667.94
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4284,19 +5362,35 @@
    "targets": [
     "r83"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c61",
-   "text": "Mondada, 2018",
+   "text": "(Mondada, 2018)",
+   "core": {
+    "text": "Mondada, 2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       129.99,
+       658.61,
+       191.17,
+       667.94
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      129.99,
+      126.7,
       658.61,
-      191.17,
+      194.45,
       667.94
      ]
     }
@@ -4304,17 +5398,42 @@
    "targets": [
     "r81"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c62",
-   "text": "Fox and Heinemann, 2015",
+   "text": "(Fox and Heinemann, 2015",
+   "core": {
+    "text": "Fox and Heinemann, 2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       277.36,
+       658.61,
+       291.73,
+       667.94
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       670.06,
+       138.74,
+       679.39
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      277.36,
+      274.07,
       658.61,
       291.73,
       667.94
@@ -4333,11 +5452,27 @@
    "targets": [
     "r28"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c63",
    "text": "2016",
+   "core": {
+    "text": "2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       147.67,
+       670.06,
+       165.91,
+       679.39
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4353,11 +5488,27 @@
    "targets": [
     "r29"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c64",
    "text": "2021",
+   "core": {
+    "text": "2021",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       174.84,
+       670.06,
+       193.08,
+       679.39
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4373,19 +5524,35 @@
    "targets": [
     "r30"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c65",
-   "text": "Ryoo, 2005",
+   "text": "(Ryoo, 2005)",
+   "core": {
+    "text": "Ryoo, 2005",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       48.27,
+       681.52,
+       95.85,
+       690.88
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      48.27,
+      44.98,
       681.52,
-      95.85,
+      99.14,
       690.88
      ]
     }
@@ -4393,19 +5560,35 @@
    "targets": [
     "r105"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c66",
-   "text": "Kuroshima, 2010",
+   "text": "(Kuroshima, 2010)",
+   "core": {
+    "text": "Kuroshima, 2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       161.54,
+       681.52,
+       231.99,
+       690.85
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      161.54,
+      158.25,
       681.52,
-      231.99,
+      235.27,
       690.85
      ]
     }
@@ -4413,17 +5596,33 @@
    "targets": [
     "r63"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c67",
-   "text": "Richardson and Stokoe, 2014",
+   "text": "(Richardson and Stokoe, 2014",
+   "core": {
+    "text": "Richardson and Stokoe, 2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       120.85,
+       692.98,
+       240.17,
+       702.31
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      120.85,
+      117.56,
       692.98,
       240.17,
       702.31
@@ -4433,11 +5632,36 @@
    "targets": [
     "r101"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c68",
    "text": "De Stefani, 2019",
+   "core": {
+    "text": "De Stefani, 2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       247.35,
+       692.98,
+       291.71,
+       702.31
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       44.98,
+       704.43,
+       63.22,
+       713.76
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4462,17 +5686,33 @@
    "targets": [
     "r17"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c69",
-   "text": "Aston, 1988",
+   "text": "(Aston, 1988",
+   "core": {
+    "text": "Aston, 1988",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       136.91,
+       704.43,
+       183.19,
+       713.76
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      136.91,
+      133.62,
       704.43,
       183.19,
       713.76
@@ -4482,11 +5722,27 @@
    "targets": [
     "r3"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c70",
    "text": "Mansfield, 1988",
+   "core": {
+    "text": "Mansfield, 1988",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       188.38,
+       704.43,
+       249.5,
+       713.76
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4502,19 +5758,35 @@
    "targets": [
     "r72"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c71",
-   "text": "Asmuß, 2007",
+   "text": "(Asmuß, 2007)",
+   "core": {
+    "text": "Asmuß, 2007",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       396.44,
+       74.3,
+       450.45,
+       83.63
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      396.44,
+      393.16,
       74.3,
-      450.45,
+      453.74,
       83.63
      ]
     }
@@ -4522,19 +5794,35 @@
    "targets": [
     "r2"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c72",
-   "text": "Hausendorf and Mondada, 2017",
+   "text": "(Hausendorf and Mondada, 2017)",
+   "core": {
+    "text": "Hausendorf and Mondada, 2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       306.95,
+       85.75,
+       429.27,
+       95.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      306.95,
+      303.67,
       85.75,
-      429.27,
+      432.55,
       95.08
      ]
     }
@@ -4542,17 +5830,42 @@
    "targets": [
     "r41"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c73",
-   "text": "Lindström et al., 2017",
+   "text": "(Lindström et al., 2017)",
+   "core": {
+    "text": "Lindström et al., 2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       510.03,
+       85.75,
+       550.4,
+       95.08
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       303.67,
+       97.21,
+       344.89,
+       106.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      510.03,
+      506.74,
       85.75,
       550.4,
       95.08
@@ -4563,7 +5876,7 @@
      "box": [
       303.67,
       97.21,
-      344.89,
+      348.17,
       106.54
      ]
     }
@@ -4571,19 +5884,35 @@
    "targets": [
     "r69"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c74",
-   "text": "Mortensen and Hazel, 2014",
+   "text": "(Mortensen and Hazel, 2014)",
+   "core": {
+    "text": "Mortensen and Hazel, 2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       439.11,
+       97.21,
+       544.95,
+       106.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      439.11,
+      435.82,
       97.21,
-      544.95,
+      548.23,
       106.54
      ]
     }
@@ -4591,17 +5920,42 @@
    "targets": [
     "r87"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c75",
-   "text": "Wahlen and Zimmerman, 1990",
+   "text": "(Wahlen and Zimmerman, 1990",
+   "core": {
+    "text": "Wahlen and Zimmerman, 1990",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       520.26,
+       108.67,
+       550.4,
+       118.0
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       303.67,
+       120.13,
+       395.99,
+       129.45
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      520.26,
+      516.97,
       108.67,
       550.4,
       118.0
@@ -4620,11 +5974,27 @@
    "targets": [
     "r126"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c76",
    "text": "Fele, 2006",
+   "core": {
+    "text": "Fele, 2006",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       402.65,
+       120.13,
+       443.05,
+       129.45
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4640,11 +6010,27 @@
    "targets": [
     "r25"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c77",
    "text": "Drew and Walker, 2010",
+   "core": {
+    "text": "Drew and Walker, 2010",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       449.72,
+       120.13,
+       547.11,
+       129.45
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4660,17 +6046,33 @@
    "targets": [
     "r22"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c78",
-   "text": "Emmison and Firth, 2012",
+   "text": "(Emmison and Firth, 2012",
+   "core": {
+    "text": "Emmison and Firth, 2012",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       445.71,
+       131.58,
+       548.23,
+       140.91
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      445.71,
+      442.42,
       131.58,
       548.23,
       140.91
@@ -4680,11 +6082,27 @@
    "targets": [
     "r23"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c79",
    "text": "Sikveland and Stokoe, 2016",
+   "core": {
+    "text": "Sikveland and Stokoe, 2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       303.67,
+       143.04,
+       407.31,
+       152.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4700,11 +6118,27 @@
    "targets": [
     "r114"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c80",
    "text": "Fox and Heinemann, 2016",
+   "core": {
+    "text": "Fox and Heinemann, 2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       303.67,
+       165.95,
+       406.87,
+       175.28
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4720,11 +6154,27 @@
    "targets": [
     "r29"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c81",
    "text": "Mondada, 2019",
+   "core": {
+    "text": "Mondada, 2019",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       371.94,
+       188.87,
+       432.3,
+       198.2
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4740,11 +6190,27 @@
    "targets": [
     "r82"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c82",
    "text": "Fox and Heinemann, 2016",
+   "core": {
+    "text": "Fox and Heinemann, 2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       365.57,
+       223.24,
+       470.88,
+       232.57
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4760,11 +6226,27 @@
    "targets": [
     "r29"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c83",
    "text": "Lindström, 2005",
+   "core": {
+    "text": "Lindström, 2005",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       321.11,
+       234.7,
+       384.43,
+       244.02
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4780,11 +6262,27 @@
    "targets": [
     "r68"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c84",
    "text": "Zinken and Ogiermann, 2011",
+   "core": {
+    "text": "Zinken and Ogiermann, 2011",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       389.13,
+       234.7,
+       502.95,
+       244.05
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4800,11 +6298,27 @@
    "targets": [
     "r128"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c85",
    "text": "Fox, 2015",
+   "core": {
+    "text": "Fox, 2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       507.65,
+       234.7,
+       544.95,
+       244.02
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4820,17 +6334,33 @@
    "targets": [
     "r27"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c86",
-   "text": "Oshima, 2009",
+   "text": "(Oshima, 2009",
+   "core": {
+    "text": "Oshima, 2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       306.95,
+       303.44,
+       361.34,
+       312.77
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      306.95,
+      303.67,
       303.44,
       361.34,
       312.77
@@ -4840,11 +6370,27 @@
    "targets": [
     "r93"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c87",
    "text": "2014",
+   "core": {
+    "text": "2014",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       367.38,
+       303.44,
+       385.62,
+       312.77
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4860,11 +6406,27 @@
    "targets": [
     "r94"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c88",
    "text": "2018",
+   "core": {
+    "text": "2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       391.66,
+       303.44,
+       409.9,
+       312.77
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4880,11 +6442,27 @@
    "targets": [
     "r95"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c89",
    "text": "Greer, 2013",
+   "core": {
+    "text": "Greer, 2013",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       415.96,
+       303.44,
+       462.15,
+       312.77
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4900,11 +6478,36 @@
    "targets": [
     "r39"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c90",
    "text": "Oshima and Streeck, 2015",
+   "core": {
+    "text": "Oshima and Streeck, 2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       468.2,
+       303.44,
+       550.4,
+       312.77
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       303.67,
+       314.89,
+       321.91,
+       324.22
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4929,11 +6532,27 @@
    "targets": [
     "r96"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c91",
    "text": "Nizameddin, 2016",
+   "core": {
+    "text": "Nizameddin, 2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       326.81,
+       314.89,
+       397.3,
+       324.22
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4949,11 +6568,27 @@
    "targets": [
     "r91"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c92",
    "text": "Heinrichsmeier, 2020",
+   "core": {
+    "text": "Heinrichsmeier, 2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       402.2,
+       314.89,
+       484.84,
+       324.22
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -4969,17 +6604,33 @@
    "targets": [
     "r45"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c93",
-   "text": "Bolin, 1992",
+   "text": "(Bolin, 1992",
+   "core": {
+    "text": "Bolin, 1992",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       306.95,
+       326.35,
+       351.16,
+       335.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      306.95,
+      303.67,
       326.35,
       351.16,
       335.68
@@ -4989,11 +6640,27 @@
    "targets": [
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c94",
    "text": "Gimlin, 2002",
+   "core": {
+    "text": "Gimlin, 2002",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       356.55,
+       326.35,
+       407.45,
+       335.68
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5009,17 +6676,42 @@
    "targets": [
     "r32"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c95",
-   "text": "Toerien and Kitzinger, 2007a",
+   "text": "(Toerien and Kitzinger, 2007a",
+   "core": {
+    "text": "Toerien and Kitzinger, 2007a",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       461.76,
+       326.35,
+       550.4,
+       335.71
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       303.67,
+       337.81,
+       326.08,
+       347.14
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      461.76,
+      458.47,
       326.35,
       550.4,
       335.71
@@ -5038,11 +6730,27 @@
    "targets": [
     "r122"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c96",
    "text": "b",
+   "core": {
+    "text": "b",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       328.24,
+       337.81,
+       333.07,
+       347.14
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5058,19 +6766,35 @@
    "targets": [
     "r123"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c97",
-   "text": "Nishizaka and Sunaga, 2015",
+   "text": "(Nishizaka and Sunaga, 2015)",
+   "core": {
+    "text": "Nishizaka and Sunaga, 2015",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       429.36,
+       337.81,
+       544.95,
+       347.17
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      429.36,
+      426.07,
       337.81,
-      544.95,
+      548.23,
       347.17
      ]
     }
@@ -5078,19 +6802,35 @@
    "targets": [
     "r90"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c98",
-   "text": "Nizameddin, 2016",
+   "text": "(Nizameddin, 2016)",
+   "core": {
+    "text": "Nizameddin, 2016",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       345.35,
+       349.27,
+       415.21,
+       358.59
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      345.35,
+      342.07,
       349.27,
-      415.21,
+      418.49,
       358.59
      ]
     }
@@ -5098,11 +6838,27 @@
    "targets": [
     "r91"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c99",
    "text": "Oshima, 2009",
+   "core": {
+    "text": "Oshima, 2009",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       389.06,
+       440.92,
+       444.67,
+       450.25
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5118,19 +6874,35 @@
    "targets": [
     "r93"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c100",
-   "text": "Horlacher and De Stefani, 2017",
+   "text": "(Horlacher and De Stefani, 2017)",
+   "core": {
+    "text": "Horlacher and De Stefani, 2017",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       418.17,
+       509.66,
+       544.95,
+       518.99
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      418.17,
+      414.88,
       509.66,
-      544.95,
+      548.23,
       518.99
      ]
     }
@@ -5138,11 +6910,27 @@
    "targets": [
     "r51"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c101",
    "text": "Holmes, 2000",
+   "core": {
+    "text": "Holmes, 2000",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       444.26,
+       601.32,
+       500.25,
+       610.65
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5158,17 +6946,33 @@
    "targets": [
     "r48"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c102",
-   "text": "De Stefani and Horlacher, 2018",
+   "text": "(De Stefani and Horlacher, 2018",
+   "core": {
+    "text": "De Stefani and Horlacher, 2018",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       374.48,
+       635.69,
+       502.86,
+       645.02
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      374.48,
+      371.19,
       635.69,
       502.86,
       645.02
@@ -5178,11 +6982,36 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c103",
    "text": "Horlacher, forthcoming",
+   "core": {
+    "text": "Horlacher, forthcoming",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       509.44,
+       635.69,
+       550.4,
+       645.02
+      ]
+     },
+     {
+      "page": 2,
+      "box": [
+       303.67,
+       647.15,
+       351.65,
+       656.51
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5207,19 +7036,35 @@
    "targets": [
     "r52"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c104",
-   "text": "Heinrichsmeier, 2020",
+   "text": "(Heinrichsmeier, 2020)",
+   "core": {
+    "text": "Heinrichsmeier, 2020",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       407.58,
+       681.52,
+       491.54,
+       690.85
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 2,
      "box": [
-      407.58,
+      404.29,
       681.52,
-      491.54,
+      494.83,
       690.85
      ]
     }
@@ -5227,17 +7072,33 @@
    "targets": [
     "r45"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c105",
-   "text": "LeBaron and Jones, 2002",
+   "text": "(LeBaron and Jones, 2002",
+   "core": {
+    "text": "LeBaron and Jones, 2002",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       192.45,
+       62.84,
+       289.55,
+       72.17
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      192.45,
+      189.16,
       62.84,
       289.55,
       72.17
@@ -5247,11 +7108,27 @@
    "targets": [
     "r64"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c106",
    "text": "Nizameddin, 2016",
+   "core": {
+    "text": "Nizameddin, 2016",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       44.98,
+       74.3,
+       114.9,
+       83.63
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5267,11 +7144,36 @@
    "targets": [
     "r91"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c107",
    "text": "Horlacher (2017)",
+   "core": {
+    "text": "Horlacher (2017)",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       252.92,
+       85.75,
+       291.71,
+       95.08
+      ]
+     },
+     {
+      "page": 3,
+      "box": [
+       44.98,
+       97.21,
+       69.79,
+       106.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5296,17 +7198,42 @@
    "targets": [
     "r50"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c108",
-   "text": "Heritage, 2002",
+   "text": "(Heritage, 2002",
+   "core": {
+    "text": "Heritage, 2002",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       256.61,
+       165.95,
+       291.71,
+       175.31
+      ]
+     },
+     {
+      "page": 3,
+      "box": [
+       44.98,
+       177.41,
+       63.22,
+       186.74
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      256.61,
+      253.32,
       165.95,
       291.71,
       175.31
@@ -5325,11 +7252,27 @@
    "targets": [
     "r46"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c109",
    "text": "Koshik, 2003",
+   "core": {
+    "text": "Koshik, 2003",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       68.34,
+       177.41,
+       118.71,
+       186.74
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5345,11 +7288,27 @@
    "targets": [
     "r62"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c110",
    "text": "Monzoni (2009)",
+   "core": {
+    "text": "Monzoni (2009)",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       228.86,
+       177.41,
+       291.71,
+       186.74
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5365,11 +7324,27 @@
    "targets": [
     "r86"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c111",
    "text": "Heinemann, 2006",
+   "core": {
+    "text": "Heinemann, 2006",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       77.65,
+       257.61,
+       146.59,
+       266.94
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5385,19 +7360,35 @@
    "targets": [
     "r43"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c112",
-   "text": "Nizameddin, 2016",
+   "text": "(Nizameddin, 2016)",
+   "core": {
+    "text": "Nizameddin, 2016",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       81.74,
+       427.91,
+       152.47,
+       437.24
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      81.74,
+      78.46,
       427.91,
-      152.47,
+      155.76,
       437.24
      ]
     }
@@ -5405,17 +7396,33 @@
    "targets": [
     "r91"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c113",
-   "text": "Tekin, 2017",
+   "text": "(Tekin, 2017",
+   "core": {
+    "text": "Tekin, 2017",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       108.11,
+       439.37,
+       154.9,
+       448.7
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      108.11,
+      104.82,
       439.37,
       154.9,
       448.7
@@ -5425,11 +7432,27 @@
    "targets": [
     "r121"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c114",
    "text": "Mondada and Tekin, 2020",
+   "core": {
+    "text": "Mondada and Tekin, 2020",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       161.1,
+       439.37,
+       267.25,
+       448.7
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5445,17 +7468,42 @@
    "targets": [
     "r85"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c115",
-   "text": "Cekaite and Mondada, 2020",
+   "text": "(Cekaite and Mondada, 2020)",
+   "core": {
+    "text": "Cekaite and Mondada, 2020",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       199.43,
+       496.66,
+       291.71,
+       505.99
+      ]
+     },
+     {
+      "page": 3,
+      "box": [
+       44.98,
+       508.11,
+       63.22,
+       517.44
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      199.43,
+      196.14,
       496.66,
       291.71,
       505.99
@@ -5466,7 +7514,7 @@
      "box": [
       44.98,
       508.11,
-      63.22,
+      66.51,
       517.44
      ]
     }
@@ -5474,17 +7522,42 @@
    "targets": [
     "r6"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c116",
-   "text": "Mondada and Tekin, 2020",
+   "text": "(Mondada and Tekin, 2020)",
+   "core": {
+    "text": "Mondada and Tekin, 2020",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       208.27,
+       519.57,
+       291.71,
+       528.9
+      ]
+     },
+     {
+      "page": 3,
+      "box": [
+       44.98,
+       531.03,
+       63.22,
+       540.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      208.27,
+      204.98,
       519.57,
       291.71,
       528.9
@@ -5495,7 +7568,7 @@
      "box": [
       44.98,
       531.03,
-      63.22,
+      66.51,
       540.36
      ]
     }
@@ -5503,19 +7576,35 @@
    "targets": [
     "r85"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c117",
-   "text": "Horlacher, 2017",
+   "text": "(Horlacher, 2017)",
+   "core": {
+    "text": "Horlacher, 2017",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       96.77,
+       588.31,
+       163.11,
+       597.64
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      96.77,
+      93.48,
       588.31,
-      163.11,
+      166.4,
       597.64
      ]
     }
@@ -5523,17 +7612,33 @@
    "targets": [
     "r50"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c118",
-   "text": "Sacks, 1984",
+   "text": "(Sacks, 1984",
+   "core": {
+    "text": "Sacks, 1984",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       353.6,
+       62.84,
+       399.37,
+       72.17
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      353.6,
+      350.31,
       62.84,
       399.37,
       72.17
@@ -5543,11 +7648,27 @@
    "targets": [
     "r106"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c119",
    "text": "1992",
+   "core": {
+    "text": "1992",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       405.99,
+       62.84,
+       424.23,
+       72.17
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5563,11 +7684,27 @@
    "targets": [
     "r107"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c120",
    "text": "Tekin, 2017",
+   "core": {
+    "text": "Tekin, 2017",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       388.02,
+       85.75,
+       436.34,
+       95.08
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5583,19 +7720,35 @@
    "targets": [
     "r121"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c121",
-   "text": "Goodwin, 1994",
+   "text": "(Goodwin, 1994)",
+   "core": {
+    "text": "Goodwin, 1994",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       332.55,
+       131.58,
+       391.28,
+       140.91
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      332.55,
+      329.26,
       131.58,
-      391.28,
+      394.56,
       140.91
      ]
     }
@@ -5603,11 +7756,36 @@
    "targets": [
     "r34"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c122",
    "text": "Lee, 2011",
+   "core": {
+    "text": "Lee, 2011",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       535.05,
+       188.87,
+       550.4,
+       198.2
+      ]
+     },
+     {
+      "page": 3,
+      "box": [
+       303.67,
+       200.33,
+       321.91,
+       209.65
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5632,17 +7810,33 @@
    "targets": [
     "r65"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c123",
-   "text": "Mondada and Keel, 2017",
+   "text": "(Mondada and Keel, 2017",
+   "core": {
+    "text": "Mondada and Keel, 2017",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       392.3,
+       223.24,
+       492.37,
+       232.57
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      392.3,
+      389.02,
       223.24,
       492.37,
       232.57
@@ -5652,11 +7846,27 @@
    "targets": [
     "r84"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c124",
    "text": "Tekin, 2017",
+   "core": {
+    "text": "Tekin, 2017",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       498.36,
+       223.24,
+       544.95,
+       232.57
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5672,19 +7882,35 @@
    "targets": [
     "r121"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c125",
-   "text": "Jacobs-Huey, 1996",
+   "text": "(Jacobs-Huey, 1996, p. 47)",
+   "core": {
+    "text": "Jacobs-Huey, 1996",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       399.26,
+       269.07,
+       473.8,
+       278.42
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      399.26,
+      395.97,
       269.07,
-      473.8,
+      507.25,
       278.42
      ]
     }
@@ -5692,19 +7918,35 @@
    "targets": [
     "r54"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c126",
-   "text": "Oshima, 2009",
+   "text": "(Oshima, 2009)",
+   "core": {
+    "text": "Oshima, 2009",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       374.24,
+       291.98,
+       427.08,
+       301.31
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 3,
      "box": [
-      374.24,
+      370.96,
       291.98,
-      427.08,
+      430.37,
       301.31
      ]
     }
@@ -5712,17 +7954,42 @@
    "targets": [
     "r93"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c127",
-   "text": "Sacks et al., 1974",
+   "text": "(Sacks et al., 1974)",
+   "core": {
+    "text": "Sacks et al., 1974",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       270.81,
+       165.95,
+       291.71,
+       175.28
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       44.98,
+       177.41,
+       84.78,
+       186.74
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      270.81,
+      267.53,
       165.95,
       291.71,
       175.28
@@ -5733,7 +8000,7 @@
      "box": [
       44.98,
       177.41,
-      84.78,
+      88.06,
       186.74
      ]
     }
@@ -5741,17 +8008,33 @@
    "targets": [
     "r108"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c128",
-   "text": "Ochs et al., 1996",
+   "text": "(Ochs et al., 1996",
+   "core": {
+    "text": "Ochs et al., 1996",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       186.14,
+       177.41,
+       247.33,
+       186.74
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      186.14,
+      182.85,
       177.41,
       247.33,
       186.74
@@ -5761,11 +8044,36 @@
    "targets": [
     "r92"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c129",
    "text": "Hakulinen and Selting, 2005",
+   "core": {
+    "text": "Hakulinen and Selting, 2005",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       251.36,
+       177.41,
+       291.71,
+       186.74
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       44.98,
+       188.87,
+       113.54,
+       198.23
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5790,11 +8098,27 @@
    "targets": [
     "r40"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c130",
    "text": "Couper-Kuhlen and Selting, 2018",
+   "core": {
+    "text": "Couper-Kuhlen and Selting, 2018",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       119.58,
+       188.87,
+       252.08,
+       198.23
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5810,19 +8134,35 @@
    "targets": [
     "r11"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c131",
-   "text": "Streeck et al., 2011",
+   "text": "(Streeck et al., 2011)",
+   "core": {
+    "text": "Streeck et al., 2011",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       176.8,
+       200.33,
+       248.98,
+       209.65
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      176.8,
+      173.51,
       200.33,
-      248.98,
+      252.27,
       209.65
      ]
     }
@@ -5830,19 +8170,35 @@
    "targets": [
     "r120"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c132",
-   "text": "Goodwin, 2007",
+   "text": "(Goodwin, 2007)",
+   "core": {
+    "text": "Goodwin, 2007",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       113.45,
+       291.98,
+       174.17,
+       301.31
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      113.45,
+      110.16,
       291.98,
-      174.17,
+      177.46,
       301.31
      ]
     }
@@ -5850,17 +8206,42 @@
    "targets": [
     "r35"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c133",
-   "text": "Pekarek Doehler, 2019",
+   "text": "(Pekarek Doehler, 2019)",
+   "core": {
+    "text": "Pekarek Doehler, 2019",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       261.17,
+       303.44,
+       291.85,
+       312.77
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       44.98,
+       314.9,
+       101.11,
+       324.22
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      261.17,
+      257.88,
       303.44,
       291.85,
       312.77
@@ -5871,7 +8252,7 @@
      "box": [
       44.98,
       314.9,
-      101.11,
+      104.39,
       324.22
      ]
     }
@@ -5879,17 +8260,42 @@
    "targets": [
     "r98"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c134",
-   "text": "Mondada, 2013a",
+   "text": "(Mondada, 2013a)",
+   "core": {
+    "text": "Mondada, 2013a",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       252.62,
+       573.38,
+       291.71,
+       582.71
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       44.98,
+       584.83,
+       67.39,
+       594.16
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      252.62,
+      249.34,
       573.38,
       291.71,
       582.71
@@ -5900,7 +8306,7 @@
      "box": [
       44.98,
       584.83,
-      67.39,
+      70.68,
       594.16
      ]
     }
@@ -5908,11 +8314,36 @@
    "targets": [
     "r77"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c135",
    "text": "Mondada, 2011",
+   "core": {
+    "text": "Mondada, 2011",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       511.32,
+       410.09,
+       550.4,
+       419.42
+      ]
+     },
+     {
+      "page": 4,
+      "box": [
+       303.67,
+       421.54,
+       321.91,
+       430.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5937,11 +8368,27 @@
    "targets": [
     "r76"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c136",
    "text": "2013b",
+   "core": {
+    "text": "2013b",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       328.57,
+       421.54,
+       351.63,
+       430.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5957,11 +8404,27 @@
    "targets": [
     "r78"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c137",
    "text": "Keevallik, 2009",
+   "core": {
+    "text": "Keevallik, 2009",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       488.16,
+       421.54,
+       548.23,
+       430.87
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5977,11 +8440,27 @@
    "targets": [
     "r58"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c138",
    "text": "Monzoni, 2009",
+   "core": {
+    "text": "Monzoni, 2009",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       303.67,
+       433.0,
+       361.6,
+       442.33
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -5997,11 +8476,27 @@
    "targets": [
     "r86"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c139",
    "text": "Seuren and Huiskes, 2017",
+   "core": {
+    "text": "Seuren and Huiskes, 2017",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       366.2,
+       433.0,
+       465.24,
+       442.33
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6017,11 +8512,27 @@
    "targets": [
     "r112"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c140",
    "text": "Deppermann and De Stefani, 2019",
+   "core": {
+    "text": "Deppermann and De Stefani, 2019",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       44.98,
+       143.04,
+       183.14,
+       152.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6037,19 +8548,35 @@
    "targets": [
     "r15"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c141",
-   "text": "Lindwall et al., 2015",
+   "text": "(Lindwall et al., 2015)",
+   "core": {
+    "text": "Lindwall et al., 2015",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       110.28,
+       285.34,
+       193.11,
+       294.67
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      110.28,
+      106.99,
       285.34,
-      193.11,
+      196.4,
       294.67
      ]
     }
@@ -6057,19 +8584,35 @@
    "targets": [
     "r70"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c142",
-   "text": "Lindwall et al., 2015",
+   "text": "(Lindwall et al., 2015)",
+   "core": {
+    "text": "Lindwall et al., 2015",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       48.27,
+       319.71,
+       124.12,
+       329.04
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      48.27,
+      44.98,
       319.71,
-      124.12,
+      127.41,
       329.04
      ]
     }
@@ -6077,19 +8620,35 @@
    "targets": [
     "r70"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c143",
-   "text": "Craven and Potter, 2010",
+   "text": "(Craven and Potter, 2010)",
+   "core": {
+    "text": "Craven and Potter, 2010",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       135.67,
+       411.37,
+       228.12,
+       420.69
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      135.67,
+      132.38,
       411.37,
-      228.12,
+      231.41,
       420.69
      ]
     }
@@ -6097,11 +8656,36 @@
    "targets": [
     "r7"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c144",
    "text": "Vine, 2009",
+   "core": {
+    "text": "Vine, 2009",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       271.54,
+       422.82,
+       291.71,
+       432.15
+      ]
+     },
+     {
+      "page": 5,
+      "box": [
+       44.98,
+       434.28,
+       63.22,
+       443.61
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6126,17 +8710,42 @@
    "targets": [
     "r124"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c145",
-   "text": "Couper-Kuhlen and Thompson, 2005",
+   "text": "(Couper-Kuhlen and Thompson, 2005)",
+   "core": {
+    "text": "Couper-Kuhlen and Thompson, 2005",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       490.34,
+       524.43,
+       550.4,
+       533.76
+      ]
+     },
+     {
+      "page": 5,
+      "box": [
+       303.67,
+       535.88,
+       384.72,
+       545.21
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      490.34,
+      487.06,
       524.43,
       550.4,
       533.76
@@ -6147,7 +8756,7 @@
      "box": [
       303.67,
       535.88,
-      384.72,
+      388.01,
       545.21
      ]
     }
@@ -6155,19 +8764,35 @@
    "targets": [
     "r10"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c146",
-   "text": "Goodwin, 2014",
+   "text": "(Goodwin, 2014)",
+   "core": {
+    "text": "Goodwin, 2014",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       155.08,
+       97.21,
+       214.45,
+       106.54
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      155.08,
+      151.79,
       97.21,
-      214.45,
+      217.74,
       106.54
      ]
     }
@@ -6175,19 +8800,35 @@
    "targets": [
     "r36"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c147",
-   "text": "McNeill, 1985",
+   "text": "(McNeill, 1985)",
+   "core": {
+    "text": "McNeill, 1985",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       232.1,
+       108.67,
+       286.25,
+       118.0
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      232.1,
+      228.82,
       108.67,
-      286.25,
+      289.54,
       118.0
      ]
     }
@@ -6195,11 +8836,36 @@
    "targets": [
     "r74"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c148",
    "text": "Goodwin, 2007",
+   "core": {
+    "text": "Goodwin, 2007",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       253.8,
+       131.58,
+       291.72,
+       140.91
+      ]
+     },
+     {
+      "page": 7,
+      "box": [
+       44.98,
+       143.04,
+       63.22,
+       152.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6224,17 +8890,33 @@
    "targets": [
     "r35"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c149",
-   "text": "De Stefani and Gazin, 2014",
+   "text": "(De Stefani and Gazin, 2014",
+   "core": {
+    "text": "De Stefani and Gazin, 2014",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       177.68,
+       200.33,
+       289.55,
+       209.65
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      177.68,
+      174.39,
       200.33,
       289.55,
       209.65
@@ -6244,11 +8926,27 @@
    "targets": [
     "r20"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c150",
    "text": "Deppermann, 2018",
+   "core": {
+    "text": "Deppermann, 2018",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       44.98,
+       211.78,
+       118.43,
+       221.11
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6264,11 +8962,36 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c151",
    "text": "Kärkkäinen and Thompson, 2018",
+   "core": {
+    "text": "Kärkkäinen and Thompson, 2018",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       225.37,
+       360.72,
+       291.72,
+       370.05
+      ]
+     },
+     {
+      "page": 7,
+      "box": [
+       44.98,
+       372.18,
+       109.6,
+       381.51
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6293,11 +9016,27 @@
    "targets": [
     "r57"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c152",
    "text": "Streeck’s, 2009",
+   "core": {
+    "text": "Streeck’s, 2009",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       153.47,
+       555.49,
+       210.32,
+       564.82
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6313,11 +9052,27 @@
    "targets": [
     "r118"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c153",
    "text": "Lerner, 2013",
+   "core": {
+    "text": "Lerner, 2013",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       114.7,
+       647.15,
+       164.53,
+       656.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6333,31 +9088,72 @@
    "targets": [
     "r66"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c154",
-   "text": "Raclaw and Ford, 2017",
+   "text": "(Raclaw and Ford, 2017, p. 1)",
+   "core": {
+    "text": "Raclaw and Ford, 2017",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       455.14,
+       74.3,
+       548.24,
+       83.63
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      455.14,
+      451.86,
       74.3,
-      548.24,
+      550.4,
       83.63
+     ]
+    },
+    {
+     "page": 7,
+     "box": [
+      303.67,
+      85.75,
+      322.33,
+      95.08
      ]
     }
    ],
    "targets": [
     "r99"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c155",
    "text": "Holt, 2012",
+   "core": {
+    "text": "Holt, 2012",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       303.67,
+       143.04,
+       345.41,
+       152.37
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6373,19 +9169,35 @@
    "targets": [
     "r49"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c156",
-   "text": "Horlacher, 2017",
+   "text": "(Horlacher, 2017)",
+   "core": {
+    "text": "Horlacher, 2017",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       382.14,
+       246.15,
+       443.21,
+       255.48
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      382.14,
+      378.85,
       246.15,
-      443.21,
+      446.5,
       255.48
      ]
     }
@@ -6393,19 +9205,35 @@
    "targets": [
     "r50"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c157",
-   "text": "Jefferson et al., 1987",
+   "text": "(Jefferson et al., 1987)",
+   "core": {
+    "text": "Jefferson et al., 1987",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       436.1,
+       291.98,
+       515.05,
+       301.31
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      436.1,
+      432.81,
       291.98,
-      515.05,
+      518.34,
       301.31
      ]
     }
@@ -6413,19 +9241,35 @@
    "targets": [
     "r55"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c158",
-   "text": "Glenn, 2003",
+   "text": "(Glenn, 2003)",
+   "core": {
+    "text": "Glenn, 2003",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       306.95,
+       624.24,
+       356.67,
+       633.56
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 7,
      "box": [
-      306.95,
+      303.67,
       624.24,
-      356.67,
+      359.95,
       633.56
      ]
     }
@@ -6433,11 +9277,27 @@
    "targets": [
     "r33"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c159",
    "text": "Holt, 2012",
+   "core": {
+    "text": "Holt, 2012",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       508.48,
+       635.69,
+       550.4,
+       645.02
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6453,17 +9313,42 @@
    "targets": [
     "r49"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c160",
-   "text": "De Stefani and Horlacher, 2008",
+   "text": "(De Stefani and Horlacher, 2008)",
+   "core": {
+    "text": "De Stefani and Horlacher, 2008",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       230.34,
+       350.26,
+       291.71,
+       359.59
+      ]
+     },
+     {
+      "page": 9,
+      "box": [
+       44.98,
+       361.72,
+       108.15,
+       371.05
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 9,
      "box": [
-      230.34,
+      227.06,
       350.26,
       291.71,
       359.59
@@ -6474,7 +9359,7 @@
      "box": [
       44.98,
       361.72,
-      108.15,
+      111.43,
       371.05
      ]
     }
@@ -6482,11 +9367,36 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c161",
    "text": "De Stefani and Horlacher, 2018",
+   "core": {
+    "text": "De Stefani and Horlacher, 2018",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       251.39,
+       373.18,
+       291.71,
+       382.51
+      ]
+     },
+     {
+      "page": 9,
+      "box": [
+       44.98,
+       384.63,
+       123.53,
+       393.96
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6511,11 +9421,27 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c162",
    "text": "Horlacher, forthcoming",
+   "core": {
+    "text": "Horlacher, forthcoming",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       128.17,
+       384.63,
+       219.6,
+       393.99
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6531,17 +9457,42 @@
    "targets": [
     "r52"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c163",
-   "text": "Goodwin, 2006",
+   "text": "(Goodwin, 2006",
+   "core": {
+    "text": "Goodwin, 2006",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       261.15,
+       661.06,
+       291.08,
+       668.43
+      ]
+     },
+     {
+      "page": 1,
+      "box": [
+       44.98,
+       670.03,
+       59.38,
+       677.39
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 1,
      "box": [
-      261.15,
+      258.55,
       661.06,
       291.08,
       668.43
@@ -6560,11 +9511,27 @@
    "targets": [
     "r37"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
    "id": "c164",
    "text": "Rauniomaa, 2017",
+   "core": {
+    "text": "Rauniomaa, 2017",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       88.9,
+       670.03,
+       142.96,
+       677.39
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6580,11 +9547,27 @@
    "targets": [
     "r100"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
    "id": "c165",
-   "text": "Deppermann (2018",
+   "text": "Deppermann (2018, p. 267)",
+   "core": {
+    "text": "Deppermann (2018",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       93.89,
+       678.99,
+       153.12,
+       686.36
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6592,7 +9575,7 @@
      "box": [
       93.89,
       678.99,
-      153.12,
+      178.01,
       686.36
      ]
     }
@@ -6600,11 +9583,27 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
    "id": "c166",
    "text": "Cekaite, 2010",
+   "core": {
+    "text": "Cekaite, 2010",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       194.31,
+       697.92,
+       235.98,
+       705.29
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6620,11 +9619,27 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
    "id": "c167",
    "text": "Nishizaka, 2011",
+   "core": {
+    "text": "Nishizaka, 2011",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       240.6,
+       697.92,
+       289.37,
+       705.29
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6640,11 +9655,27 @@
    "targets": [
     "r89"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
    "id": "c168",
    "text": "Goodwin, 2017",
+   "core": {
+    "text": "Goodwin, 2017",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       44.98,
+       706.89,
+       92.9,
+       714.25
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6660,11 +9691,27 @@
    "targets": [
     "r38"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
    "id": "c169",
    "text": "Heath, 1986",
+   "core": {
+    "text": "Heath, 1986",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       127.2,
+       706.89,
+       165.48,
+       714.25
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6680,19 +9727,35 @@
    "targets": [
     "r42"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
    "id": "c170",
-   "text": "Mondada, 2013a",
+   "text": "(Mondada, 2013a)",
+   "core": {
+    "text": "Mondada, 2013a",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       135.93,
+       695.93,
+       186.18,
+       703.3
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 4,
      "box": [
-      135.93,
+      133.34,
       695.93,
-      186.18,
+      188.78,
       703.3
      ]
     }
@@ -6700,11 +9763,27 @@
    "targets": [
     "r77"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
    "id": "c171",
    "text": "ICOR, 2013",
+   "core": {
+    "text": "ICOR, 2013",
+    "regions": [
+     {
+      "page": 4,
+      "box": [
+       488.97,
+       641.33,
+       526.19,
+       648.7
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
@@ -6720,19 +9799,35 @@
    "targets": [
     "r53"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   },
   {
    "id": "c172",
-   "text": "Gadet, 1989",
+   "text": "(Gadet, 1989)",
+   "core": {
+    "text": "Gadet, 1989",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       446.49,
+       652.09,
+       482.76,
+       659.46
+      ]
+     }
+    ]
+   },
    "style": "author-year",
    "regions": [
     {
      "page": 5,
      "box": [
-      446.49,
+      443.9,
       652.09,
-      482.76,
+      485.36,
       659.46
      ]
     }
@@ -6740,6 +9835,8 @@
    "targets": [
     "r31"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "float"
   }
  ],
@@ -6760,7 +9857,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Requests",
@@ -6778,7 +9876,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Requests and Other Actions: Action Formation and Ascription",
@@ -6796,7 +9895,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Requests in (Hairdressing) Service Encounters",
@@ -6814,7 +9914,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Touching the Body",
@@ -6832,7 +9933,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Expert-Novice Categories",
@@ -6850,7 +9952,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Data, Methods, and Sketch of the Analysis",
@@ -6868,7 +9971,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Grammatical Features of Clients’ Requests",
@@ -6886,7 +9990,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Sequential Environments of Clients’ Requests",
@@ -6904,7 +10009,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Analysis",
@@ -6922,7 +10028,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Later Requests and Self-Touching Practices",
@@ -6940,7 +10047,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Urgent Requests and Gaze Search",
@@ -6958,7 +10066,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Conclusion",
@@ -6976,7 +10085,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Data Availability Statement",
@@ -6994,7 +10104,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": true
   },
   {
    "title": "Ethics Statement",
@@ -7012,7 +10123,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": true
   },
   {
    "title": "Author Contributions",
@@ -7030,43 +10142,8 @@
      ]
     }
    ],
-   "context": "body"
-  },
-  {
-   "title": "Conflict of Interest",
-   "level": 1,
-   "page": 17,
-   "y": 149.67,
-   "regions": [
-    {
-     "page": 17,
-     "box": [
-      44.98,
-      149.67,
-      105.97,
-      156.7
-     ]
-    }
-   ],
-   "context": "body"
-  },
-  {
-   "title": "Publisher’s Note",
-   "level": 1,
-   "page": 17,
-   "y": 64.46,
-   "regions": [
-    {
-     "page": 17,
-     "box": [
-      303.36,
-      64.46,
-      354.49,
-      71.52
-     ]
-    }
-   ],
-   "context": "body"
+   "context": "body",
+   "optional": true
   },
   {
    "title": "Funding",
@@ -7084,7 +10161,8 @@
      ]
     }
    ],
-   "context": "back"
+   "context": "back",
+   "optional": true
   },
   {
    "title": "References",
@@ -7102,7 +10180,28 @@
      ]
     }
    ],
-   "context": "back"
+   "context": "back",
+   "optional": false
+  },
+  {
+   "title": "ACKNOWLEDGMENTS",
+   "level": 1,
+   "page": 14,
+   "y": 219.37,
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      303.59,
+      219.37,
+      434.56,
+      230.55
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true,
+   "source": "human"
   }
  ],
  "crossrefs": []

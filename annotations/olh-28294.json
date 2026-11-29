@@ -1,0 +1,58 @@
+{
+ "paper": "olh-28294",
+ "annotations": [
+  {
+   "id": "a1",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 13,
+     "box": [
+      217.24,
+      579.1,
+      241.17,
+      592.37
+     ]
+    }
+   ],
+   "text": "1995",
+   "targets": [],
+   "note": "Can't find it in the references",
+   "created": "2026-11-29T07:38:50+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "30e9c945eba371ca0547eff2c299d90df544fd97ecc87143e4b294b9f00535a2"
+   }
+  },
+  {
+   "id": "a2",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 19,
+     "box": [
+      133.65,
+      285.43,
+      158.77,
+      298.7
+     ]
+    }
+   ],
+   "text": "2020",
+   "targets": [
+    {
+     "id": "r1",
+     "xml_id": "B1",
+     "text": "Ailes, K 2020 The Performance and Perception of Authenticity in Contemporary U.K. Spoken Word Poetry. Unpublished thesis (PhD), University of Strathclyde. https://stax.strath.ac.uk/concern/ theses/6q1"
+    }
+   ],
+   "created": "2026-11-29T07:40:11+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "30e9c945eba371ca0547eff2c299d90df544fd97ecc87143e4b294b9f00535a2"
+   }
+  }
+ ]
+}

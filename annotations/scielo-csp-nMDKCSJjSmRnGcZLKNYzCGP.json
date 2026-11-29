@@ -1,0 +1,51 @@
+{
+ "paper": "scielo-csp-nMDKCSJjSmRnGcZLKNYzCGP",
+ "annotations": [
+  {
+   "id": "a1",
+   "kind": "add",
+   "type": "heading",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      65.2,
+      68.46,
+      136.65,
+      81.4
+     ]
+    }
+   ],
+   "text": "Colaboradores",
+   "level": 1,
+   "created": "2026-11-29T07:10:03+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "955a55e54f14196eb0e7d6d22a9cef33d5995939ff840375105e9794ccc2ed4a"
+   }
+  },
+  {
+   "id": "a2",
+   "kind": "add",
+   "type": "heading",
+   "regions": [
+    {
+     "page": 8,
+     "box": [
+      65.2,
+      184.96,
+      194.91,
+      197.9
+     ]
+    }
+   ],
+   "text": "Informaciones adicionales",
+   "level": 1,
+   "created": "2026-11-29T07:10:10+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "955a55e54f14196eb0e7d6d22a9cef33d5995939ff840375105e9794ccc2ed4a"
+   }
+  }
+ ]
+}

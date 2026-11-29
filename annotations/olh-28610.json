@@ -1,0 +1,63 @@
+{
+ "paper": "olh-28610",
+ "annotations": [
+  {
+   "id": "a1",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 0,
+     "box": [
+      87.62,
+      362.56,
+      110.82,
+      375.75
+     ]
+    }
+   ],
+   "text": "1855",
+   "targets": [
+    {
+     "id": "r5",
+     "xml_id": "B5",
+     "text": "Gaskell, E C [1854–55] 1906 North and South. With an introduction by A. W. Ward. London: Smith, Elder, & Co.; New York: G. P. Putnam’s Sons."
+    }
+   ],
+   "created": "2026-11-29T07:41:25+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "7cd5393ea2dfeb4de54c21010a3344a4e2c772b596992979b6d6caf7bd900f7f"
+   }
+  },
+  {
+   "id": "a2",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 1,
+     "box": [
+      438.77,
+      205.25,
+      461.38,
+      218.52
+     ]
+    }
+   ],
+   "text": "1855",
+   "targets": [
+    {
+     "id": "r5",
+     "xml_id": "B5",
+     "text": "Gaskell, E C [1854–55] 1906 North and South. With an introduction by A. W. Ward. London: Smith, Elder, & Co.; New York: G. P. Putnam’s Sons."
+    }
+   ],
+   "created": "2026-11-29T07:41:51+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "7cd5393ea2dfeb4de54c21010a3344a4e2c772b596992979b6d6caf7bd900f7f"
+   }
+  }
+ ]
+}

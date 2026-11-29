@@ -1,0 +1,89 @@
+{
+ "paper": "pmc-PMC8716107",
+ "annotations": [
+  {
+   "id": "a1",
+   "kind": "flag",
+   "item": {
+    "type": "heading",
+    "id": "h32",
+    "text": "Author contributions",
+    "level": 1,
+    "regions": [
+     {
+      "page": 25,
+      "box": [
+       168.53,
+       140.94,
+       256.18,
+       151.64
+      ]
+     }
+    ]
+   },
+   "problem": "not-an-item",
+   "note": "It's a subsection of additional information, and \"funding\" as another subsection is not annotated as a heading.",
+   "created": "2026-11-29T06:06:51+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "71a80453335f25e0f993cd75d634cc4d668f9367748c9ef0d3c784a239080b9b"
+   }
+  },
+  {
+   "id": "a2",
+   "kind": "flag",
+   "item": {
+    "type": "heading",
+    "id": "h33",
+    "text": "Ethics",
+    "level": 1,
+    "regions": [
+     {
+      "page": 25,
+      "box": [
+       168.52,
+       282.94,
+       193.36,
+       293.64
+      ]
+     }
+    ]
+   },
+   "problem": "not-an-item",
+   "note": "same as \"Author contributions\", it should not be counted as a heading for consistency",
+   "created": "2026-11-29T06:08:08+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "71a80453335f25e0f993cd75d634cc4d668f9367748c9ef0d3c784a239080b9b"
+   }
+  },
+  {
+   "id": "a3",
+   "kind": "flag",
+   "item": {
+    "type": "heading",
+    "id": "h35",
+    "text": "Data availability",
+    "level": 1,
+    "regions": [
+     {
+      "page": 25,
+      "box": [
+       168.53,
+       498.54,
+       235.9,
+       509.24
+      ]
+     }
+    ]
+   },
+   "problem": "not-an-item",
+   "note": "same as above",
+   "created": "2026-11-29T06:08:19+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "71a80453335f25e0f993cd75d634cc4d668f9367748c9ef0d3c784a239080b9b"
+   }
+  }
+ ]
+}

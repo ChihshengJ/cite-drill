@@ -1,0 +1,35 @@
+{
+ "paper": "pmc-PMC9734790",
+ "annotations": [
+  {
+   "id": "a1",
+   "kind": "add",
+   "type": "citation",
+   "regions": [
+    {
+     "page": 6,
+     "box": [
+      173.29,
+      130.52,
+      218.76,
+      139.68
+     ]
+    }
+   ],
+   "text": "Geels 2007",
+   "targets": [
+    {
+     "id": "r19",
+     "xml_id": "CR19",
+     "text": "Geels, Frank W., und Johan Schot. 2007. Typology of sociotechnical transition pathways. Research Policy 36:399–417."
+    }
+   ],
+   "note": "Don't know if it's this one cuz this one's been referenced as Geel und Schot, 2007, but I can't read German.",
+   "created": "2026-11-29T06:57:42+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "f8cd5b4bbeb06130b59e6141e5fc647a0ad9c2b30664a66778c60281c6b6b511"
+   }
+  }
+ ]
+}

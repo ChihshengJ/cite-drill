@@ -1,0 +1,28 @@
+{
+ "paper": "pmc-PMC9377526",
+ "annotations": [
+  {
+   "id": "a1",
+   "kind": "add",
+   "type": "heading",
+   "regions": [
+    {
+     "page": 14,
+     "box": [
+      303.59,
+      219.37,
+      434.56,
+      230.55
+     ]
+    }
+   ],
+   "text": "ACKNOWLEDGMENTS",
+   "level": 1,
+   "created": "2026-11-29T06:53:00+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "16d9ef6ca3ad0089ca2d841a957b1937e6297bd39aace3fb23eb4fb118462b39"
+   }
+  }
+ ]
+}

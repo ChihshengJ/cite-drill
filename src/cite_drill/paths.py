@@ -10,6 +10,7 @@ MANIFEST = REPO / "manifest" / "papers.jsonl"
 GOLD_DIR = REPO / "gold"
 SCHEMA_DIR = REPO / "schema"
 RUNS_DIR = REPO / "runs"
+ANN_DIR = REPO / "annotations"  # human annotations from `cite-drill review` (committed)
 
 
 def cache_dir() -> Path:

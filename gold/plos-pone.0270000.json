@@ -1,5 +1,5 @@
 {
- "schema": "cite-drill/gold@0.1",
+ "schema": "cite-drill/gold@0.2",
  "id": "plos-pone.0270000",
  "pages": [
   {
@@ -80,6 +80,9 @@
   "sha256": {
    "xml": "2ff96d8447a8f876a6b0caef644fdf2b6d9ca91d182c3d9031e314db61cb6e3c",
    "pdf": "fa637235bedf92476bff24e309b2507fe9ab06de5efb5daf5b97b95629d2cd4a"
+  },
+  "annotations": {
+   "applied": 1
   }
  },
  "metadata": {
@@ -1089,15 +1092,29 @@
  "citations": [
   {
    "id": "c1",
-   "text": "1–4",
+   "text": "[1–4]",
+   "core": {
+    "text": "1–4",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       304.6,
+       272.81,
+       319.3,
+       281.81
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      304.6,
+      301.21,
       272.81,
-      319.3,
+      322.69,
       281.81
      ]
     }
@@ -1108,19 +1125,35 @@
     "r3",
     "r4"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c2",
-   "text": "5",
+   "text": "[5]",
+   "core": {
+    "text": "5",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       392.76,
+       285.79,
+       397.55,
+       294.79
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      392.76,
+      389.36,
       285.79,
-      397.55,
+      400.93,
       294.79
      ]
     }
@@ -1128,19 +1161,35 @@
    "targets": [
     "r5"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c3",
-   "text": "6",
+   "text": "[6]",
+   "core": {
+    "text": "6",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       377.79,
+       311.81,
+       382.58,
+       320.81
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      377.79,
+      374.4,
       311.81,
-      382.58,
+      385.97,
       320.81
      ]
     }
@@ -1148,19 +1197,35 @@
    "targets": [
     "r6"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c4",
-   "text": "7",
+   "text": "[7]",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       323.99,
+       324.79,
+       328.78,
+       333.79
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      323.99,
+      320.6,
       324.79,
-      328.78,
+      332.17,
       333.79
      ]
     }
@@ -1168,19 +1233,35 @@
    "targets": [
     "r7"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c5",
-   "text": "8",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       500.53,
+       337.78,
+       505.32,
+       346.78
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      500.53,
+      497.14,
       337.78,
-      505.32,
+      508.71,
       346.78
      ]
     }
@@ -1188,17 +1269,33 @@
    "targets": [
     "r8"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c6",
-   "text": "1",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       419.34,
+       415.78,
+       424.13,
+       424.78
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      419.34,
+      415.95,
       415.78,
       424.13,
       424.78
@@ -1208,11 +1305,27 @@
    "targets": [
     "r1"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c7",
    "text": "3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       428.6,
+       415.78,
+       433.39,
+       424.78
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1228,11 +1341,27 @@
    "targets": [
     "r3"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c8",
    "text": "7",
+   "core": {
+    "text": "7",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       437.78,
+       415.78,
+       442.57,
+       424.78
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1248,11 +1377,27 @@
    "targets": [
     "r7"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c9",
    "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       447.02,
+       415.78,
+       451.81,
+       424.78
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1268,17 +1413,33 @@
    "targets": [
     "r9"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c10",
-   "text": "10",
+   "text": "[10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       562.09,
+       428.82,
+       571.63,
+       437.82
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      562.09,
+      558.7,
       428.82,
       571.63,
       437.82
@@ -1288,11 +1449,27 @@
    "targets": [
     "r10"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c11",
    "text": "11",
+   "core": {
+    "text": "11",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       200.01,
+       441.81,
+       209.55,
+       450.81
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1308,17 +1485,33 @@
    "targets": [
     "r11"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c12",
-   "text": "12",
+   "text": "[12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       548.89,
+       454.79,
+       558.43,
+       463.79
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      548.89,
+      545.5,
       454.79,
       558.43,
       463.79
@@ -1328,11 +1521,27 @@
    "targets": [
     "r12"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c13",
    "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       200.01,
+       467.77,
+       209.55,
+       476.77
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1348,19 +1557,35 @@
    "targets": [
     "r13"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c14",
-   "text": "14",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       276.31,
+       558.82,
+       285.85,
+       567.82
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      276.31,
+      272.92,
       558.82,
-      285.85,
+      289.24,
       567.82
      ]
     }
@@ -1368,19 +1593,35 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c15",
-   "text": "15",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       334.53,
+       584.79,
+       344.07,
+       593.79
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      334.53,
+      331.14,
       584.79,
-      344.07,
+      347.46,
       593.79
      ]
     }
@@ -1388,19 +1629,35 @@
    "targets": [
     "r15"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c16",
-   "text": "16–18",
+   "text": "[16–18]",
+   "core": {
+    "text": "16–18",
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       503.93,
+       662.79,
+       528.13,
+       671.79
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 1,
      "box": [
-      503.93,
+      500.54,
       662.79,
-      528.13,
+      531.52,
       671.79
      ]
     }
@@ -1410,19 +1667,35 @@
     "r17",
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c17",
-   "text": "15",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 2,
+      "box": [
+       380.0,
+       519.82,
+       389.54,
+       528.82
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 2,
      "box": [
-      380.0,
+      376.61,
       519.82,
-      389.54,
+      392.93,
       528.82
      ]
     }
@@ -1430,19 +1703,35 @@
    "targets": [
     "r15"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c18",
-   "text": "19",
+   "text": "[19]",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       460.16,
+       160.72,
+       469.7,
+       169.72
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 3,
      "box": [
-      460.16,
+      456.77,
       160.72,
-      469.7,
+      473.09,
       169.72
      ]
     }
@@ -1450,19 +1739,35 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c19",
-   "text": "20",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       502.91,
+       212.71,
+       512.45,
+       221.71
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 3,
      "box": [
-      502.91,
+      499.52,
       212.71,
-      512.45,
+      515.84,
       221.71
      ]
     }
@@ -1470,19 +1775,35 @@
    "targets": [
     "r20"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c20",
-   "text": "18",
+   "text": "[18]",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       221.83,
+       281.76,
+       231.37,
+       290.76
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 3,
      "box": [
-      221.83,
+      218.44,
       281.76,
-      231.37,
+      234.76,
       290.76
      ]
     }
@@ -1490,19 +1811,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c21",
-   "text": "21",
+   "text": "[21]",
+   "core": {
+    "text": "21",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       319.28,
+       307.79,
+       328.82,
+       316.79
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 3,
      "box": [
-      319.28,
+      315.89,
       307.79,
-      328.82,
+      332.21,
       316.79
      ]
     }
@@ -1510,19 +1847,35 @@
    "targets": [
     "r21"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c22",
-   "text": "22",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       508.86,
+       385.74,
+       518.4,
+       394.74
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 3,
      "box": [
-      508.86,
+      505.47,
       385.74,
-      518.4,
+      521.79,
       394.74
      ]
     }
@@ -1530,19 +1883,35 @@
    "targets": [
     "r22"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c23",
-   "text": "22",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       481.76,
+       411.76,
+       491.3,
+       420.76
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 3,
      "box": [
-      481.76,
+      478.37,
       411.76,
-      491.3,
+      494.69,
       420.76
      ]
     }
@@ -1550,19 +1919,35 @@
    "targets": [
     "r22"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c24",
-   "text": "22",
+   "text": "[22]",
+   "core": {
+    "text": "22",
+    "regions": [
+     {
+      "page": 3,
+      "box": [
+       457.38,
+       450.76,
+       466.92,
+       459.76
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 3,
      "box": [
-      457.38,
+      453.99,
       450.76,
-      466.92,
+      470.31,
       459.76
      ]
     }
@@ -1570,17 +1955,33 @@
    "targets": [
     "r22"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c25",
-   "text": "20",
+   "text": "[20",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       203.4,
+       667.61,
+       212.94,
+       676.61
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 5,
      "box": [
-      203.4,
+      200.01,
       667.61,
       212.94,
       676.61
@@ -1590,11 +1991,27 @@
    "targets": [
     "r20"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c26",
    "text": "23",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 5,
+      "box": [
+       217.36,
+       667.61,
+       226.9,
+       676.61
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1610,17 +2027,33 @@
    "targets": [
     "r23"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c27",
-   "text": "3",
+   "text": "[3",
+   "core": {
+    "text": "3",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       308.0,
+       268.16,
+       312.79,
+       277.16
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 7,
      "box": [
-      308.0,
+      304.61,
       268.16,
       312.79,
       277.16
@@ -1630,11 +2063,27 @@
    "targets": [
     "r3"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c28",
    "text": "9",
+   "core": {
+    "text": "9",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       317.2,
+       268.16,
+       321.99,
+       277.16
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1650,11 +2099,27 @@
    "targets": [
     "r9"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c29",
    "text": "24–27",
+   "core": {
+    "text": "24–27",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       326.44,
+       268.16,
+       350.64,
+       277.16
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1673,19 +2138,35 @@
     "r26",
     "r27"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c30",
-   "text": "14",
+   "text": "[14]",
+   "core": {
+    "text": "14",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       540.04,
+       294.18,
+       549.58,
+       303.18
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 7,
      "box": [
-      540.04,
+      536.65,
       294.18,
-      549.58,
+      552.97,
       303.18
      ]
     }
@@ -1693,17 +2174,33 @@
    "targets": [
     "r14"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c31",
-   "text": "1",
+   "text": "[1",
+   "core": {
+    "text": "1",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       555.35,
+       320.14,
+       560.14,
+       329.14
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 7,
      "box": [
-      555.35,
+      551.96,
       320.14,
       560.14,
       329.14
@@ -1713,11 +2210,27 @@
    "targets": [
     "r1"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c32",
    "text": "10",
+   "core": {
+    "text": "10",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       200.01,
+       333.13,
+       209.55,
+       342.13
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1733,11 +2246,27 @@
    "targets": [
     "r10"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c33",
    "text": "12",
+   "core": {
+    "text": "12",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       213.96,
+       333.13,
+       223.5,
+       342.13
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1753,11 +2282,27 @@
    "targets": [
     "r12"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c34",
    "text": "13",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       227.9,
+       333.13,
+       237.45,
+       342.13
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1773,11 +2318,27 @@
    "targets": [
     "r13"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c35",
    "text": "28–37",
+   "core": {
+    "text": "28–37",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       241.91,
+       333.13,
+       266.11,
+       342.13
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1802,17 +2363,33 @@
     "r36",
     "r37"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c36",
-   "text": "29",
+   "text": "[29",
+   "core": {
+    "text": "29",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       544.92,
+       359.15,
+       554.46,
+       368.15
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 7,
      "box": [
-      544.92,
+      541.53,
       359.15,
       554.46,
       368.15
@@ -1822,11 +2399,27 @@
    "targets": [
     "r29"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c37",
    "text": "37",
+   "core": {
+    "text": "37",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       558.88,
+       359.15,
+       568.42,
+       368.15
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1842,11 +2435,27 @@
    "targets": [
     "r37"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c38",
    "text": "38",
+   "core": {
+    "text": "38",
+    "regions": [
+     {
+      "page": 7,
+      "box": [
+       200.01,
+       372.13,
+       209.55,
+       381.13
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -1862,19 +2471,35 @@
    "targets": [
     "r38"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c39",
-   "text": "39",
+   "text": "[39]",
+   "core": {
+    "text": "39",
+    "regions": [
+     {
+      "page": 8,
+      "box": [
+       222.96,
+       386.36,
+       232.5,
+       395.36
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 8,
      "box": [
-      222.96,
+      219.57,
       386.36,
-      232.5,
+      235.89,
       395.36
      ]
     }
@@ -1882,19 +2507,35 @@
    "targets": [
     "r39"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c40",
-   "text": "20",
+   "text": "[20]",
+   "core": {
+    "text": "20",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       265.14,
+       317.76,
+       274.68,
+       326.76
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 9,
      "box": [
-      265.14,
+      261.75,
       317.76,
-      274.68,
+      278.07,
       326.76
      ]
     }
@@ -1902,19 +2543,35 @@
    "targets": [
     "r20"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c41",
-   "text": "40",
+   "text": "[40]",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       507.9,
+       343.79,
+       517.44,
+       352.79
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 9,
      "box": [
-      507.9,
+      504.51,
       343.79,
-      517.44,
+      520.83,
       352.79
      ]
     }
@@ -1922,19 +2579,35 @@
    "targets": [
     "r40"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c42",
-   "text": "13",
+   "text": "[13]",
+   "core": {
+    "text": "13",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       233.22,
+       395.77,
+       242.76,
+       404.77
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 9,
      "box": [
-      233.22,
+      229.83,
       395.77,
-      242.76,
+      246.15,
       404.77
      ]
     }
@@ -1942,19 +2615,35 @@
    "targets": [
     "r13"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c43",
-   "text": "15",
+   "text": "[15]",
+   "core": {
+    "text": "15",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       405.4,
+       408.75,
+       414.94,
+       417.75
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 9,
      "box": [
-      405.4,
+      402.01,
       408.75,
-      414.94,
+      418.33,
       417.75
      ]
     }
@@ -1962,17 +2651,33 @@
    "targets": [
     "r15"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c44",
-   "text": "16",
+   "text": "[16",
+   "core": {
+    "text": "16",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       224.26,
+       525.77,
+       233.8,
+       534.77
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 9,
      "box": [
-      224.26,
+      220.87,
       525.77,
       233.8,
       534.77
@@ -1982,11 +2687,27 @@
    "targets": [
     "r16"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c45",
    "text": "19",
+   "core": {
+    "text": "19",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       238.22,
+       525.77,
+       247.76,
+       534.77
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -2002,17 +2723,33 @@
    "targets": [
     "r19"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c46",
-   "text": "17",
+   "text": "[17",
+   "core": {
+    "text": "17",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       422.74,
+       603.78,
+       432.28,
+       612.78
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 9,
      "box": [
-      422.74,
+      419.35,
       603.78,
       432.28,
       612.78
@@ -2022,11 +2759,27 @@
    "targets": [
     "r17"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c47",
    "text": "18",
+   "core": {
+    "text": "18",
+    "regions": [
+     {
+      "page": 9,
+      "box": [
+       436.76,
+       603.78,
+       446.3,
+       612.78
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
@@ -2042,19 +2795,35 @@
    "targets": [
     "r18"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c48",
-   "text": "8",
+   "text": "[8]",
+   "core": {
+    "text": "8",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       327.28,
+       233.4,
+       332.07,
+       242.4
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 10,
      "box": [
-      327.28,
+      323.89,
       233.4,
-      332.07,
+      335.46,
       242.4
      ]
     }
@@ -2062,19 +2831,35 @@
    "targets": [
     "r8"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c49",
-   "text": "41",
+   "text": "[41]",
+   "core": {
+    "text": "41",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       203.4,
+       324.4,
+       212.94,
+       333.4
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 10,
      "box": [
-      203.4,
+      200.01,
       324.4,
-      212.94,
+      216.33,
       333.4
      ]
     }
@@ -2082,19 +2867,35 @@
    "targets": [
     "r41"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c50",
-   "text": "40",
+   "text": "[40]",
+   "core": {
+    "text": "40",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       524.79,
+       337.38,
+       534.33,
+       346.38
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 10,
      "box": [
-      524.79,
+      521.4,
       337.38,
-      534.33,
+      537.72,
       346.38
      ]
     }
@@ -2102,19 +2903,35 @@
    "targets": [
     "r40"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   },
   {
    "id": "c51",
-   "text": "23",
+   "text": "[23]",
+   "core": {
+    "text": "23",
+    "regions": [
+     {
+      "page": 10,
+      "box": [
+       476.26,
+       402.4,
+       485.8,
+       411.4
+      ]
+     }
+    ]
+   },
    "style": "numeric-bracket",
    "regions": [
     {
      "page": 10,
      "box": [
-      476.26,
+      472.87,
       402.4,
-      485.8,
+      489.19,
       411.4
      ]
     }
@@ -2122,6 +2939,8 @@
    "targets": [
     "r23"
    ],
+   "tier": "explicit",
+   "source": "xml",
    "context": "body"
   }
  ],
@@ -2142,7 +2961,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Methods",
@@ -2160,7 +2980,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Study population",
@@ -2178,7 +2999,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Study protocol",
@@ -2196,7 +3018,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Laboratory parameters",
@@ -2214,7 +3037,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Study end-points and definitions",
@@ -2232,7 +3056,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Statistical analysis",
@@ -2250,7 +3075,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Results",
@@ -2268,7 +3094,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Discussion",
@@ -2286,7 +3113,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Study limitations",
@@ -2304,7 +3132,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Conclusions",
@@ -2322,7 +3151,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": false
   },
   {
    "title": "Supporting information",
@@ -2340,7 +3170,8 @@
      ]
     }
    ],
-   "context": "body"
+   "context": "body",
+   "optional": true
   },
   {
    "title": "References",
@@ -2358,7 +3189,28 @@
      ]
     }
    ],
-   "context": "back"
+   "context": "back",
+   "optional": false
+  },
+  {
+   "title": "Author Contributions",
+   "level": 1,
+   "page": 11,
+   "y": 319.69,
+   "regions": [
+    {
+     "page": 11,
+     "box": [
+      200.01,
+      319.69,
+      320.06,
+      330.7
+     ]
+    }
+   ],
+   "context": "back",
+   "optional": true,
+   "source": "human"
   }
  ],
  "crossrefs": []

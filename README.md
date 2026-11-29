@@ -9,8 +9,9 @@ cross-references, and title and author detection.
 Gold data is built without human annotation: publisher JATS/TEI is aligned to the PDF, and only
 papers that pass consistency checks are kept.
 
-Status: **P0 (go / no-go for the alignment approach): passed, 10/10 papers.** No scorers or
-adapters yet.
+Status: **P0 (go / no-go for the alignment approach): passed.** 9 of 10 papers pass. After human
+review, `scielo-ref-…` was rejected because about 11% of its citations are untagged in the XML, and
+its replacement is pending. No scorers or adapters yet.
 
 ## Usage
 
@@ -43,7 +44,18 @@ gold and never edit it:
   not an item), with an optional note.
 
 Each annotation stores its anchor (text, regions, the XML ids of the targets) and the gold build
-and PDF it was made against, so it can be matched back after the aligner changes.
+and PDF it was made against. `cite-drill align` matches each one back to the new gold by anchor
+(not by item id), applies it, and gives it a status, which is shown in the app and printed by
+`align`:
+
+| status | meaning |
+|---|---|
+| `applied` | the item was added, retargeted or removed |
+| `covered` | the aligner now produces the added item itself |
+| `resolved` | the flagged problem is gone |
+| `open`, `conflict`, `stale` | needs a code fix or a decision |
+
+Items you add are stored with `"source": "human"`.
 
 ## How gold data is built
 
@@ -59,25 +71,31 @@ and PDF it was made against, so it can be matched back after the aligner changes
    *distinctive* run, and aligns the remainders recursively, so text broken by a page, a caption or
    a footnote block is followed.
 4. `align/build.py` places the gold items and runs the §5.3 quality filter:
-   - each citation's region comes from its own aligned characters;
+   - each citation's region comes from its own aligned characters. `align/cites.py` extends the
+     publisher's `<xref>` (the *core*) to the *full* citation: the target's author names before
+     it, and a year suffix, range or locator after it. It also assigns the tier and finds
+     untagged name+year mentions;
    - each reference entry is the set of lines it owns, checked on first author, year and title;
    - reference-list order settles text that repeats across entries;
    - headings are searched between the paragraphs around them.
 
 ## P0 results
 
-| paper | style | refs | citations | headings |
+Citations are counted as explicit / contextual / unlinked. "+n" marks citations that are not tagged
+in the XML: *inferred* ones (i) and ones you added (h).
+
+| paper | style | refs | citations | headings (+optional) |
 |---|---|---|---|---|
-| `plos-pone.0270000` (PLOS ONE) | `[n]` | 41 / 41 | 51 / 51 | 13 |
-| `pmc-PMC8692330` (Nat Commun) | superscript | 96 / 96 | 133 / 133 | 46 |
-| `pmc-PMC8716107` (eLife) | author-year | 127 / 127 | 187 / 187 | 36 |
-| `pmc-PMC9377526` (Front Psychol) | APA | 128 / 128 | 172 / 172 | 20 |
-| `pmc-PMC9734790` (ÖZS, de) | author-year, year-only xrefs | 60 / 60 | 169 / 169 | 15 |
-| `scielo-ha-…` (pt) | author-year, `2020a` | 34 / 34 | 49 / 49 | 6 |
-| `scielo-csp-…` (es, no links) | superscript | 46 / 46 | 57 / 57 | 9 |
-| `scielo-ref-…` (pt, no links) | ABNT `(ORLANDI, 2015)` | 103 / 103 | 131 / 131 | 8 |
-| `olh-28294` | author-year, `n.d.`, `2015: 9` | 46 / 46 | 60 / 60 | 9 |
-| `olh-28610` | author-year, 19th-century sources | 21 / 21 | 58 / 58 | 7 |
+| `plos-pone.0270000` (PLOS ONE) | `[n]` | 41 | 51 / 0 / 0 | 12 (+2) |
+| `pmc-PMC8692330` (Nat Commun) | superscript | 96 | 134 / 0 / 0, +1 i | 39 (+4) |
+| `pmc-PMC8716107` (eLife) | author-year | 127 | 187 / 0 / 0 | 31 (+5) |
+| `pmc-PMC9377526` (Front Psychol) | APA | 128 | 172 / 0 / 0 | 14 (+5) |
+| `pmc-PMC9734790` (ÖZS, de) | author-year, year-only xrefs | 60 | 165 / 6 / 0, +2 i | 15 |
+| `scielo-ha-…` (pt) | author-year, `2020a` | 34 | 45 / 4 / 0 | 6 |
+| `scielo-csp-…` (es, no links) | superscript | 46 | 57 / 0 / 0 | 8 (+3) |
+| `olh-28294` | author-year, `n.d.`, `2015: 9` | 46 | 42 / 19 / 1, +2 h | 6 (+3) |
+| `olh-28610` | author-year, 19th-century sources | 21 | 30 / 30 / 0, +2 h | 6 (+1) |
+| ~~`scielo-ref-…`~~ (pt, no links) | ABNT | 103 | rejected: 17 untagged mentions (11.5%) | |
 
 ### Decisions taken in P0
 
@@ -85,14 +103,40 @@ and PDF it was made against, so it can be matched back after the aligner changes
   entries, headings, and paragraphs that contain citations. A `≥` in a table or a label inside a
   figure does not reject a paper. The stricter per-page count is still reported, and
   `--unicode-scope page` makes it the rule.
-- **Citation extent = the publisher's `<xref>` extent.** Examples: `1`, not `[1]`; `3–5` for a
-  merged range; only `2021` in `Ewing (2021)` when only the year is tagged. The P1 matcher has to
-  allow for this (for example, count a match when a prediction covers most of the gold box).
+- **Citation extent: both core and full (revised after human review).** `core` is the publisher's
+  `<xref>`, which is often just the year. `full` is the citation as a reader sees it:
+  `Geels und Schot 2007`, `Montero (1999-2000)`, `1977a`, `(GUERRA, 2008, p. 10)`, `[3]`. Numeric
+  markers don't extend over a name before them (`Risman²⁰` stays `20`). A prediction matches if it
+  covers the core and stays within the full extent plus some slack.
+- **Citation tiers.** Parsers are context-free, so each citation records what its marker alone
+  can identify:
+  - `explicit`: it holds the target's number or its first author's surname, also counting the
+    group the marker belongs to, so the `2004` in `(Geels 2002, 2004)` is explicit;
+  - `contextual`: year or page only, as in `Ailes calls the … (2020: 266–71)`;
+  - `unlinked`: there is no reference entry.
+
+  Predictions may give `candidates` instead of `targets`, which is credited 1/|candidates| when
+  the gold target is among them. Contextual citations don't count against detection, and linking
+  is reported per tier. Scoring comes in P1.
+- **Untagged mentions.** A first-author surname followed by that entry's year, outside any
+  `<xref>`, is a mention the publisher didn't tag. It is added as `"source": "inferred"` when
+  exactly one entry fits. A paper fails the new `untagged` check when these exceed 5% of its
+  citations.
+- **Wrong publisher targets.** When a marker doesn't name its target but does name exactly one
+  other entry (for example `Piègay-Gros (2010)` linked to a Cavalcante entry), the target is
+  replaced and marked `"targets_source": "corrected"`. None of the current 9 papers needed this;
+  it fixed 3 xrefs in a SciELO candidate.
+- **Back-matter headings are optional.** Acknowledgements, funding, contributions, data and
+  ethics statements, and supplementary material are often missing from JATS, named differently,
+  or nested differently from the printed page. A prediction that matches one is neither rewarded
+  nor penalised. A body heading has to start its line, so a JATS `Introduction` that Nat Commun
+  doesn't print is reported as `not-printed` rather than placed on a word in running text.
 
 ### Known limitations
 
 - Superscript detection relies on baselines and misses markers in rotated text (one case, in a
   rotated Nat Commun table caption, is tagged `numeric`).
-- Back-matter headings (acknowledgements, funding…) differ in order and presence between JATS and
-  the printed page. They enter the outline only when they stand alone on a line, and are not part
-  of the heading checks.
+- Back-matter headings enter the outline only when they stand alone on a line. They are optional
+  and not part of the heading checks.
+- Only name+year mentions can be detected as untagged. A bare year the publisher didn't tag (for
+  example `Venuti's … (1995)`) needs a human annotation.

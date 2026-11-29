@@ -1,0 +1,33 @@
+{
+ "paper": "pmc-PMC8692330",
+ "annotations": [
+  {
+   "id": "a1",
+   "kind": "flag",
+   "item": {
+    "type": "heading",
+    "id": "h1",
+    "text": "Introduction",
+    "level": 1,
+    "regions": [
+     {
+      "page": 1,
+      "box": [
+       57.32,
+       165.61,
+       103.36,
+       174.71
+      ]
+     }
+    ]
+   },
+   "problem": "wrong-place",
+   "note": "Not a heading, just a body text, not sure why it's here",
+   "created": "2026-11-29T05:52:30+00:00",
+   "against": {
+    "gold_builder": "cite-drill 0.1.0.dev0",
+    "pdf_sha256": "eac6b17f9d6701938d612bab6f50fed561ae0383da8fba81d76272a4f51d74ba"
+   }
+  }
+ ]
+}

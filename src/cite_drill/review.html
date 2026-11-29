@@ -18,7 +18,14 @@ label.l{display:flex;align-items:center;gap:6px;margin:3px 0;cursor:pointer}.sw{
 .pno{position:absolute;left:-34px;top:0;color:var(--mute);font-size:11px}
 rect{vector-effect:non-scaling-stroke;cursor:pointer}
 rect.ref{fill:rgba(37,99,235,.10);stroke:var(--ref);stroke-width:1}
-rect.cit{fill:rgba(234,88,12,.22);stroke:var(--cit);stroke-width:1}
+rect.cit{fill:rgba(234,88,12,.12);stroke:var(--cit);stroke-width:1}
+rect.cit.contextual{stroke-dasharray:3 2;fill:rgba(202,138,4,.14);stroke:#ca8a04}
+rect.cit.unlinked{stroke-dasharray:1 2;fill:rgba(113,113,122,.15);stroke:#71717a}
+rect.cit.inferred{stroke-width:2;stroke:#7c3aed}
+rect.cit.human,rect.head.human{stroke-width:2;stroke:var(--ann)}
+rect.core{fill:rgba(234,88,12,.28);stroke:none;pointer-events:none}
+rect.head.optional{fill:rgba(22,163,74,.05);stroke-dasharray:4 3}
+.st{font-size:11px;padding:0 5px;border-radius:8px;background:#e4e4e7;color:#3f3f46}.st.applied,.st.covered,.st.resolved{background:#dcfce7;color:#166534}.st.open,.st.conflict,.st.stale{background:#fee2e2;color:#991b1b}
 rect.head{fill:rgba(22,163,74,.15);stroke:var(--head);stroke-width:1}
 rect.block{fill:none;stroke:var(--block);stroke-width:1.5;stroke-dasharray:6 4;pointer-events:none}
 rect.ann{fill:rgba(192,38,211,.12);stroke:var(--ann);stroke-width:2;stroke-dasharray:4 3}
@@ -27,7 +34,7 @@ rect.sel{stroke:var(--sel)!important;stroke-width:3!important;fill:rgba(219,39,1
 rect.picked{stroke:#059669!important;stroke-width:3!important;fill:rgba(5,150,105,.2)!important}
 rect.pending{fill:rgba(192,38,211,.25);stroke:var(--ann);stroke-width:2;pointer-events:none}
 rect.drag{fill:rgba(192,38,211,.08);stroke:var(--ann);stroke-width:1;stroke-dasharray:3 3;pointer-events:none}
-.hide-ref rect.ref,.hide-cit rect.cit,.hide-head rect.head,.hide-block rect.block,.hide-ann rect.ann{display:none}
+.hide-ref rect.ref,.hide-cit rect.cit,.hide-cit rect.core,.hide-head rect.head,.hide-block rect.block,.hide-ann rect.ann{display:none}
 body.drawing .page svg{cursor:crosshair}body.drawing rect:not(.pending):not(.drag){pointer-events:none}
 body.picking rect:not(.ref){pointer-events:none}body.picking rect.ref{cursor:copy}
 #tip{position:fixed;pointer-events:none;background:#18181b;color:#fff;padding:6px 8px;border-radius:6px;max-width:460px;font-size:12px;display:none;z-index:9}
@@ -68,7 +75,10 @@ kbd{font:11px ui-monospace,Menlo,monospace;border:1px solid var(--line);border-b
   <label class="l"><input type="checkbox" data-l="cit" checked><span class="sw" style="background:var(--cit)"></span>Citations <span id="n-cit" style="color:var(--mute)"></span></label>
   <label class="l"><input type="checkbox" data-l="head" checked><span class="sw" style="background:var(--head)"></span>Headings <span id="n-head" style="color:var(--mute)"></span></label>
   <label class="l"><input type="checkbox" data-l="block" checked><span class="sw" style="background:var(--block)"></span>Reference blocks</label>
-  <label class="l"><input type="checkbox" data-l="ann" checked><span class="sw" style="background:var(--ann)"></span>Added by you</label>
+  <label class="l"><input type="checkbox" data-l="ann" checked><span class="sw" style="background:var(--ann)"></span>Your additions not yet in gold</label>
+  <div style="color:var(--mute);font-size:12px;margin:4px 0 0 18px">Citations: solid = explicit, dashed yellow = contextual (year/page only),
+    dotted grey = unlinked, purple = inferred (untagged in the XML), magenta = added by you. The darker fill is the publisher's
+    <code>&lt;xref&gt;</code> (core); the outline is the full citation. Dashed headings are optional (back matter).</div>
   <h2>Quality filter</h2><table class="m" id="checks"></table>
   <h2>In the XML but not placed</h2><div id="fails"></div>
   <h2>Keys</h2>
@@ -112,13 +122,14 @@ async function showIndex() {
 }
 
 // ------------------------------------------------------------------ paper view
-let P, G, refs, citesOf, el, svgs, cur, state, anns;
+let P, G, refs, citesOf, el, svgs, cur, state, anns, annStatus = {};
 const NS = "http://www.w3.org/2000/svg";
 
 async function showPaper(id) {
   $("#index").hidden = true; $("#paper").hidden = false; document.title = id + " · review";
   P = await api("GET", "/api/paper/" + encodeURIComponent(id));
   G = P.gold; anns = P.annotations; cur = -1; state = {mode: "inspect"};
+  annStatus = Object.fromEntries((P.annotation_status || []).map(s => [s.id, s]));
   refs = Object.fromEntries(G.references.map(r => [r.id, r]));
   G.outline.forEach((h, i) => h.id = "h" + (i + 1));
   citesOf = {}; G.citations.forEach(c => c.targets.forEach(t => (citesOf[t] = citesOf[t] || []).push(c)));
@@ -143,8 +154,13 @@ async function showPaper(id) {
   });
   G.blocks.forEach(b => draw("block", b.id, b.regions));
   G.references.forEach(r => draw("ref", r.id, r.regions));
-  G.outline.forEach(h => draw("head", h.id, h.regions || []));
-  G.citations.forEach(c => draw("cit", c.id, c.regions));
+  G.outline.forEach(h => draw("head", h.id, h.regions || [], [h.optional && "optional", h.source === "human" && "human"].filter(Boolean).join(" ")));
+  G.citations.forEach(c => {
+    (c.core?.regions || []).forEach(r => { const [x0, y0, x1, y1] = r.box, rc = document.createElementNS(NS, "rect");
+      rc.setAttribute("x", x0); rc.setAttribute("y", y0); rc.setAttribute("width", Math.max(x1 - x0, .5)); rc.setAttribute("height", Math.max(y1 - y0, .5));
+      rc.setAttribute("class", "core"); svgs[r.page].appendChild(rc); });
+    draw("cit", c.id, c.regions, [c.tier, c.source !== "xml" && c.source].filter(Boolean).join(" "));
+  });
   svgs.forEach(svg => attachDrag(svg));
   renderAnns(); idle();
 }
@@ -167,16 +183,19 @@ window.jump = jump;
 const describe = a => a.kind === "add" ? `add ${a.type}: “${esc(a.text.slice(0, 80))}”` + (a.targets?.length ? ` → ${a.targets.map(t => t.id).join(", ")}` : "")
   : a.kind === "retarget" ? `retarget ${a.item.id} “${esc(a.item.text)}”: ${a.item.targets.map(t => t.id).join(",") || "–"} → ${a.targets.map(t => t.id).join(",") || "–"}`
   : `flag ${a.item.type} ${a.item.id}: ${a.problem}`;
+const statusOf = a => annStatus[a.id] || {status: "pending", why: "saved after the last align; re-run `cite-drill align` to apply it"};
 function renderAnns() {
   document.querySelectorAll("rect.ann").forEach(r => r.remove()); clearClass("flagged");
   anns.forEach(a => {
-    if (a.kind === "add") draw("ann", a.id, a.regions);
-    else mark([a.item.id], "flagged");
+    const st = statusOf(a).status;
+    if (a.kind === "add" && !["applied", "covered"].includes(st)) draw("ann", a.id, a.regions);
+    else if (a.kind !== "add" && ["open", "pending"].includes(st)) mark([a.item.id], "flagged");
   });
   $("#n-ann").textContent = anns.length ? `(${anns.length})` : "";
-  $("#anns").innerHTML = anns.length ? anns.map(a => `<div class="item"><a class="j" onclick="jump('${a.kind === "add" ? a.id : a.item.id}')">${a.id}</a>
-    ${describe(a)}${a.note ? `<br><span style="color:var(--mute)">${esc(a.note)}</span>` : ""}
-    <a class="j" style="float:right;color:#b91c1c" onclick="delAnn('${a.id}')">delete</a></div>`).join("")
+  $("#anns").innerHTML = anns.length ? anns.map(a => { const st = statusOf(a); return `<div class="item"><a class="j" onclick="jump('${a.kind === "add" ? a.id : a.item.id}')">${a.id}</a>
+    <span class="st ${st.status}" title="${esc(st.why || "")}">${st.status}</span>
+    ${describe(a)}${a.note ? `<br><span style="color:var(--mute)">${esc(a.note)}</span>` : ""}${st.why ? `<br><span style="color:var(--mute)">→ ${esc(st.why)}</span>` : ""}
+    <a class="j" style="float:right;color:#b91c1c" onclick="delAnn('${a.id}')">delete</a></div>`; }).join("")
     : '<span style="color:var(--mute)">None yet.</span>';
 }
 window.delAnn = async id => {
@@ -212,6 +231,7 @@ window.saveFlag = (type, id) => save({kind: "flag", type, id, problem: $("#f-pro
 function selectCit(i) {
   const c = G.citations[i]; if (!c) return; cur = i; setMode("inspect"); clearClass("sel", "picked"); mark([c.id, ...c.targets]);
   $("#panel").innerHTML = `<div><b>${c.id}</b> <span class="t">“${esc(c.text)}”</span> · ${c.style} · p.${c.regions[0].page + 1}</div>` +
+    `<div style="color:var(--mute);font-size:12px">${c.tier} · ${c.source}${c.core && c.core.text !== c.text ? ` · xref “${esc(c.core.text)}”` : ""}</div>` +
     c.targets.map(t => refs[t] ? `<div class="item"><a class="j" onclick="jump('${t}')">${t}</a> ${esc(refs[t].text.slice(0, 180))}</div>` : `<div class="item">${t}: not placed</div>`).join("") +
     `<div class="row"><button onclick="startRetarget(${i})">Change targets…</button></div>` + flagForm("citation", c.id);
   jump(c.id);
@@ -223,7 +243,7 @@ function selectRef(id) {
 }
 function selectHead(id) {
   const h = G.outline.find(h => h.id === id); setMode("inspect"); clearClass("sel", "picked"); mark([id]);
-  $("#panel").innerHTML = `<div><b>H${h.level}</b> ${esc(h.title)} <span style="color:var(--mute)">p.${h.page + 1}</span></div>` + flagForm("heading", id);
+  $("#panel").innerHTML = `<div><b>H${h.level}</b> ${esc(h.title)} <span style="color:var(--mute)">p.${h.page + 1}${h.optional ? " · optional" : ""}${h.source === "human" ? " · added by you" : ""}</span></div>` + flagForm("heading", id);
 }
 
 // retarget: click references to toggle
@@ -315,7 +335,7 @@ const tip = $("#tip");
 $("#pages").addEventListener("mousemove", e => {
   const t = e.target; if (t.tagName !== "rect" || state.mode === "draw") { tip.style.display = "none"; return; }
   const id = t.dataset.id, k = t.dataset.kind; let s = "";
-  if (k === "cit") { const c = G.citations.find(c => c.id === id); s = `<b>${id}</b> “${esc(c.text)}” → ${c.targets.join(", ")} · ${c.style}`; }
+  if (k === "cit") { const c = G.citations.find(c => c.id === id); s = `<b>${id}</b> “${esc(c.text)}” → ${c.targets.join(", ") || "–"} · ${c.style} · ${c.tier}${c.source !== "xml" ? " · " + c.source : ""}`; }
   else if (k === "ref") { const r = refs[id]; s = `<b>${id}</b>${r.label ? " [" + esc(r.label) + "]" : ""} ${esc(r.text.slice(0, 220))}`; }
   else if (k === "head") { const h = G.outline.find(h => h.id === id); s = `<b>H${h.level}</b> ${esc(h.title)}`; }
   else if (k === "ann") { s = describe(anns.find(a => a.id === id)); }
