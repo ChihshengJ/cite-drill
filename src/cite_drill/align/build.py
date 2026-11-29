@@ -1,0 +1,766 @@
+"""Align one paper's JATS answer key to its PDF and run the §5.3 quality filter.
+
+``align_paper`` returns ``(gold, report)``: ``gold`` follows ``schema/gold.schema.json``;
+``report`` carries per-item diagnostics (what failed and why) for the overlay viewer
+and for calibrating thresholds.
+"""
+
+from __future__ import annotations
+
+import re
+import statistics
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from rapidfuzz import fuzz
+
+from .. import __version__
+from ..sources import jats
+from . import pdfchars
+from .matcher import Matcher
+from .normalize import norm, normalize
+from .regions import Line, build_lines, char_regions, visible
+
+SCHEMA = "cite-drill/gold@0.1"
+
+
+@dataclass
+class Thresholds:
+    ref_score: float = 0.9  # per-reference key-field score
+    refs_aligned: float = 0.95  # share of references that must align
+    xrefs_found: float = 0.90  # share of bibliography xrefs that must be found
+    labels_ok: float = 0.95  # numeric styles: share of entries whose printed label matches
+    headings_found: float = 0.90
+    headings_in_order: float = 0.95
+    marker_similarity: float = 80  # rapidfuzz ratio between xref text and the PDF span
+
+
+@dataclass
+class _RefState:
+    ref: jats.Reference
+    mapping_pdf: list[int] = field(default_factory=list)  # pdf char indices of mapped chars
+    coverage: float = 0.0
+    seed: float = 0.0
+    alt: float = 0.0
+    nspan: tuple[int, int] | None = None
+    norm: str = ""
+    conflict: bool = False
+    order_consistent: bool = False
+    realigned: bool = False
+    start: int = -1
+    end: int = -1
+    chars: list[int] = field(default_factory=list)
+    checks: dict = field(default_factory=dict)
+    score: float = 0.0
+    ok: bool = False
+    label_found: str | None = None
+
+
+def align_paper(paper_id: str, xml: Path, pdf_path: Path, entry: dict | None = None,
+                th: Thresholds | None = None) -> tuple[dict, dict]:
+    th = th or Thresholds()
+    jp = jats.parse(xml)
+    pdf = pdfchars.load(pdf_path)
+    N, n2p = normalize(pdf.chars)
+    M = Matcher(N)
+    lines = build_lines(pdf)
+
+    # ------------------------------------------------------------ text units
+    unit_align: dict[int, tuple[str, list[int], object]] = {}
+    for u in jp.units:
+        need = bool(u.xrefs) or u.direct_in_sec
+        un, u2x = normalize(u.text)
+        if not need or len(un) < 12:
+            continue
+        unit_align[u.index] = (un, u2x, M.align(un))
+
+    # ------------------------------------------------------------ citations
+    numeric_votes = []
+    citations, cit_report = [], []
+    for u in jp.units:
+        for x in u.xrefs:
+            numeric_votes.append(_is_numeric_marker(x, jp))
+            rec = {"unit": u.index, "xml_text": x.xml_text, "rids": x.rids, "context": u.context}
+            found = None
+            if u.index in unit_align:
+                un, u2x, al = unit_align[u.index]
+                found = _place_xref(pdf, n2p, un, u2x, al, x, th)
+            if found is None:
+                rec["status"] = "unit-unaligned" if u.index not in unit_align else "not-found"
+                rec["unit_score"] = round(unit_align[u.index][2].score, 3) if u.index in unit_align else None
+                rec["unit_text"] = u.text[:300]
+                cit_report.append(rec)
+                continue
+            chars, text, sim = found
+            rec.update(status="ok", similarity=sim, pdf_text=text)
+            cit_report.append(rec)
+            citations.append({"chars": chars, "text": text, "xref": x, "unit": u})
+    numeric = bool(numeric_votes) and sum(numeric_votes) / len(numeric_votes) >= 0.8
+
+    # ------------------------------------------------------------ references
+    states = [_align_ref(M, n2p, r) for r in jp.references]
+    _uniqueness(M, states)
+    if _realign_by_order(M, n2p, states):
+        _uniqueness(M, states)
+    line_owner = _assign_lines(pdf, lines, states)
+    _claim_author_lines(pdf, lines, line_owner, states)
+    for k, st in enumerate(states):
+        _extend_ref(pdf, lines, line_owner, k, st)
+        _check_ref(pdf, st, th, numeric)
+
+    # ------------------------------------------------------------ headings
+    head_states = _align_headings(jp, pdf, N, n2p, M, lines, unit_align)
+
+    # ------------------------------------------------------------ quality filter
+    report = _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, unit_align, th)
+    gold = _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry)
+    return gold, report
+
+
+# ====================================================================== citations
+
+
+def _is_numeric_marker(x: jats.XrefRun, jp: jats.JatsPaper) -> bool:
+    """The marker is the target's number (label or 1-based position), not e.g. a year."""
+    m = re.match(r"\D*(\d+)", x.xml_text)
+    if not m or re.search(r"[^\W\d_]{2,}", x.xml_text) or not x.rids:
+        return False
+    ref = jp.ref_by_id().get(x.rids[0])
+    if ref is None:
+        return False
+    want = {str(ref.index + 1)}
+    if ref.label:
+        want.add(re.sub(r"\D", "", ref.label))
+    return m.group(1) in want
+
+
+def _place_xref(pdf, n2p, un, u2x, al, x: jats.XrefRun, th: Thresholds):
+    """PDF characters of one citation marker, or None.
+
+    Built from the marker's own aligned characters (plus the spaces and punctuation
+    directly between them), so a marker broken by a page or column change — with a
+    figure caption or a footer in between — yields its two pieces, not the insertion."""
+    idxs = [t for t in range(len(un)) if x.start <= u2x[t] < x.end]
+    if not idxs:
+        return None
+    mapped = [n2p[al.mapping[t]] for t in idxs if al.mapping[t] >= 0]
+    if len(mapped) < max(1, 0.5 * len(idxs)):
+        return None
+    mapped.sort()
+    chars = [mapped[0]]
+    for a, b in zip(mapped, mapped[1:]):
+        if b - a <= 6:
+            chars.extend(range(a + 1, b + 1))
+        else:
+            chars.append(b)
+    raw = x.xml_text
+    lead = re.match(r"^[^\w]*", raw).group(0).strip()
+    trail = re.search(r"[^\w]*$", raw).group(0).strip()
+    # the xref's own leading / trailing punctuation (e.g. "[12]" or "2015: 9)")
+    for ch in reversed(lead):
+        j = chars[0] - 1
+        while j >= 0 and pdf.chars[j].isspace():
+            j -= 1
+        if j >= 0 and pdf.chars[j] == ch:
+            chars.insert(0, j)
+        else:
+            break
+    for ch in trail:
+        j = chars[-1] + 1
+        while j < len(pdf) and pdf.chars[j].isspace():
+            j += 1
+        if j < len(pdf) and pdf.chars[j] == ch:
+            chars.append(j)
+        else:
+            break
+    text = _chars_text(pdf, chars)
+    sim = fuzz.ratio(norm(text), norm(raw))
+    if sim < th.marker_similarity:
+        return None
+    return chars, text, round(sim, 1)
+
+
+def _chars_text(pdf, chars: list[int]) -> str:
+    out, prev = [], None
+    for c in chars:
+        if prev is not None and c != prev + 1:
+            out.append(" ")
+        out.append(pdf.chars[c])
+        prev = c
+    return re.sub(r"\s+", " ", "".join(out)).strip()
+
+
+# ====================================================================== references
+
+
+def _align_ref(M: Matcher, n2p, r: jats.Reference) -> _RefState:
+    st = _RefState(r)
+    rn, _ = normalize(r.text)
+    if not rn:
+        return st
+    al = M.align(rn, reach=3000, ragged=False)
+    st.coverage = al.score
+    sp = al.span
+    if sp is None:
+        return st
+    # keep the densest cluster: drop mapped chars far from the median (stray seeds)
+    js = sorted(j for j in al.mapping if j >= 0)
+    med = js[len(js) // 2]
+    lim = max(3 * len(rn), 400)
+    js = [j for j in js if abs(j - med) <= lim]
+    st.mapping_pdf = sorted({n2p[j] for j in js})
+    s0, s1 = js[0], js[-1] + 1
+    st.nspan = (s0, s1)
+    st.seed = al.seed_score
+    st.norm = rn
+    return st
+
+
+def _in_order(states: list[_RefState]) -> set[int]:
+    """Indices of entries whose PDF positions follow XML order (longest increasing run)."""
+    import bisect
+    idx = [k for k, st in enumerate(states) if st.nspan and st.seed >= 0.5]
+    tails: list[int] = []
+    tail_k: list[int] = []
+    prev: dict[int, int] = {}
+    for k in idx:
+        x = states[k].nspan[0]
+        p = bisect.bisect_left(tails, x)
+        if p == len(tails):
+            tails.append(x)
+            tail_k.append(k)
+        else:
+            tails[p] = x
+            tail_k[p] = k
+        prev[k] = tail_k[p - 1] if p > 0 else -1
+    out, k = set(), (tail_k[-1] if tail_k else -1)
+    while k >= 0:
+        out.add(k)
+        k = prev[k]
+    return out
+
+
+def _realign_by_order(M: Matcher, n2p, states: list[_RefState]) -> bool:
+    """Reference lists print entries in XML order. An entry that is out of order, in
+    conflict with a neighbour, or unplaced is aligned again inside the gap between its
+    in-order neighbours (e.g. an edited volume whose text recurs inside every chapter
+    entry that cites it)."""
+    order = _in_order(states)
+    if len(order) < 0.5 * len(states):
+        return False  # the list is not in XML order; nothing to lean on
+    changed = False
+    ordered = sorted(order)
+    for k, st in enumerate(states):
+        if k in order and not st.conflict:
+            continue
+        before = [j for j in ordered if j < k]
+        after = [j for j in ordered if j > k]
+        lo = states[before[-1]].nspan[1] if before else 0
+        hi = states[after[0]].nspan[0] if after else len(M.s)
+        if hi - lo < max(10, len(st.norm or "") // 2) or not st.norm:
+            continue
+        al = M.align(st.norm, lo, hi, reach=3000, ragged=False)
+        if al.span is None or al.seed_score < 0.5 or al.seed_score < 0.9 * st.seed:
+            continue
+        js = sorted(j for j in al.mapping if j >= 0)
+        st.mapping_pdf = sorted({n2p[j] for j in js})
+        st.nspan, st.seed, st.coverage, st.conflict = (js[0], js[-1] + 1), al.seed_score, al.score, False
+        st.realigned = True
+        changed = True
+    return changed
+
+
+def _uniqueness(M: Matcher, states: list[_RefState]) -> None:
+    """Each reference must align to exactly one place.
+
+    * no two entries may claim the same stretch of the PDF;
+    * outside the reference section(s) there must be no comparably good match
+      (seed coverage only: Levenshtein filling matches by chance).
+    Sibling entries sharing boilerplate (publisher, city, a corporate author) are not
+    competing locations, so the search for a second location skips the section itself."""
+    spans = sorted(st.nspan for st in states if st.nspan and st.seed >= 0.5)
+    zone: list[list[int]] = []
+    for a, b in spans:
+        if zone and a - zone[-1][1] <= 2000:
+            zone[-1][1] = max(zone[-1][1], b)
+        else:
+            zone.append([a, b])
+    outside, prev = [], 0
+    for a, b in zone:
+        if a > prev:
+            outside.append((prev, a))
+        prev = b
+    if prev < len(M.s):
+        outside.append((prev, len(M.s)))
+    order = sorted(range(len(states)), key=lambda k: states[k].nspan or (1 << 60, 0))
+    for k, st in enumerate(states):
+        if not st.nspan:
+            continue
+        alt = 0.0
+        for a, b in outside:
+            if b - a >= len(st.norm) // 2:
+                # compact: a competing location must hold the entry together, not pieces
+                # of it scattered over a page
+                alt = max(alt, M.align(st.norm, a, b, reach=len(st.norm) + 100, ragged=False).seed_score)
+        st.alt = alt
+    for st in states:
+        st.conflict = False
+    for x, y in zip(order, order[1:]):
+        a, b = states[x], states[y]
+        if not a.nspan or not b.nspan:
+            continue
+        ov = min(a.nspan[1], b.nspan[1]) - max(a.nspan[0], b.nspan[0])
+        if ov > 0.5 * min(a.nspan[1] - a.nspan[0], b.nspan[1] - b.nspan[0]):
+            a.conflict = b.conflict = True
+    in_order = _in_order(states)
+    for k, st in enumerate(states):
+        st.order_consistent = k in in_order
+
+
+def _assign_lines(pdf, lines: dict[int, Line], states: list[_RefState]) -> dict[int, int]:
+    """Each line of the reference section belongs to the entry with most aligned chars on it.
+
+    Entries start on a new line in every style we target, so line ownership gives
+    clean boundaries even when an alignment's ragged end spills into a neighbour."""
+    counts: dict[int, dict[int, int]] = {}
+    for k, st in enumerate(states):
+        for c in st.mapping_pdf:
+            d = counts.setdefault(pdf.line[c], {})
+            d[k] = d.get(k, 0) + 1
+    owner = {}
+    for lid, d in counts.items():
+        k, n = max(d.items(), key=lambda kv: (kv[1], -kv[0]))
+        ln = lines.get(lid)
+        size = len([1 for c in range(ln.start, ln.end) if pdf.chars[c].isalnum()]) if ln else 0
+        if n >= 3 or (size and n >= 0.3 * size):
+            owner[lid] = k
+    # keep each entry's main run of lines (drop far-away stray lines, e.g. a title quoted in the text)
+    by_ref: dict[int, list[int]] = {}
+    for lid, k in owner.items():
+        by_ref.setdefault(k, []).append(lid)
+    for k, lids in by_ref.items():
+        lids.sort()
+        runs, cur = [], [lids[0]]
+        for a, b in zip(lids, lids[1:]):
+            if b - a > 6:
+                runs.append(cur)
+                cur = []
+            cur.append(b)
+        runs.append(cur)
+        if len(runs) > 1:
+            best = max(runs, key=lambda r: sum(counts[l].get(k, 0) for l in r))
+            for r in runs:
+                if r is not best:
+                    for l in r:
+                        del owner[l]
+    return owner
+
+
+def _claim_author_lines(pdf, lines: dict[int, Line], owner: dict[int, int], states: list[_RefState]) -> None:
+    """When the XML abbreviates what the page spells out (given names, long author
+    lists), an entry's first line(s) may carry too few aligned chars to be owned. Claim
+    up to two unowned lines directly above the entry if they hold its first author."""
+    firsts: dict[int, int] = {}
+    for lid, k in owner.items():
+        firsts[k] = min(firsts.get(k, lid), lid)
+    for k, st in enumerate(states):
+        fa = norm(st.ref.fields.get("first_author", ""))
+        if not fa or k not in firsts:
+            continue
+        own = sorted(l for l, o in owner.items() if o == k and l in lines)
+        if fa in norm("".join(pdf.text(lines[l].start, lines[l].end) for l in own)):
+            continue
+        cand, lid = [], firsts[k] - 1
+        include = set(own)
+        while lid >= firsts[k] - 4 and len(cand) < 2:
+            ln = lines.get(lid)
+            if ln is not None:
+                if lid in owner or not _adjacent(lines, include, ln):
+                    break
+                cand.append(lid)
+                include.add(lid)
+                if fa in norm(pdf.text(ln.start, ln.end)):
+                    for c in cand:
+                        owner[c] = k
+                    break
+            lid -= 1
+
+
+def _extend_ref(pdf, lines: dict[int, Line], owner: dict[int, int], k: int, st: _RefState) -> None:
+    own_lines = sorted(l for l, o in owner.items() if o == k and l in lines)
+    if not own_lines:
+        st.chars = []
+        return
+    include = set(own_lines)
+    # interior lines (e.g. a URL the XML lacks) and continuation lines below the entry
+    for lid in range(own_lines[0], own_lines[-1] + 1):
+        ln = lines.get(lid)
+        if ln is not None and lid not in owner and _adjacent(lines, include, ln):
+            include.add(lid)
+    lid = own_lines[-1] + 1
+    for _ in range(4):
+        while lid not in lines and lid < own_lines[-1] + 8:
+            lid += 1
+        ln = lines.get(lid)
+        if ln is None or lid in owner or not _adjacent(lines, include, ln, below_only=True):
+            break
+        include.add(lid)
+        lid += 1
+    chars = [c for lid in sorted(include) for c in range(lines[lid].start, lines[lid].end) if visible(pdf, c)]
+    st.chars = chars
+    st.start, st.end = (chars[0], chars[-1] + 1) if chars else (-1, -1)
+
+
+def _adjacent(lines: dict[int, Line], include: set[int], ln: Line, below_only: bool = False) -> bool:
+    for lid in include:
+        o = lines.get(lid)
+        if o is None or o.page != ln.page:
+            continue
+        h = max(min(o.h, ln.h), 1.0)
+        gap_below = ln.box[1] - o.box[3]
+        gap_above = o.box[1] - ln.box[3]
+        overlap = min(o.box[2], ln.box[2]) - max(o.box[0], ln.box[0])
+        if overlap <= 0:
+            continue
+        if -0.5 * h <= gap_below <= 0.9 * h:
+            return True
+        if not below_only and -0.5 * h <= gap_above <= 0.9 * h:
+            return True
+    return False
+
+
+def _check_ref(pdf, st: _RefState, th: Thresholds, numeric: bool) -> None:
+    if not st.chars:
+        st.checks = {"located": False}
+        return
+    region = norm("".join(pdf.chars[c] for c in st.chars))
+    f = st.ref.fields
+    checks: dict = {}
+    parts = []
+    if f.get("title"):
+        t = norm(f["title"])
+        if t:
+            s = fuzz.partial_ratio(t, region) / 100 if len(t) <= len(region) else fuzz.ratio(t, region) / 100
+            checks["title"] = round(s, 3)
+            parts.append(s)
+    if f.get("first_author"):
+        a = norm(f["first_author"])
+        if a:
+            checks["first_author"] = a in region
+            parts.append(1.0 if checks["first_author"] else 0.0)
+    if f.get("year"):
+        y = norm(f["year"])
+        y4 = re.search(r"\d{4}", y)
+        ok = bool(y) and (y in region or (y4 is not None and y4.group(0) in region))
+        checks["year"] = ok
+        parts.append(1.0 if ok else 0.0)
+    if not parts:
+        parts.append(st.coverage)
+        checks["fallback_coverage"] = round(st.coverage, 3)
+    st.score = sum(parts) / len(parts)
+    # ambiguous only if a second location matches nearly as well as the chosen one and
+    # the list order does not settle it (an echo of the entry in the body text or a
+    # footnote is not a competing entry when this one sits where XML order puts it)
+    unique = not st.conflict and (st.alt < 0.8 * st.seed or st.order_consistent)
+    checks["coverage"] = round(st.coverage, 3)
+    checks["seed"] = round(st.seed, 3)
+    checks["alt"] = round(st.alt, 3)
+    checks["unique"] = unique
+    checks["in_order"] = st.order_consistent
+    if st.conflict:
+        checks["conflict"] = True
+    if st.realigned:
+        checks["realigned_by_order"] = True
+    st.checks = checks
+    st.ok = st.score >= th.ref_score and unique
+    # printed label at the start of the entry (numeric styles)
+    first_line = pdf.line[st.chars[0]]
+    head = "".join(pdf.chars[c] for c in st.chars if pdf.line[c] == first_line)[:12]
+    m = re.match(r"\s*[\[(]?\s*(\d{1,4})\s*[\]).:]?", head)
+    st.label_found = m.group(1) if m else None
+
+
+# ====================================================================== headings
+
+
+def _align_headings(jp, pdf, N, n2p, M: Matcher, lines, unit_align) -> list[dict]:
+    """Place headings. Body headings are bounded by the aligned paragraphs around them;
+    back-matter headings (whose order and very presence in JATS often differ from the
+    printed page) are only kept when they stand alone on their line."""
+    out = []
+    spans = {}
+    for idx, (_un, _u2x, al) in unit_align.items():
+        sp = al.span
+        if sp and al.score >= 0.5 and jp.units[idx].direct_in_sec:
+            spans[idx] = sp
+    for h in jp.headings:
+        if h.context == "abstract":
+            continue
+        rec = {"heading": h, "status": "not-found"}
+        tn = norm(h.title)
+        ln_ = norm(f"{h.label} {h.title}") if h.label else None
+        if not tn:
+            out.append(rec)
+            continue
+        nxt = next((spans[i][0] for i in range(h.next_unit, len(jp.units)) if i in spans), None)
+        prv = next((spans[i][1] for i in range(h.next_unit - 1, -1, -1) if i in spans), None)
+        cands = set()
+        for s in filter(None, [ln_, tn]):
+            for j in M.find_all(s):
+                cands.add((j, j + len(s)))
+        if not cands and len(tn) >= 16:
+            al = M.align(tn)
+            if al.score >= 0.85 and al.span:
+                cands.add(al.span)
+        if not cands:
+            out.append(rec)
+            continue
+
+        def dominance(c):
+            ps, pe = n2p[c[0]], n2p[c[1] - 1] + 1
+            lids = {pdf.line[i] for i in range(ps, pe)}
+            total = sum(len(norm(pdf.text(lines[l].start, lines[l].end))) for l in lids if l in lines)
+            return (c[1] - c[0]) / total if total else 0.0
+
+        def inside(c):
+            return (prv is None or c[0] >= prv - 5) and (nxt is None or c[1] <= nxt + 5)
+
+        def key(c):
+            dist = abs(nxt - c[1]) if nxt is not None else c[0]
+            return (not inside(c), dominance(c) < 0.6, dist)
+
+        best = min(cands, key=key)
+        dom = dominance(best)
+        if h.context != "body" and dom < 0.6:
+            out.append(rec)
+            continue
+        ps, pe = n2p[best[0]], n2p[best[1] - 1] + 1
+        rec.update(status="ok", ps=ps, pe=pe, dominance=round(dom, 2), n_candidates=len(cands),
+                   n_pos=best[0], bounded=inside(best))
+        out.append(rec)
+    return out
+
+
+# ====================================================================== quality
+
+
+def _lis_len(xs: list[int]) -> int:
+    import bisect
+    tails: list[int] = []
+    for x in xs:
+        p = bisect.bisect_left(tails, x)
+        if p == len(tails):
+            tails.append(x)
+        else:
+            tails[p] = x
+    return len(tails)
+
+
+def _bad_glyph(pdf, i: int) -> bool:
+    c = pdf.chars[i]
+    return bool(pdf.map_error[i]) or c == "\ufffd" or 0xE000 <= ord(c) <= 0xF8FF
+
+
+def _quality(paper_id, jp, pdf, n2p, states, cit_report, head_states, numeric, unit_align, th) -> dict:
+    n_refs = len(states)
+    refs_ok = sum(s.ok for s in states)
+    n_x = len(cit_report)
+    x_ok = sum(r["status"] == "ok" for r in cit_report)
+    body_heads = [h for h in head_states if h["heading"].context == "body"]
+    found_heads = [h for h in body_heads if h["status"] == "ok"]
+    heads_found = len(found_heads) / len(body_heads) if body_heads else 1.0
+    in_order = _lis_len([h["n_pos"] for h in found_heads]) / len(found_heads) if found_heads else 1.0
+
+    labels = None
+    if numeric:
+        good = 0
+        for k, s in enumerate(states):
+            want = re.sub(r"\D", "", s.ref.label or "") or str(k + 1)
+            if s.label_found == want:
+                good += 1
+        labels = good / n_refs if n_refs else 0.0
+
+    # Unicode check, two readings of §5.3:
+    #  * strict: any bad glyph on a page that holds aligned text;
+    #  * scoped: only inside what the gold data is built from (aligned paragraphs,
+    #    reference entries, headings): a "≥" in a table or a label inside a figure
+    #    graphic does not make the citations on that page unreliable.
+    scoped: set[int] = set()
+    for s in states:
+        scoped.update(s.chars)
+    for _, _, al in unit_align.values():
+        sp = al.span
+        if sp and al.score >= 0.5:
+            scoped.update(range(n2p[sp[0]], n2p[sp[1] - 1] + 1))
+    for h in head_states:
+        if h["status"] == "ok":
+            scoped.update(range(h["ps"], h["pe"]))
+    touched_pages = {pdf.page[i] for i in scoped}
+    page_bad = sum(1 for i in range(len(pdf)) if pdf.page[i] in touched_pages and _bad_glyph(pdf, i))
+    map_errors = sum(1 for i in scoped if pdf.map_error[i])
+    bad_glyphs = sum(1 for i in scoped if _bad_glyph(pdf, i) and not pdf.map_error[i])
+
+    unit_scores = [al.score for (_, _, al) in unit_align.values()]
+    metrics = {
+        "refs": n_refs,
+        "refs_aligned": round(refs_ok / n_refs, 4) if n_refs else 0.0,
+        "xrefs": n_x,
+        "xrefs_found": round(x_ok / n_x, 4) if n_x else 0.0,
+        "empty_xrefs": jp.empty_xrefs,
+        "dangling_xrefs": jp.dangling_xrefs,
+        "numeric": numeric,
+        "labels_ok": None if labels is None else round(labels, 4),
+        "headings": len(head_states),
+        "headings_found": round(heads_found, 4),
+        "headings_in_order": round(in_order, 4),
+        "unicode_map_errors": map_errors,
+        "bad_glyphs": bad_glyphs,
+        "bad_glyphs_on_pages": page_bad,
+        "units_aligned": len(unit_scores),
+        "unit_score_median": round(statistics.median(unit_scores), 4) if unit_scores else None,
+        "link_annotations": pdf.n_link_annots,
+    }
+    checks = {
+        "refs_aligned": metrics["refs_aligned"] >= th.refs_aligned,
+        "xrefs_found": metrics["xrefs_found"] >= th.xrefs_found,
+        "labels_ok": labels is None or labels >= th.labels_ok,
+        "headings_found": heads_found >= th.headings_found,
+        "headings_in_order": in_order >= th.headings_in_order,
+        "unicode": map_errors == 0 and bad_glyphs == 0,
+    }
+    return {
+        "id": paper_id,
+        "passed": all(checks.values()),
+        "checks": checks,
+        "metrics": metrics,
+        "thresholds": th.__dict__,
+        "references": [
+            {"xml_id": s.ref.id, "label": s.ref.label, "ok": s.ok, "score": round(s.score, 3),
+             "label_found": s.label_found, "checks": s.checks, "xml_text": s.ref.text[:400]}
+            for s in states
+        ],
+        "citations": cit_report,
+        "headings": [
+            {"title": h["heading"].title, "level": h["heading"].level, "status": h["status"],
+             **({"dominance": h["dominance"], "n_candidates": h["n_candidates"]} if h["status"] == "ok" else {})}
+            for h in head_states
+        ],
+    }
+
+
+# ====================================================================== assembly
+
+
+def _style(pdf, ps: int, pe: int, x: jats.XrefRun, numeric_text: bool) -> str:
+    if not numeric_text:
+        return "author-year"
+    hs = [pdf.box[i][3] - pdf.box[i][1] for i in range(ps, pe) if visible(pdf, i) and pdf.chars[i].isdigit()]
+    ctx = [i for i in range(max(0, ps - 40), min(len(pdf), pe + 40)) if (i < ps or i >= pe) and visible(pdf, i)
+           and pdf.chars[i].isalpha()]
+    if hs and ctx:
+        ch = statistics.median(pdf.box[i][3] - pdf.box[i][1] for i in ctx)
+        cb = statistics.median(pdf.box[i][3] for i in ctx)
+        xb = statistics.median(pdf.box[i][3] for i in range(ps, pe) if visible(pdf, i))
+        if statistics.median(hs) < 0.85 * ch and xb < cb - 0.15 * ch:
+            return "superscript"
+    before = pdf.text(max(0, ps - 3), ps)
+    if "[" in before or pdf.text(ps, pe).startswith("["):
+        return "numeric-bracket"
+    return "numeric"
+
+
+def _assemble(paper_id, jp, pdf, states, citations, head_states, numeric, report, entry) -> dict:
+    ref_id = {s.ref.id: f"r{k + 1}" for k, s in enumerate(states)}
+    blocks = []
+    for rl in jp.ref_lists:
+        members = [s for s in states if s.ref.ref_list == rl.index and s.ok]
+        per_page: dict[int, list[float]] = {}
+        for s in members:
+            for reg in char_regions(pdf, s.chars):
+                b = per_page.get(reg["page"])
+                per_page[reg["page"]] = reg["box"] if b is None else [min(b[0], reg["box"][0]), min(b[1], reg["box"][1]),
+                                                                      max(b[2], reg["box"][2]), max(b[3], reg["box"][3])]
+        blocks.append({"id": f"b{rl.index + 1}", "heading": rl.title,
+                       "regions": [{"page": p, "box": b} for p, b in sorted(per_page.items())]})
+
+    references = []
+    for _k, s in enumerate(states):
+        if not s.ok:
+            continue
+        rec = {"id": ref_id[s.ref.id], "xml_id": s.ref.id, "block": f"b{s.ref.ref_list + 1}"}
+        if s.ref.label:
+            rec["label"] = s.ref.label
+        rec["fields"] = {k2: v for k2, v in s.ref.fields.items() if k2 in ("first_author", "year", "title")}
+        keep = set(s.chars)
+        rec["text"] = re.sub(r"\s+", " ", "".join(pdf.chars[c] for c in range(s.start, s.end)
+                                                   if c in keep or pdf.chars[c].isspace())).strip()
+        rec["regions"] = char_regions(pdf, s.chars)
+        references.append(rec)
+    ok_refs = {s.ref.id for s in states if s.ok}
+
+    cits = []
+    for n, c in enumerate(citations, 1):
+        x: jats.XrefRun = c["xref"]
+        ps, pe = c["chars"][0], c["chars"][-1] + 1
+        is_num = bool(re.fullmatch(r"[\s\[\]()\d,–\-a-z]*", x.xml_text)) and any(ch.isdigit() for ch in x.xml_text)
+        cits.append({
+            "id": f"c{n}",
+            "text": c["text"],
+            "style": _style(pdf, ps, pe, x, is_num),
+            "regions": char_regions(pdf, c["chars"], merge=False),
+            "targets": [ref_id[r] for r in x.rids if r in ref_id],
+            "targets_unplaced": [ref_id[r] for r in x.rids if r in ref_id and r not in ok_refs] or None,
+            "context": c["unit"].context,
+        })
+    for c in cits:
+        if c["targets_unplaced"] is None:
+            del c["targets_unplaced"]
+
+    outline = []
+    for h in head_states:
+        if h["status"] != "ok":
+            continue
+        hd: jats.Heading = h["heading"]
+        regs = char_regions(pdf, range(h["ps"], h["pe"]))
+        if not regs:
+            continue
+        outline.append({"title": hd.title, "level": hd.level, "page": regs[0]["page"],
+                        "y": regs[0]["box"][1], "regions": regs, "context": hd.context})
+
+    m = report["metrics"]
+    passed = report["passed"]
+    styles = [c["style"] for c in cits]
+    gold = {
+        "schema": SCHEMA,
+        "id": paper_id,
+        "pages": [{"w": round(w, 2), "h": round(h, 2)} for w, h in pdf.pages],
+        "coverage": {
+            "references": "complete" if report["checks"]["refs_aligned"] and m["refs_aligned"] == 1.0 else "partial",
+            "citations": "complete" if report["checks"]["xrefs_found"] and m["xrefs_found"] == 1.0 else "partial",
+            "outline": "complete" if report["checks"]["headings_found"] and m["headings_found"] == 1.0 else "partial",
+            "crossrefs": "none",
+            "metadata": "complete",
+        },
+        "provenance": {
+            "source": "jats",
+            "builder": f"cite-drill {__version__}",
+            "passed_quality_filter": passed,
+            "alignment": {
+                "refs": m["refs_aligned"], "xrefs": m["xrefs_found"], "labels": m["labels_ok"],
+                "headings": m["headings_found"], "headings_in_order": m["headings_in_order"],
+            },
+        },
+        "metadata": {"title": jp.title, "authors": jp.authors, "doi": jp.doi, "arxiv": None, "lang": jp.lang,
+                     "journal": jp.journal},
+        "tags": {
+            "style": max(set(styles), key=styles.count) if styles else None,
+            "link_annotations": m["link_annotations"] > 0,
+            "groups": (entry or {}).get("tags", []),
+        },
+        "blocks": blocks,
+        "references": references,
+        "citations": cits,
+        "outline": outline,
+        "crossrefs": [],
+    }
+    return gold

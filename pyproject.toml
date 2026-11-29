@@ -7,8 +7,31 @@ authors = [
     { name = "ChihshengJ", email = "jinzhisheng2099@outlook.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "httpx>=0.29.0",
+    "jsonschema>=4.26.0",
+    "lxml>=6.2.0",
+    "pillow>=13.0.0",
+    "pypdfium2>=5.15.2",
+    "rapidfuzz>=3.14.6",
+]
 
 [build-system]
 requires = ["uv_build>=0.9.18,<0.10.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[project.scripts]
+cite-drill = "cite_drill.cli:main"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+ignore = ["E741", "B905", "B023"]

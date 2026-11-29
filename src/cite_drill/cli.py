@@ -1,0 +1,103 @@
+"""`cite-drill …` command line."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+
+from . import manifest
+from .paths import GOLD_DIR, RUNS_DIR
+
+
+def cmd_fetch(args) -> int:
+    from .fetch import FetchError, fetch
+
+    entries = manifest.load()
+    chosen = manifest.select(entries, args.ids)
+    failed = 0
+    for e in chosen:
+        try:
+            files = fetch(e, force=args.force)
+        except FetchError as err:
+            print(f"FAIL {e['id']}: {err}", file=sys.stderr)
+            failed += 1
+            continue
+        if not e.get("sha256"):
+            e["sha256"] = files.sha256
+        print(f"ok   {e['id']}  pdf {files.sha256['pdf'][:12]}  xml {files.sha256['xml'][:12]}")
+    if args.record:
+        manifest.save(entries)
+    return 1 if failed else 0
+
+
+def cmd_align(args) -> int:
+    from .align.build import align_paper
+    from .fetch import cached
+
+    out_dir = RUNS_DIR / "align"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    GOLD_DIR.mkdir(exist_ok=True)
+    rows = []
+    for e in manifest.select(manifest.load(), args.ids):
+        files = cached(e)
+        gold, report = align_paper(e["id"], files.xml, files.pdf, entry=e)
+        gold["provenance"]["sha256"] = files.sha256
+        (out_dir / f"{e['id']}.gold.json").write_text(json.dumps(gold, ensure_ascii=False, indent=1))
+        (out_dir / f"{e['id']}.report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
+        gold_path = GOLD_DIR / f"{e['id']}.json"
+        if report["passed"] and args.write_gold:
+            gold_path.write_text(json.dumps(gold, ensure_ascii=False, indent=1) + "\n")
+        elif gold_path.exists() and args.write_gold:
+            gold_path.unlink()
+        rows.append(report)
+        _print_row(report)
+    _summary(rows)
+    return 0
+
+
+def _print_row(r: dict) -> None:
+    m, c = r["metrics"], r["checks"]
+    mark = lambda k: "" if c[k] else "✗"  # noqa: E731
+    lab = "-" if m["labels_ok"] is None else f"{m['labels_ok']:.2f}"
+    print(f"{'PASS' if r['passed'] else 'FAIL'} {r['id']:<36} refs {m['refs_aligned']:.3f}{mark('refs_aligned'):<2}"
+          f"({m['refs']:>3})  xrefs {m['xrefs_found']:.3f}{mark('xrefs_found'):<2}({m['xrefs']:>3})  "
+          f"labels {lab}{mark('labels_ok'):<2} heads {m['headings_found']:.2f}{mark('headings_found'):<1}/"
+          f"{m['headings_in_order']:.2f}{mark('headings_in_order'):<2} unicode {m['unicode_map_errors']}+{m['bad_glyphs']}{mark('unicode')}")
+
+
+def _summary(rows: list[dict]) -> None:
+    n = len(rows)
+    print(f"\n{sum(r['passed'] for r in rows)}/{n} papers pass the quality filter")
+
+
+def cmd_overlay(args) -> int:
+    from .overlay import render
+
+    for e in manifest.select(manifest.load(), args.ids):
+        path = render(e)
+        print(f"{e['id']}: {path}")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="cite-drill")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    f = sub.add_parser("fetch", help="download source XML and PDF into the cache")
+    f.add_argument("ids", nargs="*")
+    f.add_argument("--force", action="store_true", help="download again even if cached")
+    f.add_argument("--record", action="store_true", help="write missing sha256 values into the manifest")
+    f.set_defaults(fn=cmd_fetch)
+    a = sub.add_parser("align", help="align JATS to the PDF and run the quality filter")
+    a.add_argument("ids", nargs="*")
+    a.add_argument("--write-gold", action="store_true", help="write gold/<id>.json for papers that pass")
+    a.set_defaults(fn=cmd_align)
+    o = sub.add_parser("overlay", help="render the overlay viewer for aligned papers")
+    o.add_argument("ids", nargs="*")
+    o.set_defaults(fn=cmd_overlay)
+    args = ap.parse_args(argv)
+    return args.fn(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

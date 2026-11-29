@@ -1,0 +1,450 @@
+"""JATS → gold data without positions.
+
+Produces the answer key that ``align`` then places on the page:
+
+* ``references``: each ``<ref>`` with a printable text (``mixed-citation`` preferred,
+  ``element-citation`` otherwise) and the offsets of its key fields (first author,
+  year, title) inside that text;
+* ``units``: every text block (``p``, ``td``, ``th``) in reading order with the
+  offsets of the bibliography ``<xref>``s it contains; numeric ranges written as
+  ``<xref>3</xref>–<xref>5</xref>`` become one citation with every target in between;
+* ``headings``: ``sec/title`` (with nesting level) plus titled back-matter sections.
+
+Nothing here looks at the PDF.
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from lxml import etree
+
+XLINK = "{http://www.w3.org/1999/xlink}"
+XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
+
+UNIT_TAGS = {"p", "td", "th"}
+# Subtrees whose text never reaches the printed page (or is printed elsewhere).
+SKIP_TAGS = {
+    "ref-list", "sub-article", "response", "tex-math", "annotation", "alt-text",
+    "long-desc", "object-id", "inline-graphic", "graphic", "media", "supplementary-material",
+    "processing-meta", "custom-meta-group",
+}
+# Inside a unit, these start their own unit(s) instead of contributing text.
+NESTED_BLOCK_TAGS = UNIT_TAGS | {"sec", "fig", "table-wrap", "list", "disp-quote", "boxed-text", "def-list", "table"}
+UNPRINTED_PUB_IDS = {"pmid", "pmcid", "pmc", "publisher-id", "medline", "pii", "arxiv-hidden"}
+DASHES = {"-", "–", "—", "‒", "−"}
+
+
+def local(tag) -> str:
+    if not isinstance(tag, str):
+        return ""
+    return tag.rsplit("}", 1)[-1]
+
+
+def clean_ws(s: str) -> str:
+    return re.sub(r"\s+", " ", s).strip()
+
+
+@dataclass
+class Span:
+    start: int
+    end: int
+
+
+@dataclass
+class Reference:
+    id: str
+    index: int
+    label: str | None
+    text: str
+    kind: str  # "mixed" | "element" | "other"
+    fields: dict[str, str]  # first_author, year, title (when the XML tags them)
+    ref_list: int
+
+
+@dataclass
+class XrefRun:
+    start: int
+    end: int
+    rids: list[str]
+    xml_text: str
+    merged: int = 1  # number of <xref> elements combined into this citation
+
+
+@dataclass
+class Unit:
+    index: int
+    tag: str
+    text: str
+    xrefs: list[XrefRun]
+    context: str  # "abstract" | "body" | "back" | "float"
+    sec_path: tuple[int, ...]  # heading indices of enclosing secs
+    direct_in_sec: bool  # a <p> directly under a <sec> (used for heading order)
+
+
+@dataclass
+class Heading:
+    index: int
+    title: str
+    label: str | None
+    level: int
+    context: str
+    next_unit: int  # index of the first unit after the heading
+
+
+@dataclass
+class RefList:
+    index: int
+    title: str | None
+    ref_ids: list[str] = field(default_factory=list)
+
+
+@dataclass
+class JatsPaper:
+    lang: str | None
+    title: str
+    authors: list[str]
+    doi: str | None
+    journal: str
+    references: list[Reference]
+    ref_lists: list[RefList]
+    units: list[Unit]
+    headings: list[Heading]
+    empty_xrefs: int  # bibr xrefs with no text (cannot be placed)
+    dangling_xrefs: int  # bibr xrefs pointing at no <ref>
+
+    def ref_by_id(self) -> dict[str, Reference]:
+        return {r.id: r for r in self.references}
+
+
+# ---------------------------------------------------------------- references
+
+
+class _TextBuilder:
+    def __init__(self) -> None:
+        self.parts: list[str] = []
+        self.n = 0
+
+    def add(self, s: str | None) -> None:
+        if s:
+            self.parts.append(s)
+            self.n += len(s)
+
+    def text(self) -> str:
+        return "".join(self.parts)
+
+
+def _ref_text(cit, sep: str) -> tuple[str, dict[str, Span]]:
+    """Text of a citation element plus offsets of title / year / first-author."""
+    b = _TextBuilder()
+    spans: dict[str, Span] = {}
+
+    def walk(el, depth=0):
+        tag = local(el.tag)
+        if tag in SKIP_TAGS or (tag == "pub-id" and (el.get("pub-id-type") in UNPRINTED_PUB_IDS
+                                                     or el.get("assigning-authority") == "pmc")):
+            return  # PMC appends identifiers that were never printed
+        start = b.n
+        b.add(el.text)
+        for ch in el:
+            walk(ch, depth + 1)
+            if sep:
+                b.add(sep)
+            b.add(ch.tail)
+        end = b.n
+        key = None
+        if tag in ("article-title", "chapter-title", "data-title"):
+            key = "title"
+        elif tag == "source":
+            key = "source"
+        elif tag == "year":
+            key = "year"
+        elif tag in ("surname", "collab") and "first_author" not in spans:
+            key = "first_author"
+        elif tag == "string-name" and "first_author" not in spans and not el.findall(".//{*}surname"):
+            key = "first_author"
+        if key and key not in spans and end > start:
+            spans[key] = Span(start, end)
+
+    walk(cit)
+    text = b.text()
+    if "title" not in spans and "source" in spans:
+        spans["title"] = spans["source"]
+    spans.pop("source", None)
+    return text, spans
+
+
+def _parse_refs(root) -> tuple[list[Reference], list[RefList]]:
+    refs: list[Reference] = []
+    lists: list[RefList] = []
+    article = root
+    for rl in article.iter("{*}ref-list", "ref-list"):
+        if any(local(a.tag) == "sub-article" for a in rl.iterancestors()):
+            continue
+        # a ref-list nested in another ref-list is its own block
+        title_el = rl.find("{*}title") if rl.find("{*}title") is not None else rl.find("title")
+        lst = RefList(index=len(lists), title=clean_ws("".join(title_el.itertext())) if title_el is not None else None)
+        lists.append(lst)
+        for ref in rl:
+            if local(ref.tag) != "ref":
+                continue
+            rid = ref.get("id") or f"ref{len(refs) + 1}"
+            label_el = next((c for c in ref if local(c.tag) == "label"), None)
+            label = clean_ws("".join(label_el.itertext())) if label_el is not None else None
+            mixed = [c for c in ref.iter() if local(c.tag) == "mixed-citation"]
+            elem = [c for c in ref.iter() if local(c.tag) in ("element-citation", "nlm-citation")]
+            # printed text: mixed-citation when present (it keeps the punctuation and order)
+            if mixed:
+                cit, kind, sep = mixed[0], "mixed", ""
+            elif elem:
+                cit, kind, sep = elem[0], "element", " "
+            else:
+                cit, kind, sep = ref, "other", " "
+            raw, spans = _ref_text(cit, sep)
+            text, spans = _collapse(raw, spans)
+            fields = {k: text[sp.start:sp.end].strip() for k, sp in spans.items()}
+            # SciELO pairs an untagged mixed-citation with a tagged element-citation
+            if elem and cit is not elem[0]:
+                eraw, espans = _ref_text(elem[0], " ")
+                etext, espans = _collapse(eraw, espans)
+                for k, sp in espans.items():
+                    fields.setdefault(k, etext[sp.start:sp.end].strip())
+            fields = {k: v for k, v in fields.items() if v}
+            refs.append(Reference(rid, len(refs), label, text, kind, fields, lst.index))
+            lst.ref_ids.append(rid)
+    return refs, lists
+
+
+def _collapse(raw: str, spans: dict[str, Span]) -> tuple[str, dict[str, Span]]:
+    out: list[str] = []
+    pos = [0] * (len(raw) + 1)
+    prev_space = True
+    for i, ch in enumerate(raw):
+        pos[i] = len(out)
+        if ch.isspace():
+            if not prev_space:
+                out.append(" ")
+            prev_space = True
+        else:
+            out.append(ch)
+            prev_space = False
+    pos[len(raw)] = len(out)
+    text = "".join(out)
+    return text, {k: Span(pos[s.start], pos[s.end]) for k, s in spans.items()}
+
+
+# ---------------------------------------------------------------- body walk
+
+
+class _Walker:
+    def __init__(self, ref_order: dict[str, int], ref_ids: list[str]) -> None:
+        self.ref_order = ref_order
+        self.ref_ids = ref_ids
+        self.units: list[Unit] = []
+        self.headings: list[Heading] = []
+        self.sec_stack: list[int] = []
+        self.empty_xrefs = 0
+        self.dangling_xrefs = 0
+
+    # -- headings
+    def heading(self, el, context: str, level: int) -> bool:
+        title_el = next((c for c in el if local(c.tag) == "title"), None)
+        if title_el is None:
+            return False
+        title = clean_ws("".join(_printed_text(title_el, skip_xrefs=True)))
+        if not title:
+            return False
+        label_el = next((c for c in el if local(c.tag) == "label"), None)
+        label = clean_ws("".join(label_el.itertext())) if label_el is not None else None
+        self.headings.append(Heading(len(self.headings), title, label or None, level, context, len(self.units)))
+        return True
+
+    # -- containers
+    def container(self, el, context: str, level: int = 0) -> None:
+        tag = local(el.tag)
+        if tag == "ref-list":
+            self.heading(el, context, max(level, 1))
+            return
+        if tag in SKIP_TAGS:
+            return
+        if tag in UNIT_TAGS:
+            self.unit(el, context)
+            return
+        pushed = False
+        if tag in ("sec", "ack", "app", "glossary", "notes") or (tag == "fn-group" and context == "back"):
+            lvl = level + 1 if tag == "sec" else 1
+            if self.heading(el, context, lvl):
+                self.sec_stack.append(self.headings[-1].index)
+                pushed = True
+            level = lvl
+        sub_context = "float" if tag in ("fig", "table-wrap", "boxed-text", "fn", "floats-group") and context != "abstract" else context
+        for ch in el:
+            if local(ch.tag) in ("title", "label") and tag in ("sec", "ack", "app", "glossary", "notes", "fn-group"):
+                continue
+            self.container(ch, sub_context, level)
+        if pushed:
+            self.sec_stack.pop()
+
+    # -- units
+    def unit(self, el, context: str) -> None:
+        parent = el.getparent()
+        direct = local(el.tag) == "p" and parent is not None and local(parent.tag) == "sec"
+        b = _TextBuilder()
+        xrefs: list[XrefRun] = []
+        idx = len(self.units)
+        self.units.append(None)  # type: ignore[arg-type]  # reserve slot for document order
+        nested: list = []
+
+        def walk(e) -> None:
+            for ch in e:
+                tag = local(ch.tag)
+                if tag in SKIP_TAGS:
+                    b.add(ch.tail)
+                    continue
+                if tag in NESTED_BLOCK_TAGS:
+                    b.add(" ")
+                    nested.append(ch)
+                    b.add(ch.tail)
+                    continue
+                if tag == "xref" and ch.get("ref-type") == "bibr":
+                    txt = "".join(_printed_text(ch))
+                    rids = [r for r in (ch.get("rid") or "").split() if r]
+                    if not txt.strip():
+                        self.empty_xrefs += 1
+                    elif not any(r in self.ref_order for r in rids):
+                        self.dangling_xrefs += 1
+                    else:
+                        start = b.n
+                        b.add(txt)
+                        xrefs.append(XrefRun(start, b.n, [r for r in rids if r in self.ref_order], txt))
+                    b.add(ch.tail)
+                    continue
+                b.add(ch.text)
+                walk(ch)
+                b.add(ch.tail)
+
+        b.add(el.text)
+        walk(el)
+        text = b.text()
+        self.units[idx] = Unit(idx, local(el.tag), text, self._merge_ranges(text, xrefs), context,
+                               tuple(self.sec_stack), direct)
+        for n in nested:
+            self.container(n, "float" if local(n.tag) in ("fig", "table-wrap", "boxed-text", "table") else context)
+
+    def _merge_ranges(self, text: str, xrefs: list[XrefRun]) -> list[XrefRun]:
+        out: list[XrefRun] = []
+        for x in xrefs:
+            if out:
+                prev = out[-1]
+                between = text[prev.end:x.start].strip()
+                if between in DASHES and _numeric(prev.xml_text) and _numeric(x.xml_text):
+                    a, z = self.ref_order.get(prev.rids[-1]), self.ref_order.get(x.rids[0])
+                    if a is not None and z is not None and a < z:
+                        targets = prev.rids + [r for r in self.ref_ids[a + 1:z + 1] if r not in prev.rids]
+                    else:
+                        targets = prev.rids + [r for r in x.rids if r not in prev.rids]
+                    out[-1] = XrefRun(prev.start, x.end, targets, text[prev.start:x.end], prev.merged + 1)
+                    continue
+            out.append(x)
+        return out
+
+
+def _numeric(s: str) -> bool:
+    return bool(re.fullmatch(r"\s*[\[(]?\d+[a-z]?[\])]?\s*", s))
+
+
+def _printed_text(el, skip_xrefs: bool = False):
+    """itertext() minus subtrees that are not printed (and, optionally, note/xref markers)."""
+    if local(el.tag) in SKIP_TAGS:
+        return
+    if el.text:
+        yield el.text
+    for ch in el:
+        if local(ch.tag) not in SKIP_TAGS and not (skip_xrefs and local(ch.tag) == "xref"):
+            yield from _printed_text(ch, skip_xrefs)
+        if ch.tail:
+            yield ch.tail
+
+
+# ---------------------------------------------------------------- entry point
+
+
+def parse(path: Path) -> JatsPaper:
+    parser = etree.XMLParser(resolve_entities=False, no_network=True, recover=True, huge_tree=True)
+    tree = etree.parse(str(path), parser)
+    root = tree.getroot()
+    if local(root.tag) != "article":
+        art = next((e for e in root.iter() if local(e.tag) == "article"), None)
+        if art is None:
+            raise ValueError(f"{path}: no <article> element")
+        root = art
+
+    refs, lists = _parse_refs(root)
+    ref_order = {r.id: r.index for r in refs}
+    w = _Walker(ref_order, [r.id for r in refs])
+
+    front = next((c for c in root if local(c.tag) == "front"), None)
+    body = next((c for c in root if local(c.tag) == "body"), None)
+    back = next((c for c in root if local(c.tag) == "back"), None)
+    floats = next((c for c in root if local(c.tag) == "floats-group"), None)
+
+    if front is not None:
+        for ab in front.iter("{*}abstract", "abstract", "{*}trans-abstract", "trans-abstract"):
+            if any(local(a.tag) == "sub-article" for a in ab.iterancestors()):
+                continue
+            if local(ab.tag) == "trans-abstract" or ab.get("abstract-type") in ("graphical", "teaser", "web-summary"):
+                continue
+            w.container(ab, "abstract")
+    if body is not None:
+        w.container(body, "body")
+    if back is not None:
+        w.container(back, "back")
+    if floats is not None:
+        w.container(floats, "float")
+
+    meta = root.find(".//{*}article-meta")
+    if meta is None:
+        meta = root.find(".//article-meta")
+    title, authors, doi = "", [], None
+    if meta is not None:
+        t = meta.find(".//{*}article-title")
+        if t is None:
+            t = meta.find(".//article-title")
+        title = clean_ws("".join(_printed_text(t))) if t is not None else ""
+        for c in meta.iter("{*}contrib", "contrib"):
+            if c.get("contrib-type", "author") != "author":
+                continue
+            sn = c.find(".//{*}surname")
+            if sn is None:
+                sn = c.find(".//surname")
+            gn = c.find(".//{*}given-names")
+            if gn is None:
+                gn = c.find(".//given-names")
+            if sn is not None:
+                authors.append(clean_ws(" ".join(x for x in ["".join(gn.itertext()) if gn is not None else "", "".join(sn.itertext())] if x)))
+            else:
+                collab = c.find(".//{*}collab")
+                if collab is not None:
+                    authors.append(clean_ws("".join(collab.itertext())))
+        for aid in meta.iter("{*}article-id", "article-id"):
+            if aid.get("pub-id-type") == "doi":
+                doi = clean_ws(aid.text or "")
+                break
+    jt = root.find(".//{*}journal-title")
+    if jt is None:
+        jt = root.find(".//journal-title")
+    return JatsPaper(
+        lang=root.get(XML_LANG),
+        title=title,
+        authors=authors,
+        doi=doi,
+        journal=clean_ws("".join(jt.itertext())) if jt is not None else "",
+        references=refs,
+        ref_lists=lists,
+        units=w.units,
+        headings=w.headings,
+        empty_xrefs=w.empty_xrefs,
+        dangling_xrefs=w.dangling_xrefs,
+    )
