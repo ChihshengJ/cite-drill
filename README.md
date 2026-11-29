@@ -31,6 +31,11 @@ The `hover` adapter runs `bun scripts/extract.ts` in a hover checkout (`HOVER_DI
 `~/hover`). Its version is `extract.ts`'s version plus hover's commit. For now hover is scored on
 `--tag easy` only, because its multilingual support is minimal.
 
+Each paper is in the `dev` or `test` split (about 2:1, from `sha1(id)`, recorded in the
+manifest; papers whose PDF licence isn't CC BY or CC0 always go to `dev`). `--split dev` or
+`--split test` on `run` and `score` picks one, and scores are also reported per split. Tune on
+`dev`; look at `test` only to report numbers.
+
 PDFs are never committed. The manifest keeps each paper's URL and sha256, and `fetch` downloads
 into the local cache.
 

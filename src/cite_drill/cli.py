@@ -97,14 +97,14 @@ def cmd_review(args) -> int:
 def cmd_run(args) -> int:
     from .runner import run
 
-    return run(args.adapter, args.ids, args.tag)
+    return run(args.adapter, args.ids, args.tag, args.split)
 
 
 def cmd_score(args) -> int:
     from .runner import RESULTS_DIR, print_result, score
 
     out = Path(args.out) if args.out else (RESULTS_DIR / f"{args.adapter}.json" if args.save else None)
-    print_result(score(args.adapter, args.ids, out, args.tag))
+    print_result(score(args.adapter, args.ids, out, args.tag, args.split))
     if out:
         print(f"\nwrote {out}")
     return 0
@@ -136,11 +136,13 @@ def main(argv: list[str] | None = None) -> int:
     ru.add_argument("--adapter", required=True, choices=sorted(ADAPTERS))
     ru.add_argument("ids", nargs="*")
     ru.add_argument("--tag", help="only papers with this manifest tag (e.g. easy)")
+    ru.add_argument("--split", choices=["dev", "test"], help="only this split (tune on dev, report on test)")
     ru.set_defaults(fn=cmd_run)
     sc = sub.add_parser("score", help="score runs/pred/<adapter>/ against gold")
     sc.add_argument("--adapter", required=True, choices=sorted(ADAPTERS))
     sc.add_argument("ids", nargs="*")
     sc.add_argument("--tag", help="only papers with this manifest tag (e.g. easy)")
+    sc.add_argument("--split", choices=["dev", "test"], help="only this split (tune on dev, report on test)")
     sc.add_argument("--save", action="store_true", help="write results/<adapter>.json (the committed baseline)")
     sc.add_argument("--out", help="write the results to this path instead")
     sc.set_defaults(fn=cmd_score)

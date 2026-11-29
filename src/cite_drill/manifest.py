@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 from typing import Any
@@ -41,3 +42,17 @@ def select(entries: list[Entry], ids: list[str] | None) -> list[Entry]:
     if missing:
         raise KeyError(f"not in manifest: {missing}")
     return [by_id[i] for i in ids]
+
+
+# Licences under which the PDF may be redistributed, so the test split can always be rebuilt
+# from this repo alone (PLAN §8). Anything else goes to dev.
+OPEN_LICENCES = ("CC-BY", "CC0")
+
+
+def split_of(e: Entry) -> str:
+    """dev or test, about 2:1, from sha1(id) so adding papers never moves existing ones."""
+    if e.get("split"):
+        return e["split"]
+    if not str(e.get("licence", "")).upper().startswith(OPEN_LICENCES):
+        return "dev"
+    return "test" if int(hashlib.sha1(e["id"].encode()).hexdigest(), 16) % 3 == 0 else "dev"

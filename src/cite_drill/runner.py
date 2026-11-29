@@ -35,19 +35,24 @@ def pred_dir(adapter: str) -> Path:
     return RUNS_DIR / "pred" / adapter
 
 
-def gold_ids(ids: list[str] | None, tag: str | None = None) -> list[str]:
+def gold_ids(ids: list[str] | None, tag: str | None = None, split: str | None = None) -> list[str]:
     have = {p.stem for p in GOLD_DIR.glob("*.json")}
     entries = manifest.select(manifest.load(), ids)
-    return [e["id"] for e in entries if e["id"] in have and (tag is None or tag in e.get("tags", []))]
+    return [e["id"] for e in entries if e["id"] in have and (tag is None or tag in e.get("tags", []))
+            and (split is None or manifest.split_of(e) == split)]
 
 
-def run(adapter: str, ids: list[str] | None, tag: str | None = None) -> int:
+def _split_name(tag: str | None, split: str | None) -> str:
+    return "/".join([split or "all"] + ([f"tag:{tag}"] if tag else []))
+
+
+def run(adapter: str, ids: list[str] | None, tag: str | None = None, split: str | None = None) -> int:
     mod = importlib.import_module(ADAPTERS[adapter])
     out = pred_dir(adapter)
     out.mkdir(parents=True, exist_ok=True)
     by_id = {e["id"]: e for e in manifest.load()}
     failed = 0
-    for pid in gold_ids(ids, tag):
+    for pid in gold_ids(ids, tag, split):
         try:
             pred = mod.predict(cached(by_id[pid]).pdf, pid)
             check(pred, "prediction")
@@ -73,7 +78,8 @@ def _groups(ids: list[str], golds: dict[str, dict]) -> dict[str, list[str]]:
     by_id = {e["id"]: e for e in manifest.load()}
     for pid in ids:
         e, g = by_id[pid], golds[pid]
-        keys = [f"tag:{t}" for t in e.get("tags", [])] + [f"lang:{e.get('lang')}"]
+        keys = ([f"split:{manifest.split_of(e)}"] + [f"tag:{t}" for t in e.get("tags", [])]
+                + [f"lang:{e.get('lang')}"])
         if g["tags"].get("style"):
             keys.append(f"style:{g['tags']['style']}")
         for k in keys:
@@ -81,9 +87,10 @@ def _groups(ids: list[str], golds: dict[str, dict]) -> dict[str, list[str]]:
     return groups
 
 
-def score(adapter: str, ids: list[str] | None, out: Path | None, tag: str | None = None) -> dict:
+def score(adapter: str, ids: list[str] | None, out: Path | None, tag: str | None = None,
+          split: str | None = None) -> dict:
     papers, golds, missing = [], {}, []
-    for pid in gold_ids(ids, tag):
+    for pid in gold_ids(ids, tag, split):
         pp = pred_dir(adapter) / f"{pid}.json"
         if not pp.exists():
             missing.append(pid)
@@ -98,7 +105,7 @@ def score(adapter: str, ids: list[str] | None, out: Path | None, tag: str | None
     result = {
         "dataset": f"cite-drill@{__version__}",
         "gold_digest": _gold_digest(ids_scored),
-        "split": "all" if tag is None else f"tag:{tag}",
+        "split": _split_name(tag, split),
         "adapter": {"name": adapter, "version": ", ".join(versions)},
         "groups": aggregate(papers, _groups(ids_scored, golds)),
         "papers": [{"id": p["id"], "summary": summarise({k: v for k, v in p.items() if k not in ("id", "errors")}),
