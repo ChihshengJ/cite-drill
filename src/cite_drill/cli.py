@@ -74,12 +74,10 @@ def _summary(rows: list[dict]) -> None:
     print(f"\n{sum(r['passed'] for r in rows)}/{n} papers pass the quality filter")
 
 
-def cmd_overlay(args) -> int:
-    from .overlay import render
+def cmd_review(args) -> int:
+    from .review import serve
 
-    for e in manifest.select(manifest.load(), args.ids):
-        path = render(e)
-        print(f"{e['id']}: {path}")
+    serve(args.port)
     return 0
 
 
@@ -97,9 +95,9 @@ def main(argv: list[str] | None = None) -> int:
     a.add_argument("--unicode-scope", choices=["page", "gold-text"], default="gold-text",
                    help="where unmapped glyphs count against a paper (default: only text the gold is read from)")
     a.set_defaults(fn=cmd_align)
-    o = sub.add_parser("overlay", help="render the overlay viewer for aligned papers")
-    o.add_argument("ids", nargs="*")
-    o.set_defaults(fn=cmd_overlay)
+    r = sub.add_parser("review", help="local review app: gold over the pages, add / re-point / flag")
+    r.add_argument("--port", type=int, default=8765)
+    r.set_defaults(fn=cmd_review)
     args = ap.parse_args(argv)
     return args.fn(args)
 

@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cite-drill review</title>
+<style>
+:root{--ref:#2563eb;--cit:#ea580c;--head:#16a34a;--block:#7c3aed;--sel:#db2777;--ann:#c026d3;--bad:#dc2626;
+--bg:#f4f4f5;--panel:#fff;--ink:#18181b;--mute:#71717a;--line:#e4e4e7}
+*{box-sizing:border-box}body{margin:0;font:13px/1.45 system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#0969da}
+#side{position:fixed;inset:0 auto 0 0;width:360px;overflow:auto;background:var(--panel);border-right:1px solid var(--line);padding:14px 16px}
+#main{margin-left:360px;padding:16px 24px}
+h1{font-size:15px;margin:0 0 4px}h2{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:18px 0 6px}
+.badge{display:inline-block;padding:1px 8px;border-radius:10px;font-weight:600;font-size:12px}.ok{background:#dcfce7;color:#166534}.no{background:#fee2e2;color:#991b1b}
+table.m{width:100%;border-collapse:collapse}table.m td{padding:2px 0;font-variant-numeric:tabular-nums}table.m td:last-child{text-align:right}td.bad{color:#b91c1c;font-weight:600}
+label.l{display:flex;align-items:center;gap:6px;margin:3px 0;cursor:pointer}.sw{width:12px;height:12px;border-radius:2px;display:inline-block}
+.page{position:relative;margin:0 auto 18px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.page img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}.page svg{position:absolute;inset:0;width:100%;height:100%}
+.pno{position:absolute;left:-34px;top:0;color:var(--mute);font-size:11px}
+rect{vector-effect:non-scaling-stroke;cursor:pointer}
+rect.ref{fill:rgba(37,99,235,.10);stroke:var(--ref);stroke-width:1}
+rect.cit{fill:rgba(234,88,12,.22);stroke:var(--cit);stroke-width:1}
+rect.head{fill:rgba(22,163,74,.15);stroke:var(--head);stroke-width:1}
+rect.block{fill:none;stroke:var(--block);stroke-width:1.5;stroke-dasharray:6 4;pointer-events:none}
+rect.ann{fill:rgba(192,38,211,.12);stroke:var(--ann);stroke-width:2;stroke-dasharray:4 3}
+rect.flagged{stroke:var(--bad)!important;stroke-width:2.5!important;stroke-dasharray:3 2}
+rect.sel{stroke:var(--sel)!important;stroke-width:3!important;fill:rgba(219,39,119,.18)!important}
+rect.picked{stroke:#059669!important;stroke-width:3!important;fill:rgba(5,150,105,.2)!important}
+rect.pending{fill:rgba(192,38,211,.25);stroke:var(--ann);stroke-width:2;pointer-events:none}
+rect.drag{fill:rgba(192,38,211,.08);stroke:var(--ann);stroke-width:1;stroke-dasharray:3 3;pointer-events:none}
+.hide-ref rect.ref,.hide-cit rect.cit,.hide-head rect.head,.hide-block rect.block,.hide-ann rect.ann{display:none}
+body.drawing .page svg{cursor:crosshair}body.drawing rect:not(.pending):not(.drag){pointer-events:none}
+body.picking rect:not(.ref){pointer-events:none}body.picking rect.ref{cursor:copy}
+#tip{position:fixed;pointer-events:none;background:#18181b;color:#fff;padding:6px 8px;border-radius:6px;max-width:460px;font-size:12px;display:none;z-index:9}
+.card{border:1px solid var(--line);border-radius:6px;padding:8px;background:#fafafa}
+.card .t{font-family:ui-monospace,Menlo,monospace;font-size:12px}
+.item{padding:4px 0;border-bottom:1px solid var(--line);font-size:12px}.item:last-child{border:0}
+.item code{background:#f4f4f5;padding:0 3px;border-radius:3px}
+a.j{color:#0969da;cursor:pointer;text-decoration:none}a.j:hover{text-decoration:underline}
+button{font:inherit;padding:3px 10px;border:1px solid var(--line);border-radius:5px;background:#fff;cursor:pointer}
+button.primary{background:#18181b;color:#fff;border-color:#18181b}button.on{background:var(--ann);color:#fff;border-color:var(--ann)}
+button:disabled{opacity:.5;cursor:default}
+select,textarea,input[type=number]{font:inherit;border:1px solid var(--line);border-radius:5px;padding:3px 6px;width:100%}
+textarea{min-height:54px;resize:vertical}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding:6px 0 10px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.err{color:#b91c1c;font-size:12px;margin-top:4px}
+details summary{cursor:pointer;font-weight:600;margin:6px 0}
+#index{max-width:980px;margin:24px auto;padding:0 16px}#index table{border-collapse:collapse;background:#fff;width:100%}
+#index td,#index th{padding:6px 10px;border-bottom:1px solid #e5e5e5;text-align:left;font-variant-numeric:tabular-nums}
+#index th{font-weight:600;font-size:12px;color:#555}
+kbd{font:11px ui-monospace,Menlo,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:3px;padding:0 3px;background:#fff}
+@media (max-width:800px){#side{position:static;width:auto;border-right:0;border-bottom:1px solid var(--line)}#main{margin:0;padding:12px}.pno{display:none}}
+</style></head>
+<body>
+<div id="index" hidden></div>
+<div id="paper" hidden>
+<aside id="side">
+  <div style="margin-bottom:8px"><a href="#/">← all papers</a></div>
+  <h1 id="title"></h1>
+  <div id="sub" style="color:var(--mute);font-size:12px;margin-bottom:6px"></div>
+  <div id="verdict"></div>
+  <h2>Panel</h2>
+  <div id="panel" class="card"></div>
+  <h2>Annotations <span id="n-ann"></span></h2>
+  <div id="anns"></div>
+  <h2>Layers</h2>
+  <label class="l"><input type="checkbox" data-l="ref" checked><span class="sw" style="background:var(--ref)"></span>References <span id="n-ref" style="color:var(--mute)"></span></label>
+  <label class="l"><input type="checkbox" data-l="cit" checked><span class="sw" style="background:var(--cit)"></span>Citations <span id="n-cit" style="color:var(--mute)"></span></label>
+  <label class="l"><input type="checkbox" data-l="head" checked><span class="sw" style="background:var(--head)"></span>Headings <span id="n-head" style="color:var(--mute)"></span></label>
+  <label class="l"><input type="checkbox" data-l="block" checked><span class="sw" style="background:var(--block)"></span>Reference blocks</label>
+  <label class="l"><input type="checkbox" data-l="ann" checked><span class="sw" style="background:var(--ann)"></span>Added by you</label>
+  <h2>Quality filter</h2><table class="m" id="checks"></table>
+  <h2>In the XML but not placed</h2><div id="fails"></div>
+  <h2>Keys</h2>
+  <div style="color:var(--mute);font-size:12px"><kbd>c</kbd> <kbd>r</kbd> <kbd>h</kbd> add citation / reference / heading ·
+    <kbd>j</kbd> <kbd>k</kbd> next / previous citation · <kbd>Esc</kbd> cancel</div>
+</aside>
+<main id="main">
+  <div class="tools">
+    <span style="color:var(--mute)">Add missing:</span>
+    <button data-draw="citation">Citation</button><button data-draw="reference">Reference</button><button data-draw="heading">Heading</button>
+    <span style="flex:1"></span>
+    <button id="prev">◀</button><button id="next">▶</button>
+  </div>
+  <div id="pages"></div>
+</main>
+</div>
+<div id="tip"></div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+async function api(method, url, body) {
+  const r = await fetch(url, {method, headers: body ? {"Content-Type": "application/json"} : {}, body: body ? JSON.stringify(body) : undefined});
+  const j = await r.json().catch(() => ({error: r.statusText}));
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+
+// ------------------------------------------------------------------ index
+async function showIndex() {
+  $("#paper").hidden = true; $("#index").hidden = false; document.title = "cite-drill review";
+  const ps = await api("GET", "/api/papers");
+  const fmt = v => v == null ? "–" : (typeof v === "number" && !Number.isInteger(v) ? v.toFixed(3) : v);
+  $("#index").innerHTML = `<h1 style="font-size:20px">cite-drill · review</h1>
+  <p style="color:#555">Gold data over the pages. Add what is missing, re-point wrong links, flag what is wrong.
+  Annotations are saved to <code>annotations/&lt;id&gt;.json</code>.</p>
+  <table><tr><th></th><th>paper</th><th>refs</th><th>citations</th><th>headings</th><th>annotations</th></tr>` +
+  ps.map(p => p.aligned ? `<tr><td style="font-weight:600;color:${p.passed ? "#1a7f37" : "#cf222e"}">${p.passed ? "PASS" : "FAIL"}</td>
+    <td><a href="#/${esc(p.id)}">${esc(p.id)}</a></td><td>${fmt(p.metrics.refs_aligned)} (${p.metrics.refs})</td>
+    <td>${fmt(p.metrics.xrefs_found)} (${p.metrics.xrefs})</td><td>${fmt(p.metrics.headings_found)}</td><td>${p.annotations || ""}</td></tr>`
+    : `<tr><td></td><td>${esc(p.id)}</td><td colspan="4" style="color:#888">not aligned — run cite-drill align</td></tr>`).join("") + "</table>";
+}
+
+// ------------------------------------------------------------------ paper view
+let P, G, refs, citesOf, el, svgs, cur, state, anns;
+const NS = "http://www.w3.org/2000/svg";
+
+async function showPaper(id) {
+  $("#index").hidden = true; $("#paper").hidden = false; document.title = id + " · review";
+  P = await api("GET", "/api/paper/" + encodeURIComponent(id));
+  G = P.gold; anns = P.annotations; cur = -1; state = {mode: "inspect"};
+  refs = Object.fromEntries(G.references.map(r => [r.id, r]));
+  G.outline.forEach((h, i) => h.id = "h" + (i + 1));
+  citesOf = {}; G.citations.forEach(c => c.targets.forEach(t => (citesOf[t] = citesOf[t] || []).push(c)));
+  $("#title").textContent = G.id;
+  $("#sub").textContent = [G.metadata.journal, G.metadata.lang, G.tags.style, G.tags.link_annotations ? "has links" : "no links"].filter(Boolean).join(" · ");
+  $("#verdict").innerHTML = P.report.passed ? '<span class="badge ok">passes §5.3</span>' : '<span class="badge no">fails §5.3</span>';
+  const m = P.report.metrics, ck = P.report.checks;
+  $("#checks").innerHTML = [["refs aligned", m.refs_aligned, ck.refs_aligned, m.refs], ["xrefs found", m.xrefs_found, ck.xrefs_found, m.xrefs],
+    ["labels match", m.labels_ok, ck.labels_ok], ["headings found", m.headings_found, ck.headings_found, m.headings],
+    ["headings in order", m.headings_in_order, ck.headings_in_order], ["unicode errors", m.unicode_map_errors + m.bad_glyphs, ck.unicode]]
+    .map(([k, v, ok, n]) => `<tr><td>${k}${n != null ? ` <span style="color:var(--mute)">(${n})</span>` : ""}</td><td class="${ok ? "" : "bad"}">${v == null ? "–" : typeof v === "number" && !Number.isInteger(v) ? v.toFixed(3) : v}</td></tr>`).join("");
+  $("#n-ref").textContent = G.references.length; $("#n-cit").textContent = G.citations.length; $("#n-head").textContent = G.outline.length;
+  renderFails();
+
+  const pages = $("#pages"); pages.innerHTML = ""; svgs = []; el = {};
+  G.pages.forEach((p, i) => {
+    const div = document.createElement("div"); div.className = "page";
+    div.style.maxWidth = Math.round(p.w * 1.5) + "px"; div.style.aspectRatio = p.w + " / " + p.h;
+    div.innerHTML = `<span class="pno">${i + 1}</span><img loading="lazy" draggable="false" src="/pages/${encodeURIComponent(G.id)}/${i + 1}.png" alt="page ${i + 1}">
+      <svg viewBox="0 0 ${p.w} ${p.h}" preserveAspectRatio="none" data-page="${i}"></svg>`;
+    pages.appendChild(div); svgs.push(div.querySelector("svg"));
+  });
+  G.blocks.forEach(b => draw("block", b.id, b.regions));
+  G.references.forEach(r => draw("ref", r.id, r.regions));
+  G.outline.forEach(h => draw("head", h.id, h.regions || []));
+  G.citations.forEach(c => draw("cit", c.id, c.regions));
+  svgs.forEach(svg => attachDrag(svg));
+  renderAnns(); idle();
+}
+
+function draw(kind, id, regions, extra) {
+  el[id] = el[id] || [];
+  regions.forEach(r => {
+    const [x0, y0, x1, y1] = r.box, rc = document.createElementNS(NS, "rect");
+    rc.setAttribute("x", x0); rc.setAttribute("y", y0); rc.setAttribute("width", Math.max(x1 - x0, .5)); rc.setAttribute("height", Math.max(y1 - y0, .5));
+    rc.setAttribute("class", kind + (extra ? " " + extra : "")); rc.dataset.id = id; rc.dataset.kind = kind;
+    svgs[r.page].appendChild(rc); el[id].push(rc);
+  });
+}
+const clearClass = (...cs) => cs.forEach(c => document.querySelectorAll("rect." + c).forEach(r => r.classList.remove(c)));
+const mark = (ids, c = "sel") => ids.forEach(id => (el[id] || []).forEach(r => r.classList.add(c)));
+function jump(id) { const r = (el[id] || [])[0]; if (r) r.scrollIntoView({block: "center", behavior: "smooth"}); }
+window.jump = jump;
+
+// ------------------------------------------------------------------ annotations list + layer
+const describe = a => a.kind === "add" ? `add ${a.type}: “${esc(a.text.slice(0, 80))}”` + (a.targets?.length ? ` → ${a.targets.map(t => t.id).join(", ")}` : "")
+  : a.kind === "retarget" ? `retarget ${a.item.id} “${esc(a.item.text)}”: ${a.item.targets.map(t => t.id).join(",") || "–"} → ${a.targets.map(t => t.id).join(",") || "–"}`
+  : `flag ${a.item.type} ${a.item.id}: ${a.problem}`;
+function renderAnns() {
+  document.querySelectorAll("rect.ann").forEach(r => r.remove()); clearClass("flagged");
+  anns.forEach(a => {
+    if (a.kind === "add") draw("ann", a.id, a.regions);
+    else mark([a.item.id], "flagged");
+  });
+  $("#n-ann").textContent = anns.length ? `(${anns.length})` : "";
+  $("#anns").innerHTML = anns.length ? anns.map(a => `<div class="item"><a class="j" onclick="jump('${a.kind === "add" ? a.id : a.item.id}')">${a.id}</a>
+    ${describe(a)}${a.note ? `<br><span style="color:var(--mute)">${esc(a.note)}</span>` : ""}
+    <a class="j" style="float:right;color:#b91c1c" onclick="delAnn('${a.id}')">delete</a></div>`).join("")
+    : '<span style="color:var(--mute)">None yet.</span>';
+}
+window.delAnn = async id => {
+  try { await api("DELETE", `/api/paper/${encodeURIComponent(G.id)}/annotations/${id}`); anns = anns.filter(a => a.id !== id); renderAnns(); }
+  catch (e) { alertPanel(e.message); }
+};
+async function save(body) {
+  try { const a = await api("POST", `/api/paper/${encodeURIComponent(G.id)}/annotations`, body); anns.push(a); renderAnns(); idle(`Saved ${a.id}.`); }
+  catch (e) { alertPanel(e.message); }
+}
+function alertPanel(msg) { const e = $("#panel .err") || $("#panel").appendChild(Object.assign(document.createElement("div"), {className: "err"})); e.textContent = msg; }
+
+// ------------------------------------------------------------------ panel states
+function setMode(mode, extra = {}) {
+  state = {mode, ...extra};
+  document.body.classList.toggle("drawing", mode === "draw");
+  document.body.classList.toggle("picking", mode === "pick");
+  document.querySelectorAll("[data-draw]").forEach(b => b.classList.toggle("on", mode === "draw" && b.dataset.draw === state.type));
+}
+function idle(msg) {
+  setMode("inspect"); clearClass("sel", "picked"); document.querySelectorAll("rect.pending").forEach(r => r.remove());
+  $("#panel").innerHTML = (msg ? `<div style="color:#166534;margin-bottom:4px">${esc(msg)}</div>` : "") +
+    '<span style="color:var(--mute)">Click a box to inspect, flag or re-point it. Use “Add missing” (or <kbd>c</kbd> <kbd>r</kbd> <kbd>h</kbd>) and drag over the page to add what the gold lacks.</span>';
+}
+const flagForm = (type, id) => `<div class="row" style="margin-top:8px"><b>Flag as wrong</b></div>
+  <select id="f-problem"><option value="wrong-place">wrong place (box on the wrong text)</option><option value="wrong-extent">wrong extent (box too big / small)</option>
+  ${type === "citation" ? '<option value="wrong-target">wrong target (prefer “Change targets”)</option>' : ""}
+  <option value="not-an-item">not a ${type} at all</option><option value="other">other (explain)</option></select>
+  <textarea id="f-note" placeholder="note (optional)"></textarea>
+  <div class="row"><button class="primary" onclick="saveFlag('${type}','${id}')">Save flag</button></div>`;
+window.saveFlag = (type, id) => save({kind: "flag", type, id, problem: $("#f-problem").value, note: $("#f-note").value});
+
+function selectCit(i) {
+  const c = G.citations[i]; if (!c) return; cur = i; setMode("inspect"); clearClass("sel", "picked"); mark([c.id, ...c.targets]);
+  $("#panel").innerHTML = `<div><b>${c.id}</b> <span class="t">“${esc(c.text)}”</span> · ${c.style} · p.${c.regions[0].page + 1}</div>` +
+    c.targets.map(t => refs[t] ? `<div class="item"><a class="j" onclick="jump('${t}')">${t}</a> ${esc(refs[t].text.slice(0, 180))}</div>` : `<div class="item">${t}: not placed</div>`).join("") +
+    `<div class="row"><button onclick="startRetarget(${i})">Change targets…</button></div>` + flagForm("citation", c.id);
+  jump(c.id);
+}
+function selectRef(id) {
+  const r = refs[id]; setMode("inspect"); clearClass("sel", "picked"); const cs = citesOf[id] || []; mark([id, ...cs.map(c => c.id)]);
+  $("#panel").innerHTML = `<div><b>${id}</b>${r.label ? " [" + esc(r.label) + "]" : ""} <span style="color:var(--mute)">(${esc(r.xml_id)})</span></div><div class="item">${esc(r.text)}</div>` +
+    `<div class="item">cited ${cs.length}×: ${cs.map(c => `<a class="j" onclick="jump('${c.id}')">${esc(c.text)}</a>`).join(", ") || "—"}</div>` + flagForm("reference", id);
+}
+function selectHead(id) {
+  const h = G.outline.find(h => h.id === id); setMode("inspect"); clearClass("sel", "picked"); mark([id]);
+  $("#panel").innerHTML = `<div><b>H${h.level}</b> ${esc(h.title)} <span style="color:var(--mute)">p.${h.page + 1}</span></div>` + flagForm("heading", id);
+}
+
+// retarget: click references to toggle
+window.startRetarget = i => {
+  const c = G.citations[i]; setMode("pick", {purpose: "retarget", cit: c, picked: new Set(c.targets)});
+  clearClass("sel"); mark([c.id]); renderPick();
+};
+function renderPick() {
+  clearClass("picked"); mark([...state.picked], "picked");
+  const list = [...state.picked].map(t => `<div class="item">${t} ${esc((refs[t]?.text || "").slice(0, 140))}</div>`).join("") || '<div class="item" style="color:var(--mute)">none picked</div>';
+  const head = state.purpose === "retarget"
+    ? `<div><b>Change targets of ${state.cit.id}</b> “${esc(state.cit.text)}”</div>`
+    : `<div><b>New citation</b> “${esc(state.snap.text)}”</div>`;
+  $("#panel").innerHTML = head + `<div style="color:var(--mute);margin:4px 0">Click the reference box(es) it points to; click again to remove.</div>${list}
+    <textarea id="f-note" placeholder="note (needed if the target is not in the list)"></textarea>
+    <div class="row"><button class="primary" id="pick-save">Save</button><button onclick="idle()">Cancel</button></div>`;
+  $("#pick-save").onclick = () => state.purpose === "retarget"
+    ? save({kind: "retarget", id: state.cit.id, targets: [...state.picked], note: $("#f-note").value})
+    : save({kind: "add", type: "citation", regions: state.snap.regions, text: state.snap.text, targets: [...state.picked], note: $("#f-note").value});
+}
+
+// ------------------------------------------------------------------ drawing new items
+function startDraw(type) { idle(); setMode("draw", {type});
+  $("#panel").innerHTML = `<div><b>Add ${type}</b>: drag a box over it on the page. The box snaps to the characters inside.</div><div class="row"><button onclick="idle()">Cancel</button></div>`; }
+document.querySelectorAll("[data-draw]").forEach(b => b.onclick = () => startDraw(b.dataset.draw));
+
+function svgPoint(svg, e) { const pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; return pt.matrixTransform(svg.getScreenCTM().inverse()); }
+function attachDrag(svg) {
+  let start = null, box = null;
+  svg.addEventListener("mousedown", e => {
+    if (state.mode !== "draw" || e.button !== 0) return; e.preventDefault();
+    start = svgPoint(svg, e); box = document.createElementNS(NS, "rect"); box.setAttribute("class", "drag"); svg.appendChild(box);
+  });
+  svg.addEventListener("mousemove", e => {
+    if (!start) return; const p = svgPoint(svg, e);
+    box.setAttribute("x", Math.min(start.x, p.x)); box.setAttribute("y", Math.min(start.y, p.y));
+    box.setAttribute("width", Math.abs(p.x - start.x)); box.setAttribute("height", Math.abs(p.y - start.y));
+  });
+  const finish = async e => {
+    if (!start) return; const p = svgPoint(svg, e), s = start; start = null; box.remove();
+    if (Math.abs(p.x - s.x) < 2 && Math.abs(p.y - s.y) < 2) return;
+    const page = +svg.dataset.page;
+    try {
+      const snap = await api("POST", `/api/paper/${encodeURIComponent(G.id)}/snap`, {page, box: [s.x, s.y, p.x, p.y], type: state.type});
+      if (!snap.regions.length) { alertPanel("No text inside that box — try again."); return; }
+      document.querySelectorAll("rect.pending").forEach(r => r.remove());
+      snap.regions.forEach(r => { const rc = document.createElementNS(NS, "rect"); const [x0, y0, x1, y1] = r.box;
+        rc.setAttribute("x", x0); rc.setAttribute("y", y0); rc.setAttribute("width", x1 - x0); rc.setAttribute("height", y1 - y0);
+        rc.setAttribute("class", "pending"); svgs[r.page].appendChild(rc); });
+      afterSnap(snap);
+    } catch (err) { alertPanel(err.message); }
+  };
+  svg.addEventListener("mouseup", finish); svg.addEventListener("mouseleave", e => { if (start) finish(e); });
+}
+function afterSnap(snap) {
+  const type = state.type;
+  if (type === "citation") { setMode("pick", {purpose: "add", snap, picked: new Set()}); renderPick(); return; }
+  setMode("draw", {type, snap});
+  $("#panel").innerHTML = `<div><b>New ${type}</b></div><div class="item t">${esc(snap.text)}</div>` +
+    (type === "heading" ? `<div class="row">level <input type="number" id="f-level" min="1" max="6" value="1" style="width:60px"></div>` : "") +
+    `<div style="color:var(--mute);font-size:12px">Wrong extent? Drag again to replace it.</div>
+    <textarea id="f-note" placeholder="note (optional)"></textarea>
+    <div class="row"><button class="primary" id="add-save">Save</button><button onclick="idle()">Cancel</button></div>`;
+  $("#add-save").onclick = () => save({kind: "add", type, regions: state.snap.regions, text: state.snap.text,
+    level: type === "heading" ? +$("#f-level").value : undefined, note: $("#f-note").value});
+}
+
+// ------------------------------------------------------------------ clicks, keys, tooltip
+$("#pages").addEventListener("click", e => {
+  const t = e.target; if (t.tagName !== "rect") return;
+  const id = t.dataset.id, k = t.dataset.kind;
+  if (state.mode === "pick") { if (k === "ref") { state.picked.has(id) ? state.picked.delete(id) : state.picked.add(id); renderPick(); } return; }
+  if (state.mode !== "inspect") return;
+  if (k === "cit") selectCit(G.citations.findIndex(c => c.id === id));
+  else if (k === "ref") selectRef(id);
+  else if (k === "head") selectHead(id);
+  else if (k === "ann") { const a = anns.find(a => a.id === id); $("#panel").innerHTML = `<div><b>${a.id}</b> ${describe(a)}</div>${a.note ? `<div class="item">${esc(a.note)}</div>` : ""}<div class="row"><button onclick="delAnn('${a.id}')">Delete</button></div>`; }
+});
+$("#next").onclick = () => selectCit(Math.min(cur + 1, G.citations.length - 1));
+$("#prev").onclick = () => selectCit(Math.max(cur - 1, 0));
+addEventListener("keydown", e => {
+  if ($("#paper").hidden || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName)) return;
+  if (e.key === "Escape") idle();
+  else if (e.key === "j") $("#next").click(); else if (e.key === "k") $("#prev").click();
+  else if (e.key === "c") startDraw("citation"); else if (e.key === "r") startDraw("reference"); else if (e.key === "h") startDraw("heading");
+});
+document.querySelectorAll("input[data-l]").forEach(cb => cb.onchange = () => $("#pages").classList.toggle("hide-" + cb.dataset.l, !cb.checked));
+const tip = $("#tip");
+$("#pages").addEventListener("mousemove", e => {
+  const t = e.target; if (t.tagName !== "rect" || state.mode === "draw") { tip.style.display = "none"; return; }
+  const id = t.dataset.id, k = t.dataset.kind; let s = "";
+  if (k === "cit") { const c = G.citations.find(c => c.id === id); s = `<b>${id}</b> “${esc(c.text)}” → ${c.targets.join(", ")} · ${c.style}`; }
+  else if (k === "ref") { const r = refs[id]; s = `<b>${id}</b>${r.label ? " [" + esc(r.label) + "]" : ""} ${esc(r.text.slice(0, 220))}`; }
+  else if (k === "head") { const h = G.outline.find(h => h.id === id); s = `<b>H${h.level}</b> ${esc(h.title)}`; }
+  else if (k === "ann") { s = describe(anns.find(a => a.id === id)); }
+  if (anns.some(a => a.kind !== "add" && a.item.id === id)) s += " · <b>annotated</b>";
+  tip.innerHTML = s; tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - 480) + "px"; tip.style.top = (e.clientY + 14) + "px";
+});
+function renderFails() {
+  const F = P.failures, parts = [];
+  if (F.references.length) parts.push(`<details open><summary>References (${F.references.length})</summary>` + F.references.map(r =>
+    `<div class="item"><code>${esc(r.xml_id)}</code> score ${r.score}<br>${esc(r.xml_text.slice(0, 220))}</div>`).join("") + "</details>");
+  if (F.citations.length) parts.push(`<details open><summary>Citations (${F.citations.length})</summary>` + F.citations.map(c =>
+    `<div class="item"><code>${esc(c.xml_text)}</code> ${c.status}<br><span style="color:var(--mute)">${esc((c.unit_text || "").slice(0, 160))}</span></div>`).join("") + "</details>");
+  if (F.headings.length) parts.push(`<details><summary>Headings (${F.headings.length})</summary>` + F.headings.map(h => `<div class="item">L${h.level} ${esc(h.title)}</div>`).join("") + "</details>");
+  $("#fails").innerHTML = parts.join("") || '<span style="color:var(--mute)">Everything in the XML was placed.</span>';
+}
+
+// ------------------------------------------------------------------ routing
+async function route() {
+  const id = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+  try { id ? await showPaper(id) : await showIndex(); }
+  catch (e) { document.body.insertAdjacentHTML("afterbegin", `<div class="err" style="padding:12px">${esc(e.message)}</div>`); }
+}
+addEventListener("hashchange", route); route();
+</script>
+</body></html>

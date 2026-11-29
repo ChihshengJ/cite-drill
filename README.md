@@ -18,12 +18,32 @@ adapters yet.
 uv sync
 uv run cite-drill fetch                 # JATS + PDF into ~/.cache/cite-drill (CITE_DRILL_CACHE overrides)
 uv run cite-drill align --write-gold    # align, run the quality filter, write gold/<id>.json for papers that pass
-uv run cite-drill overlay               # runs/overlay/index.html: gold regions drawn over the pages
+uv run cite-drill review                # http://127.0.0.1:8765/: gold over the pages, plus annotation
 uv run pytest
 ```
 
-In the overlay, click a citation to highlight the reference(s) it links to, click a reference to
-see every citation of it, and step through citations with `j` / `k`.
+PDFs are never committed. The manifest keeps each paper's URL and sha256, and `fetch` downloads
+into the local cache.
+
+### Reviewing and annotating
+
+`cite-drill review` shows the gold data over the rendered pages:
+- Click a citation to see the reference(s) it links to, or a reference to see every citation of it.
+- Step through citations with `j` / `k`.
+
+Corrections are saved to `annotations/<id>.json` (committed). They sit on top of the generated
+gold and never edit it:
+
+- **Add missing**: press `c` / `r` / `h` (or use the toolbar) and drag a box over the citation,
+  reference or heading. The box snaps to the characters inside it. For a citation, then click the
+  reference(s) it points to.
+- **Change targets**: select a citation, choose *Change targets…*, then click the right
+  reference(s).
+- **Flag as wrong**: select any box and choose the problem (wrong place, wrong extent, wrong target,
+  not an item), with an optional note.
+
+Each annotation stores its anchor (text, regions, the XML ids of the targets) and the gold build
+and PDF it was made against, so it can be matched back after the aligner changes.
 
 ## How gold data is built
 
