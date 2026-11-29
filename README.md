@@ -96,7 +96,7 @@ in the XML: *inferred* ones (i) and ones you added (h).
 | `scielo-csp-…` (es, no links) | superscript | 46 | 57 / 0 / 0 | 8 (+3) |
 | `olh-28294` | author-year, `n.d.`, `2015: 9` | 46 | 43 / 18 / 1, +2 h, 1 corrected target | 6 (+3) |
 | `olh-28610` | author-year, 19th-century sources | 21 | 30 / 30 / 0, +2 h | 6 (+1) |
-| `scielo-edur-…` (pt, no links) | ABNT `(CAVALCANTE, 2012)` | 27 | 134 / 2 / 0, +18 i, +3 h, 19 corrected targets | 13 |
+| `scielo-edur-…` (pt, no links) | ABNT `(CAVALCANTE, 2012)` | 27 | 134 / 2 / 0, +18 i, +3 h, 21 corrected targets | 13 |
 | ~~`scielo-ref-…`~~ (pt, no links) | ABNT | 103 | rejected: 17 untagged mentions (11.5%) | |
 
 ### Decisions taken in P0
@@ -129,7 +129,7 @@ in the XML: *inferred* ones (i) and ones you added (h).
   Examples: `Piègay-Gros (2010)` linked to a Cavalcante entry, and `Cavalcante, Brito e Zavam (2017)`
   linked to a Brito entry. To catch the second, the full extent also extends over capitalised names
   of *any* entry, but never past the bracket of a marker that starts with a name. Without a year
-  match, a correction is made only when that author has a single entry. Counts: 19 of 115 xrefs in
+  match, a correction is made only when that author has a single entry. Counts: 21 of 115 xrefs in
   `scielo-edur-…` (each checked against its reference list) and 1 in `olh-28294`.
 - **Translated abstracts.** `<trans-abstract>`s and the abstracts of `translation` sub-articles are
   parsed too (SciELO prints them on the first pages). Their citations count only if the abstract

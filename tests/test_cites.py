@@ -111,3 +111,21 @@ def test_name_before_a_parenthetical_marker_is_not_absorbed():
     text = "with Hannah Moon (Holman & Author, 2025)"
     s = cites.extend_back(text, text.index("Holman"), 0, [k], frozenset(k.names))
     assert text[s:].startswith("(Holman")
+
+
+def test_coauthor_is_not_a_first_author():
+    refs = [jats.Reference("B41", 0, None, "Hausendorf H. Mondada L. (2017). Becoming the next client.", "mixed",
+                           {"first_author": "Hausendorf", "year": "2017"}, 0),
+            jats.Reference("B80", 1, None, "Mondada L. (2017). Freine et braque.", "mixed",
+                           {"first_author": "Mondada", "year": "2017"}, 0)]
+    keys = [cites.ref_key(r) for r in refs]
+    assert cites.better_ref("(Hausendorf and Mondada, 2017)", keys[0], keys) is None
+
+
+def test_two_author_marker_prefers_the_two_author_entry():
+    refs = [jats.Reference(i, n, None, t, "mixed", {}, 0) for n, (i, t) in enumerate([
+        ("B24", "SOUZA-SANTOS, José; BRITO, Mariza; CAVALCANTE, Mônica. Plágio. 2019."),
+        ("B25", "SOUZA-SANTOS, José; CAVALCANTE, Mônica. O plágio. 2019."),
+        ("B26", "SOUZA-SANTOS, José; NOBRE, Kennedy. Intertextualidades. 2019.")])]
+    keys = [cites.ref_key(r) for r in refs]
+    assert cites.better_ref("Souza-Santos e Cavalcante (2019)", keys[2], keys) == "B25"

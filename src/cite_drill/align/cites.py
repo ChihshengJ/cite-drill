@@ -72,8 +72,10 @@ def ref_key(r: jats.Reference) -> RefKey:
         cut = t
     if ym:
         cut = min(cut, ym.start())
-    names = {fold(p) for w in re.findall(r"[^\W\d_][\w’'-]*", text[:cut]) if w[0].isupper()
-             for p in re.findall(r"\w+", w) if len(p) >= 2}
+    # PMC prints element-citations with initials glued on: "Couper-KuhlenE.SeltingM."
+    unglue = lambda w: re.sub(r"(?<=[^\W\d_A-Z])[A-Z]{1,3}$", "", w)  # noqa: E731
+    names = {fold(unglue(p)) for w in re.findall(r"[^\W\d_][\w’'-]*", text[:cut]) if w[0].isupper()
+             for p in re.findall(r"\w+", w) if len(unglue(p)) >= 2}
     first = {p for p in re.findall(r"\w+", fold(first_author)) if len(p) >= 2}
     if not first:
         # untagged entry: its first word (a surname, an organisation, or a title for anonymous works)
@@ -187,15 +189,32 @@ def tier(full_text: str, keys: list[RefKey], numeric: bool, group_text: str = ""
     return "explicit" if all(k.first & words for k in keys) else "contextual"
 
 
-def name_score(text: str, k: RefKey) -> tuple[int, int, int]:
-    """How well a marker names an entry: (year matches, first author named, author names named)."""
-    words = {fold(w) for w in re.findall(r"\w+", text)}
+def name_score(text: str, k: RefKey, all_names: frozenset[str] = frozenset()) -> tuple[int, int, int, int]:
+    """How well a marker names an entry: (first author named, year matches, author names named,
+    minus names of the entry the marker leaves out). The last term picks "Souza-Santos e
+    Cavalcante (2019)" over a three-author Souza-Santos, Brito e Cavalcante 2019 entry; it is
+    ignored for "et al." markers, which leave names out on purpose.
+
+    The first author counts only when no other entry's name comes before it in the marker:
+    "Hausendorf and Mondada, 2017" does not name a Mondada-only entry first."""
+    toks = re.findall(r"\w+", text)
+    words = {fold(w) for w in toks}
+    first_ok = 0
+    for w in toks:
+        f = fold(w)
+        if f in k.first:
+            first_ok = 1
+            break
+        if w[:1].isupper() and f in all_names and f not in k.names:
+            break
     caps = {fold(w) for w in re.findall(r"\w+", text) if w[:1].isupper()}
     year_ok = 0
     if k.year:
         m = re.search(r"(?<!\d)" + k.year + r"([a-z])?(?![a-z\d])", text)
         year_ok = int(bool(m) and (not m.group(1) or not k.suffix or m.group(1) == k.suffix))
-    return year_ok, int(bool(k.first & words)), len(k.names & caps)
+    named = len(k.names & caps)
+    missing = 0 if re.search(r"\bet\s+al\b", text) else len(k.names) - named
+    return first_ok, year_ok, named, -missing
 
 
 def better_ref(text: str, target: RefKey | None, keys: list[RefKey]) -> str | None:
@@ -203,17 +222,18 @@ def better_ref(text: str, target: RefKey | None, keys: list[RefKey]) -> str | No
 
     Catches xrefs pointing at the wrong entry: "Piègay-Gros (2010)" linked to a Cavalcante
     entry, or "Cavalcante, Brito e Zavam (2017)" linked to a Brito entry. The candidate must
-    name the first author and beat the target on (year, first author, number of names)."""
-    have = name_score(text, target) if target else (0, 0, 0)
-    scored = [(name_score(text, k), k.id) for k in keys if target is None or k.id != target.id]
-    scored = [(s, i) for s, i in scored if s[1] and s > have]
+    name the first author and beat the target on ``name_score``."""
+    all_names = frozenset().union(*(k.names for k in keys)) if keys else frozenset()
+    have = name_score(text, target, all_names) if target else (0, 0, 0, 0)
+    scored = [(name_score(text, k, all_names), k.id) for k in keys if target is None or k.id != target.id]
+    scored = [(s, i) for s, i in scored if s[0] and s > have]
     if not scored:
         return None
     top = max(s for s, _ in scored)
     best = [i for s, i in scored if s == top]
     if len(best) != 1:
         return None
-    if not top[0] and sum(1 for k in keys if name_score(text, k)[1]) > 1:
+    if not top[1] and sum(1 for k in keys if name_score(text, k, all_names)[0]) > 1:
         return None  # no year match: only when that author has a single entry
     return best[0]
 
