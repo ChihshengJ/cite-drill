@@ -72,7 +72,7 @@ Items you add are stored with `"source": "human"`.
 
 | task | a prediction counts when | reported |
 |---|---|---|
-| T1 references | region IoU ≥ 0.5, one-to-one. Failing that, the same text (≥ 0.9) on an overlapping region | P / R / F1, `by_geometry` (share matched by IoU), merged, split |
+| T1 references | it starts on the entry's first line and ends on its last line (top and bottom within 4 pt, same column), one-to-one. Failing that, the same text (≥ 0.9) on an overlapping region | P / R / F1, `by_geometry` (share matched by start and end line), merged, split |
 | T2 fields | GROBID's four rules, scored only for fields the extractor produces | strict, soft, Levenshtein ≥ 0.8, Ratcliff/Obershelp ≥ 0.95 |
 | T3 citations | it covers half of the citation's *key*, and at most 30% of it lies outside the full citation (+3 pt, plus the gap to neighbouring citations it also covers). The key is the number of a numeric citation and the year (with `a`/`b`) of an author-year one | P / R / F1 over `explicit` citations; `extent`: the share of the full citation covered |
 | T4 linking | identity: its targets, mapped through T1, equal the gold targets; `candidates` score 1/\|C\|. landing: the jump resolves to a target entry | per tier, of matched citations and end to end |
@@ -186,8 +186,12 @@ On the 32 `easy` papers (2,310 explicit citations, 1,606 references, 538 require
 | adapter | T1 refs F1 | T3 cites P / R / F1 (extent) | T4 identity (e2e) | T4 landing (e2e) | T5 outline F1 |
 |---|---|---|---|---|---|
 | `native_links@0.1` | – | 0.972 / 0.969 / 0.971 (0.782) | – | 0.686 (0.665) | – |
-| `hover@0.1+47cda7d` | 0.895 | 0.450 / 0.912 / 0.602 (0.843) | 0.895 (0.817) | 0.893 (0.814) | 0.768 |
-| `hover@0.1+c060284` | 0.895 | 0.633 / 0.987 / 0.772 (0.845) | 0.906 (0.894) | 0.984 (0.972) | 0.768 |
+| `hover@0.1+47cda7d` | 0.861 | 0.450 / 0.912 / 0.602 (0.843) | 0.879 (0.801) | 0.893 (0.814) | 0.768 |
+| `hover@0.1+c060284` | 0.861 | 0.633 / 0.987 / 0.772 (0.845) | 0.883 (0.872) | 0.984 (0.972) | 0.768 |
+| `hover@0.1+bb72493` | 0.859 | 0.633 / 0.987 / 0.772 (0.845) | 0.887 (0.876) | 0.984 (0.972) | 0.768 |
+
+All rows are scored with the start-and-end-line T1 rule. Under the earlier rule (region IoU ≥ 0.5)
+the first two read T1 0.895 and T4 identity 0.895 / 0.906.
 
 `native_links` lands on the entry only 69% of the time, because PLOS, BMC and Nature
 Communications link to the top of the reference *page* rather than the entry.
@@ -206,9 +210,13 @@ What the hover numbers say:
   from 0.45 to 0.63 and T4 landing from 0.81 to 0.97, and no paper got worse.
 - **Superscripts that aren't citations:** units (`m²`), affiliations and footnote marks are
   detected as superscript citations.
-- **Reference boxes:** hover's reference highlight boxes (`pageRanges`) sit several points above
-  the printed text. Same cause as the superscript boxes: `reference_builder.ts` takes a text
-  item's `y` (its top edge) as the bottom. Only 68% of matched entries pass IoU ≥ 0.5; the rest match by text.
+- **Reference boxes (fixed in bb72493):** each line box of a reference entry (`pageRanges`) sat
+  one glyph height above its line, the same top-as-bottom mistake as the superscript boxes. Now they
+  sit within 1.5 pt of gold, and 99% of matched entries match by their start and end line
+  instead of 4%. T1 F1 barely moves, because the text fallback had been catching those entries.
+- **Split references:** author-year T1 is 0.70 (numeric 0.95). hover starts a new entry partway
+  through one, for example at the second line of a long author list, or at "59. https://doi…"
+  after "249–" breaks a page range. 81 of the 1,606 gold entries are split across several predictions.
 - **Lost range targets:** some ranges lose targets, for example `[64, 71]` → only entry 71, and
   `[8–10]` → only entry 9.
 

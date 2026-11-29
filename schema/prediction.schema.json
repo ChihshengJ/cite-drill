@@ -91,7 +91,7 @@
     "references": {
       "type": "array",
       "items": {
-        "description": "Matched to gold by region overlap, or by text for extractors without positions.",
+        "description": "Matched to gold by the line it starts on and the line it ends on (regions in reading order), or by text for extractors without positions.",
         "type": "object",
         "required": [
           "id"

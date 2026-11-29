@@ -52,6 +52,18 @@ def test_references_fields_and_text_fallback():
     assert t2["year"]["n"] == 2 and t2["year"]["strict"] == 0.5  # b gives no year
 
 
+def test_references_match_on_start_and_end_line():
+    # gold r2 is one block over two lines, 125-145; a prediction gives one tight box per line
+    lines = R(5, 50, 126, 500, 133) + R(5, 60, 137, 300, 144)
+    pred = {"references": [{"id": "a", "regions": lines}]}
+    assert score_paper(gold(), pred)["t1"]["tp_geometry"] == 1
+    # starts a line late (misses the first line), or runs a line into r3: not by position
+    for regions in (R(5, 60, 137, 300, 144), lines + R(5, 50, 151, 500, 158)):
+        assert score_paper(gold(), {"references": [{"id": "a", "regions": regions}]})["t1"]["tp"] == 0
+    # same lines, other column
+    assert score_paper(gold(), {"references": [{"id": "a", "regions": R(5, 520, 126, 560, 144)}]})["t1"]["tp"] == 0
+
+
 def test_citation_extents_groups_and_tiers():
     pred = {"references": [{"id": "a", "regions": R(5, 50, 100, 500, 120)},
                            {"id": "b", "regions": R(5, 50, 125, 500, 145)},

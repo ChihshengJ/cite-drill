@@ -3,7 +3,8 @@
 ``score_paper`` returns raw counts per task, so papers can be summed (micro averages) and
 grouped; ``summarise`` turns counts into precision / recall / F1 and accuracies.
 
-T1 references   one-to-one by region IoU >= 0.5 (or text similarity for text-only predictions);
+T1 references   one-to-one: a prediction starts on the gold entry's first line and ends on its
+                last line (or text similarity for text-only predictions);
                 merged = a prediction covering half of two or more gold entries, split = a gold
                 entry holding half of two or more predictions.
 T2 fields       first_author / year / title of matched entries, under GROBID's four rules.
@@ -29,9 +30,9 @@ from collections import defaultdict
 
 from rapidfuzz.distance import Levenshtein
 
-from .geometry import area, expand, inter, iou, line_hull, width, x_cover
+from .geometry import area, expand, inter, line_hull, width, x_cover
 
-T1_IOU = 0.5
+T1_LINE = 4.0  # pt. The right line's top/bottom is within 2.3 pt (p99, hover, 32 papers); the next line is 8.5+ away
 T3_CORE = 0.5  # share of the gold core a prediction must cover
 T3_OUTSIDE = 0.3  # share of the prediction allowed outside the full extent
 T3_SLACK = 3.0
@@ -64,30 +65,49 @@ def text_rules(gold: str, pred: str | None) -> dict[str, bool]:
 # ====================================================================== T1
 
 
+def _on_line(a: dict, b: dict, edge: int) -> float | None:
+    """How far apart two boxes' tops (edge 1) or bottoms (edge 3) are, if they sit on the same
+    text line: same page, overlapping across (so the same column), within T1_LINE down."""
+    if a["page"] != b["page"]:
+        return None
+    ab, bb = a["box"], b["box"]
+    if min(ab[2], bb[2]) <= max(ab[0], bb[0]):
+        return None
+    d = abs(ab[edge] - bb[edge])
+    return d if d <= T1_LINE else None
+
+
+def same_span(g: list[dict], p: list[dict]) -> float | None:
+    """Whether a prediction starts on the gold entry's first line and ends on its last one
+    (regions in reading order); returns the summed offset, smaller is closer."""
+    if not g or not p:
+        return None
+    start, end = _on_line(g[0], p[0], 1), _on_line(g[-1], p[-1], 3)
+    return None if start is None or end is None else start + end
+
+
 def match_references(gold_refs: list[dict], pred_refs: list[dict]) -> tuple[dict[str, str], dict]:
     """Return (pred id -> gold id, counts)."""
     pairs = []
     for gi, g in enumerate(gold_refs):
         for pi, p in enumerate(pred_refs):
             if p.get("regions"):
-                s = iou(g["regions"], p["regions"])
-                ok = s >= T1_IOU
+                d = same_span(g["regions"], p["regions"])
+                if d is not None:
+                    pairs.append((-d, gi, pi))
             elif p.get("text"):
                 s = Levenshtein.normalized_similarity(_soft(g["text"]), _soft(p["text"]))
-                ok = s >= 0.8
-            else:
-                continue
-            if ok:
-                pairs.append((s, gi, pi))
+                if s >= 0.8:
+                    pairs.append((s, gi, pi))
     used_g, used_p, mapping = set(), set(), {}
-    for _s, gi, pi in sorted(pairs, reverse=True):  # greedy; with IoU >= 0.5 a box rarely has two partners
+    for _s, gi, pi in sorted(pairs, reverse=True):  # greedy, closest first
         if gi in used_g or pi in used_p:
             continue
         used_g.add(gi)
         used_p.add(pi)
         mapping[pred_refs[pi]["id"]] = gold_refs[gi]["id"]
     by_geometry = len(mapping)
-    # right entry, loose boxes: same text (>= 0.9) and overlapping the gold entry
+    # right entry, wrong start or end line: same text (>= 0.9) and overlapping the gold entry
     late = []
     for gi, g in enumerate(gold_refs):
         if gi in used_g:
@@ -378,7 +398,7 @@ def summarise(counts: dict) -> dict:
     if "t1" in counts:
         c = counts["t1"]
         out["t1"] = {**_prf(c["tp"], c["gold"], c["tp"], c["pred"]),
-                     "by_geometry": _ratio(c.get("tp_geometry", c["tp"]), c["tp"]),  # of matches, how many by IoU
+                     "by_geometry": _ratio(c.get("tp_geometry", c["tp"]), c["tp"]),  # of matches, how many by start and end line
                      "merged": c["merged"], "split": c["split"], "gold": c["gold"]}
     if "t2" in counts:
         out["t2"] = {f: {rule: _ratio(v.get(rule, 0), v["n"]) for rule in ("strict", "soft", "levenshtein", "ratcliff")}
