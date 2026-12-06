@@ -4,50 +4,50 @@
  "split": "all",
  "adapter": {
   "name": "hover",
-  "version": "0.2+b0dcfe2"
+  "version": "0.2+3e0c90a"
  },
  "groups": {
   "all": {
    "papers": 137,
    "t1": {
-    "precision": 0.8822,
-    "recall": 0.8486,
-    "f1": 0.8651,
-    "by_geometry": 0.9308,
-    "merged": 56,
-    "split": 235,
+    "precision": 0.8829,
+    "recall": 0.8816,
+    "f1": 0.8823,
+    "by_geometry": 0.9332,
+    "merged": 62,
+    "split": 240,
     "gold": 7339
    },
    "t2": {
     "year": {
-     "strict": 0.9709,
-     "soft": 0.9711,
-     "levenshtein": 0.9759,
-     "ratcliff": 0.9711,
-     "n": 5644
+     "strict": 0.9692,
+     "soft": 0.9694,
+     "levenshtein": 0.974,
+     "ratcliff": 0.9694,
+     "n": 5876
     }
    },
    "t3": {
-    "precision": 0.8782,
-    "recall": 0.8214,
-    "f1": 0.8489,
-    "extent": 0.8266,
+    "precision": 0.8792,
+    "recall": 0.836,
+    "f1": 0.857,
+    "extent": 0.8291,
     "gold": 11285
    },
    "t4": {
     "explicit": {
      "n": 11285,
-     "detected": 0.8214,
-     "identity": 0.8681,
-     "identity_e2e": 0.7131,
-     "landing": 0.9394,
-     "landing_e2e": 0.7716
+     "detected": 0.836,
+     "identity": 0.8868,
+     "identity_e2e": 0.7413,
+     "landing": 0.938,
+     "landing_e2e": 0.7841
     },
     "contextual": {
      "n": 375,
      "detected": 0.3307,
-     "identity": 0.7742,
-     "identity_e2e": 0.256,
+     "identity": 0.8145,
+     "identity_e2e": 0.2693,
      "landing": 0.9597,
      "landing_e2e": 0.3173
     },
@@ -106,38 +106,38 @@
   "split:test": {
    "papers": 39,
    "t1": {
-    "precision": 0.8331,
-    "recall": 0.8188,
-    "f1": 0.8259,
-    "by_geometry": 0.9359,
-    "merged": 25,
-    "split": 89,
+    "precision": 0.8376,
+    "recall": 0.8555,
+    "f1": 0.8464,
+    "by_geometry": 0.9386,
+    "merged": 29,
+    "split": 92,
     "gold": 2152
    },
    "t2": {
     "year": {
-     "strict": 0.9626,
-     "soft": 0.9626,
-     "levenshtein": 0.9686,
-     "ratcliff": 0.9626,
-     "n": 1657
+     "strict": 0.9556,
+     "soft": 0.9556,
+     "levenshtein": 0.9614,
+     "ratcliff": 0.9556,
+     "n": 1736
     }
    },
    "t3": {
-    "precision": 0.9211,
-    "recall": 0.8376,
-    "f1": 0.8774,
-    "extent": 0.8233,
+    "precision": 0.9214,
+    "recall": 0.8416,
+    "f1": 0.8797,
+    "extent": 0.8239,
     "gold": 3258
    },
    "t4": {
     "explicit": {
      "n": 3258,
-     "detected": 0.8376,
-     "identity": 0.8827,
-     "identity_e2e": 0.7394,
-     "landing": 0.9494,
-     "landing_e2e": 0.7953
+     "detected": 0.8416,
+     "identity": 0.8811,
+     "identity_e2e": 0.7416,
+     "landing": 0.9504,
+     "landing_e2e": 0.7999
     },
     "contextual": {
      "n": 131,
@@ -366,36 +366,36 @@
   "style:numeric-bracket": {
    "papers": 51,
    "t1": {
-    "precision": 0.9287,
-    "recall": 0.8478,
-    "f1": 0.8864,
-    "by_geometry": 0.9582,
+    "precision": 0.9283,
+    "recall": 0.8612,
+    "f1": 0.8935,
+    "by_geometry": 0.9589,
     "merged": 0,
     "split": 55,
     "gold": 2090
    },
    "t2": {
     "year": {
-     "strict": 0.9436,
-     "soft": 0.9436,
-     "levenshtein": 0.9436,
-     "ratcliff": 0.9436,
-     "n": 1524
+     "strict": 0.9446,
+     "soft": 0.9446,
+     "levenshtein": 0.9446,
+     "ratcliff": 0.9446,
+     "n": 1552
     }
    },
    "t3": {
-    "precision": 0.7839,
+    "precision": 0.7806,
     "recall": 0.9241,
-    "f1": 0.8483,
-    "extent": 0.809,
+    "f1": 0.8463,
+    "extent": 0.8092,
     "gold": 2832
    },
    "t4": {
     "explicit": {
      "n": 2832,
      "detected": 0.9241,
-     "identity": 0.8812,
-     "identity_e2e": 0.8143,
+     "identity": 0.8953,
+     "identity_e2e": 0.8273,
      "landing": 0.9564,
      "landing_e2e": 0.8838
     }
@@ -444,44 +444,44 @@
   "split:dev": {
    "papers": 98,
    "t1": {
-    "precision": 0.9031,
-    "recall": 0.861,
-    "f1": 0.8816,
-    "by_geometry": 0.9288,
-    "merged": 31,
-    "split": 146,
+    "precision": 0.9023,
+    "recall": 0.8924,
+    "f1": 0.8974,
+    "by_geometry": 0.9311,
+    "merged": 33,
+    "split": 148,
     "gold": 5187
    },
    "t2": {
     "year": {
-     "strict": 0.9744,
-     "soft": 0.9747,
-     "levenshtein": 0.9789,
-     "ratcliff": 0.9747,
-     "n": 3987
+     "strict": 0.9749,
+     "soft": 0.9751,
+     "levenshtein": 0.9792,
+     "ratcliff": 0.9751,
+     "n": 4140
     }
    },
    "t3": {
-    "precision": 0.8608,
-    "recall": 0.8149,
-    "f1": 0.8372,
-    "extent": 0.828,
+    "precision": 0.8622,
+    "recall": 0.8337,
+    "f1": 0.8477,
+    "extent": 0.8312,
     "gold": 8027
    },
    "t4": {
     "explicit": {
      "n": 8027,
-     "detected": 0.8149,
-     "identity": 0.8619,
-     "identity_e2e": 0.7024,
-     "landing": 0.9352,
-     "landing_e2e": 0.7621
+     "detected": 0.8337,
+     "identity": 0.8891,
+     "identity_e2e": 0.7412,
+     "landing": 0.9329,
+     "landing_e2e": 0.7778
     },
     "contextual": {
      "n": 244,
      "detected": 0.418,
-     "identity": 0.7941,
-     "identity_e2e": 0.332,
+     "identity": 0.8431,
+     "identity_e2e": 0.3525,
      "landing": 1.0,
      "landing_e2e": 0.418
     },
@@ -621,38 +621,38 @@
   "style:superscript": {
    "papers": 11,
    "t1": {
-    "precision": 0.904,
-    "recall": 0.7418,
-    "f1": 0.8149,
-    "by_geometry": 0.9827,
-    "merged": 18,
-    "split": 12,
+    "precision": 0.9014,
+    "recall": 0.804,
+    "f1": 0.85,
+    "by_geometry": 0.9818,
+    "merged": 23,
+    "split": 16,
     "gold": 546
    },
    "t2": {
     "year": {
-     "strict": 0.9634,
-     "soft": 0.9634,
-     "levenshtein": 0.9634,
-     "ratcliff": 0.9634,
-     "n": 382
+     "strict": 0.9543,
+     "soft": 0.9543,
+     "levenshtein": 0.9543,
+     "ratcliff": 0.9543,
+     "n": 416
     }
    },
    "t3": {
-    "precision": 0.8182,
-    "recall": 0.6526,
-    "f1": 0.7261,
-    "extent": 0.9558,
+    "precision": 0.8242,
+    "recall": 0.6785,
+    "f1": 0.7443,
+    "extent": 0.9575,
     "gold": 734
    },
    "t4": {
     "explicit": {
      "n": 734,
-     "detected": 0.6526,
-     "identity": 0.762,
-     "identity_e2e": 0.4973,
-     "landing": 0.7662,
-     "landing_e2e": 0.5
+     "detected": 0.6785,
+     "identity": 0.753,
+     "identity_e2e": 0.5109,
+     "landing": 0.7811,
+     "landing_e2e": 0.53
     }
    },
    "t5": {
@@ -694,44 +694,44 @@
   "style:author-year": {
    "papers": 72,
    "t1": {
-    "precision": 0.8559,
-    "recall": 0.8561,
-    "f1": 0.856,
-    "by_geometry": 0.9086,
-    "merged": 38,
-    "split": 168,
+    "precision": 0.8581,
+    "recall": 0.8963,
+    "f1": 0.8768,
+    "by_geometry": 0.9127,
+    "merged": 39,
+    "split": 169,
     "gold": 4474
    },
    "t2": {
     "year": {
-     "strict": 0.9861,
-     "soft": 0.9864,
-     "levenshtein": 0.9941,
-     "ratcliff": 0.9864,
-     "n": 3537
+     "strict": 0.9835,
+     "soft": 0.9838,
+     "levenshtein": 0.9911,
+     "ratcliff": 0.9838,
+     "n": 3707
     }
    },
    "t3": {
-    "precision": 0.924,
-    "recall": 0.7924,
-    "f1": 0.8531,
-    "extent": 0.8316,
+    "precision": 0.9256,
+    "recall": 0.8119,
+    "f1": 0.865,
+    "extent": 0.8347,
     "gold": 7436
    },
    "t4": {
     "explicit": {
      "n": 7436,
-     "detected": 0.7924,
-     "identity": 0.8688,
-     "identity_e2e": 0.6884,
-     "landing": 0.9447,
-     "landing_e2e": 0.7485
+     "detected": 0.8119,
+     "identity": 0.893,
+     "identity_e2e": 0.725,
+     "landing": 0.9417,
+     "landing_e2e": 0.7645
     },
     "contextual": {
      "n": 375,
      "detected": 0.3307,
-     "identity": 0.7742,
-     "identity_e2e": 0.256,
+     "identity": 0.8145,
+     "identity_e2e": 0.2693,
      "landing": 0.9597,
      "landing_e2e": 0.3173
     },
@@ -790,44 +790,44 @@
   "tag:ssh": {
    "papers": 51,
    "t1": {
-    "precision": 0.898,
-    "recall": 0.8443,
-    "f1": 0.8703,
-    "by_geometry": 0.8691,
-    "merged": 27,
-    "split": 98,
+    "precision": 0.8987,
+    "recall": 0.9015,
+    "f1": 0.9001,
+    "by_geometry": 0.8774,
+    "merged": 28,
+    "split": 99,
     "gold": 3148
    },
    "t2": {
     "year": {
-     "strict": 0.9831,
-     "soft": 0.9835,
-     "levenshtein": 0.9911,
-     "ratcliff": 0.9835,
-     "n": 2366
+     "strict": 0.9795,
+     "soft": 0.9799,
+     "levenshtein": 0.987,
+     "ratcliff": 0.9799,
+     "n": 2536
     }
    },
    "t3": {
-    "precision": 0.9294,
-    "recall": 0.7118,
-    "f1": 0.8061,
-    "extent": 0.8124,
+    "precision": 0.9316,
+    "recall": 0.7397,
+    "f1": 0.8246,
+    "extent": 0.818,
     "gold": 5190
    },
    "t4": {
     "explicit": {
      "n": 5190,
-     "detected": 0.7118,
-     "identity": 0.8703,
-     "identity_e2e": 0.6195,
-     "landing": 0.938,
-     "landing_e2e": 0.6676
+     "detected": 0.7397,
+     "identity": 0.9083,
+     "identity_e2e": 0.6719,
+     "landing": 0.9336,
+     "landing_e2e": 0.6906
     },
     "contextual": {
      "n": 360,
      "detected": 0.3333,
-     "identity": 0.7667,
-     "identity_e2e": 0.2556,
+     "identity": 0.8083,
+     "identity_e2e": 0.2694,
      "landing": 0.9583,
      "landing_e2e": 0.3194
     },
@@ -886,44 +886,44 @@
   "tag:multilingual": {
    "papers": 41,
    "t1": {
-    "precision": 0.8806,
-    "recall": 0.6151,
-    "f1": 0.7243,
-    "by_geometry": 0.9353,
-    "merged": 20,
-    "split": 41,
+    "precision": 0.885,
+    "recall": 0.7704,
+    "f1": 0.8237,
+    "by_geometry": 0.9475,
+    "merged": 26,
+    "split": 46,
     "gold": 1559
    },
    "t2": {
     "year": {
-     "strict": 0.9165,
-     "soft": 0.9165,
-     "levenshtein": 0.9165,
-     "ratcliff": 0.9165,
-     "n": 802
+     "strict": 0.9188,
+     "soft": 0.9188,
+     "levenshtein": 0.9188,
+     "ratcliff": 0.9188,
+     "n": 1034
     }
    },
    "t3": {
-    "precision": 0.7575,
-    "recall": 0.6268,
-    "f1": 0.686,
-    "extent": 0.7866,
+    "precision": 0.772,
+    "recall": 0.694,
+    "f1": 0.7309,
+    "extent": 0.8042,
     "gold": 2441
    },
    "t4": {
     "explicit": {
      "n": 2441,
-     "detected": 0.6268,
-     "identity": 0.7373,
-     "identity_e2e": 0.4621,
-     "landing": 0.9059,
-     "landing_e2e": 0.5678
+     "detected": 0.694,
+     "identity": 0.8542,
+     "identity_e2e": 0.5928,
+     "landing": 0.9014,
+     "landing_e2e": 0.6256
     },
     "contextual": {
      "n": 23,
      "detected": 0.2609,
-     "identity": 0.0,
-     "identity_e2e": 0.0,
+     "identity": 0.8333,
+     "identity_e2e": 0.2174,
      "landing": 1.0,
      "landing_e2e": 0.2609
     }
@@ -962,46 +962,46 @@
   "lang:de": {
    "papers": 10,
    "t1": {
-    "precision": 0.8826,
-    "recall": 0.6631,
-    "f1": 0.7573,
-    "by_geometry": 0.9839,
-    "merged": 2,
+    "precision": 0.8907,
+    "recall": 0.893,
+    "f1": 0.8919,
+    "by_geometry": 0.988,
+    "merged": 3,
     "split": 9,
     "gold": 374
    },
    "t2": {
     "year": {
-     "strict": 0.9862,
-     "soft": 0.9862,
-     "levenshtein": 0.9862,
-     "ratcliff": 0.9862,
-     "n": 217
+     "strict": 0.9898,
+     "soft": 0.9898,
+     "levenshtein": 0.9898,
+     "ratcliff": 0.9898,
+     "n": 293
     }
    },
    "t3": {
-    "precision": 0.8,
-    "recall": 0.7717,
-    "f1": 0.7856,
-    "extent": 0.5963,
+    "precision": 0.7932,
+    "recall": 0.7748,
+    "f1": 0.7839,
+    "extent": 0.6085,
     "gold": 644
    },
    "t4": {
     "explicit": {
      "n": 644,
-     "detected": 0.7717,
-     "identity": 0.5352,
-     "identity_e2e": 0.413,
-     "landing": 0.9799,
-     "landing_e2e": 0.7562
+     "detected": 0.7748,
+     "identity": 0.9178,
+     "identity_e2e": 0.7112,
+     "landing": 0.98,
+     "landing_e2e": 0.7593
     },
     "contextual": {
      "n": 7,
-     "detected": 0.8571,
-     "identity": 0.0,
-     "identity_e2e": 0.0,
+     "detected": 0.2857,
+     "identity": 1.0,
+     "identity_e2e": 0.2857,
      "landing": 1.0,
-     "landing_e2e": 0.8571
+     "landing_e2e": 0.2857
     }
    },
    "t5": {
@@ -1038,46 +1038,46 @@
   "tag:nolinks": {
    "papers": 54,
    "t1": {
-    "precision": 0.8888,
-    "recall": 0.7639,
-    "f1": 0.8216,
-    "by_geometry": 0.8034,
-    "merged": 34,
-    "split": 52,
+    "precision": 0.8894,
+    "recall": 0.8265,
+    "f1": 0.8568,
+    "by_geometry": 0.8178,
+    "merged": 39,
+    "split": 57,
     "gold": 2490
    },
    "t2": {
     "year": {
-     "strict": 0.9556,
-     "soft": 0.9562,
-     "levenshtein": 0.9562,
-     "ratcliff": 0.9562,
-     "n": 1734
+     "strict": 0.9503,
+     "soft": 0.9508,
+     "levenshtein": 0.9508,
+     "ratcliff": 0.9508,
+     "n": 1890
     }
    },
    "t3": {
-    "precision": 0.8397,
-    "recall": 0.4778,
-    "f1": 0.6091,
-    "extent": 0.9224,
+    "precision": 0.8485,
+    "recall": 0.5211,
+    "f1": 0.6457,
+    "extent": 0.9235,
     "gold": 3742
    },
    "t4": {
     "explicit": {
      "n": 3742,
-     "detected": 0.4778,
-     "identity": 0.9223,
-     "identity_e2e": 0.4407,
-     "landing": 0.8753,
-     "landing_e2e": 0.4182
+     "detected": 0.5211,
+     "identity": 0.9108,
+     "identity_e2e": 0.4746,
+     "landing": 0.8738,
+     "landing_e2e": 0.4554
     },
     "contextual": {
      "n": 236,
-     "detected": 0.0339,
-     "identity": 0.375,
-     "identity_e2e": 0.0127,
-     "landing": 0.375,
-     "landing_e2e": 0.0127
+     "detected": 0.0508,
+     "identity": 0.5,
+     "identity_e2e": 0.0254,
+     "landing": 0.5833,
+     "landing_e2e": 0.0297
     },
     "unlinked": {
      "n": 1,
@@ -1129,42 +1129,46 @@
   "lang:pt": {
    "papers": 4,
    "t1": {
-    "precision": 0.8868,
-    "recall": 0.4087,
-    "f1": 0.5595,
-    "by_geometry": 0.9787,
+    "precision": 0.878,
+    "recall": 0.9391,
+    "f1": 0.9076,
+    "by_geometry": 0.9907,
     "merged": 0,
     "split": 1,
     "gold": 115
    },
    "t2": {
     "year": {
-     "strict": 0.9556,
-     "soft": 0.9556,
-     "levenshtein": 0.9556,
-     "ratcliff": 0.9556,
-     "n": 45
+     "strict": 0.9717,
+     "soft": 0.9717,
+     "levenshtein": 0.9717,
+     "ratcliff": 0.9717,
+     "n": 106
     }
    },
    "t3": {
-    "precision": 0.9024,
-    "recall": 0.2078,
-    "f1": 0.3379,
-    "extent": 0.9272,
+    "precision": 0.9385,
+    "recall": 0.7451,
+    "f1": 0.8307,
+    "extent": 0.928,
     "gold": 255
    },
    "t4": {
     "explicit": {
      "n": 255,
-     "detected": 0.2078,
-     "identity": 0.8679,
-     "identity_e2e": 0.1804,
-     "landing": 0.7358,
-     "landing_e2e": 0.1529
+     "detected": 0.7451,
+     "identity": 0.8316,
+     "identity_e2e": 0.6196,
+     "landing": 0.7947,
+     "landing_e2e": 0.5922
     },
     "contextual": {
      "n": 5,
-     "detected": 0.0
+     "detected": 0.8,
+     "identity": 0.75,
+     "identity_e2e": 0.6,
+     "landing": 1.0,
+     "landing_e2e": 0.8
     }
    },
    "t5": {
@@ -1201,38 +1205,38 @@
   "lang:es": {
    "papers": 4,
    "t1": {
-    "precision": 0.6765,
-    "recall": 0.352,
-    "f1": 0.4631,
-    "by_geometry": 0.9275,
-    "merged": 18,
-    "split": 9,
+    "precision": 0.7305,
+    "recall": 0.5255,
+    "f1": 0.6113,
+    "by_geometry": 0.9417,
+    "merged": 23,
+    "split": 13,
     "gold": 196
    },
    "t2": {
     "year": {
-     "strict": 0.913,
-     "soft": 0.913,
-     "levenshtein": 0.913,
-     "ratcliff": 0.913,
-     "n": 69
+     "strict": 0.8932,
+     "soft": 0.8932,
+     "levenshtein": 0.8932,
+     "ratcliff": 0.8932,
+     "n": 103
     }
    },
    "t3": {
     "precision": 1.0,
-    "recall": 0.2559,
-    "f1": 0.4075,
-    "extent": 0.9541,
+    "recall": 0.3199,
+    "f1": 0.4847,
+    "extent": 0.9633,
     "gold": 297
    },
    "t4": {
     "explicit": {
      "n": 297,
-     "detected": 0.2559,
-     "identity": 0.6447,
-     "identity_e2e": 0.165,
-     "landing": 0.5132,
-     "landing_e2e": 0.1313
+     "detected": 0.3199,
+     "identity": 0.6211,
+     "identity_e2e": 0.1987,
+     "landing": 0.6421,
+     "landing_e2e": 0.2054
     }
    },
    "t5": {
@@ -1269,38 +1273,38 @@
   "tag:multiblock": {
    "papers": 21,
    "t1": {
-    "precision": 0.8895,
-    "recall": 0.8429,
-    "f1": 0.8655,
-    "by_geometry": 0.9302,
+    "precision": 0.892,
+    "recall": 0.892,
+    "f1": 0.892,
+    "by_geometry": 0.9341,
     "merged": 17,
-    "split": 19,
+    "split": 20,
     "gold": 1241
    },
    "t2": {
     "year": {
-     "strict": 0.9862,
-     "soft": 0.9862,
-     "levenshtein": 0.9862,
-     "ratcliff": 0.9862,
-     "n": 1012
+     "strict": 0.9767,
+     "soft": 0.9767,
+     "levenshtein": 0.9767,
+     "ratcliff": 0.9767,
+     "n": 1073
     }
    },
    "t3": {
-    "precision": 0.9237,
-    "recall": 0.5663,
-    "f1": 0.7022,
-    "extent": 0.8316,
+    "precision": 0.9241,
+    "recall": 0.5693,
+    "f1": 0.7045,
+    "extent": 0.8319,
     "gold": 2050
    },
    "t4": {
     "explicit": {
      "n": 2050,
-     "detected": 0.5663,
-     "identity": 0.963,
-     "identity_e2e": 0.5454,
-     "landing": 0.9449,
-     "landing_e2e": 0.5351
+     "detected": 0.5693,
+     "identity": 0.9623,
+     "identity_e2e": 0.5478,
+     "landing": 0.9443,
+     "landing_e2e": 0.5376
     },
     "contextual": {
      "n": 110,
@@ -1418,38 +1422,38 @@
   "lang:fr": {
    "papers": 6,
    "t1": {
-    "precision": 0.76,
-    "recall": 0.3413,
-    "f1": 0.4711,
-    "by_geometry": 0.9825,
+    "precision": 0.8429,
+    "recall": 0.7066,
+    "f1": 0.7687,
+    "by_geometry": 0.9915,
     "merged": 0,
-    "split": 6,
+    "split": 7,
     "gold": 167
    },
    "t2": {
     "year": {
-     "strict": 0.7692,
-     "soft": 0.7692,
-     "levenshtein": 0.7692,
-     "ratcliff": 0.7692,
-     "n": 65
+     "strict": 0.7937,
+     "soft": 0.7937,
+     "levenshtein": 0.7937,
+     "ratcliff": 0.7937,
+     "n": 126
     }
    },
    "t3": {
-    "precision": 0.7457,
-    "recall": 0.4862,
-    "f1": 0.5886,
-    "extent": 0.8537,
+    "precision": 0.7542,
+    "recall": 0.5069,
+    "f1": 0.6063,
+    "extent": 0.8552,
     "gold": 290
    },
    "t4": {
     "explicit": {
      "n": 290,
-     "detected": 0.4862,
-     "identity": 0.6525,
-     "identity_e2e": 0.3172,
-     "landing": 0.8936,
-     "landing_e2e": 0.4345
+     "detected": 0.5069,
+     "identity": 0.6599,
+     "identity_e2e": 0.3345,
+     "landing": 0.8912,
+     "landing_e2e": 0.4517
     },
     "contextual": {
      "n": 11,
@@ -4375,37 +4379,46 @@
    "id": "pmc-PMC9734790",
    "summary": {
     "t1": {
-     "precision": null,
-     "recall": 0.0,
-     "f1": 0.0,
-     "by_geometry": null,
-     "merged": 0,
+     "precision": 0.9206,
+     "recall": 0.9667,
+     "f1": 0.9431,
+     "by_geometry": 1.0,
+     "merged": 1,
      "split": 0,
      "gold": 60
     },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 48
+     }
+    },
     "t3": {
-     "precision": 0.9645,
-     "recall": 0.9819,
-     "f1": 0.9731,
-     "extent": 0.2877,
+     "precision": 1.0,
+     "recall": 0.994,
+     "f1": 0.997,
+     "extent": 0.3251,
      "gold": 166
     },
     "t4": {
      "explicit": {
       "n": 166,
-      "detected": 0.9819,
-      "identity": 0.0,
-      "identity_e2e": 0.0,
-      "landing": 0.9509,
-      "landing_e2e": 0.9337
+      "detected": 0.994,
+      "identity": 0.9394,
+      "identity_e2e": 0.9337,
+      "landing": 0.9515,
+      "landing_e2e": 0.9458
      },
      "contextual": {
       "n": 6,
-      "detected": 1.0,
-      "identity": 0.0,
-      "identity_e2e": 0.0,
+      "detected": 0.3333,
+      "identity": 1.0,
+      "identity_e2e": 0.3333,
       "landing": 1.0,
-      "landing_e2e": 1.0
+      "landing_e2e": 0.3333
      }
     },
     "t5": {
@@ -4431,33 +4444,44 @@
    "counts": {
     "t1": {
      "gold": 60,
-     "pred": 0,
-     "tp": 0,
-     "tp_geometry": 0,
-     "merged": 0,
+     "pred": 63,
+     "tp": 58,
+     "tp_geometry": 58,
+     "merged": 1,
      "split": 0
+    },
+    "t2": {
+     "year": {
+      "n": 48,
+      "strict": 48,
+      "soft": 48,
+      "levenshtein": 48,
+      "ratcliff": 48
+     }
     },
     "t3": {
      "gold": 166,
-     "tp_gold": 163,
-     "pred": 169,
-     "tp_pred": 163,
-     "extent": 46.89298128966605
+     "tp_gold": 165,
+     "pred": 165,
+     "tp_pred": 165,
+     "extent": 53.64710146307366
     },
     "t4": {
      "explicit": {
       "n": 166.0,
-      "matched": 163.0,
-      "identity_n": 163.0,
-      "landing_n": 163.0,
-      "landing": 155.0
+      "matched": 165.0,
+      "identity_n": 165.0,
+      "identity": 155.0,
+      "landing_n": 165.0,
+      "landing": 157.0
      },
      "contextual": {
       "n": 6.0,
-      "matched": 6.0,
-      "identity_n": 6.0,
-      "landing_n": 6.0,
-      "landing": 6.0
+      "matched": 2.0,
+      "identity_n": 2.0,
+      "identity": 2.0,
+      "landing_n": 2.0,
+      "landing": 2.0
      },
      "unlinked": {}
     },
@@ -4480,1371 +4504,136 @@
     }
    },
    "errors": {
-    "fp": [
-     "c38",
-     "c66",
-     "c136",
-     "c152",
-     "c160",
-     "c167"
-    ],
+    "fp": [],
     "fn": [
-     "c1",
-     "c2",
      "c58"
     ],
     "identity": [
      {
       "gold": "c3",
-      "pred": "c1",
+      "pred": "c19",
       "want": [
        "r5"
       ],
-      "got": []
-     },
-     {
-      "gold": "c4",
-      "pred": "c2",
-      "want": [
-       "r20"
+      "got": [
+       "?"
       ],
-      "got": []
-     },
-     {
-      "gold": "c5",
-      "pred": "c3",
-      "want": [
-       "r23"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c6",
-      "pred": "c4",
-      "want": [
-       "r57"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c7",
-      "pred": "c5",
-      "want": [
-       "r60"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c8",
-      "pred": "c6",
-      "want": [
-       "r39"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c9",
-      "pred": "c7",
-      "want": [
-       "r14"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c10",
-      "pred": "c8",
-      "want": [
-       "r23"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c11",
-      "pred": "c9",
-      "want": [
-       "r20"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c12",
-      "pred": "c10",
-      "want": [
-       "r12"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c13",
-      "pred": "c11",
-      "want": [
-       "r1"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c14",
-      "pred": "c12",
-      "want": [
-       "r39"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c15",
-      "pred": "c13",
-      "want": [
-       "r10"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c16",
-      "pred": "c14",
-      "want": [
-       "r35"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c17",
-      "pred": "c15",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c18",
-      "pred": "c16",
-      "want": [
-       "r17"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c19",
-      "pred": "c17",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c20",
-      "pred": "c18",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c21",
-      "pred": "c19",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c22",
-      "pred": "c20",
-      "want": [
-       "r33"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c23",
-      "pred": "c21",
-      "want": [
-       "r17"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c24",
-      "pred": "c22",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c25",
-      "pred": "c23",
-      "want": [
-       "r44"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c26",
-      "pred": "c24",
-      "want": [
-       "r50"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c27",
-      "pred": "c25",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c28",
-      "pred": "c26",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c29",
-      "pred": "c27",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c30",
-      "pred": "c28",
-      "want": [
-       "r17"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c31",
-      "pred": "c29",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c32",
-      "pred": "c30",
-      "want": [
-       "r11"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c33",
-      "pred": "c31",
-      "want": [
-       "r45"
-      ],
-      "got": []
+      "unmatched_refs": [
+       "ref-5"
+      ]
      },
      {
       "gold": "c34",
-      "pred": "c32",
+      "pred": "c48",
       "want": [
        "r22"
       ],
-      "got": []
-     },
-     {
-      "gold": "c35",
-      "pred": "c33",
-      "want": [
-       "r28"
+      "got": [
+       "r21"
       ],
-      "got": []
-     },
-     {
-      "gold": "c36",
-      "pred": "c34",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c37",
-      "pred": "c35",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c38",
-      "pred": "c36",
-      "want": [
-       "r17"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c39",
-      "pred": "c37",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c40",
-      "pred": "c39",
-      "want": [
-       "r15"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c41",
-      "pred": "c40",
-      "want": [
-       "r52"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c42",
-      "pred": "c41",
-      "want": [
-       "r43"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c43",
-      "pred": "c42",
-      "want": [
-       "r29"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c44",
-      "pred": "c43",
-      "want": [
-       "r33"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c45",
-      "pred": "c44",
-      "want": [
-       "r34"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c46",
-      "pred": "c45",
-      "want": [
-       "r33"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c47",
-      "pred": "c46",
-      "want": [
-       "r34"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c48",
-      "pred": "c47",
-      "want": [
-       "r26"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c49",
-      "pred": "c48",
-      "want": [
-       "r33"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c50",
-      "pred": "c49",
-      "want": [
-       "r26"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c51",
-      "pred": "c50",
-      "want": [
-       "r34"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c52",
-      "pred": "c51",
-      "want": [
-       "r33"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c53",
-      "pred": "c52",
-      "want": [
-       "r34"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c54",
-      "pred": "c53",
-      "want": [
-       "r34"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c55",
-      "pred": "c54",
-      "want": [
-       "r12"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c56",
-      "pred": "c55",
-      "want": [
-       "r23"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c57",
-      "pred": "c56",
-      "want": [
-       "r11"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c59",
-      "pred": "c57",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c60",
-      "pred": "c58",
-      "want": [
-       "r7"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c61",
-      "pred": "c59",
-      "want": [
-       "r58"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c62",
-      "pred": "c60",
-      "want": [
-       "r56"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c63",
-      "pred": "c61",
-      "want": [
-       "r54"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c64",
-      "pred": "c62",
-      "want": [
-       "r37"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c65",
-      "pred": "c63",
-      "want": [
-       "r30"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c66",
-      "pred": "c64",
-      "want": [
-       "r35"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c67",
-      "pred": "c65",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c68",
-      "pred": "c67",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c69",
-      "pred": "c68",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c70",
-      "pred": "c69",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c71",
-      "pred": "c70",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c72",
-      "pred": "c71",
-      "want": [
-       "r17"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c73",
-      "pred": "c72",
-      "want": [
-       "r55"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c74",
-      "pred": "c73",
-      "want": [
-       "r27"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c75",
-      "pred": "c75",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c76",
-      "pred": "c76",
-      "want": [
-       "r54"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c77",
-      "pred": "c77",
-      "want": [
-       "r35"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c78",
-      "pred": "c78",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c79",
-      "pred": "c79",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c80",
-      "pred": "c80",
-      "want": [
-       "r19"
-      ],
-      "got": []
+      "unmatched_refs": []
      },
      {
       "gold": "c81",
-      "pred": "c81",
+      "pred": "c90",
       "want": [
        "r5"
       ],
-      "got": []
-     },
-     {
-      "gold": "c82",
-      "pred": "c82",
-      "want": [
-       "r23"
+      "got": [
+       "?"
       ],
-      "got": []
-     },
-     {
-      "gold": "c83",
-      "pred": "c83",
-      "want": [
-       "r6"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c84",
-      "pred": "c84",
-      "want": [
-       "r8"
-      ],
-      "got": []
+      "unmatched_refs": [
+       "ref-5"
+      ]
      },
      {
       "gold": "c85",
-      "pred": "c85",
+      "pred": "c93",
       "want": [
        "r5"
       ],
-      "got": []
-     },
-     {
-      "gold": "c86",
-      "pred": "c86",
-      "want": [
-       "r14"
+      "got": [
+       "?"
       ],
-      "got": []
-     },
-     {
-      "gold": "c87",
-      "pred": "c87",
-      "want": [
-       "r56"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c88",
-      "pred": "c88",
-      "want": [
-       "r54"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c89",
-      "pred": "c89",
-      "want": [
-       "r37"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c90",
-      "pred": "c90",
-      "want": [
-       "r30"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c91",
-      "pred": "c91",
-      "want": [
-       "r12"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c92",
-      "pred": "c92",
-      "want": [
-       "r13"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c93",
-      "pred": "c93",
-      "want": [
-       "r14"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c94",
-      "pred": "c94",
-      "want": [
-       "r12"
-      ],
-      "got": []
+      "unmatched_refs": [
+       "ref-5"
+      ]
      },
      {
       "gold": "c95",
-      "pred": "c95",
+      "pred": "c103",
       "want": [
        "r5"
       ],
-      "got": []
-     },
-     {
-      "gold": "c96",
-      "pred": "c96",
-      "want": [
-       "r6"
+      "got": [
+       "?"
       ],
-      "got": []
-     },
-     {
-      "gold": "c97",
-      "pred": "c97",
-      "want": [
-       "r20"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c98",
-      "pred": "c98",
-      "want": [
-       "r51"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c99",
-      "pred": "c99",
-      "want": [
-       "r42"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c100",
-      "pred": "c100",
-      "want": [
-       "r59"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c101",
-      "pred": "c101",
-      "want": [
-       "r6"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c102",
-      "pred": "c102",
-      "want": [
-       "r12"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c103",
-      "pred": "c103",
-      "want": [
-       "r20"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c104",
-      "pred": "c104",
-      "want": [
-       "r23"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c105",
-      "pred": "c105",
-      "want": [
-       "r35"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c106",
-      "pred": "c106",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c107",
-      "pred": "c107",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c108",
-      "pred": "c108",
-      "want": [
-       "r6"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c109",
-      "pred": "c109",
-      "want": [
-       "r10"
-      ],
-      "got": []
+      "unmatched_refs": [
+       "ref-5"
+      ]
      },
      {
       "gold": "c110",
-      "pred": "c110",
+      "pred": "c117",
       "want": [
        "r5"
       ],
-      "got": []
-     },
-     {
-      "gold": "c111",
-      "pred": "c111",
-      "want": [
-       "r12"
+      "got": [
+       "?"
       ],
-      "got": []
-     },
-     {
-      "gold": "c112",
-      "pred": "c112",
-      "want": [
-       "r32"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c113",
-      "pred": "c113",
-      "want": [
-       "r9"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c114",
-      "pred": "c114",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c115",
-      "pred": "c115",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c116",
-      "pred": "c116",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c117",
-      "pred": "c117",
-      "want": [
-       "r56"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c118",
-      "pred": "c118",
-      "want": [
-       "r54"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c119",
-      "pred": "c119",
-      "want": [
-       "r37"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c120",
-      "pred": "c120",
-      "want": [
-       "r30"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c121",
-      "pred": "c121",
-      "want": [
-       "r16"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c122",
-      "pred": "c122",
-      "want": [
-       "r16"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c123",
-      "pred": "c123",
-      "want": [
-       "r36"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c124",
-      "pred": "c124",
-      "want": [
-       "r16"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c125",
-      "pred": "c125",
-      "want": [
-       "r41"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c126",
-      "pred": "c126",
-      "want": [
-       "r36"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c127",
-      "pred": "c127",
-      "want": [
-       "r47"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c128",
-      "pred": "c128",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c129",
-      "pred": "c129",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c130",
-      "pred": "c130",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c131",
-      "pred": "c131",
-      "want": [
-       "r14"
-      ],
-      "got": []
+      "unmatched_refs": [
+       "ref-5"
+      ]
      },
      {
       "gold": "c132",
-      "pred": "c132",
+      "pred": "c138",
       "want": [
        "r2"
       ],
-      "got": []
-     },
-     {
-      "gold": "c133",
-      "pred": "c133",
-      "want": [
-       "r39"
+      "got": [
+       "r1"
       ],
-      "got": []
-     },
-     {
-      "gold": "c134",
-      "pred": "c134",
-      "want": [
-       "r53"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c135",
-      "pred": "c135",
-      "want": [
-       "r10"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c136",
-      "pred": "c137",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c137",
-      "pred": "c138",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c138",
-      "pred": "c139",
-      "want": [
-       "r19"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c139",
-      "pred": "c144",
-      "want": [
-       "r47"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c140",
-      "pred": "c145",
-      "want": [
-       "r48"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c141",
-      "pred": "c146",
-      "want": [
-       "r51"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c142",
-      "pred": "c147",
-      "want": [
-       "r38"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c143",
-      "pred": "c148",
-      "want": [
-       "r12"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c144",
-      "pred": "c149",
-      "want": [
-       "r14"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c145",
-      "pred": "c150",
-      "want": [
-       "r10"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c146",
-      "pred": "c151",
-      "want": [
-       "r47"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c147",
-      "pred": "c153",
-      "want": [
-       "r40"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c148",
-      "pred": "c154",
-      "want": [
-       "r14"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c149",
-      "pred": "c155",
-      "want": [
-       "r46"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c150",
-      "pred": "c156",
-      "want": [
-       "r39"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c151",
-      "pred": "c157",
-      "want": [
-       "r47"
-      ],
-      "got": []
+      "unmatched_refs": []
      },
      {
       "gold": "c152",
-      "pred": "c158",
+      "pred": "c161",
       "want": [
        "r5"
       ],
-      "got": []
-     },
-     {
-      "gold": "c153",
-      "pred": "c159",
-      "want": [
-       "r18"
+      "got": [
+       "?"
       ],
-      "got": []
-     },
-     {
-      "gold": "c154",
-      "pred": "c166",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c155",
-      "pred": "c169",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c156",
-      "pred": "c170",
-      "want": [
-       "r3"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c157",
-      "pred": "c171",
-      "want": [
-       "r33"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c158",
-      "pred": "c172",
-      "want": [
-       "r31"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c159",
-      "pred": "c173",
-      "want": [
-       "r21"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c160",
-      "pred": "c174",
-      "want": [
-       "r24"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c161",
-      "pred": "c175",
-      "want": [
-       "r25"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c162",
-      "pred": "c74",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c163",
-      "pred": "c140",
-      "want": [
-       "r47"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c164",
-      "pred": "c141",
-      "want": [
-       "r40"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c165",
-      "pred": "c142",
-      "want": [
-       "r47"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c166",
-      "pred": "c143",
-      "want": [
-       "r49"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c167",
-      "pred": "c161",
-      "want": [
-       "r47"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c168",
-      "pred": "c162",
-      "want": [
-       "r1"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c169",
-      "pred": "c163",
-      "want": [
-       "r1"
-      ],
-      "got": []
+      "unmatched_refs": [
+       "ref-5"
+      ]
      },
      {
       "gold": "c170",
+      "pred": "c16",
+      "want": [
+       "r4"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-5"
+      ]
+     },
+     {
+      "gold": "c171",
       "pred": "c164",
       "want": [
        "r4"
       ],
-      "got": []
-     },
-     {
-      "gold": "c171",
-      "pred": "c165",
-      "want": [
-       "r4"
+      "got": [
+       "?"
       ],
-      "got": []
-     },
-     {
-      "gold": "c172",
-      "pred": "c168",
-      "want": [
-       "r35"
-      ],
-      "got": []
+      "unmatched_refs": [
+       "ref-5"
+      ]
      }
     ],
     "t6": {
@@ -5858,29 +4647,46 @@
    "id": "scielo-ha-dHX7Fxf7FCPvtJKScf9YfMw",
    "summary": {
     "t1": {
-     "precision": null,
-     "recall": 0.0,
-     "f1": 0.0,
-     "by_geometry": null,
+     "precision": 0.85,
+     "recall": 1.0,
+     "f1": 0.9189,
+     "by_geometry": 1.0,
      "merged": 0,
      "split": 0,
      "gold": 34
     },
+    "t2": {
+     "year": {
+      "strict": 1.0,
+      "soft": 1.0,
+      "levenshtein": 1.0,
+      "ratcliff": 1.0,
+      "n": 34
+     }
+    },
     "t3": {
-     "precision": null,
-     "recall": 0.0,
-     "f1": 0.0,
-     "extent": null,
+     "precision": 0.8889,
+     "recall": 0.6667,
+     "f1": 0.7619,
+     "extent": 0.9587,
      "gold": 45
     },
     "t4": {
      "explicit": {
       "n": 45,
-      "detected": 0.0
+      "detected": 0.6667,
+      "identity": 1.0,
+      "identity_e2e": 0.6667,
+      "landing": 1.0,
+      "landing_e2e": 0.6667
      },
      "contextual": {
       "n": 4,
-      "detected": 0.0
+      "detected": 1.0,
+      "identity": 0.75,
+      "identity_e2e": 0.75,
+      "landing": 1.0,
+      "landing_e2e": 1.0
      }
     },
     "t5": {
@@ -5906,25 +4712,44 @@
    "counts": {
     "t1": {
      "gold": 34,
-     "pred": 0,
-     "tp": 0,
-     "tp_geometry": 0,
+     "pred": 40,
+     "tp": 34,
+     "tp_geometry": 34,
      "merged": 0,
      "split": 0
     },
+    "t2": {
+     "year": {
+      "n": 34,
+      "strict": 34,
+      "soft": 34,
+      "levenshtein": 34,
+      "ratcliff": 34
+     }
+    },
     "t3": {
      "gold": 45,
-     "tp_gold": 0,
-     "pred": 0,
-     "tp_pred": 0,
-     "extent": 0.0
+     "tp_gold": 30,
+     "pred": 27,
+     "tp_pred": 24,
+     "extent": 28.762088144380304
     },
     "t4": {
      "explicit": {
-      "n": 45.0
+      "n": 45.0,
+      "matched": 30.0,
+      "identity_n": 30.0,
+      "identity": 30.0,
+      "landing_n": 30.0,
+      "landing": 30.0
      },
      "contextual": {
-      "n": 4.0
+      "n": 4.0,
+      "matched": 4.0,
+      "identity_n": 4.0,
+      "identity": 3.0,
+      "landing_n": 4.0,
+      "landing": 4.0
      },
      "unlinked": {}
     },
@@ -5947,55 +4772,42 @@
     }
    },
    "errors": {
-    "fp": [],
-    "fn": [
-     "c1",
+    "fp": [
      "c2",
      "c3",
-     "c4",
-     "c5",
-     "c6",
-     "c7",
-     "c8",
-     "c9",
-     "c10",
-     "c11",
+     "c18"
+    ],
+    "fn": [
      "c14",
      "c15",
      "c16",
      "c17",
      "c18",
-     "c19",
-     "c20",
-     "c21",
-     "c22",
-     "c23",
-     "c24",
-     "c25",
-     "c27",
-     "c28",
-     "c29",
      "c30",
-     "c31",
      "c32",
      "c33",
      "c34",
      "c35",
-     "c36",
      "c37",
      "c38",
-     "c39",
      "c40",
-     "c41",
-     "c42",
-     "c43",
-     "c44",
-     "c45",
      "c47",
-     "c48",
      "c49"
     ],
-    "identity": [],
+    "identity": [
+     {
+      "gold": "c13",
+      "pred": "c7",
+      "want": [
+       "r22"
+      ],
+      "got": [
+       "r20",
+       "r21"
+      ],
+      "unmatched_refs": []
+     }
+    ],
     "t6": {
      "fp": [],
      "fn": [],
@@ -6258,25 +5070,38 @@
    "id": "scielo-edur-vb8J5zZRFJHZmw3VtkPBDKh",
    "summary": {
     "t1": {
-     "precision": null,
-     "recall": 0.0,
-     "f1": 0.0,
-     "by_geometry": null,
+     "precision": 0.9,
+     "recall": 1.0,
+     "f1": 0.9474,
+     "by_geometry": 1.0,
      "merged": 0,
      "split": 0,
      "gold": 27
     },
+    "t2": {
+     "year": {
+      "strict": 0.963,
+      "soft": 0.963,
+      "levenshtein": 0.963,
+      "ratcliff": 0.963,
+      "n": 27
+     }
+    },
     "t3": {
-     "precision": null,
-     "recall": 0.0,
-     "f1": 0.0,
-     "extent": null,
+     "precision": 0.964,
+     "recall": 0.7926,
+     "f1": 0.8699,
+     "extent": 0.9198,
      "gold": 135
     },
     "t4": {
      "explicit": {
       "n": 135,
-      "detected": 0.0
+      "detected": 0.7926,
+      "identity": 0.7664,
+      "identity_e2e": 0.6074,
+      "landing": 0.7664,
+      "landing_e2e": 0.6074
      },
      "contextual": {
       "n": 1,
@@ -6312,22 +5137,36 @@
    "counts": {
     "t1": {
      "gold": 27,
-     "pred": 0,
-     "tp": 0,
-     "tp_geometry": 0,
+     "pred": 30,
+     "tp": 27,
+     "tp_geometry": 27,
      "merged": 0,
      "split": 0
     },
+    "t2": {
+     "year": {
+      "n": 27,
+      "strict": 26,
+      "soft": 26,
+      "levenshtein": 26,
+      "ratcliff": 26
+     }
+    },
     "t3": {
      "gold": 135,
-     "tp_gold": 0,
-     "pred": 0,
-     "tp_pred": 0,
-     "extent": 0.0
+     "tp_gold": 107,
+     "pred": 111,
+     "tp_pred": 107,
+     "extent": 98.42301665071662
     },
     "t4": {
      "explicit": {
-      "n": 135.0
+      "n": 135.0,
+      "matched": 107.0,
+      "identity_n": 107.0,
+      "identity": 82.0,
+      "landing_n": 107.0,
+      "landing": 82.0
      },
      "contextual": {
       "n": 1.0
@@ -6357,145 +5196,319 @@
     }
    },
    "errors": {
-    "fp": [],
-    "fn": [
-     "c1",
-     "c2",
-     "c3",
-     "c4",
-     "c5",
-     "c6",
-     "c7",
-     "c8",
-     "c9",
-     "c10",
-     "c11",
-     "c12",
-     "c13",
-     "c14",
-     "c15",
-     "c16",
-     "c17",
-     "c18",
-     "c19",
-     "c20",
-     "c21",
-     "c22",
-     "c23",
-     "c24",
-     "c25",
-     "c26",
-     "c27",
-     "c28",
-     "c29",
-     "c30",
-     "c31",
-     "c32",
-     "c33",
-     "c34",
-     "c35",
-     "c36",
-     "c37",
-     "c38",
-     "c39",
-     "c40",
-     "c41",
-     "c42",
-     "c43",
-     "c44",
-     "c45",
-     "c46",
-     "c47",
-     "c48",
-     "c49",
-     "c50",
-     "c51",
+    "fp": [
      "c52",
-     "c53",
-     "c54",
      "c55",
+     "c78",
+     "c103"
+    ],
+    "fn": [
+     "c3",
+     "c7",
+     "c11",
+     "c16",
+     "c26",
+     "c29",
+     "c31",
+     "c34",
+     "c44",
+     "c52",
      "c56",
-     "c57",
-     "c58",
-     "c59",
      "c60",
-     "c61",
      "c62",
-     "c63",
      "c64",
-     "c65",
-     "c66",
      "c67",
      "c68",
-     "c69",
      "c70",
-     "c71",
-     "c72",
-     "c73",
-     "c74",
-     "c75",
-     "c76",
-     "c77",
      "c78",
-     "c79",
      "c80",
-     "c81",
-     "c82",
-     "c83",
-     "c84",
-     "c85",
-     "c86",
-     "c87",
-     "c88",
-     "c89",
      "c90",
-     "c91",
-     "c92",
-     "c93",
-     "c94",
-     "c95",
-     "c96",
-     "c97",
-     "c98",
      "c99",
-     "c100",
-     "c101",
-     "c102",
-     "c103",
-     "c104",
-     "c105",
-     "c106",
-     "c107",
-     "c108",
-     "c109",
-     "c110",
-     "c111",
-     "c112",
-     "c113",
-     "c114",
-     "c115",
-     "c116",
-     "c117",
-     "c118",
      "c119",
-     "c120",
-     "c121",
      "c122",
-     "c123",
      "c124",
-     "c125",
      "c126",
-     "c127",
      "c128",
-     "c129",
-     "c130",
-     "c131",
-     "c132",
-     "c133",
      "c134",
      "c135"
     ],
-    "identity": [],
+    "identity": [
+     {
+      "gold": "c1",
+      "pred": "c1",
+      "want": [
+       "r5"
+      ],
+      "got": [
+       "r25"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c6",
+      "pred": "c5",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c9",
+      "pred": "c13",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c13",
+      "pred": "c17",
+      "want": [
+       "r5"
+      ],
+      "got": [
+       "r25"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c15",
+      "pred": "c19",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c18",
+      "pred": "c10",
+      "want": [
+       "r5"
+      ],
+      "got": [
+       "r25"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c30",
+      "pred": "c24",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c38",
+      "pred": "c30",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c48",
+      "pred": "c39",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c50",
+      "pred": "c41",
+      "want": [
+       "r5"
+      ],
+      "got": [
+       "r25"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c55",
+      "pred": "c45",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c59",
+      "pred": "c48",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c61",
+      "pred": "c49",
+      "want": [
+       "r5"
+      ],
+      "got": [
+       "r25"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c75",
+      "pred": "c62",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c88",
+      "pred": "c72",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c91",
+      "pred": "c74",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c93",
+      "pred": "c76",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c95",
+      "pred": "c79",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c103",
+      "pred": "c85",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c110",
+      "pred": "c92",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c112",
+      "pred": "c94",
+      "want": [
+       "r24"
+      ],
+      "got": [
+       "r25"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c116",
+      "pred": "c98",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c117",
+      "pred": "c99",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c130",
+      "pred": "c108",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     },
+     {
+      "gold": "c132",
+      "pred": "c110",
+      "want": [
+       "r20"
+      ],
+      "got": [
+       "r10"
+      ],
+      "unmatched_refs": []
+     }
+    ],
     "t6": {
      "fp": [],
      "fn": [
@@ -31192,25 +30205,38 @@
    "id": "olh-17945",
    "summary": {
     "t1": {
-     "precision": null,
-     "recall": 0.0,
-     "f1": 0.0,
-     "by_geometry": null,
+     "precision": 0.9385,
+     "recall": 0.9683,
+     "f1": 0.9531,
+     "by_geometry": 1.0,
      "merged": 0,
-     "split": 0,
+     "split": 1,
      "gold": 63
     },
+    "t2": {
+     "year": {
+      "strict": 0.8197,
+      "soft": 0.8197,
+      "levenshtein": 0.8197,
+      "ratcliff": 0.8197,
+      "n": 61
+     }
+    },
     "t3": {
-     "precision": null,
-     "recall": 0.0,
-     "f1": 0.0,
-     "extent": null,
+     "precision": 1.0,
+     "recall": 0.0458,
+     "f1": 0.0876,
+     "extent": 0.892,
      "gold": 131
     },
     "t4": {
      "explicit": {
       "n": 131,
-      "detected": 0.0
+      "detected": 0.0458,
+      "identity": 0.8333,
+      "identity_e2e": 0.0382,
+      "landing": 0.8333,
+      "landing_e2e": 0.0382
      },
      "contextual": {
       "n": 11,
@@ -31240,22 +30266,36 @@
    "counts": {
     "t1": {
      "gold": 63,
-     "pred": 0,
-     "tp": 0,
-     "tp_geometry": 0,
+     "pred": 65,
+     "tp": 61,
+     "tp_geometry": 61,
      "merged": 0,
-     "split": 0
+     "split": 1
+    },
+    "t2": {
+     "year": {
+      "n": 61,
+      "strict": 50,
+      "soft": 50,
+      "levenshtein": 50,
+      "ratcliff": 50
+     }
     },
     "t3": {
      "gold": 131,
-     "tp_gold": 0,
-     "pred": 0,
-     "tp_pred": 0,
-     "extent": 0.0
+     "tp_gold": 6,
+     "pred": 6,
+     "tp_pred": 6,
+     "extent": 5.351797759909374
     },
     "t4": {
      "explicit": {
-      "n": 131.0
+      "n": 131.0,
+      "matched": 6.0,
+      "identity_n": 6.0,
+      "identity": 5.0,
+      "landing_n": 6.0,
+      "landing": 5.0
      },
      "contextual": {
       "n": 11.0
@@ -31283,10 +30323,7 @@
    "errors": {
     "fp": [],
     "fn": [
-     "c1",
-     "c2",
      "c3",
-     "c4",
      "c5",
      "c6",
      "c7",
@@ -31296,7 +30333,6 @@
      "c11",
      "c12",
      "c13",
-     "c14",
      "c15",
      "c16",
      "c17",
@@ -31322,7 +30358,6 @@
      "c43",
      "c45",
      "c47",
-     "c48",
      "c49",
      "c50",
      "c51",
@@ -31336,7 +30371,6 @@
      "c59",
      "c60",
      "c61",
-     "c62",
      "c63",
      "c64",
      "c65",
@@ -31415,7 +30449,21 @@
      "c140",
      "c141"
     ],
-    "identity": [],
+    "identity": [
+     {
+      "gold": "c48",
+      "pred": "c5",
+      "want": [
+       "r63"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-65"
+      ]
+     }
+    ],
     "t6": {
      "fp": [],
      "fn": [],
@@ -34174,9 +33222,9 @@
    "id": "pmc-PMC10850242",
    "summary": {
     "t1": {
-     "precision": 0.9,
-     "recall": 0.3,
-     "f1": 0.45,
+     "precision": 0.9333,
+     "recall": 0.9333,
+     "f1": 0.9333,
      "by_geometry": 1.0,
      "merged": 0,
      "split": 0,
@@ -34188,22 +33236,22 @@
       "soft": 1.0,
       "levenshtein": 1.0,
       "ratcliff": 1.0,
-      "n": 8
+      "n": 27
      }
     },
     "t3": {
-     "precision": 0.8936,
+     "precision": 0.8293,
      "recall": 0.9773,
-     "f1": 0.9336,
-     "extent": 0.778,
+     "f1": 0.8972,
+     "extent": 0.7766,
      "gold": 44
     },
     "t4": {
      "explicit": {
       "n": 44,
       "detected": 0.9773,
-      "identity": 0.1628,
-      "identity_e2e": 0.1591,
+      "identity": 0.907,
+      "identity_e2e": 0.8864,
       "landing": 1.0,
       "landing_e2e": 0.9773
      }
@@ -34237,36 +33285,36 @@
    "counts": {
     "t1": {
      "gold": 30,
-     "pred": 10,
-     "tp": 9,
-     "tp_geometry": 9,
+     "pred": 30,
+     "tp": 28,
+     "tp_geometry": 28,
      "merged": 0,
      "split": 0
     },
     "t2": {
      "year": {
-      "n": 8,
-      "strict": 8,
-      "soft": 8,
-      "levenshtein": 8,
-      "ratcliff": 8
+      "n": 27,
+      "strict": 27,
+      "soft": 27,
+      "levenshtein": 27,
+      "ratcliff": 27
      }
     },
     "t3": {
      "gold": 44,
      "tp_gold": 43,
-     "pred": 47,
-     "tp_pred": 42,
-     "extent": 33.452939946439834
+     "pred": 41,
+     "tp_pred": 34,
+     "extent": 33.39506757620552
     },
     "t4": {
      "explicit": {
       "n": 44.0,
       "matched": 43.0,
       "identity_n": 43.0,
+      "identity": 39.0,
       "landing_n": 43.0,
-      "landing": 43.0,
-      "identity": 7.0
+      "landing": 43.0
      },
      "contextual": {},
      "unlinked": {}
@@ -34299,274 +33347,49 @@
    },
    "errors": {
     "fp": [
-     "c8",
-     "c9",
-     "c10",
-     "c21",
-     "c42"
+     "c1",
+     "c26",
+     "c27",
+     "c38",
+     "c39",
+     "c40",
+     "c41"
     ],
     "fn": [
      "c1"
     ],
     "identity": [
      {
-      "gold": "c2",
-      "pred": "c11",
-      "want": [
-       "r2"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c3",
-      "pred": "c12",
-      "want": [
-       "r2"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c4",
-      "pred": "c13",
-      "want": [
-       "r2"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c5",
-      "pred": "c14",
-      "want": [
-       "r2",
-       "r3",
-       "r4",
-       "r5"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c6",
-      "pred": "c16",
-      "want": [
-       "r2"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c7",
-      "pred": "c17",
-      "want": [
-       "r6"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c8",
-      "pred": "c18",
-      "want": [
-       "r7"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c9",
-      "pred": "c19",
-      "want": [
-       "r8"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c10",
-      "pred": "c20",
-      "want": [
-       "r8"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c11",
-      "pred": "c22",
-      "want": [
-       "r10",
-       "r11",
-       "r9"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c12",
-      "pred": "c23",
-      "want": [
-       "r2"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c13",
-      "pred": "c24",
-      "want": [
-       "r12"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c14",
-      "pred": "c25",
-      "want": [
-       "r3"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c15",
-      "pred": "c26",
-      "want": [
-       "r13"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c16",
-      "pred": "c27",
-      "want": [
-       "r12"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c17",
-      "pred": "c28",
-      "want": [
-       "r14"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c18",
-      "pred": "c29",
-      "want": [
-       "r15"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c19",
-      "pred": "c30",
-      "want": [
-       "r16"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c20",
-      "pred": "c31",
-      "want": [
-       "r17"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c21",
-      "pred": "c32",
-      "want": [
-       "r17"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c22",
-      "pred": "c33",
-      "want": [
-       "r17"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c23",
-      "pred": "c34",
-      "want": [
-       "r2"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c24",
-      "pred": "c35",
-      "want": [
-       "r3"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c25",
-      "pred": "c36",
-      "want": [
-       "r18"
-      ],
-      "got": []
-     },
-     {
       "gold": "c26",
-      "pred": "c37",
+      "pred": "c21",
       "want": [
        "r19"
       ],
-      "got": []
+      "got": [
+       "?",
+       "r19"
+      ],
+      "unmatched_refs": [
+       "ref-20"
+      ]
      },
      {
       "gold": "c27",
-      "pred": "c38",
+      "pred": "c21",
       "want": [
        "r20"
       ],
-      "got": []
-     },
-     {
-      "gold": "c35",
-      "pred": "c39",
-      "want": [
-       "r2"
+      "got": [
+       "?",
+       "r19"
       ],
-      "got": []
-     },
-     {
-      "gold": "c36",
-      "pred": "c40",
-      "want": [
-       "r2"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c37",
-      "pred": "c41",
-      "want": [
-       "r2"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c38",
-      "pred": "c43",
-      "want": [
-       "r10",
-       "r11",
-       "r9"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c39",
-      "pred": "c44",
-      "want": [
-       "r2"
-      ],
-      "got": []
+      "unmatched_refs": [
+       "ref-20"
+      ]
      },
      {
       "gold": "c40",
-      "pred": "c6",
+      "pred": "c34",
       "want": [
        "r30"
       ],
@@ -34579,7 +33402,7 @@
      },
      {
       "gold": "c41",
-      "pred": "c7",
+      "pred": "c35",
       "want": [
        "r30"
       ],
@@ -34589,30 +33412,6 @@
       "unmatched_refs": [
        "ref-30"
       ]
-     },
-     {
-      "gold": "c42",
-      "pred": "c45",
-      "want": [
-       "r7"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c43",
-      "pred": "c46",
-      "want": [
-       "r2"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c44",
-      "pred": "c47",
-      "want": [
-       "r7"
-      ],
-      "got": []
      }
     ],
     "t6": {
@@ -35695,9 +34494,9 @@
    "id": "pmc-PMC11611964",
    "summary": {
     "t1": {
-     "precision": 0.9474,
-     "recall": 0.6,
-     "f1": 0.7347,
+     "precision": 0.9,
+     "recall": 0.9,
+     "f1": 0.9,
      "by_geometry": 1.0,
      "merged": 0,
      "split": 0,
@@ -35709,22 +34508,22 @@
       "soft": 1.0,
       "levenshtein": 1.0,
       "ratcliff": 1.0,
-      "n": 18
+      "n": 27
      }
     },
     "t3": {
-     "precision": 0.8636,
+     "precision": 0.6429,
      "recall": 0.9167,
-     "f1": 0.8894,
-     "extent": 0.7741,
+     "f1": 0.7557,
+     "extent": 0.8024,
      "gold": 24
     },
     "t4": {
      "explicit": {
       "n": 24,
       "detected": 0.9167,
-      "identity": 0.6364,
-      "identity_e2e": 0.5833,
+      "identity": 0.8636,
+      "identity_e2e": 0.7917,
       "landing": 1.0,
       "landing_e2e": 0.9167
      }
@@ -35763,36 +34562,36 @@
    "counts": {
     "t1": {
      "gold": 30,
-     "pred": 19,
-     "tp": 18,
-     "tp_geometry": 18,
+     "pred": 30,
+     "tp": 27,
+     "tp_geometry": 27,
      "merged": 0,
      "split": 0
     },
     "t2": {
      "year": {
-      "n": 18,
-      "strict": 18,
-      "soft": 18,
-      "levenshtein": 18,
-      "ratcliff": 18
+      "n": 27,
+      "strict": 27,
+      "soft": 27,
+      "levenshtein": 27,
+      "ratcliff": 27
      }
     },
     "t3": {
      "gold": 24,
      "tp_gold": 22,
-     "pred": 22,
-     "tp_pred": 19,
-     "extent": 17.030166523538252
+     "pred": 28,
+     "tp_pred": 18,
+     "extent": 17.653081100871553
     },
     "t4": {
      "explicit": {
       "n": 24.0,
       "matched": 22.0,
       "identity_n": 22.0,
+      "identity": 19.0,
       "landing_n": 22.0,
-      "landing": 22.0,
-      "identity": 14.0
+      "landing": 22.0
      },
      "contextual": {},
      "unlinked": {}
@@ -35828,9 +34627,16 @@
    },
    "errors": {
     "fp": [
-     "c13",
-     "c14",
-     "c20"
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c13"
     ],
     "fn": [
      "c4",
@@ -35838,62 +34644,41 @@
     ],
     "identity": [
      {
-      "gold": "c1",
-      "pred": "c15",
-      "want": [
-       "r4"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c2",
-      "pred": "c16",
-      "want": [
-       "r2"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c3",
-      "pred": "c17",
-      "want": [
-       "r3"
-      ],
-      "got": []
-     },
-     {
-      "gold": "c5",
-      "pred": "c18",
-      "want": [
-       "r4",
-       "r5",
-       "r6",
-       "r7"
-      ],
-      "got": []
-     },
-     {
       "gold": "c6",
-      "pred": "c21",
+      "pred": "c15",
       "want": [
        "r10",
        "r11",
        "r8",
        "r9"
       ],
-      "got": []
+      "got": [
+       "?",
+       "r10",
+       "r8",
+       "r9"
+      ],
+      "unmatched_refs": [
+       "ref-11"
+      ]
      },
      {
-      "gold": "c7",
-      "pred": "c22",
+      "gold": "c11",
+      "pred": "c18",
       "want": [
-       "r3"
+       "r14"
       ],
-      "got": []
+      "got": [
+       "?",
+       "r14"
+      ],
+      "unmatched_refs": [
+       "ref-1"
+      ]
      },
      {
       "gold": "c13",
-      "pred": "c4",
+      "pred": "c20",
       "want": [
        "r30"
       ],
@@ -35903,17 +34688,6 @@
       "unmatched_refs": [
        "ref-30"
       ]
-     },
-     {
-      "gold": "c15",
-      "pred": "c6",
-      "want": [
-       "r5"
-      ],
-      "got": [
-       "r20"
-      ],
-      "unmatched_refs": []
      }
     ],
     "t6": {
@@ -37355,37 +36129,37 @@
    "summary": {
     "t1": {
      "precision": 1.0,
-     "recall": 0.075,
-     "f1": 0.1395,
+     "recall": 0.525,
+     "f1": 0.6885,
      "by_geometry": 1.0,
-     "merged": 2,
-     "split": 0,
+     "merged": 6,
+     "split": 2,
      "gold": 40
     },
     "t2": {
      "year": {
-      "strict": 1.0,
-      "soft": 1.0,
-      "levenshtein": 1.0,
-      "ratcliff": 1.0,
-      "n": 3
+      "strict": 0.8095,
+      "soft": 0.8095,
+      "levenshtein": 0.8095,
+      "ratcliff": 0.8095,
+      "n": 21
      }
     },
     "t3": {
      "precision": 1.0,
-     "recall": 0.2203,
-     "f1": 0.3611,
+     "recall": 0.339,
+     "f1": 0.5063,
      "extent": 1.0,
      "gold": 59
     },
     "t4": {
      "explicit": {
       "n": 59,
-      "detected": 0.2203,
-      "identity": 0.2308,
-      "identity_e2e": 0.0508,
-      "landing": 0.3846,
-      "landing_e2e": 0.0847
+      "detected": 0.339,
+      "identity": 0.25,
+      "identity_e2e": 0.0847,
+      "landing": 0.75,
+      "landing_e2e": 0.2542
      }
     },
     "t5": {
@@ -37417,37 +36191,37 @@
    "counts": {
     "t1": {
      "gold": 40,
-     "pred": 3,
-     "tp": 3,
-     "tp_geometry": 3,
-     "merged": 2,
-     "split": 0,
+     "pred": 21,
+     "tp": 21,
+     "tp_geometry": 21,
+     "merged": 6,
+     "split": 2,
      "partial": 1
     },
     "t2": {
      "year": {
-      "n": 3,
-      "strict": 3,
-      "soft": 3,
-      "levenshtein": 3,
-      "ratcliff": 3
+      "n": 21,
+      "strict": 17,
+      "soft": 17,
+      "levenshtein": 17,
+      "ratcliff": 17
      }
     },
     "t3": {
      "gold": 59,
-     "tp_gold": 13,
-     "pred": 6,
-     "tp_pred": 6,
-     "extent": 13.0
+     "tp_gold": 20,
+     "pred": 11,
+     "tp_pred": 11,
+     "extent": 20.0
     },
     "t4": {
      "explicit": {
       "n": 59.0,
-      "matched": 13.0,
-      "identity_n": 13.0,
-      "identity": 3.0,
-      "landing_n": 13.0,
-      "landing": 5.0
+      "matched": 20.0,
+      "identity_n": 20.0,
+      "identity": 5.0,
+      "landing_n": 20.0,
+      "landing": 15.0
      },
      "contextual": {},
      "unlinked": {}
@@ -37484,12 +36258,8 @@
      "c5",
      "c6",
      "c7",
-     "c8",
-     "c9",
      "c10",
-     "c11",
      "c12",
-     "c13",
      "c14",
      "c15",
      "c16",
@@ -37504,10 +36274,7 @@
      "c25",
      "c26",
      "c27",
-     "c28",
      "c29",
-     "c30",
-     "c31",
      "c32",
      "c33",
      "c34",
@@ -37526,56 +36293,149 @@
     ],
     "identity": [
      {
+      "gold": "c28",
+      "pred": "c4",
+      "want": [
+       "r25"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-25"
+      ]
+     },
+     {
+      "gold": "c30",
+      "pred": "c5",
+      "want": [
+       "r26"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-27"
+      ]
+     },
+     {
+      "gold": "c31",
+      "pred": "c5",
+      "want": [
+       "r27"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-27"
+      ]
+     },
+     {
       "gold": "c36",
-      "pred": "c1",
+      "pred": "c6",
       "want": [
        "r19"
       ],
       "got": [
+       "?",
+       "r22",
        "r31",
        "r32"
       ],
-      "unmatched_refs": []
+      "unmatched_refs": [
+       "ref-19",
+       "ref-23"
+      ]
      },
      {
       "gold": "c37",
-      "pred": "c1",
+      "pred": "c6",
       "want": [
        "r20"
       ],
       "got": [
+       "?",
+       "r22",
        "r31",
        "r32"
       ],
-      "unmatched_refs": []
+      "unmatched_refs": [
+       "ref-19",
+       "ref-23"
+      ]
      },
      {
       "gold": "c38",
-      "pred": "c1",
+      "pred": "c6",
       "want": [
        "r22"
       ],
       "got": [
+       "?",
+       "r22",
        "r31",
        "r32"
       ],
-      "unmatched_refs": []
+      "unmatched_refs": [
+       "ref-19",
+       "ref-23"
+      ]
      },
      {
       "gold": "c39",
-      "pred": "c1",
+      "pred": "c6",
       "want": [
        "r23"
       ],
       "got": [
+       "?",
+       "r22",
        "r31",
        "r32"
       ],
-      "unmatched_refs": []
+      "unmatched_refs": [
+       "ref-19",
+       "ref-23"
+      ]
+     },
+     {
+      "gold": "c40",
+      "pred": "c6",
+      "want": [
+       "r31"
+      ],
+      "got": [
+       "?",
+       "r22",
+       "r31",
+       "r32"
+      ],
+      "unmatched_refs": [
+       "ref-19",
+       "ref-23"
+      ]
+     },
+     {
+      "gold": "c41",
+      "pred": "c6",
+      "want": [
+       "r32"
+      ],
+      "got": [
+       "?",
+       "r22",
+       "r31",
+       "r32"
+      ],
+      "unmatched_refs": [
+       "ref-19",
+       "ref-23"
+      ]
      },
      {
       "gold": "c43",
-      "pred": "c2",
+      "pred": "c7",
       "want": [
        "r34"
       ],
@@ -37588,7 +36448,7 @@
      },
      {
       "gold": "c44",
-      "pred": "c2",
+      "pred": "c7",
       "want": [
        "r35"
       ],
@@ -37601,7 +36461,7 @@
      },
      {
       "gold": "c49",
-      "pred": "c3",
+      "pred": "c8",
       "want": [
        "r37"
       ],
@@ -37614,7 +36474,7 @@
      },
      {
       "gold": "c52",
-      "pred": "c4",
+      "pred": "c9",
       "want": [
        "r37"
       ],
@@ -37627,7 +36487,7 @@
      },
      {
       "gold": "c56",
-      "pred": "c5",
+      "pred": "c10",
       "want": [
        "r40"
       ],
@@ -37638,7 +36498,7 @@
      },
      {
       "gold": "c59",
-      "pred": "c6",
+      "pred": "c11",
       "want": [
        "r35"
       ],
@@ -37663,38 +36523,38 @@
    "id": "pmc-PMC11925737",
    "summary": {
     "t1": {
-     "precision": 0.3333,
-     "recall": 0.1316,
-     "f1": 0.1887,
-     "by_geometry": 1.0,
-     "merged": 3,
-     "split": 2,
+     "precision": 0.5833,
+     "recall": 0.5526,
+     "f1": 0.5676,
+     "by_geometry": 0.9524,
+     "merged": 4,
+     "split": 4,
      "gold": 38
     },
     "t2": {
      "year": {
-      "strict": 1.0,
-      "soft": 1.0,
-      "levenshtein": 1.0,
-      "ratcliff": 1.0,
-      "n": 5
+      "strict": 0.9524,
+      "soft": 0.9524,
+      "levenshtein": 0.9524,
+      "ratcliff": 0.9524,
+      "n": 21
      }
     },
     "t3": {
      "precision": 1.0,
-     "recall": 0.1216,
-     "f1": 0.2169,
+     "recall": 0.2838,
+     "f1": 0.4421,
      "extent": 1.0,
      "gold": 74
     },
     "t4": {
      "explicit": {
       "n": 74,
-      "detected": 0.1216,
-      "identity": 0.4444,
-      "identity_e2e": 0.0541,
-      "landing": 0.2222,
-      "landing_e2e": 0.027
+      "detected": 0.2838,
+      "identity": 0.5714,
+      "identity_e2e": 0.1622,
+      "landing": 0.6667,
+      "landing_e2e": 0.1892
      }
     },
     "t5": {
@@ -37726,36 +36586,36 @@
    "counts": {
     "t1": {
      "gold": 38,
-     "pred": 15,
-     "tp": 5,
-     "tp_geometry": 5,
-     "merged": 3,
-     "split": 2
+     "pred": 36,
+     "tp": 21,
+     "tp_geometry": 20,
+     "merged": 4,
+     "split": 4
     },
     "t2": {
      "year": {
-      "n": 5,
-      "strict": 5,
-      "soft": 5,
-      "levenshtein": 5,
-      "ratcliff": 5
+      "n": 21,
+      "strict": 20,
+      "soft": 20,
+      "levenshtein": 20,
+      "ratcliff": 20
      }
     },
     "t3": {
      "gold": 74,
-     "tp_gold": 9,
-     "pred": 8,
-     "tp_pred": 8,
-     "extent": 9.0
+     "tp_gold": 21,
+     "pred": 18,
+     "tp_pred": 18,
+     "extent": 21.0
     },
     "t4": {
      "explicit": {
       "n": 74.0,
-      "matched": 9.0,
-      "identity_n": 9.0,
-      "identity": 4.0,
-      "landing_n": 9.0,
-      "landing": 2.0
+      "matched": 21.0,
+      "identity_n": 21.0,
+      "identity": 12.0,
+      "landing_n": 21.0,
+      "landing": 14.0
      },
      "contextual": {},
      "unlinked": {}
@@ -37786,41 +36646,29 @@
     "fp": [],
     "fn": [
      "c1",
-     "c2",
      "c3",
      "c4",
-     "c5",
      "c6",
-     "c7",
      "c8",
-     "c9",
      "c10",
-     "c11",
-     "c12",
      "c13",
      "c14",
      "c15",
      "c16",
      "c17",
-     "c18",
      "c19",
-     "c20",
      "c21",
      "c22",
      "c23",
-     "c24",
      "c25",
      "c26",
      "c27",
      "c28",
-     "c29",
      "c30",
      "c32",
      "c33",
      "c35",
      "c36",
-     "c37",
-     "c38",
      "c39",
      "c40",
      "c41",
@@ -37853,8 +36701,62 @@
     ],
     "identity": [
      {
+      "gold": "c7",
+      "pred": "c3",
+      "want": [
+       "r6"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-6"
+      ]
+     },
+     {
+      "gold": "c11",
+      "pred": "c5",
+      "want": [
+       "r10"
+      ],
+      "got": [
+       "?",
+       "r10"
+      ],
+      "unmatched_refs": [
+       "ref-11"
+      ]
+     },
+     {
+      "gold": "c12",
+      "pred": "c5",
+      "want": [
+       "r11"
+      ],
+      "got": [
+       "?",
+       "r10"
+      ],
+      "unmatched_refs": [
+       "ref-11"
+      ]
+     },
+     {
+      "gold": "c29",
+      "pred": "c9",
+      "want": [
+       "r19"
+      ],
+      "got": [
+       "?"
+      ],
+      "unmatched_refs": [
+       "ref-19"
+      ]
+     },
+     {
       "gold": "c34",
-      "pred": "c2",
+      "pred": "c11",
       "want": [
        "r22"
       ],
@@ -37867,7 +36769,7 @@
      },
      {
       "gold": "c49",
-      "pred": "c3",
+      "pred": "c13",
       "want": [
        "r25"
       ],
@@ -37880,7 +36782,7 @@
      },
      {
       "gold": "c63",
-      "pred": "c7",
+      "pred": "c17",
       "want": [
        "r33"
       ],
@@ -37893,7 +36795,7 @@
      },
      {
       "gold": "c69",
-      "pred": "c8",
+      "pred": "c18",
       "want": [
        "r37"
       ],
@@ -37906,7 +36808,7 @@
      },
      {
       "gold": "c70",
-      "pred": "c8",
+      "pred": "c18",
       "want": [
        "r38"
       ],
