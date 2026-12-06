@@ -69,8 +69,8 @@ uv sync
 uv run cite-drill fetch                 # JATS + PDF into ~/.cache/cite-drill (CITE_DRILL_CACHE overrides)
 uv run cite-drill align --write-gold    # align, run the quality filter, write gold/<id>.json for papers that pass
 uv run cite-drill review                # http://127.0.0.1:8765/: gold over the pages, plus annotation
-uv run cite-drill run --adapter hover --tag easy      # predictions → runs/pred/<adapter>/
-uv run cite-drill score --adapter hover --tag easy    # print the scores; --save writes results/<adapter>.json
+uv run cite-drill run --adapter hover                 # predictions → runs/pred/<adapter>/
+uv run cite-drill score --adapter hover               # print the scores; --save writes results/<adapter>.json
 uv run cite-drill compare results/hover.json new.json # change per group, and the papers that got worse
 uv run pytest
 ```
